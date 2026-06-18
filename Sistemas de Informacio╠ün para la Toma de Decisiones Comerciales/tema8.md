@@ -82,7 +82,7 @@ Sistemas de Información para la Toma de Decisiones Comerciales
 []{#_Toc122589626 .anchor}8.1. Introducción y objetivos
 :::
 
-La toma de decisiones desempeña un papel clave en la gestión organizacional. Sin embargo, para poder llegar a tomar decisiones que beneficien a la organización, los responsables tienen que analizar con frecuencia grandes cantidades de datos, extraer y sintetizar solo la información relevante. En este sentido, a medida que aumenta la cantidad de datos disponibles también se incrementa la necesidad de emplear determinados modelos analíticos y herramientas informáticas que ayuden a los responsables de las organizaciones en su proceso de toma de decisiones.
+La toma de decisiones desempeña un papel clave en la gestión organizativa. Sin embargo, para poder llegar a tomar decisiones que beneficien a la organización, los responsables tienen que analizar con frecuencia grandes cantidades de datos, extraer y sintetizar solo la información relevante. En este sentido, a medida que aumenta la cantidad de datos disponibles también se incrementa la necesidad de emplear determinados modelos analíticos y herramientas informáticas que ayuden a los responsables de las organizaciones en su proceso de toma de decisiones.
 
 En concreto, las tecnologías de inteligencia artificial se están utilizando en muchas aplicaciones comerciales con el propósito de apoyar a la toma de decisiones y mejorar la ventaja competitiva de la organización. Los principales dominios de aplicación de la inteligencia artificial incluyen la ciencia cognitiva, la robótica e inclusión de interfaces naturales. Así, dentro de este tema se presentan aspectos clave como el proceso de toma de decisiones en las organizaciones, se describen algunos modelos analíticos en la toma de decisiones y se examinan las principales tecnologías de inteligencia artificial aplicadas en las organizaciones.
 
@@ -104,7 +104,7 @@ Identificar las diferentes tecnologías de inteligencia artificial aplicadas en 
 []{#_Toc122589627 .anchor}8.2. La toma de decisiones en las organizaciones
 :::
 
-En la actualidad, las organizaciones necesitan sistemas de información (SI) que puedan apoyar las diversas necesidades de información y toma de decisiones de sus integrantes. Las decisiones se toman en todos los niveles de una empresa y algunas de estas decisiones son comunes, rutinarias y numerosas.
+En la actualidad, las organizaciones necesitan sistemas de información (SI) que puedan apoyar las diversas necesidades de información y toma de decisiones de sus integrantes. Las decisiones se toman en todos los niveles de una empresa, y algunas de estas decisiones son comunes, rutinarias y numerosas.
 
 Las decisiones se clasifican en estructuradas, semiestructuradas y no estructuradas. Las **decisiones no estructuradas** son aquellas donde la persona que toma la decisión debe proporcionar juicio y evaluación para resolver el problema. Cada una de estas decisiones es novedosa, importante y no rutinaria, además no existe un procedimiento acordado para tomarlas. Las **decisiones estructuradas,** por el contrario, son repetitivas y rutinarias e implican un procedimiento definido para su control. Muchas decisiones tienen elementos de ambos tipos de decisiones y son **semiestructuradas,** donde solo una parte del problema tiene una respuesta clara proporcionada por un procedimiento aceptado.
 
@@ -174,7 +174,7 @@ Actualmente, y según Kaplan y Norton (2004), la metodología líder para compre
 
 Los datos corporativos para el ESS son suministrados por las aplicaciones empresariales existentes de la empresa (planificación de recursos empresariales, gestión de la cadena de suministro y gestión de las relaciones con los clientes). El ESS también proporciona acceso a servicios de noticias, bases de datos de mercados financieros, información económica y cualquier otro dato externo que los altos ejecutivos requieran. Un ESS bien diseñado ayuda a monitorizar el desempeño organizacional, rastrear las actividades de la competencia, reconocer las condiciones cambiantes del mercado e identificar problemas y oportunidades. Los diferentes empleados de la organización pueden utilizar estos sistemas para monitorizar y medir el desempeño del negocio en sus áreas de responsabilidad.
 
-::: {custom-style="Titulo Apartado 1"}
+No es un error de ortografía o gramática pura
 []{#_Toc122589628 .anchor}8.3. Modelos analíticos en la toma de decisiones
 :::
 
@@ -234,7 +234,7 @@ El sistema experto proporciona a las organizaciones una serie de beneficios, ent
 
 Este sistema captura principalmente el conocimiento tácito de los expertos individuales, pero las organizaciones también tienen conocimiento y experiencia colectiva que han acumulado a lo largo de los años. Este conocimiento organizacional puede ser obtenido y almacenado usando **razonamiento basado en casos** (CBR por sus siglas en inglés: *Case-Based Reasoning*). En este sistema específico, las descripciones de experiencias pasadas, representadas como casos, se documentan y almacenan en una base de datos para su posterior recuperación cuando el usuario encuentra un nuevo caso con parámetros similares.
 
-El sistema busca casos almacenados con características de problemas similares a las del nuevo, encuentra la solución más adecuada y aplica las soluciones del caso antiguo al nuevo. Las soluciones más exitosas se etiquetan en el nuevo caso y se almacenan junto con los otros casos en la base de conocimiento de la organización. Las soluciones que no han tenido éxito también se incorporan en la base de datos de casos junto con la explicación de por qué esas soluciones no funcionaron. Un ejemplo de aplicación de razonamiento basado en casos se encuentra en el servicio de atención al cliente.
+El sistema busca casos almacenados con características de problemas similares a las del nuevo, encuentra la solución más adecuada y aplica las soluciones del caso antiguo al nuevo caso. Las soluciones más exitosas se etiquetan en el nuevo caso y se almacenan junto con los otros casos en la base de conocimiento de la organización. Las soluciones que no han tenido éxito también se incorporan en la base de datos de casos junto con la explicación de por qué esas soluciones no funcionaron. Un ejemplo de aplicación de razonamiento basado en casos se encuentra en el servicio de atención al cliente.
 
 ::: {custom-style="Título Apartado 2"}
 Redes neuronales
@@ -242,13 +242,13 @@ Redes neuronales
 
 Las redes neuronales se utilizan para **resolver problemas complejos que cuentan con grandes cantidades de datos.** Estos sistemas encuentran patrones y relaciones en cantidades masivas de datos que serían demasiado complicados y difíciles de analizar para un ser humano. Las redes neuronales descubren este conocimiento usando *hardware* y *software* paralelos a los patrones de procesamiento del cerebro humano. Las redes neuronales «aprenden» patrones de grandes cantidades de datos a través de un tamizado de datos, buscando relaciones, construyendo modelos y corrigiendo los propios errores del modelo.
 
-Una red neuronal tiene un gran número de nodos de detección y procesamiento que interactúan continuamente entre sí. Estas redes autoorganizadas pueden ser entrenadas exponiéndolas a grandes cantidades de datos y permitiéndoles descubrir los patrones y relaciones en los datos. Mientras que el sistema experto busca emular o modelar la forma en que un experto humano resuelve problemas. Los constructores de redes neuronales afirman que no programan soluciones y que no buscan resolver problemas específicos. Los diseñadores de redes neuronales buscan poner inteligencia en el *hardware* en forma de **capacidad de aprendizaje generalizada.** Algunos ejemplos de uso de redes neuronales se encuentran en distinguir patrones en grandes grupos de datos que podrían ayudar a predecir el rendimiento de las acciones o una quiebra de una organización.
+Una red neuronal tiene un gran número de nodos de detección y procesamiento que interactúan continuamente entre sí. Sin cambios. Estas redes autoorganizadas pueden ser entrenadas exponiéndolas a grandes cantidades de datos y permitiéndoles descubrir los patrones y relaciones en los datos. Mientras que el sistema experto busca emular o modelar la forma en que un experto humano resuelve problemas. Los constructores de redes neuronales afirman que no programan soluciones y que no buscan resolver problemas específicos. Los diseñadores de redes neuronales buscan poner inteligencia en el *hardware* en forma de **capacidad de aprendizaje generalizada.** Algunos ejemplos de uso de redes neuronales se encuentran en distinguir patrones en grandes grupos de datos que podrían ayudar a predecir el rendimiento de las acciones o una quiebra de una organización.
 
 ::: {custom-style="Título Apartado 2"}
 Sistemas de lógica difusa
 :::
 
-La lógica difusa es un método de razonamiento que se asemeja al razonamiento humano, ya que permite valores aproximados e inferencias (lógica difusa) y datos completos o ambiguos (datos difusos) en lugar de confiar solo en datos precisos, como las opciones binarias (sí/no). La lógica difusa es una **tecnología basada en reglas que puede representar una imprecisión al crear reglas que utilizan valores aproximados o subjetivos.** Puede describir un fenómeno o proceso particular lingüísticamente y luego representar esa descripción en un pequeño número de reglas flexibles.
+La lógica difusa es un método de razonamiento que se asemeja al razonamiento humano, ya que permite valores aproximados e inferencias (lógica difusa) y datos completos o ambiguos (datos difusos) en lugar de confiar solo en datos precisos, como las opciones binarias (sí/no). Sin cambios. La lógica difusa es una **tecnología basada en reglas que puede representar una imprecisión al crear reglas que utilizan valores aproximados o subjetivos.** Puede describir un fenómeno o proceso particular lingüísticamente y luego representar esa descripción en un pequeño número de reglas flexibles.
 
 Las organizaciones pueden utilizar lógica difusa para crear sistemas de *software* que capturen el conocimiento tácito cuando existe ambigüedad lingüística. La lógica difusa se adapta mejor al mundo real, incluso puede comprender y funcionar con las expresiones utilizadas como «hace mucho frío» o «no es muy alto». La clave de esta adaptación al lenguaje se basa en comprender los cuantificadores de cualidad para las inferencias que se realizan (por ejemplo: mucho, muy, un poco).
 
@@ -314,7 +314,7 @@ La inteligencia artificial para la toma de decisiones empresariales
 Datision. (14 de octubre de 2021). La inteligencia artificial para la toma de decisiones empresariales. Por qué aplicarla, cómo hacerlo y qué conseguimos con ella. *Datision.* [[https://datision.com/blog/inteligencia-artificial-decisiones-empresariales/]{.hyperlink custom-style="Hyperlink"}](https://datision.com/blog/inteligencia-artificial-decisiones-empresariales/)
 :::
 
-Los responsables empresariales deben tomar de forma continua decisiones que son claves para el negocio. Hoy en día, el uso de soluciones de inteligencia artificial ofrece información y pueden hacer previsiones, ayudando así a la toma de decisiones más acertadas. Este artículo profundiza en la necesidad del uso de la inteligencia artificial para el uso de decisiones y sus ventajas.
+Los responsables empresariales deben tomar de forma continua decisiones que son clave para el negocio. Hoy en día, el uso de soluciones de inteligencia artificial ofrece información y pueden hacer previsiones, ayudando así a la toma de decisiones más acertadas. Este artículo profundiza en la necesidad del uso de la inteligencia artificial para el uso de decisiones y sus ventajas.
 
 ::: {custom-style="Título A fondo"}
 Cuando la inteligencia artificial se adapta a las personas
@@ -354,7 +354,7 @@ Son aquellas donde la persona que toma la decisión debe proporcionar juicio y e
 >
 > C. Las decisiones definidas.
 >
-> \_ D. Las decisiones no estructuradas.
+> D. Las decisiones no estructuradas.
 
 ::: {custom-style="Feedback"}
 Las decisiones no estructuradas son aquellas donde la persona que toma la decisión debe proporcionar juicio y evaluación para resolver el problema.
@@ -400,7 +400,7 @@ El método del cuadro de mando integral o BPM se define como:
 >
 > B. Un sistema de apoyo a la toma de decisiones utilizado por los responsables intermedios.
 >
-> \_ C. Una metodología para comprender la información realmente importante que necesitan los ejecutivos de una empresa.
+> C. Una metodología para comprender la información realmente importante que necesitan los ejecutivos de una empresa.
 >
 > D. Una metodología para que los operarios de la organización conozcan las acciones que realizar en cada momento.
 
@@ -418,7 +418,7 @@ Involucra cambios repetidos en una sola variable en un momento determinado.
 >
 > C. El análisis de suposición *what-if.*
 >
-> \_ D. El análisis de sensibilidad.
+> D. El análisis de sensibilidad.
 
 ::: {custom-style="Feedback"}
 El análisis de sensibilidad es realmente un caso de análisis hipotético *what-if* que involucra cambios repetidos en una sola variable en un momento determinado.
@@ -430,7 +430,7 @@ Normalmente, los responsables de toma de decisiones utilizan el análisis de sen
 
 > A. Verdadero.
 >
-> \_ B. Falso.
+> B. Falso.
 
 ::: {custom-style="Feedback"}
 Normalmente, los responsables de toma de decisiones utilizan el análisis de sensibilidad cuando no están seguros de los resultados obtenidos al estimar el valor de ciertas variables clave.
@@ -469,7 +469,7 @@ Las organizaciones pueden utilizar lógica difusa para crear sistemas de *softwa
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Son especialmente útiles para situaciones en las que son posibles miles de soluciones, problemas muy dinámicos y complejos que involucran muchas variables y fórmulas y que deben ser evaluados para producir una solución óptima.
+Son especialmente útiles para situaciones en las que son posibles miles de soluciones, problemas muy dinámicos y complejos que involucran muchas variables y fórmulas, y que deben ser evaluados para producir una solución óptima.
 :::
 
 > A. Los agentes inteligentes.
@@ -485,7 +485,7 @@ Los algoritmos genéticos son especialmente útiles para situaciones en las que 
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Las diferentes sugerencias de artículos que Amazon realiza a los usuarios en futuras compras están relacionadas con:
+Las diferentes sugerencias de artículos que Amazon realiza a los usuarios para futuras compras están relacionadas con:
 :::
 
 > A. Aprendizaje del comportamiento.
