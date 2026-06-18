@@ -82,7 +82,7 @@ Sistemas de Información para la Toma de Decisiones Comerciales
 []{#_Toc122504553 .anchor}5.1. Introducción y objetivos
 :::
 
-Primero fue Internet y, de su mano, las nuevas tecnologías están irrumpiendo y transformando la forma de hacer negocios y de tratar el dato y la información dentro de ellos. Las tecnologías que están teniendo más impacto en esta transformación son las relacionadas con el *blockchain,* el Internet de las cosas (IoT) y el metaverso.
+Primero fue Internet y, de su mano, las nuevas tecnologías están irrumpiendo y transformando la forma de hacer negocios y de tratar los datos y la información dentro de ellos. Las tecnologías que están teniendo más impacto en esta transformación son las relacionadas con el *blockchain,* el Internet de las cosas (IoT) y el metaverso.
 
 El ***blockchain*** ofrece transparencia en los procesos, recogiendo cada uno de los hitos que se producen en estos y haciéndolos accesibles a toda la red.
 
@@ -184,11 +184,11 @@ Tipos de redes de *blockchain*
 Según el nivel de acceso y participación de los usuarios, las redes pueden ser:
 
 ::: {custom-style="Viñeta primer nivel"}
-**Públicas:** se refiere a las redes a las que cualquier usuario puede unirse y participar, por ejemplo: Bitcoin y Ethereum. Estas redes, al tener tantos usuarios, necesitan gran potencia de computación y la seguridad es más débil que en redes privadas.
+**Públicas:** se refiere a las redes a las que cualquier usuario puede unirse y participar, por ejemplo: Bitcoin y Ethereum. Estas redes, al tener tantos usuarios, necesitan gran potencia de computación y la seguridad es más débil en ellas que en redes privadas.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Privadas:** una sola organización es la que administra la red. Los organizadores de la red deciden quién puede participar en ella y en qué transiciones.
+**Privadas:** una sola organización es la que administra la red. Los organizadores de la red deciden quién puede participar en ella y en qué transacciones.
 :::
 
 ::: {custom-style="Título Apartado 2"}
@@ -207,7 +207,7 @@ No requiere de terceros o intermediarios para validar una operación: las transa
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-Debido a la descentralización, los procesos son más rápidos, seguros y de bajo coste para el usuario.
+Debido a la descentralización, los procesos son más rápidos, seguros y de bajo costo para el usuario.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -229,11 +229,11 @@ La frustración del minero: muchos mineros trabajan para sellar un bloque, pero 
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-La minería de bloques consume mucha energía de computación: según el blog Data Recovery, la energía utilizada por la red de Bitcoin supera a la energía consumida por países como Dinamarca, Irlanda y Nigeria (SERMAN, 2022).
+La minería de bloques consume mucha energía de computación; según el blog Data Recovery, la energía utilizada por la red de Bitcoin supera a la energía consumida por países como Dinamarca, Irlanda y Nigeria (SERMAN, 2022).
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-Necesidad de mucho espacio de almacenamiento: a medida que las redes vayan creciendo y teniendo mayor número de usuarios, se irán realizando también un mayor número de transacciones. Estas transacciones se integran en bloques, los cuales deben ser almacenados. Por tanto, el espacio requerido para esto aumentará de forma exponencial.
+Necesidad de mucho espacio de almacenamiento: a medida que las redes vayan creciendo y tengan mayor número de usuarios, se realizarán también un mayor número de transacciones. Estas transacciones se integran en bloques, los cuales deben ser almacenados. Por tanto, el espacio requerido para esto aumentará de forma exponencial.
 :::
 
 ![Interfaz de usuario gráfica, Aplicación
@@ -310,7 +310,7 @@ Spotify utiliza el *blockchain* para atribuir correctamente las canciones y los 
 []{#_Toc122504555 .anchor}5.3. ¿Qué es el metaverso?
 :::
 
-Según Álvarez y Carrasco (2022), «un metaverso es en esencia un mundo virtual 3D, una infraestructura canalizada a través de una red inteligente que mediante un sistema de inteligencia artificial (IA) recapta y genera datos a tiempo real de cada usuario conectado» (p. 1).
+Según Álvarez y Carrasco (2022), «un metaverso es en esencia un mundo virtual 3D, una infraestructura canalizada a través de una red inteligente que, mediante un sistema de inteligencia artificial (IA), capta y genera datos a tiempo real de cada usuario conectado» (p. 1).
 
 En resumen, se trata de un **mundo virtual basado en IA** (inteligencia artificial) en el que podemos actuar con otros avatares y al que tenemos acceso a través de realidad virtual, un ordenador o un *smartphone.*
 
@@ -381,7 +381,7 @@ Los NFT y las criptomonedas permiten la compraventa de bienes y servicios en el 
 
 La gobernanza en el metaverso está basada en *blockchain,* lo que implica que es una organización descentralizada y autónoma. En esta organización los usuarios son los que crean y actualizan las políticas y reglas del metaverso.
 
-Actualmente los tres metaversos más importantes son:
+Actualmente, los tres metaversos más importantes son:
 
 ::: {custom-style="Viñeta primer nivel"}
 **Sandbox:** es un mundo virtual abierto y basado en la red de *blockchain* Ethereum. Esta plataforma permite a los usuarios crear, jugar y monetizar sus experiencias. [[https://www.sandbox.game/en/]{.hyperlink custom-style="Hyperlink"}](https://www.sandbox.game/en/)
@@ -418,7 +418,7 @@ Aunque el avatar puede interactuar en el mundo virtual a través del ratón y el
 
 Los metaversos suelen disponer de opciones para que el avatar pueda **personalizar su apariencia,** diseñando así su imagen en el mundo virtual. Actualmente, ya existen marcas que venden en el mundo virtual su moda, con la que puedes personalizar tu avatar.
 
-Como veremos más adelante, marcas como Gucci, Balenciaga e incluso Zara ya están presentes en el metaverso.
+Como veremos más adelante, marcas como Gucci, Balenciaga y Zara ya están presentes en el metaverso.
 
 ![Imagen que contiene persona, joven, parado, niño
 Descripción generada automáticamente](tema5_media/image10.jpeg){width="3.763779527559055in" height="2.1181102362204722in"}
@@ -441,7 +441,7 @@ Figura 11. Earth 2. Fuente: Earth 2, s. f.
 
 Ejemplos de empresas que venden terrenos son Metaestate y Voxel Architects. Algunas de las propiedades construidas alquilan parte de sus fachadas para vender espacios publicitarios.
 
-En resumen, el mundo virtual persigue emular el mundo real y las personas persiguen diferenciarse en el metaverso igual que lo hacen en el mundo físico.
+En resumen, el mundo virtual persigue emular al mundo real y las personas persiguen diferenciarse en el metaverso igual que lo hacen en el mundo físico.
 
 Ignacio Echeverría, uno de los expertos e inversor en el metaverso, opina: «en unos años me imagino un entorno virtual lleno de marcas comprando terreno para poner tiendas virtuales con las que podrán acceder a quienes ya no se sienten atraídos por las webs convencionales» (Vázquez, 2021).
 
@@ -513,7 +513,7 @@ Figura 16. *Influencer* virtual. Fuente: Instagram, s. f.
 
 **Los negocios pueden crear experiencias**
 
-Un aprendizaje que las marcas están obteniendo es que consiguen más audiencia e interacción con los usuarios cuando planifican la creación de experiencias con los desarrolladores de las plataformas, ya que ellos son realmente los expertos en entender la forma de interacción en su mundo virtual. Algunos ejemplos son:
+Un aprendizaje que las marcas están obteniendo es que consiguen más audiencia e interacción con los usuarios cuando planifican la creación de experiencias con los desarrolladores de las plataformas, ya que ellos son realmente los expertos en entender la forma en que interactúan en su mundo virtual. Algunos ejemplos son:
 
 ::: {custom-style="Viñeta primer nivel"}
 El concierto que The O2 creó dentro de Fortnite con la colaboración de los creadores de la plataforma. Podéis ver el vídeo del concierto a través del enlace indicado en Referencias bibliográficas.
@@ -540,7 +540,7 @@ Algunas empresas cinematográficas ya realizan la *premier* de sus películas en
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-En mayo de 2021 Gucci creó en colaboración con Roblox el Gucci Garden, una experiencia virtual que complementaba el evento real que Gucci realizó en Florencia llamado Gucci Garden Archetypes. En este espacio digital los usuarios podían explorar diferentes espacios y también comprar NFT.
+En mayo de 2021, Gucci creó, en colaboración con Roblox, el Gucci Garden, una experiencia virtual que complementaba el evento real que Gucci realizó en Florencia, llamado Gucci Garden Archetypes. En este espacio digital los usuarios podían explorar diferentes espacios y también comprar NFT.
 :::
 
 ![](tema5_media/image19.png){width="3.543307086614173in" height="1.9960629921259843in"}
@@ -549,7 +549,7 @@ En mayo de 2021 Gucci creó en colaboración con Roblox el Gucci Garden, una exp
 Figura 19. Gucci Garden en Roblox. Fuente: TwiistedPandora, 2021.
 :::
 
-La gran diferencia entre estos eventos y los de la vida real es que en los eventos virtuales los usuarios pueden participar más activamente, bailando o expresándose a través de sus avatares.
+La gran diferencia entre estos eventos y los de la vida real es que en los eventos virtuales, los usuarios pueden participar más activamente, bailando o expresándose a través de sus avatares.
 
 **Potenciar el *e-commerce***
 
@@ -557,7 +557,7 @@ Ya son muchas las marcas que están creando su propio *showroom* y que venden en
 
 Balenciaga ofrece su colección dentro de Fortnite, lo que le da acceso a más de 350 millones de usuarios. También Gucci vende su colección en Roblox. Para comprar los artículos de Gucci los usuarios compran con dinero real robux, la moneda de Roblox, y con ella compran los diferentes artículos.
 
-Una anécdota del metaverso es que Gucci vendió el bolso de la Figura 20 por el doble de lo que costaría en la vida real.
+Una anécdota del metaverso es que Gucci vendió el bolso de la Figura 20 por el doble de lo que costaba en la vida real.
 
 ![](tema5_media/image20.png){width="4.52755905511811in" height="2.3188976377952755in"}
 
@@ -569,7 +569,7 @@ Entre las prácticas más comunes están las de crear ediciones limitadas para l
 
 **Potenciar la omnicanalidad**
 
-Algunas marcas como Nike venden productos digitales, pero en ocasiones la moneda de cambio para acceder a las ventas o ediciones limitadas son créditos que se consiguen con la compra en el mundo real.
+Algunas marcas, como Nike, venden productos digitales, pero en ocasiones la moneda de cambio para acceder a las ventas o ediciones limitadas son créditos que se consiguen con la compra en el mundo real.
 
 De esta forma, Nike genera fidelización y conecta el comercio del mundo virtual con el mundo real.
 
@@ -589,11 +589,11 @@ Como cualquier tecnología emergente, el metaverso también tiene sus riesgos. H
 
 **La ciberseguridad será clave en el metaverso**
 
-Los problemas que se puedan dar en el mundo virtual pueden estar relacionados con el robo o suplantación de la identidad, robo de monedas digitales o de NFT.
+Los problemas que se puedan dar en el mundo virtual pueden estar relacionados con el robo o suplantación de la identidad, robo de monedas digitales o de NFTs.
 
 Como el avatar es una identidad digital y no la real, existe la posibilidad de crear **avatares falsos** para realizar actividades maliciosas.
 
-Una de las condiciones imprescindibles para que esta tecnología alcance grandes masas será la protección de los usuarios, especialmente su privacidad, sus datos y sus posesiones digitales.
+Una de las condiciones imprescindibles para que esta tecnología alcance grandes masas será la protección de los usuarios, especialmente su privacidad, sus datos y sus posesiones digitales..
 
 **Consentimiento de datos de los avatares**
 
@@ -601,7 +601,7 @@ Tal y como acabamos de apuntar, en el metaverso las marcas pueden identificar al
 
 **Las marcas deberán proteger su imagen**
 
-Al igual que las redes sociales, el metaverso es un espacio abierto en el que el usuario puede hacer malas críticas de las marcas o hacer un mal uso del contenido de la marca. Las marcas deben trabajar en proteger su imagen en el universo virtual.
+Al igual que las redes sociales, el metaverso es un espacio abierto en el que el usuario puede hacer malas críticas de las marcas o hacer un mal uso del contenido de la marca.. Las marcas deben trabajar en proteger su imagen en el universo virtual.
 
 ::: {custom-style="Titulo Apartado 1"}
 []{#_Toc122504556 .anchor}5.4. ¿Qué es el Internet de las cosas (IoT)?
@@ -626,7 +626,7 @@ Figura 22. Sensores. Fuente: Harwood, s. f.
 El crecimiento del Internet de las cosas
 :::
 
-El crecimiento de los dispositivos conectados a Internet será exponencial. Según Business Insider (ver Figura 23), se calcula que en 2027 habrá más de 40 billones de dispositivos conectados.
+El crecimiento de los dispositivos conectados a Internet será exponencial. Según Business Insider (ver Figura 23), se calcula que en 2027 habrá más de 40 mil millones de dispositivos conectados.
 
 ![Gráfico
 Descripción generada automáticamente](tema5_media/image23.png){width="3.3976377952755907in" height="2.5118110236220472in"}
@@ -741,7 +741,7 @@ Airbus ha creado un sensor capaz de detectar el aroma de los explosivos y, en ca
 
 La mayoría de nuestras casas serán inteligentes y estarán controladas a través del móvil y de asistentes virtuales.
 
-Como hemos nombrado antes, ya existen colchones y almohadas que monitorizan la calidad de nuestro sueño y sensores como los de Awair que nos ayudan a mejorar la calidad del aire que respiramos.
+Como hemos nombrado antes, ya existen colchones y almohadas que monitorizan la calidad de nuestro sueño y sensores, como los de Awair, que nos ayudan a mejorar la calidad del aire que respiramos.
 
 Por descontado, los frigoríficos inteligentes existen desde hace años y realizan directamente la compra cuando no detectan la presencia de nuestros productos favoritos.
 
@@ -753,7 +753,7 @@ Alsop, T. (30 de septiembre de 2022). Metaverse potential market opportunity wor
 
 Álvarez, C. y Carrasco, Á. (14 de febrero de 2022). ¿Qué es un metaverso? *Gómez-Acebo & Pombo.* [[https://www.ga-p.com/publicaciones/que-es-el-metaverso/]{.hyperlink custom-style="Hyperlink"}](https://www.ga-p.com/publicaciones/que-es-el-metaverso/)
 
-Bitpanda. (s. f.). What is «Bitcoin mining» and how does mi Ning work? *Bitpanda.* [[https://www.bitpanda.com/academy/en/lessons/what-is-bitcoin-mining-and-how-does-mining-work/]{.hyperlink custom-style="Hyperlink"}](https://www.bitpanda.com/academy/en/lessons/what-is-bitcoin-mining-and-how-does-mining-work/)
+Bitpanda. (s. f.). What is «Bitcoin mining» and how does my Mining work? *Bitpanda.* [[https://www.bitpanda.com/academy/en/lessons/what-is-bitcoin-mining-and-how-does-mining-work/]{.hyperlink custom-style="Hyperlink"}](https://www.bitpanda.com/academy/en/lessons/what-is-bitcoin-mining-and-how-does-mining-work/)
 
 Boyd, C. (7 de noviembre de 2021). What is the Metaverse? *Medium.* [[https://clarkboyd.medium.com/what-is-the-metaverse-60343a441588]{.hyperlink custom-style="Hyperlink"}](https://clarkboyd.medium.com/what-is-the-metaverse-60343a441588)
 
@@ -839,7 +839,7 @@ Sinergias entre el metaverso y el mundo real
 Salpini, C. (14 de noviembre de 2022). Nike launches marketplace to collect, trade virtual products. *Retail Dive.* [[https://www.retaildive.com/news/nike-launches-swoosh-marketplace-trade-collect-virtual-products-metaverse-web3/636483/]{.hyperlink custom-style="Hyperlink"}](https://www.retaildive.com/news/nike-launches-swoosh-marketplace-trade-collect-virtual-products-metaverse-web3/636483/)
 :::
 
-Tal y como hemos visto en este tema, Nike puso en marcha un programa de fidelización de forma que los consumidores podían conseguir créditos por la compra en el mundo real y estos créditos se podían redimir en compras dentro del metaverso. Este artículo nos narra los detalles de esta acción que une el mundo del metaverso con el mundo real.
+Tal y como hemos visto en este tema, Nike puso en marcha un programa de fidelización de forma que los consumidores podían conseguir créditos por la compra en el mundo real y estos créditos se podían canjear en compras dentro del metaverso. Este artículo nos narra los detalles de esta acción que une el mundo del metaverso con el mundo real.
 
 ::: {custom-style="Título A fondo"}
 Benetton lleva el metaverso a la tienda física
@@ -920,7 +920,7 @@ Es un contrato que es capaz de ejecutarse y hacerse cumplir por sí mismo, de fo
 > D. Es capaz de generar una economía digital.
 
 ::: {custom-style="Feedback"}
-El metaverso existe en tiempo real, por tanto, cuando no estamos dentro, siguen ocurriendo cosas.
+El metaverso existe en tiempo real; por tanto, cuando no estamos dentro, siguen ocurriendo cosas.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -936,7 +936,7 @@ El metaverso existe en tiempo real, por tanto, cuando no estamos dentro, siguen 
 > D. Aquel que unifica distintas plataformas.
 
 ::: {custom-style="Feedback"}
-Un metaverso centralizado es el que pertenece a una empresa y se rige por sus normas. La empresa es dueña de los datos generados dentro de él.
+Un metaverso centralizado es el que pertenece a una empresa y se rige por sus normas; la empresa es dueña de los datos generados dentro de él.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
