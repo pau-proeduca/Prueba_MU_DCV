@@ -82,7 +82,7 @@ Gestión Comercial y de Marketing
 []{#_Toc126658604 .anchor}1.1. Introducción y objetivos
 :::
 
-La función comercial no sería importante si no hubiera una demanda suficiente de productos y servicios que permitiera la obtención de beneficios a las empresas. En este sentido, el éxito de una empresa depende, en ocasiones, de la capacidad de comercializar sus bienes y servicios y de la capacidad para establecer relaciones con los clientes. Es cuando aparece la función comercial y el marketing. El valor del marketing está claro en el seno de las empresas y en la sociedad. Por ejemplo, ha ayudado a introducir nuevos productos que facilitan la vida de las personas. Si el marketing y la dirección comercial tienen éxito porque se genera demanda de productos y servicios, supondrá la creación de puestos de trabajo, se mejorará la cuenta de resultados, y las empresas podrán participar en actividades socialmente responsables. Por tanto, la dirección comercial y el marketing ocupan una posición central en las empresas y requiere la atención de todos los departamentos de la empresa.
+La función comercial no sería importante si no hubiera una demanda suficiente de productos y servicios que permitiera la obtención de beneficios a las empresas. En este sentido, el éxito de una empresa depende, en ocasiones, de la capacidad de comercializar sus bienes y servicios y de establecer relaciones con los clientes. Es cuando aparece la función comercial y el marketing. El valor del marketing está claro en el seno de las empresas y en la sociedad. Por ejemplo, ha ayudado a introducir nuevos productos que facilitan la vida de las personas. Si el marketing y la dirección comercial tienen éxito porque se genera demanda de productos y servicios, supondrá la creación de puestos de trabajo, se mejorará la cuenta de resultados, y las empresas podrán participar en actividades socialmente responsables. Por tanto, la dirección comercial y el marketing ocupan una posición central en las empresas y requiere la atención de todos los departamentos de la empresa.
 
 En este tema se estudia la comprensión de las necesidades del mercado, el proceso de marketing y su creación de valor, y la nueva realidad del marketing y la dirección comercial.
 
@@ -118,7 +118,7 @@ Martín, J. G. y Echegaray-Eizaguirre, L. (2018). ¿Cuáles deben ser las compet
 [[https://www.esic.edu/documentos/revistas/esicmk/1536922661_E.pdf]{.hyperlink custom-style="Hyperlink"}](https://www.esic.edu/documentos/revistas/esicmk/1536922661_E.pdf)
 :::
 
-Existen numerosas definiciones de marketing, aunque una de las más sencillas y básicas es la que señala que el marketing es la actividad que involucra a clientes y administra relaciones con ellos (Kotler y Armstrong, 2018). A partir de esta definición se identifican dos niveles:
+Existen numerosas definiciones de marketing; aunque una de las más sencillas y básicas es la que señala que el marketing es la actividad que involucra a clientes y administra relaciones con ellos (Kotler y Armstrong, 2018). A partir de esta definición se identifican dos niveles:
 
 ::: {custom-style="Viñeta primer nivel"}
 Es una **función técnica**, es decir, es la forma en la que se establecen las relaciones de intercambio con las actividades que identifican las necesidades de los clientes y cómo se orienta la oferta de las empresas hacia la satisfacción de los mismos.
@@ -157,7 +157,7 @@ Figura 1. El proceso de marketing. Fuente: Adaptado de Kotler y Armstrong (2018)
 Paso 1. Comprensión del mercado y de las necesidades de los clientes
 :::
 
-En primer lugar, los profesionales del marketing deben comprender las necesidades y deseos de los clientes y del mercado en el que operan. Es necesario introducir algunos conceptos básicos relacionados con los clientes y el mercado: necesidades, deseos y demandas; ofertas de mercado (productos, servicios y experiencias); valor y satisfacción; intercambios y relaciones; y mercados.
+En primer lugar, los profesionales del marketing deben comprender las necesidades y deseos de los clientes y del mercado en que operan. Es necesario introducir algunos conceptos básicos relacionados con los clientes y el mercado: necesidades, deseos y demandas; ofertas de mercado (productos, servicios y experiencias); valor y satisfacción; intercambios y relaciones; y mercados.
 
 El concepto más básico que subyace al marketing es el de las **necesidades** humanas. Las necesidades humanas son estados de carencia percibida y siguiendo a Maslow (1991) son jerárquicas. Incluyen las necesidades básicas de alimentación, vestido, calor y seguridad; las necesidades sociales de pertenencia y afecto; y las necesidades individuales de conocimiento y autoexpresión. Los responsables de marketing no crearon estas necesidades, sino que son una parte básica del ser humano. Los **deseos** son la forma que toman las necesidades y dependen del entorno cultural y de la personalidad. Las necesidades son limitadas pero los deseos son ilimitados. Por ejemplo, la manera de satisfacer la necesidad de comida es muy distinta entre un americano y un español, o entre un vegetariano y un carnívoro. La **demanda** es la reacción ante un deseo o una necesidad cuando está respaldada por el poder adquisitivo. En función de las necesidades y los recursos, las personas demandan productos con beneficios que pueden añadir más valor y satisfacción.
 
@@ -166,7 +166,7 @@ El concepto más básico que subyace al marketing es el de las **necesidades** h
 **TripAdvisor proporciona cada año casi dos millones de comentarios y opiniones relacionadas con los viajes entre los viajeros de todo el mundo, y millones de los viajeros utilizan sus evaluaciones como factor fundamental en la toma de sus decisiones.
 :::
 
-El marketing puede influir sobre los deseos y la demanda, pero no será el responsable de las necesidades, ya que son características humanas. Por ejemplo, la realización de un viaje a un hotel de gran lujo puede cubrir necesidades de estatus social y un anuncio publicitario puede generar influencia en su compra, pero no ha sido el responsable de crear la necesidad.
+El marketing puede influir sobre los deseos y la demanda, pero no será el responsable de las necesidades, ya que estas son características humanas. Por ejemplo, la realización de un viaje a un hotel de gran lujo puede cubrir necesidades de estatus social y un anuncio publicitario puede generar influencia en su compra, pero no ha sido el responsable de crear la necesidad.
 
 Las necesidades y los deseos de los consumidores se satisfacen a través de **ofertas de mercado** (una combinación de productos, servicios y/o experiencias). Las ofertas de mercado no se limitan a productos físicos, sino que también incluyen servicios (servicios bancarios, aerolíneas, hoteles, servicios de reparación de viviendas, etc.). En ocasiones, se produce el fracaso de algunas ofertas de mercado debido a la miopía de marketing, que consiste en prestar más atención al producto en sí mismo que a sus beneficios o experiencias.
 
