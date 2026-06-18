@@ -113,7 +113,7 @@ Hay **cinco enfoques** que sirven a las empresas para **diseñar y aplicar sus e
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Enfoque de producto**: se centra en que los clientes de una empresa buscan bienes y servicios con la máxima calidad, con el mejor rendimiento y con características innovadoras. Por ello, las empresas que adoptan este enfoque están permanentemente atentas a la incorporación de mejoras continuas en el producto. Este enfoque conduce en numerosas ocasiones a lo que se denomina «miopía de marketing», que consiste en que la empresa considera que sus productos, por el hecho de incorporar calidad, van a ser aceptados por el mercado, cuando en realidad la empresa no está teniendo en cuenta qué están demandando los consumidores o cuáles sus necesidades y preferencias. Por ejemplo, en los años 70 del siglo XX cuando se produjo la guerra entre los dos formatos de vídeos (Beta y VHS), la empresa Sony apostó por el formato Beta con más calidad y técnicamente superior, pero no prosperó y fue un fracaso. En su lugar, se expandió el formato VHS que técnicamente era inferior.
+**Enfoque de producto**: se centra en que los clientes de una empresa buscan bienes y servicios con la máxima calidad, con el mejor rendimiento y características innovadoras. Por ello, las empresas que adoptan este enfoque están permanentemente atentas a la incorporación de mejoras continuas en el producto. Este enfoque conduce en numerosas ocasiones a lo que se denomina «miopía de marketing», que consiste en que la empresa considera que sus productos, por el hecho de incorporar calidad, van a ser aceptados por el mercado, cuando en realidad la empresa no está teniendo en cuenta qué están demandando los consumidores o cuáles sus necesidades y preferencias. Por ejemplo, en los años 70 del siglo XX cuando se produjo la guerra entre los dos formatos de vídeos (Beta y VHS), la empresa Sony apostó por el formato Beta con más calidad y técnicamente superior, pero no prosperó y fue un fracaso. En su lugar, se expandió el formato VHS que técnicamente era inferior.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -134,7 +134,7 @@ El 84 % de los consumidores está dispuesto a pagar un precio superior por los
 [[www.lab42.com]{.hyperlink custom-style="Hyperlink"}](http://www.lab42.com)
 :::
 
-El modelo de empresa que considera las ventas al cliente como la única alternativa para la consecución de beneficios está totalmente desfasado y sigue una configuración clásica y tradicional con forma de pirámide invertida con la dirección de la empresa en la parte superior y los empleados y el cliente en la parte más baja. Ver «Figura 1».
+El modelo de empresa que considera las ventas al cliente como la única alternativa para la consecución de beneficios está totalmente desfasado y sigue una configuración clásica y tradicional con forma de pirámide invertida, con la dirección de la empresa en la parte superior y los empleados y el cliente en la parte más baja. Ver «Figura 1».
 
 ![Diagrama
 Descripción generada automáticamente](tema2_media/image1.jpg){width="5.704545056867891in" height="3.6272725284339455in"}
@@ -143,7 +143,7 @@ Descripción generada automáticamente](tema2_media/image1.jpg){width="5.7045450
 Figura 1. El nuevo orden. Fuente: Adaptado de Cundari (2015).
 :::
 
-Las empresas actuales que deseen tener éxito deben invertir la figura para que se parezca a un triángulo que posiciona en la cima a los clientes seguidos de los empleados que están en contacto directo con ellos y los conocen. Después vendrían los mandos intermedios, cuyo trabajo es apoyar al personal que está en primera línea para que puedan servir bien a los clientes y, por último, en la base está la dirección y gerencia de la empresa apoyando y gestionando adecuadamente el proceso.
+Las empresas actuales que deseen tener éxito deben invertir la figura para que se parezca a un triángulo que posicione en la cima a los clientes, seguidos de los empleados que están en contacto directo con ellos y los conocen. Después vendrían los mandos intermedios, cuyo trabajo es apoyar al personal que está en primera línea para que puedan servir bien a los clientes y, por último, en la base está la dirección y gerencia de la empresa apoyando y gestionando adecuadamente el proceso.
 
 ::: {custom-style="Cuadro enlace"}
 **Sabías que…\
