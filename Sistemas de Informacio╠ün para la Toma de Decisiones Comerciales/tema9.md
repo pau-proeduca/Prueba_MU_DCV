@@ -108,7 +108,7 @@ Identificar los principales factores de riesgo en la gestión de proyectos.
 []{#_Toc122598449 .anchor}9.2. Gestión de proyectos
 :::
 
-Un proyecto es una **serie planificada de actividades relacionadas para lograr un objetivo empresarial específico.** Los proyectos de sistemas de información incluyen el desarrollo de nuevos sistemas de información, la mejora de los sistemas existentes o la actualización o sustitución de la infraestructura de tecnología de la información de la organización. La gestión de proyectos se refiere a la aplicación de conocimientos, habilidades, herramientas y técnicas para lograr objetivos específicos dentro de las limitaciones presupuestarias y de tiempo especificadas. Las actividades de gestión de proyectos incluyen la planificación del trabajo, la evaluación del riesgo, la estimación de los recursos necesarios para realizar el trabajo, la organización del trabajo, la adquisición de recursos humanos y materiales, la asignación de tareas, la dirección de actividades, el control de la ejecución del proyecto, la presentación de informes de progreso y el análisis de los resultados. Según Laudon y Laudon (2016), al igual que en otras áreas de negocio, la **gestión de proyectos de sistemas de información** debe abordar **cinco variables principales:** alcance, tiempo, coste, calidad y riesgo.
+Un proyecto es una **serie planificada de actividades relacionadas para lograr un objetivo empresarial específico.** Los proyectos de sistemas de información incluyen el desarrollo de nuevos sistemas de información, la mejora de los sistemas existentes o la actualización o sustitución de la infraestructura de tecnología de la información de la organización. La gestión de proyectos se refiere a la aplicación de conocimientos, habilidades, herramientas y técnicas para lograr objetivos específicos dentro de las limitaciones presupuestarias y de tiempo específicas. Las actividades de gestión de proyectos incluyen la planificación del trabajo, la evaluación del riesgo, la estimación de los recursos necesarios para realizar el trabajo, la organización del trabajo, la adquisición de recursos humanos y materiales, la asignación de tareas, la dirección de actividades, el control de la ejecución del proyecto, la presentación de informes de progreso y el análisis de los resultados. Según Laudon y Laudon (2016), al igual que en otras áreas de negocio, la **gestión de proyectos de sistemas de información** debe abordar **cinco variables principales:** alcance, tiempo, coste, calidad y riesgo.
 
 ::: {custom-style="Viñeta primer nivel"}
 El **alcance** define qué trabajo está o no incluido en un proyecto. Por ejemplo, el alcance de un proyecto para un nuevo sistema de procesamiento de pedidos podría consistir en incluir nuevos módulos para introducir pedidos y transmitirlos a la producción y la contabilidad.
@@ -170,7 +170,7 @@ Para gestionar el cambio organizacional que rodea la introducción de un nuevo S
 
 El **analista** es el catalizador de todo el proceso de cambio y es responsable de asegurar que todas las partes involucradas acepten los cambios creados por un nuevo sistema. El responsable del cambio se comunica con los usuarios, actúa como mediador entre grupos de interés que compiten entre sí y asegura de que el ajuste organizativo a estos cambios sea completo.
 
-Debido a que el propósito de un nuevo sistema es mejorar el desempeño de la organización, los proyectos de sistemas de información deben abordar explícitamente las formas en que la organización cambiará cuando se instale el nuevo sistema, incluyendo la instalación de intranet, extranet y aplicaciones web. Además, deben de planificarse los cambios de procedimiento, las transformaciones en las funciones del puesto de trabajo, la estructura organizativa, las relaciones de poder y el entorno de trabajo. En la Figura 2 se presentan las principales fases llevadas en la implementación de un SI dentro de una organización.
+Debido a que el propósito de un nuevo sistema es mejorar el desempeño de la organización, los proyectos de sistemas de información deben abordar explícitamente las formas en que la organización cambiará cuando se instale el nuevo sistema, incluyendo la instalación de intranet, extranet y aplicaciones web. Además, deben planificarse los cambios de procedimiento, las transformaciones en las funciones del puesto de trabajo, la estructura organizativa, las relaciones de poder y el entorno de trabajo. En la Figura 2 se presentan las principales fases llevadas en la implementación de un SI dentro de una organización.
 
 ![](tema9_media/image2.png){width="3.9402777777777778in" height="2.3069444444444445in"}
 
@@ -204,13 +204,13 @@ Como se ha presentado previamente, la implementación se refiere a todo el proce
 
 Las **pruebas del sistema** pueden incluir pruebas y depuración de *software,* pruebas de rendimiento del sitio web y pruebas de nuevo *hardware.* Una parte importante de las pruebas es la revisión de prototipos de pantallas, informes y otros resultados. Además, los usuarios finales de los sistemas propuestos deben revisar los prototipos para detectar posibles errores. Estas pruebas no deben realizarse solo durante la etapa de implementación del sistema, sino a lo largo de todo el proceso de desarrollo del sistema.
 
-Una de las actividades de implementación más importantes que se requieren cuando se instala un nuevo *software* es la **conversión de datos.** Por ejemplo, la instalación de nuevos paquetes de *software* puede requerir la conversión a nuevos formatos de datos. Otras actividades de conversión de datos que normalmente se requieren incluyen la corrección de datos incorrectos, el filtrado de datos no deseados, la consolidación de datos de varias bases de datos y la organización de datos en nuevos subconjuntos de datos, como bases de datos, *data marts* y *data warehouse.*
+Una de las actividades de implementación más importantes que se requieren cuando se instala un nuevo sistema *software* es la **conversión de datos.** Por ejemplo, la instalación de nuevos paquetes de *software* puede requerir la conversión a nuevos formatos de datos. Otras actividades de conversión de datos que normalmente se requieren incluyen la corrección de datos incorrectos, el filtrado de datos no deseados, la consolidación de datos de varias bases de datos y la organización de datos en nuevos subconjuntos de datos, como bases de datos, *data marts* y *data warehouse.*
 
 Durante la fase de diseño, los analistas crean un diccionario de datos que no solo describe los diversos elementos de datos contenidos en el nuevo sistema, sino que también especifica las conversiones necesarias del sistema antiguo. En algunos casos, solo se modifica el nombre del elemento de datos. En otros casos, se cambia el formato real de los datos, por lo que es necesario escribir una aplicación de conversión para filtrar los datos antiguos y ponerlos en el nuevo formato. Otro problema es el tiempo necesario para transferir los datos de los archivos de datos antiguos a los archivos del nuevo sistema. Sin embargo, es posible que el nuevo sistema haya sido diseñado para utilizar los archivos de datos existentes, especialmente en situaciones en las que un nuevo sistema está reemplazando a un sistema anterior que es bastante antiguo.
 
 El desarrollo de una buena **documentación** de usuario es una parte importante del proceso de implementación. Los ejemplos de pantallas de visualización de entrada de datos, formularios e informes son buenos ejemplos de documentación. La documentación sirve como un método de comunicación entre las personas responsables de desarrollar, implementar y mantener un sistema informático. La instalación y operación de un sistema de nuevo diseño o la modificación de una aplicación establecida requiere un registro detallado del diseño de dicho sistema. La documentación es sumamente importante para diagnosticar errores y hacer cambios, especialmente si los usuarios finales o los analistas de sistemas que desarrollaron un sistema ya no están en la organización.
 
-La **formación** es una actividad de implementación vital. El responsable del proyecto de implementación de sistemas de información debe estar seguro de que los usuarios finales están capacitados para operar un nuevo sistema de negocio, ya que de lo contrario su implementación fallará. La formación puede involucrar actividades como el ingreso de datos o aspectos vinculados al uso apropiado de un nuevo sistema. Además, los gerentes y los usuarios finales deben ser formados en la forma en que la nueva tecnología afecta las operaciones comerciales y la gestión de la empresa. Este conocimiento debe ser complementado con programas de formación para cualquier dispositivo de *hardware* nuevo, paquetes de *software* y su uso para actividades laborales específicas.
+La **formación** es una actividad de implementación vital. El responsable del proyecto de implementación de sistemas de información debe estar seguro de que los usuarios finales estén capacitados para operar un nuevo sistema de negocio, ya que de lo contrario su implementación fallará. La formación puede involucrar actividades como el ingreso de datos o aspectos vinculados al uso apropiado de un nuevo sistema. Además, los gerentes y los usuarios finales deben ser formados en la forma en que la nueva tecnología afecta las operaciones comerciales y la gestión de la empresa. Este conocimiento debe ser complementado con programas de formación para cualquier dispositivo de *hardware* nuevo, paquetes de *software* y su uso para actividades laborales específicas.
 
 ::: {custom-style="Título Apartado 2"}
 Estrategias de conversión de un sistema
@@ -262,7 +262,7 @@ Control de los factores de riesgo
 
 Se han desarrollado varias metodologías de gestión de proyectos, recopilación de requisitos y planificación para categorías específicas de problemas de implementación. También se han diseñado estrategias para asegurar que los usuarios desempeñen un rol apropiado durante todo el período de implementación y para gestionar el proceso de cambio organizacional. No todos los aspectos del proceso de implementación pueden ser fácilmente controlados o planificados. Sin embargo, la anticipación de problemas potenciales de implementación y la aplicación de estrategias correctivas apropiadas pueden aumentar las posibilidades de éxito del sistema.
 
-Un paso importante en la gestión del riesgo del proyecto consiste en identificar **la naturaleza y el nivel de riesgo** al que se enfrenta el proyecto. Los ejecutores pueden controlar cada proyecto con las herramientas y los enfoques de gestión de riesgos adaptados a su nivel de riesgo. Los proyectos con tecnología compleja para que los usuarios la dominen deberían de beneficiarse de las herramientas de integración interna. El éxito de estos proyectos depende de la capacidad de gestión de su complejidad técnica. Así, los responsables del proyecto deberían ser capaces de anticiparse a los problemas y desarrollar relaciones de trabajo fluidas entre un equipo predominantemente técnico.
+Un paso importante en la gestión del riesgo del proyecto consiste en identificar **la naturaleza y el nivel de riesgo** al que se enfrenta el proyecto. Los ejecutores pueden controlar cada proyecto con las herramientas y los enfoques de gestión de riesgos adaptados a su nivel de riesgo. Los proyectos con tecnología compleja para que los usuarios la dominen deberían beneficiarse de las herramientas de integración interna. El éxito de estos proyectos depende de la capacidad de gestión de su complejidad técnica. Así, los responsables del proyecto deberían ser capaces de anticiparse a los problemas y desarrollar relaciones de trabajo fluidas entre un equipo predominantemente técnico.
 
 ::: {custom-style="Titulo Apartado 1"}
 []{#_Toc122598453 .anchor}9.6. Referencias bibliográficas
@@ -312,9 +312,9 @@ TEDx Talks. (15 de abril de 2019 ). *3 ways to create a work culture that brings
 
 Chris White dirige el Centro de Organizaciones Positivas de la Universidad de Michigan. A través de una investigación innovadora, programas educativos y asociaciones organizativas, el centro ayuda a los líderes a construir organizaciones de alto rendimiento que sacan lo mejor de las personas.
 
-El trabajo de Chris ha sido presentado por CBS, Fast Company, Forbes, Inc. y Talent Management Magazine; y ha recibido el premio Ideas Worth Teaching Award por su excelencia en la educación empresarial de The Aspen Institute. Es coautor de *Changing your company from the inside out,* publicado por Harvard Business Review Press. La pasión de Chris es ayudar a los líderes a crear organizaciones de alto rendimiento que saquen lo mejor de las personas.
+El trabajo de Chris ha sido presentado por CBS, Fast Company, Forbes, Inc. y Talent Management Magazine, y ha recibido el premio Ideas Worth Teaching Award por su excelencia en la educación empresarial de The Aspen Institute. Es coautor de *Changing your company from the inside out,* publicado por Harvard Business Review Press. La pasión de Chris es ayudar a los líderes a crear organizaciones de alto rendimiento que saquen lo mejor de las personas.
 
-Chris tiene un Máster en Administración de Empresas de la Ross School of Business de la Universidad de Michigan. Esta charla se impartió en un evento TEDx con el formato de las conferencias TED, pero fue organizada de forma independiente por una comunidad local.
+Chris tiene un master en Administración de Empresas de la Ross School of Business de la Universidad de Michigan. Esta charla se impartió en un evento TEDx con el formato de las conferencias TED, pero fue organizada de forma independiente por una comunidad local.
 
 ```{=openxml}
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
@@ -325,7 +325,7 @@ Chris tiene un Máster en Administración de Empresas de la Ross School of Busin
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-La gestión de proyectos de sistemas de información debe abordar las siguientes variables principales, excepto:
+La gestión de proyectos de sistemas de información debe abordar las siguientes variables principales, excepto
 :::
 
 > A. Calidad.
@@ -337,7 +337,7 @@ La gestión de proyectos de sistemas de información debe abordar las siguientes
 > D. Tiempo.
 
 ::: {custom-style="Feedback"}
-La gestión de proyectos de sistemas de información debe abordar las siguientes variables principales: alcance, tiempo, coste, calidad y riesgo.
+La gestión de proyectos de sistemas de información debe abordar las siguientes variables principales: alcance, tiempo, coste, calidad y riesgos.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -433,7 +433,7 @@ Cuando un nuevo sistema puede instalarse en múltiples ubicaciones, se denomina:
 > D. Conversión gradual.
 
 ::: {custom-style="Feedback"}
-La conversión piloto de un nuevo sistema de información se produce cuando el nuevo sistema puede instalarse en múltiples ubicaciones.
+La conversión piloto de un nuevo sistema de información se produce cuando el nuevo sistema puede instalarse en múltiples ubicaciones..
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -449,11 +449,11 @@ La fase más costosa de implementación de un nuevo sistema de información se p
 > D. La fase de iniciación.
 
 ::: {custom-style="Feedback"}
-La actividad más costosa se produce una vez finalizada la implementación del sistema: la fase de mantenimiento posterior a la implementación.
+La actividad más costosa se produce una vez finalizada la implementación del sistema; la fase de mantenimiento posterior a la implementación.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Cuanto menor sea el proyecto, el tamaño del personal de ejecución, el tiempo asignado para la ejecución y el número de unidades organizacionales afectadas, mayor será el riesgo que conlleva el proyecto.
+Cuanto menor sea el proyecto, el tamaño del personal de ejecución, el tiempo asignado para la ejecución y el número de unidades organizacionales afectadas, menor será el riesgo que conlleva el proyecto.
 :::
 
 > A. Verdadero.
@@ -461,7 +461,7 @@ Cuanto menor sea el proyecto, el tamaño del personal de ejecución, el tiempo a
 > \_ B. Falso.
 
 ::: {custom-style="Feedback"}
-Cuanto mayor sea el proyecto, el tamaño del personal de ejecución, el tiempo asignado para la ejecución y el número de unidades organizacionales afectadas, mayor será el riesgo que conlleva el proyecto.
+Cuanto mayor sea el proyecto, mayor será el riesgo que conlleva el proyecto.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -477,5 +477,5 @@ Cuanto mayor sea el proyecto, el tamaño del personal de ejecución, el tiempo a
 > D. Tamaño del proyecto.
 
 ::: {custom-style="Feedback"}
-En términos generales, la ubicación geográfica del proyecto no influye en su nivel de riesgo.
+En términos generales, la ubicación geográfica del proyecto no influye directamente en su nivel de riesgo.
 :::
