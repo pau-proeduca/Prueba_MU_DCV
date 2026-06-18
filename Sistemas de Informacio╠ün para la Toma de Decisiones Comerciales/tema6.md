@@ -176,9 +176,9 @@ Figura 3. Suavizado mediante promedio móvil.
 []{#_Toc122515955 .anchor}6.4. Cuantificación de la estacionalidad
 :::
 
-La **estacionalidad o variación estacional** de una serie temporal de ventas es uno de los patrones estadísticos más importantes para mejorar nuestros pronósticos de ventas. Conocer el comportamiento estacional de la demanda de nuestro producto o servicio es fundamental, sobre todo a la hora de **desarrollar tareas de planificación estratégica y anticiparnos así a las necesidades del mercado.** Por ejemplo, conocer los períodos del año en los que nuestro producto o servicio presenta un comportamiento estacional nos permite adaptar nuestra plantilla o requerimiento de materias primas en función de la demanda. De este modo podemos hacer frente a los picos o caídas de ventas que se producen a lo largo del año de un modo más eficiente.
+La **estacionalidad o variación estacional** de una serie temporal de ventas es uno de los patrones estadísticos más importantes para mejorar nuestros pronósticos de ventas. Conocer el comportamiento estacional de la demanda de nuestro producto o servicio es fundamental, sobre todo a la hora de **desarrollar tareas de planificación estratégica y anticiparnos así a las necesidades del mercado.** Por ejemplo, conocer los periodos del año en los que nuestro producto o servicio presenta un comportamiento estacional nos permite adaptar nuestra plantilla o requerimiento de materias primas en función de la demanda. De este modo podemos hacer frente a los picos o caídas de ventas que se producen a lo largo del año de un modo más eficiente.
 
-Al igual que ocurre con la tendencia, podemos identificar visualmente el componente estacional de una serie temporal, E~t~, mediante la observación del gráfico de ventas (Figura 4). Sin embargo, lo que nos es realmente útil es su **cuantificación.** La mayoría de las empresas conocen perfectamente cuál es el patrón estacional que presentan las ventas de su producto o servicio. Sin embargo, lo que muchas no son capaces de determinar es «cuánta estacionalidad» tienen; es decir, cuánto más o menos venden en un período concreto respecto al promedio del año.
+Al igual que ocurre con la tendencia, podemos identificar visualmente el componente estacional de una serie temporal, E~t~, mediante la observación del gráfico de ventas (Figura 4). Sin embargo, lo que realmente nos es útil es su **cuantificación.** La mayoría de las empresas conocen perfectamente cuál es el patrón estacional que presentan las ventas de su producto o servicio. Sin embargo, lo que muchas no son capaces de determinar es «cuánta estacionalidad» tienen; es decir, cuánto más o menos venden en un período concreto respecto al promedio del año.
 
 ![t6_imagen4.jpg](tema6_media/image4.jpeg){height="2.531496062992126in" width="4.043307086614173in"}
 
@@ -229,7 +229,7 @@ Series temporales de ventas con tendencia y sin estacionalidad
 Cuando nuestras ventas históricas solo presentan tendencia y esta es de tipo lineal, podemos utilizar la **ecuación de la recta y los modelos autorregresivos** como técnicas de previsión de ventas.
 
 ::: {custom-style="Viñeta primer nivel"}
-**Ecuación de la recta.** Utilizamos la ecuación $Y_{t} = \ a + bX_{t}$,, ajustada a nuestros datos de ventas históricas, para estimar las ventas a corto plazo (un período más), $Ŷ_{t + 1}$.
+**Ecuación de la recta.** Utilizamos la ecuación $Y_{t} = \ a + bX_{t}$,, ajustada a nuestros datos de ventas históricas, para estimar las ventas a corto plazo (un período más), $Ŷ_{t+1}$.
 :::
 
 ::: {custom-style="Viñeta segundo nivel"}
@@ -262,7 +262,7 @@ En el escenario más complejo, cuando nuestras ventas históricas presentan tend
 
 Dada la complejidad de estos modelos, merece la pena utilizarlos cuando las series temporales presentan tendencia y estacionalidad, aunque en realidad pueden emplearse sobre cualquier tipo de serie. Un modelo ARIMA nos permite realizar **pronósticos de ventas a medio plazo** (hasta un año con cierta fiabilidad).
 
-Todas las técnicas mencionadas hasta ahora son de tipo univariante, es decir, están basadas en series de tiempo en las que solo disponemos de una variable para realizar el pronóstico de ventas, las ventas históricas ($Y_{t}$). Cuando además de la variable ventas tenemos acceso a otro tipo de información externa que puede influir sobre el comportamiento de nuestras ventas (por ejemplo, datos macroeconómicos o información de la competencia), podemos emplear los modelos cuantitativos multivariantes para explicar el comportamiento de nuestras ventas y, de manera adicional, pronosticarlas.
+Todas las técnicas mencionadas hasta ahora son de tipo univariado, es decir, están basadas en series de tiempo en las que solo disponemos de una variable para realizar el pronóstico de ventas, las ventas históricas ($Y_{t}$). Cuando además de la variable ventas tenemos acceso a otro tipo de información externa que puede influir sobre el comportamiento de nuestras ventas (por ejemplo, datos macroeconómicos o información de la competencia), podemos emplear los modelos cuantitativos multivariados para explicar el comportamiento de nuestras ventas y, de manera adicional, pronosticarlas.
 
 Los principales métodos cuantitativos multivariantes para la previsión de ventas son los **modelos de regresión lineal múltiple** ($Y_{t} = a + bX_{1t} + cX_{2t} + \ldots + nX_{nt}$), capaces de incorporar en su ecuación matemática todas aquellas variables externas susceptibles de influir sobre las ventas de nuestro producto o servicio.
 
@@ -282,7 +282,7 @@ Figura 6. Métodos cuantitativos de previsión de ventas.
 Métodos ingenuos
 :::
 
-De acuerdo con la clasificación anterior, utilizamos los métodos ingenuos como técnica de previsión de ventas cuando nuestra serie histórica de ventas no presenta tendencia ni estacionalidad.
+De acuerdo con la clasificación anterior, utilizamos los métodos ingenuos como técnicas de previsión de ventas cuando nuestra serie histórica de ventas no presenta tendencia ni estacionalidad.
 
 ![t6_imagen7.jpg](tema6_media/image7.jpeg){height="2.437007874015748in" width="4.043307086614173in"}
 
@@ -318,7 +318,7 @@ A partir de los datos de ventas representados en la Figura 1, la estimación de 
 Figura 8. Estimación de ventas con métodos ingenuos.
 :::
 
-Como podemos observar, cada método nos ofrece un valor estimado de ventas para el mes de febrero de 2018 diferente. Para ofrecer un único dato como solución a nuestro problema, debemos elegir la mejor de las tres técnicas. En este sentido, seleccionaremos como mejor técnica aquella que sea capaz de minimizar el error de predicción.
+Como podemos observar, cada método nos ofrece un valor estimado de ventas para el mes de febrero de 2018, diferente. Para ofrecer un único dato como solución a nuestro problema, debemos elegir la mejor de las tres técnicas. En este sentido, seleccionaremos como mejor técnica aquella que sea capaz de minimizar el error de predicción.
 
 El error de predicción que cometemos en un período de tiempo es la diferencia que existe entre las ventas reales y las estimadas por el modelo de previsión en ese período.
 
@@ -440,7 +440,7 @@ De manera resumida, estos son los **cuatro pasos** que seguir para pronosticar l
 Caso práctico 3
 :::
 
-Para una marca de gran consumo, disponemos de información bimestral de sus ventas para el período de enero/febrero de 2012 a noviembre/diciembre de 2016 (Figura 14). Con esta información, y dado que las ventas presentan una tendencia creciente y un marcado comportamiento estacional, la marca desea realizar una previsión de sus ventas para todo el año 2018 utilizando el método A-MMC.
+Para una marca de gran consumo, disponemos de información bimestral de sus ventas para el periodo de enero/febrero de 2012 a noviembre/diciembre de 2016 (Figura 14). Con esta información, y dado que las ventas presentan una tendencia creciente y un marcado comportamiento estacional, la marca desea realizar una previsión de sus ventas para todo el año 2018 utilizando el método A-MMC.
 
 ![t6_imagen14.jpg](tema6_media/image14.jpeg){height="2.5in" width="4.041666666666667in"}
 
@@ -451,7 +451,7 @@ Figura 14. Serie temporal de ventas con tendencia y estacionalidad.
 Para realizar el pronóstico de ventas para el período de enero/febrero a noviembre/diciembre del año 2018, llevaremos a cabo los siguientes pasos:
 
 ::: {custom-style="Viñeta primer nivel"}
-**Cálculo de la tendencia.** Cuantificamos la tendencia utilizando una media móvil centrada de orden igual al período estacional. Como nuestros datos presentan estacionalidad anual, tomamos un orden 6 para el cálculo de la media móvil, ya que nuestros datos tienen periodicidad bimestral (Figura 15).
+**Cálculo de la tendencia.** Cuantificamos la tendencia utilizando una media móvil centrada de orden igual al período estacional. Como nuestros datos presentan estacionalidad anual, tomamos un orden de 6 para el cálculo de la media móvil, ya que nuestros datos tienen periodicidad bimestral (Figura 15).
 :::
 
 ![t6_imagen15.jpg](tema6_media/image15.jpeg){height="3.106299212598425in" width="3.1968503937007875in"}
@@ -543,7 +543,7 @@ Una serie temporal es la observación de una variable a lo largo del tiempo.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Los métodos ingenuos de previsión de ventas aplican para series:
+Los métodos ingenuos de previsión de ventas se aplican para series:
 :::
 
 > A. Con tendencia y estacionalidad.
@@ -619,7 +619,7 @@ Un modelo autorregresivo puede considerarse un tipo de modelo:
 > D. Cuadrático.
 
 ::: {custom-style="Feedback"}
-Se trata de un modelo lineal que predice en función a la observación del período anterior.
+Se trata de un modelo lineal que predice en función de la observación del período anterior.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -651,7 +651,7 @@ La utilización de un método u otro de previsión de ventas depende de:
 > D. El número de patrones ortogonales que presente la serie.
 
 ::: {custom-style="Feedback"}
-Teniendo en cuenta que algunos métodos solo son aplicables cuando, por ejemplo, la serie no presenta estacionalidad ni tendencia, es importante decantarse por un método u otro en función a los componentes que se identifiquen.
+Teniendo en cuenta que algunos métodos solo son aplicables cuando, por ejemplo, la serie no presenta estacionalidad ni tendencia, es importante decantarse por un método u otro en función de los componentes que se identifiquen.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
