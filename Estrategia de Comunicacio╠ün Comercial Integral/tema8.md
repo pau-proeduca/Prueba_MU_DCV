@@ -6,11 +6,11 @@ pandoc-filter: styles.lua
 Tema 8
 :::
 
-::: {custom-style="TtuloTema"}
+::: {custom-style="Título Tema"}
 Relaciones públicas
 :::
 
-::: {custom-style="TtuloAsignatura"}
+::: {custom-style="Título Asignatura"}
 Estrategia de Comunicación Comercial Integral
 :::
 
@@ -22,11 +22,11 @@ Estrategia de Comunicación Comercial Integral
 Tema 8
 :::
 
-::: {custom-style="Título Tema"}
+::: {custom-style="Título del Tema"}
 Relaciones públicas
 :::
 
-::: {custom-style="Título Asignatura"}
+::: {custom-style="Título de la Asignatura"}
 Estrategia de Comunicación Comercial Integral
 :::
 
@@ -86,7 +86,7 @@ Estrategia de Comunicación Comercial Integral
 []{#_Toc619372 .anchor}8.1. Introducción y objetivos
 :::
 
-Las empresas necesitan relacionarse de forma más objetiva con los diferentes públicos a los que se dirigen, sin tener como finalidad principal conseguir una venta a corto plazo, a diferencia de otras herramientas de comunicación. Así, las organizaciones incorporan en sus planes de comunicación actividades de relaciones públicas con el fin de gestionar a largo plazo la imagen de la organización, sus marcas, productos o servicios. En este sentido, los instrumentos de relaciones públicas pueden ayudar a las organizaciones a crear, desarrollar y proteger su imagen de cualquier situación que pueda perjudicarla frente a los receptores internos y externos de sus mensajes.
+Las empresas necesitan relacionarse de forma más objetiva con los diferentes públicos a los que se dirigen, sin tener como finalidad principal la consecución de una venta a corto plazo, a diferencia de otras herramientas de comunicación. Así, las organizaciones incorporan en sus planes de comunicación actividades de relaciones públicas con el fin de gestionar a largo plazo la imagen de la organización, sus marcas, productos o servicios. En este sentido, los instrumentos de relaciones públicas pueden ayudar a las organizaciones a crear, desarrollar y proteger su imagen de cualquier situación que pueda perjudicarla frente a los receptores internos y externos de sus mensajes.
 
 En los últimos años se está produciendo un cambio del papel de las relaciones públicas en el mix de la comunicación. A medida que las relaciones públicas se han ido orientando más hacia el marketing, también han cambiado los criterios por los que se evalúan estos programas. El desarrollo de las tecnologías de la información y de la comunicación también está afectando en el modo de comunicar las actividades de relaciones públicas que cada vez están más presentes en medios *online* como las redes sociales o los blogs.
 
@@ -112,7 +112,7 @@ Establecer las características positivas y negativas de las relaciones pública
 []{#_Toc459888456 .anchor}8.2. Las relaciones públicas: definición y objetivos
 :::
 
-Las relaciones públicas son un conjunto de actividades cuyo objetivo es crear, mantener o rectificar los estímulos que configuran la imagen de una organización, sus productos o servicios, mediante la utilización de programas de comunicación dirigidos a receptores muy diversos que no siempre están relacionados con la empresa o sus productos (Esteban y Lorenzo, 2013). Habitualmente, las relaciones públicas se utilizan para promocionar productos, personas, lugares, ideas, actividades u organizaciones.
+Las relaciones públicas son un conjunto de actividades cuyo objetivo es crear, mantener o rectificar los estímulos que configuran la imagen de una organización, sus productos o servicios, mediante la utilización de programas de comunicación dirigidos a receptores muy diversos que no siempre están relacionados con la empresa o sus productos. (Esteban y Lorenzo, 2013) Habitualmente, las relaciones públicas se utilizan para promocionar productos, personas, lugares, ideas, actividades u organizaciones.
 
 ::: {custom-style="Cuadro enlace"}
 Te puede interesar…
@@ -232,7 +232,7 @@ Figura 1. Características de las relaciones públicas. Fuente: adaptado de Belc
 []{#_Toc619375 .anchor}8.4. Herramientas de las relaciones públicas
 :::
 
-Una vez que se han identificado los diferentes públicos objetivos de las relaciones públicas y expuesto sus características más relevantes, es necesario que el programa se desarrolle y se entregue a los receptores. Para ello, se dispone de una serie de herramientas de relaciones públicas, que permite llegar a los diferentes públicos expuestos anteriormente (véase la Figura 2).
+Una vez que se han identificado los diferentes públicos objetivos de las relaciones públicas y se han expuesto sus características más relevantes, es necesario que el programa se desarrolle y se entregue a los receptores. Para ello, se dispone de una serie de herramientas de relaciones públicas, que permite llegar a los diferentes públicos expuestos anteriormente (véase la Figura 2).
 
 ![](tema8_media/image2.jpeg){width="5.7in" height="4.433333333333334in"}
 
@@ -244,7 +244,7 @@ Figura 2. Herramientas de relaciones públicas. Fuente: adaptado de Esteban y Lo
 Relaciones públicas internas
 :::
 
-La satisfacción y motivación del público interno de la organización es muy importante para la organización. Como ya se ha comentado, los grupos internos, como empleados o accionistas, son los mejores difusores de los productos y servicios de la organización, así como los mejores a la hora de proporcionar una imagen positiva. Por ese motivo, es necesario trabajar de forma conjunta con el departamento de recursos humanos mediante diferentes actividades:
+La satisfacción y motivación del público interno de la organización son muy importantes para la organización. Como ya se ha comentado, los grupos internos, como empleados o accionistas, son los mejores difusores de los productos y servicios de la organización, así como los mejores a la hora de proporcionar una imagen positiva. Por ese motivo, es necesario trabajar de forma conjunta con el departamento de recursos humanos mediante diferentes actividades:
 
 ::: {custom-style="List Paragraph"}
 Uno de los objetivos esenciales del programa de relaciones públicas dirigido al público interno es mantener la motivación de los empleados mostrando y recompensando de alguna forma los resultados de sus esfuerzos. Algunos de los métodos que puede utilizar la organización para comunicarse con estos grupos son: ***newsletters* organizativos, noticias en tablones de anuncios, cheques de pago, correo directo e informes anuales**.
@@ -293,7 +293,7 @@ Las organizaciones realizan **fiestas y eventos** con el objetivo de aumentar la
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-Por otro lado, las acciones de **patrocinio** y **mecenazgo** para crear o modificar la imagen de una empresa son actividades que están en constante crecimiento mediante la financiación de actividades deportivas, culturales o sociales que se asocian con la imagen corporativa. Grandes organizaciones como el Real Madrid Club de Fútbol realizan continuas actividades de mecenazgo mediante sus fundaciones y colaboraciones con otras organizaciones.
+Por otro lado, las acciones de **patrocinio** y **mecenazgo** para crear o modificar la imagen de una empresa son actividades que están en constante crecimiento mediante la financiación de actividades deportivas, culturales o sociales que se asocian con la imagen corporativa. Grandes organizaciones, como el Real Madrid Club de Fútbol, realizan continuas actividades de mecenazgo mediante sus fundaciones y colaboraciones con otras organizaciones.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -365,7 +365,7 @@ Gadhavi, J. (2024). Defined combination of cigital marketing and public relation
 []{#_Toc619376 .anchor}8.5. Evaluación de la eficacia de las relaciones públicas
 :::
 
-Cuando la organización decide elaborar un plan de comunicación, es necesario que tenga conocimiento de las ventajas e inconvenientes que presentan los distintos elementos de comunicación antes de incorporarlos en sus estrategias. Dependiendo del objetivo que se persiga, será más eficaz utilizar una herramienta u otra de comunicación. Así, al igual que el resto de los elementos del mix de la comunicación explicados en los capítulos anteriores, las relaciones públicas presentan una serie de ventajas y desventajas que se comentan a continuación (Belch y Belch, 2024).
+Cuando la organización decide elaborar un plan de comunicación, es necesario que tengan conocimiento de las ventajas e inconvenientes que presentan los distintos elementos de comunicación antes de incorporarlos en sus estrategias. Dependiendo del objetivo que se persiga, será más eficaz utilizar una herramienta u otra de comunicación. Así, al igual que el resto de los elementos del mix de la comunicación explicados en los capítulos anteriores, las relaciones públicas presentan una serie de ventajas y desventajas que se comentan a continuación (Belch y Belch, 2024).
 
 ::: {custom-style="Cuadro enlace"}
 Te puede interesar…
@@ -382,23 +382,23 @@ Zavo, L. (2021). Public Relations: Understanding its significance and getting st
 Entre las principales **ventajas de las relaciones públicas** se incluyen las siguientes (véase la Figura 3):
 
 ::: {custom-style="Viñeta primer nivel"}
-**Credibilidad**. Los mensajes e información proporcionados por las relaciones públicas son percibidos de manera diferente a los de la publicidad en medios masivos, ya que es más difícil de apreciar para el público si estos mensajes son de pago o no. Cuando los consumidores perciben que los medios de comunicación no están siendo compensados económicamente por proporcionar la información, consideran que las noticias son más fiables y creíbles. Por ejemplo, un artículo sobre los beneficios que proporciona la aspirina puede ser percibido como mucho más creíble que un anuncio en televisión de una marca particular de aspirina.
+**Credibilidad**. Los mensajes e información proporcionados por las relaciones públicas son percibidos de manera diferente que los de la publicidad en medios masivos, ya que es más difícil apreciar para el público si estos mensajes son de pago o no. Cuando los consumidores perciben que los medios de comunicación no están siendo compensados económicamente por proporcionar la información, consideran que las noticias son más fiables y creíbles. Por ejemplo, un artículo sobre los beneficios que proporciona la aspirina puede ser percibido como mucho más creíble que un anuncio en televisión de una marca particular de aspirina.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Costes**. En términos absolutos y relativos el coste de las relaciones públicas es más bajo que el de otras herramientas de comunicación. Las grandes organizaciones pueden emplear fuertes inversiones en actividades de relaciones públicas. Sin embargo, para las pequeñas organizaciones esta forma de comunicación puede ser la alternativa más asequible, ya que muchos programas de relaciones públicas requieren principalmente solo tiempo y gastos asociados con la elaboración y distribución del programa.
+**Costes**. En términos absolutos y relativos, el coste de las relaciones públicas es más bajo que el de otras herramientas de comunicación. Las grandes organizaciones pueden emplear fuertes inversiones en actividades de relaciones públicas. Sin embargo, para las pequeñas organizaciones esta forma de comunicación puede ser la alternativa más asequible, ya que muchos programas de relaciones públicas requieren principalmente solo tiempo y gastos asociados con la elaboración y distribución del programa.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Evitar el desorden publicitario**. Los mensajes emitidos mediante acciones de relaciones públicas, normalmente, se perciben como noticias. Así, este tipo de comunicación no está sujeto al desorden publicitario como en el caso de otras herramientas como la publicidad realizada en televisión. Por ejemplo, la introducción de un nuevo producto o un gran avance se considera más una noticia que un anuncio, por tanto, es probable que reciba una mayor atención.
+**Evitar el desorden publicitario**. Los mensajes emitidos mediante acciones de relaciones públicas se perciben normalmente como noticias. Así, este tipo de comunicación no está sujeto al desorden publicitario como en el caso de otras herramientas como la publicidad realizada en televisión. Por ejemplo, la introducción de un nuevo producto o un gran avance se considera más una noticia que un anuncio, por tanto, es probable que reciba una mayor atención.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Atrae a consumidores potenciales**. Las actividades de relaciones públicas que proporcionan información sobre innovaciones tecnológicas, avances médicos y similares, resulta de gran interés para los consumidores que acaban generando un gran número de consultas. Así, como se ha comentado anteriormente, algunos eventos mundiales realizados por las organizaciones tienen un gran impacto en la audiencia.
+**Atrae a consumidores potenciales**. Las actividades de relaciones públicas que proporcionan información sobre innovaciones tecnológicas, avances médicos y similares resultan de gran interés para los consumidores, que acaban generando un gran número de consultas. Así, como se ha comentado anteriormente, algunos eventos mundiales realizados por las organizaciones tienen un gran impacto en la audiencia.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Capacidad de llegar a grupos específicos**. En algunos casos no es posible realizar publicidad con productos que atraen únicamente a pequeños segmentos de mercado. Así, si la organización no tiene la capacidad financiera para realizar grandes gastos de comunicación, puede utilizar ciertas acciones de relaciones públicas que conllevan menores costes para comunicar sus mensajes. En este sentido, las redes sociales y los blogs se han vuelto muy útiles.
+**Capacidad de llegar a grupos específicos**. En algunos casos, no es posible realizar publicidad con productos que atraen únicamente a pequeños segmentos de mercado. Así, si la organización no tiene la capacidad financiera para realizar grandes gastos de comunicación, puede utilizar ciertas acciones de relaciones públicas que conllevan menores costes para comunicar sus mensajes. En este sentido, las redes sociales y los blogs se han vuelto muy útiles.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -421,7 +421,7 @@ Las relaciones públicas también pueden fallar debido a la **mala gestión y a 
 Figura 3. Ventajas y desventajas de las relaciones públicas. Fuente: adaptado de Belch y Belch (2024).
 :::
 
-La clave de la realización de unas relaciones públicas eficaces es establecer un buen programa, que llame la atención e interés del público, y gestionarlo adecuadamente. Para determinar si este programa está funcionando, es preciso que la organización **evalúe la eficacia del esfuerzo de relaciones públicas**. En este sentido, se pueden utilizar varios **criterios para medir los efectos de los programas de relaciones públicas**. Uno de ellos, es un criterio que establece que al medir la efectividad de una campaña de relaciones públicas la organización considere si el **público objetivo**:
+La clave de la realización de unas relaciones públicas eficaces es establecer un buen programa, que llame la atención e interés del público, y gestionarlo adecuadamente. Para determinar si este programa está funcionando, es preciso que la organización **evalúe la eficacia del esfuerzo de las relaciones públicas**. En este sentido, se pueden utilizar varios **criterios para medir los efectos de los programas de relaciones públicas**. Uno de ellos, es un criterio que establece que al medir la efectividad de una campaña de relaciones públicas la organización considere si el **público objetivo**:
 
 ::: {custom-style="Viñeta primer nivel"}
 Ha recibido el mensaje.
@@ -451,7 +451,7 @@ Michaelson, D. y Stacks, D. W. (2011). Standardization in public relations measu
 Disponible en [[https://instituteforpr.org/wp-content/uploads/DonStacks-and-David-Michaelson.pdf]{.hyperlink custom-style="Hyperlink"}](https://instituteforpr.org/wp-content/uploads/DonStacks-and-David-Michaelson.pdf)
 :::
 
-Además de determinar la contribución de las relaciones públicas a la consecución de los objetivos de comunicación propuestos, **la evaluación de las relaciones públicas permite a las organizaciones obtener otra información de interés** como (Belch y Belch, 2024):
+Además de determinar la contribución de las relaciones públicas a la consecución de los objetivos de comunicación propuestos, **la evaluación de las relaciones públicas permite a las organizaciones obtener otras informaciones de interés** como (Belch y Belch, 2024):
 
 ::: {custom-style="Viñeta primer nivel"}
 Los resultados o logros conseguidos mediante las acciones de relaciones públicas.
