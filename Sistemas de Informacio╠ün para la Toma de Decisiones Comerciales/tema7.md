@@ -6,11 +6,11 @@ pandoc-filter: styles.lua
 Tema 7
 :::
 
-::: {custom-style="TtuloTema"}
+::: {custom-style="TítuloTema"}
 Fuentes de información y gestión del conocimiento
 :::
 
-::: {custom-style="TtuloAsignatura"}
+::: {custom-style="TítuloAsignatura"}
 Sistemas de Información para la Toma de Decisiones Comerciales
 :::
 
@@ -22,11 +22,11 @@ Sistemas de Información para la Toma de Decisiones Comerciales
 Tema 7
 :::
 
-::: {custom-style="Título Tema"}
+::: {custom-style="TítuloTema"}
 Fuentes de información y gestión del conocimiento
 :::
 
-::: {custom-style="Título Asignatura"}
+::: {custom-style="TítuloAsignatura"}
 Sistemas de Información para la Toma de Decisiones Comerciales
 :::
 
@@ -78,7 +78,7 @@ Sistemas de Información para la Toma de Decisiones Comerciales
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
 ```
 
-::: {custom-style="Secciones Nivel"}
+::: {custom-style="SeccionesNivel"}
 []{#_Toc122525717 .anchor}Ideas clave
 :::
 
@@ -146,7 +146,7 @@ Los sistemas de gestión del conocimiento también facilitan el aprendizaje orga
 []{#_Toc122525721 .anchor}7.4. Tipos de sistemas empleados para la gestión del conocimiento
 :::
 
-Existen tres tipos principales de sistemas de gestión del conocimiento: sistemas de gestión del conocimiento de toda la organización, sistemas de trabajo del conocimiento y técnicas inteligentes. La Figura 3 muestra las aplicaciones del sistema de gestión del conocimiento para cada una de estas categorías principales.
+Existen tres tipos principales de sistemas de gestión del conocimiento: sistemas de gestión del conocimiento para toda la organización, sistemas de trabajo del conocimiento y técnicas inteligentes. La Figura 3 muestra las aplicaciones del sistema de gestión del conocimiento para cada una de estas categorías principales.
 
 ![](tema7_media/image3.png){height="3.6653543307086616in" width="5.708661417322834in"}
 
@@ -162,9 +162,9 @@ Los sistemas de gestión del conocimiento de toda la organización son los esfue
 
 **Sistemas de gestión de contenidos empresariales**
 
-Las empresas necesitan organizar y gestionar tanto activos de conocimiento estructurados como semiestructurados. El **conocimiento estructurado** es el conocimiento explícito que existe en los documentos formales, así como en las reglas formales que las organizaciones derivan de la observación de los expertos y sus comportamientos en la toma de decisiones. Sin embargo, según los expertos, al menos el 80 % del contenido empresarial de una organización es información semiestructurada o no estructurada en carpetas, mensajes, propuestas, correos electrónicos, gráficos, presentaciones electrónicas de diapositivas e incluso vídeos creados en diferentes formatos y almacenados en diferentes ubicaciones.
+Las empresas necesitan organizar y gestionar activos de conocimiento tanto estructurados como semiestructurados. El **conocimiento estructurado** es el conocimiento explícito que existe en los documentos formales, así como en las reglas formales que las organizaciones derivan de la observación de los expertos y sus comportamientos en la toma de decisiones. Sin embargo, según los expertos, al menos el 80 % del contenido empresarial de una organización es información semiestructurada o no estructurada en carpetas, mensajes, propuestas, correos electrónicos, gráficos, presentaciones electrónicas de diapositivas e incluso vídeos creados en diferentes formatos y almacenados en diferentes ubicaciones.
 
-Los **sistemas de gestión de contenidos empresariales** ayudan a las organizaciones a gestionar ambos tipos de información. Tienen capacidades de captura, almacenamiento, recuperación, distribución y preservación del conocimiento para ayudar a las empresas a mejorar sus procesos y decisiones de negocio. Estos sistemas incluyen repositorios corporativos de documentos, informes, presentaciones y mejores prácticas, así como capacidades para recopilar y organizar conocimientos semiestructurados como el correo electrónico. Los principales sistemas de gestión de contenidos empresariales también permiten a los usuarios acceder a fuentes externas de información, como fuentes de noticias e investigaciones, y comunicarse por correo electrónico, chat/mensajes instantáneos, grupos de debate y videoconferencias. Las organizaciones están empezando a incorporar blogs, wikis y otras herramientas de redes sociales empresariales. Open Text Corporation, IBM y Oracle Corporation son algunos proveedores líderes de *software* de gestión de contenido empresarial.
+Los **sistemas de gestión de contenidos empresariales** ayudan a las organizaciones a gestionar ambos tipos de información. Tienen capacidades de captura, almacenamiento, recuperación, distribución y preservación del conocimiento para ayudar a sus procesos y decisiones empresariales. Estos sistemas incluyen repositorios corporativos de documentos, informes, presentaciones y mejores prácticas, así como capacidades para recopilar y organizar conocimientos semiestructurados como el correo electrónico. Los principales sistemas de gestión de contenidos empresariales también permiten a los usuarios acceder a fuentes externas de información, como fuentes de noticias e investigaciones, y comunicarse por correo electrónico, chat/mensajes instantáneos, grupos de debate y videoconferencias. Las organizaciones están empezando a incorporar blogs, wikis y otras herramientas de redes sociales empresariales. Open Text Corporation, IBM y Oracle Corporation son algunos proveedores líderes de *software* de gestión de contenido empresarial.
 
 Un problema clave en el control del conocimiento es la creación de un esquema de clasificación apropiado, o **taxonomía,** para organizar la información en categorías significativas de manera que pueda ser fácilmente accesible. Una vez que se han creado las categorías para clasificar el conocimiento, cada objeto de conocimiento necesita ser etiquetado o clasificado, para que pueda ser fácilmente recuperado. Los sistemas de gestión de contenidos empresariales tienen capacidad para etiquetar, interactuar con bases de datos y repositorios de contenidos corporativos y crear portales de conocimiento empresarial que proporcionan un único punto de acceso a los recursos de información.
 
@@ -198,7 +198,7 @@ El desarrollo de potentes estaciones de trabajo en red y *software* para ayudar 
 Técnicas inteligentes
 :::
 
-La gestión del conocimiento también incluye un grupo diverso de **técnicas inteligentes,** como la minería de datos, sistemas expertos, redes neuronales, lógica difusa, algoritmos genéticos y agentes inteligentes. Estas técnicas tienen diferentes objetivos, desde un enfoque en el descubrimiento del conocimiento (minería de datos y redes neuronales), a la destilación del conocimiento en forma de reglas para un programa informático (sistema experto y lógica difusa), hasta el descubrimiento de soluciones óptimas para problemas (algoritmos genéticos).
+La gestión del conocimiento también incluye un grupo diverso de **técnicas inteligentes,** como la minería de datos, sistemas expertos, redes neuronales, lógica difusa, algoritmos genéticos y agentes inteligentes. Estas técnicas tienen diferentes objetivos, desde un enfoque en el descubrimiento del conocimiento (minería de datos y redes neuronales), a la destilación del conocimiento en forma de reglas para un programa informático (sistemas expertos y lógica difusa), hasta el descubrimiento de soluciones óptimas para problemas (algoritmos genéticos).
 
 ::: {custom-style="Titulo Apartado 1"}
 []{#_Toc122525722 .anchor}7.5. Sistemas de trabajo para la gestión del conocimiento
@@ -258,7 +258,7 @@ La gestión del conocimiento interno en la empresa
 Gustavo. (4 de enero de 2022). Por qué creemos que la gestión del conocimiento interno será fundamental en 2022, según Gartner®. *KW Foundation.* [[https://kwfoundation.org/blog/2022/01/04/por-que-creemos-que-la-gestion-del-conocimiento-interno-sera-fundamental-en-2022-segun-gartner/]{.hyperlink custom-style="Hyperlink"}](https://kwfoundation.org/blog/2022/01/04/por-que-creemos-que-la-gestion-del-conocimiento-interno-sera-fundamental-en-2022-segun-gartner/)
 :::
 
-Retener el conocimiento institucional y ayudar a los nuevos integrantes a bordo será fundamental para el éxito en 2022. Para ellos es importante integrar dentro de los sistemas de la empresa plataformas colaborativas que ayuden a que el conocimiento viaje más rápido, así como almacenamiento en la nube que retenga el conocimiento dentro de la empresa.
+Retener el conocimiento institucional y ayudar a los nuevos integrantes a bordo será fundamental para el éxito en 2022. Para ello es importante integrar dentro de los sistemas de la empresa plataformas colaborativas que ayuden a que el conocimiento viaje más rápido, así como almacenamiento en la nube que retenga el conocimiento dentro de la empresa.
 
 ::: {custom-style="Título A fondo"}
 Estrategias de la gestión del conocimiento
@@ -268,7 +268,7 @@ Estrategias de la gestión del conocimiento
 Pacheco, J. (7 de diciembre de 2022). Gestión del conocimiento en una empresa. *Web y Empresas.* [[https://www.webyempresas.com/gestion-conocimiento/]{.hyperlink custom-style="Hyperlink"}](https://www.webyempresas.com/gestion-conocimiento/)
 :::
 
-Este artículo repasa las principales estrategias de gestión del conocimiento en la empresa. Se centra en la formación interna, diseñar una competencia inteligente, el trabajo y la asignación de un mentor. También cita lo que considera las ventajas y desventajas de la gestión del conocimiento en una empresa.
+Este artículo repasa las principales estrategias de gestión del conocimiento en la empresa. Se centra en la formación interna, diseño de una competencia inteligente, el trabajo y la asignación de un mentor. También cita lo que considera las ventajas y desventajas de la gestión del conocimiento en una empresa.
 
 ::: {custom-style="Título A fondo"}
 Los superpoderes de los datos
@@ -298,7 +298,7 @@ El conocimiento explícito se define como:
 >
 > C. El conocimiento que reside en los empleados y que no ha sido documentado.
 >
-> D. Las respuestas A y C con correctas.
+> D. Las respuestas A y C son correctas.
 
 ::: {custom-style="Feedback"}
 El conocimiento explícito está compuesto por los datos, documentos y elementos escritos o almacenados en los ordenadores. El resto de respuestas no son correctas.
@@ -413,7 +413,7 @@ La automatización de la creación y revisión de diseños, utilizando ordenador
 > D. Las estaciones de trabajo de inversión.
 
 ::: {custom-style="Feedback"}
-El diseño asistido por ordenador o CAD automatiza la creación y revisión de diseños, utilizando ordenadores y programas gráficos muy sofisticados. Utilizando una estación de trabajo CAD, el diseñador solo necesita hacer un prototipo físico hacia el final del proceso de diseño, ya que este puede ser fácilmente probado y cambiado en el ordenador.
+El diseño asistido por ordenador o CAD automatiza la creación y revisión de diseños, utilizando ordenadores y programas gráficos muy sofisticados. Utilizando una estación de trabajo CAD, el diseñador sólo necesita hacer un prototipo físico hacia el final del proceso de diseño, ya que este puede ser fácilmente probado y cambiado en el ordenador.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
