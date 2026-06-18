@@ -112,7 +112,7 @@ Por último, una tercera perspectiva en el estudio de las características del c
 
 Por una parte, el estudio del **comportamiento de compra del consumidor final** ha sido objeto de interés para numerosos investigadores con el fin de establecer recomendaciones que puedan ayudar a las empresas a definir sus acciones comerciales y de marketing. De esta forma, se puede observar que el desarrollo de enfoques basados en aspectos psicosociológicos son los que han predominado, utilizando variables como la satisfacción de las necesidades.
 
-Por ello, las empresas tienen que realizar un esfuerzo para conocer el comportamiento (necesidades y preferencias), así como el valor que esperan obtener tras la compra de un producto o servicio cuando persiguen aprovechar oportunidades de mercado y obtener un beneficio (ver la siguiente figura). De esta forma, se puede definir el comportamiento del consumidor de la siguiente forma (Esteban-Talaya y Mondéjar-Jiménez, 2017 y Kotler y Armstrong, 2018): comportamiento humano que, mediante un proceso racional o irracional, selecciona, compra y usa productos o servicios para la satisfacción de sus necesidades y deseos.
+Por ello, las empresas tienen que realizar un esfuerzo para conocer el comportamiento (necesidades y preferencias), así como el valor que esperan obtener tras la compra de un producto o servicio cuando persiguen aprovechar oportunidades de mercado y obtener un beneficio (ver la siguiente figura). De esta forma, se puede definir el comportamiento del consumidor de la siguiente manera (Esteban-Talaya y Mondéjar-Jiménez, 2017 y Kotler y Armstrong, 2018): comportamiento humano que, mediante un proceso racional o irracional, selecciona, compra y usa productos o servicios para la satisfacción de sus necesidades y deseos.
 
 ![Diagrama
 Descripción generada automáticamente con confianza baja](tema4_media/image1.jpg){height="3.04in" width="5.706666666666667in"}
@@ -230,7 +230,7 @@ Las principales características que diferencian ambos mercados respecto al tipo
 []{#_Toc126742777 .anchor}4.3. Proceso de decisión de compra
 :::
 
-Es necesario conocer qué variables intervienen en el proceso de decisión de compra y qué interrelaciones se producen para lograr la respuesta del consumidor y para optimizar el proceso de compra dentro de las organizaciones. Por ello, en este apartado se desarrollan brevemente las etapas que configuran el proceso de decisión de compra y comportamiento del consumidor final y las etapas del proceso de decisión de compra organizacional (Esteban-Talaya y Mondéjar-Jiménez, 2017 y Kotler y Armstrong, 2018).
+Es necesario conocer qué variables intervienen en el proceso de decisión de compra y qué interrelaciones que se producen para lograr la respuesta del consumidor y para optimizar el proceso de compra dentro de las organizaciones. Por ello, en este apartado se desarrollan brevemente las etapas que configuran el proceso de decisión de compra y comportamiento del consumidor final y las etapas del proceso de decisión de compra organizacional (Esteban-Talaya y Mondéjar-Jiménez, 2017 y Kotler y Armstrong, 2018).
 
 ::: {custom-style="Título Apartado 2"}
 El proceso de decisión de compra del consumidor final
@@ -241,7 +241,7 @@ El proceso de compra se inicia con el **reconocimiento de la necesidad** que se 
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Búsqueda de información**: Un consumidor con una necesidad y con interés en un producto puede o no realizar una búsqueda de información. Si el consumidor estuviera decidido y encontrara un producto satisfactorio a mano podría comprarlo. En caso contrario, el consumidor puede almacenar la necesidad en su memoria y realizar una búsqueda de información con posterioridad.
+**Búsqueda de información**: Un consumidor con una necesidad y con interés en un producto puede, o no, realizar una búsqueda de información. Si el consumidor estuviera decidido y encontrara un producto satisfactorio a mano podría comprarlo. En caso contrario, el consumidor puede almacenar la necesidad en su memoria y realizar una búsqueda de información con posterioridad.
 :::
 
 > Por ejemplo, si surge una conversación entre sus amigos o compañeros de trabajo sobre su necesidad, podría prestar atención y empezar a obtener información. Además, el consumidor puede iniciar activamente la búsqueda en otras fuentes de información: web, anuncios, etc. Con carácter general, el consumidor puede acudir a un **ámbito interno o externo** para realizar la búsqueda de información. Por tanto, se pone de manifiesto que los consumidores pueden obtener información de varias fuentes (personales, comerciales, públicas y experienciales). La influencia de estas fuentes de información varía según el tipo de producto y el tipo de comprador. Las fuentes más efectivas suelen ser las personales. La responsabilidad de los directivos de marketing de las empresas radica en identificar las fuentes de información que utilizan los consumidores para tomar sus decisiones y el grado de influencia de cada una de ellas.
@@ -336,7 +336,7 @@ Creando sus propios sitios de compra de empresas.
 Desarrollando vínculos en la extranet con proveedores clave.
 :::
 
-Las compras organizacionales a través de Internet permiten **ventajas** como una mayor eficiencia para las empresas compradoras y vendedoras reduciendo el tiempo entre el pedido y la entrega; permiten un mejor seguimiento del pedido; eliminan la documentación asociada a los procedimientos tradicionales de compra; y hacen que las empresas se centren en cuestiones más estratégicas. Sin embargo, este tipo de compras también plantea una serie de **problemas** como el deterioro de las relaciones entre clientes y proveedores; o dificultades con la seguridad en las transacciones bancarias.
+Las compras organizacionales a través de Internet permiten **ventajas** como una mayor eficiencia para las empresas compradoras y vendedoras, reduciendo el tiempo entre el pedido y la entrega; permiten un mejor seguimiento del pedido; eliminan la documentación asociada a los procedimientos tradicionales de compra; y hacen que las empresas se centren en cuestiones más estratégicas. Sin embargo, este tipo de compras también plantea una serie de **problemas** como el deterioro de las relaciones entre clientes y proveedores; o dificultades con la seguridad en las transacciones bancarias.
 
 ::: {custom-style="Titulo Apartado 1"}
 []{#_Toc68866942 .anchor}4.4. Factores del proceso de decisión de compra
@@ -352,7 +352,7 @@ Figura 2. Factores que influyen en el comportamiento del consumidor. Fuente: Ada
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Factores culturales**: ejercen una gran influencia sobre el comportamiento de los consumidores y los responsables de las empresas necesitan entender el rol que desempeñan la cultura, la subcultura y la clase social del comprador en su comportamiento. Por ejemplo, en el caso de la cultura, en Estados Unidos un niño podría aprender valores como el éxito o el individualismo, mientras que el mismo niño si estuviera en España podría aprender valores distintos (por ejemplo, el colectivismo). En el caso de las subculturas, los supermercados han introducido carne halal en sus lineales para poder atender las necesidades de un grupo específico de consumidores. Por último, en las clases sociales se debe tener en cuenta si los países mantienen estructuras de tradiciones pasadas o son países más modernos y flexibles.
+**Factores culturales**: ejercen una gran influencia sobre el comportamiento de los consumidores y los responsables de las empresas necesitan entender el rol que desempeñan la cultura, la subcultura y la clase social del comprador en su comportamiento. Por ejemplo, en el caso de la cultura, en Estados Unidos un niño podría aprender valores como el éxito o el individualismo, mientras que el mismo niño si estuviese en España podría aprender valores distintos (por ejemplo, el colectivismo). En el caso de las subculturas, los supermercados han introducido carne halal en sus lineales para poder atender las necesidades de un grupo específico de consumidores. Por último, en las clases sociales se debe tener en cuenta si los países mantienen estructuras de tradiciones pasadas o son países más modernos y flexibles.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -360,7 +360,7 @@ Figura 2. Factores que influyen en el comportamiento del consumidor. Fuente: Ada
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Factores personales**: las decisiones del comprador también están influidas por características personales como la edad y la etapa del ciclo de vida, la ocupación, la situación económica, el estilo de vida, y la personalidad. Por ejemplo, hay empresas que se especializan en la fabricación de ropa de trabajo para cubrir un segmento de población con una determinada ocupación. Otro ejemplo sería cuando se producen situaciones de crisis económicas y las empresas rediseñan y reposicionan sus productos. Por ejemplo, con relación a la personalidad, la marca Apple trata de reflejar unos rasgos personales relacionados con la juventud, la relajación y la moda.
+**Factores personales**: las decisiones del comprador también están influidas por características personales como la edad y la etapa del ciclo de vida, la ocupación, la situación económica, el estilo de vida y la personalidad. Por ejemplo, hay empresas que se especializan en la fabricación de ropa de trabajo para cubrir un segmento de población con una determinada ocupación. Otro ejemplo sería cuando se producen situaciones de crisis económicas y las empresas rediseñan y reposicionan sus productos. Por ejemplo, con relación a la personalidad, la marca Apple trata de reflejar unos rasgos personales relacionados con la juventud, la relajación y la moda.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -468,7 +468,7 @@ La co-creación qué es y ventajas principales
 Sales Business School. (13 de mayo de 2021). Modelo de Co-creación: qué es y cuáles son sus ventajas. *salesbusinessschool.es.* [[https://salesbusinessschool.es/thinking-on-sales/que-es-la-co-creacion/]{.hyperlink custom-style="Hyperlink"}](https://salesbusinessschool.es/thinking-on-sales/que-es-la-co-creacion/)
 :::
 
-La co-creación es una forma de innovación colaborativa ya que las ideas se comparten y mejoran significativamente. Los consumidores adquieren una enorme cantidad de experiencia e información durante su interacción con la marca, en este artículo se pueden observar ejemplos de éxito y diferentes tipos de utilización de co-creación según el objetivo que perseguimos.
+La co-creación es una forma de innovación colaborativa, ya que las ideas se comparten y se mejoran significativamente. Los consumidores adquieren una enorme cantidad de experiencia e información durante su interacción con la marca; en este artículo se pueden observar ejemplos de éxito y diferentes tipos de utilización de co-creación según el objetivo que perseguimos.
 
 ::: {custom-style="Título A fondo"}
 Puntos clave que motivan la venta en una reunion comercial
@@ -478,7 +478,7 @@ Puntos clave que motivan la venta en una reunion comercial
 César Piqueras. (22 de octubre 2020). *Motivar al cliente hacia la compra \| Venta \| César Piqueras* \[Vídeo\]. YouTube. [[https://www.youtube.com/watch?v=OoP0yRp2N_c]{.hyperlink custom-style="Hyperlink"}](https://www.youtube.com/watch?v=OoP0yRp2N_c)
 :::
 
-Elementos que pueden motivar la venta en una reunión comercial, más allá de la teoría, gracias a este video podemos visualizar de forma sencilla algunos puntos clave a tener en cuenta a la hora de preparar una reunión comercial.
+Elementos que pueden motivar la venta en una reunión comercial. Más allá de la teoría, gracias a este video, podemos visualizar de forma sencilla algunos puntos clave a tener en cuenta a la hora de preparar una reunión comercial.
 
 ```{=openxml}
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
@@ -501,7 +501,7 @@ Elementos que pueden motivar la venta en una reunión comercial, más allá de l
 > D. Evaluación post-compra.
 
 ::: {custom-style="Feedback"}
-El proceso de compra se inicia con el reconocimiento de la necesidad que se produce por un desequilibrio entre la situación actual y deseada. Pueden encontrarse más detalles teóricos para esta respuesta en la página 10 de este documento de ideas clave.
+El proceso de compra se inicia con el reconocimiento de la necesidad, que se produce por un desequilibrio entre la situación actual y la deseada. Pueden encontrarse más detalles teóricos para esta respuesta en la página 10 de este documento de ideas clave.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -565,7 +565,7 @@ El comportamiento del consumidor es un proceso:
 > D. Ninguna respuesta es correcta.
 
 ::: {custom-style="Feedback"}
-El comportamiento del consumidor es el comportamiento humano que, mediante un proceso racional o irracional, selecciona, compra y usa productos o servicios para la satisfacción de sus necesidades y deseos. Pueden encontrarse los detalles teóricos para esta respuesta en la página 5 de este documento de ideas clave.
+El comportamiento del consumidor es el comportamiento humano que, mediante un proceso racional o irracional, selecciona, compra y utiliza productos o servicios para la satisfacción de sus necesidades y deseos. Pueden encontrarse los detalles teóricos para esta respuesta en la página 5 de este documento de ideas clave.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -601,7 +601,7 @@ La respuesta correcta es la C ya que en ambos mercados las personas asumen roles
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-El vendedor de las compras organizacionales normalmente trata:
+El vendedor de las compras organizacionales normalmente trata con:
 :::
 
 > \_ A. Un número mucho menor de compradores que el vendedor de las compras finales.
@@ -636,7 +636,7 @@ Las compras entre empresas suelen presentar una demanda más inelástica al prec
 ¿Cuál de lo siguiente es más probable que sea cierto acerca de una recompra directa?
 :::
 
-> A. Se producto solo cuando un comprador quiere determinar y obtener mejor oferta en el mercado.
+> A. Se produce solo cuando un comprador quiere determinar y obtener una mejor oferta en el mercado.
 >
 > B. Es más compleja que una compra nueva.
 >
@@ -645,5 +645,5 @@ Las compras entre empresas suelen presentar una demanda más inelástica al prec
 > D. Los proveedores están obligados a centrarse en la calidad de los productos.
 
 ::: {custom-style="Feedback"}
-La recompra directa se trata de una gestión de compras rutinaria y es la situación de compra organizacional más sencilla ya que el comprador reordena los pedidos sin ningún cambio. Pueden encontrarse los detalles teóricos para esta respuesta en la página 20 de este documento de ideas clave.
+La recompra directa se trata de una gestión de compras rutinaria y es la situación de compra organizacional más sencilla, ya que el comprador reordena los pedidos sin ningún cambio. Pueden encontrarse los detalles teóricos para esta respuesta en la página 20 de este documento de ideas clave.
 :::
