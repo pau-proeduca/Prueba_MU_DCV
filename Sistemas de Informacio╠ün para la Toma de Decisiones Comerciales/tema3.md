@@ -86,9 +86,9 @@ Sistemas de Información para la Toma de Decisiones Comerciales
 []{#_Toc122080910 .anchor}3.1. Introducción y objetivos
 :::
 
-El mundo de los negocios requiere la toma de decisiones estratégicas de forma correcta y oportuna para garantizar el éxito empresarial, especialmente cuanto más competitivos y dinámicos sean los mercados en los que opera la empresa. Para poder llevar a cabo esta actividad es esencial contar con **información adecuada** y **en el momento preciso** que fundamente la toma de decisiones de forma ágil y rápida.
+El mundo de los negocios requiere la toma de decisiones estratégicas de forma correcta y oportuna para garantizar el éxito empresarial, especialmente cuándo más competitivos y dinámicos sean los mercados en los que opera la empresa. Para poder llevar a cabo esta actividad es esencial contar con **información adecuada** y **en el momento preciso** que fundamente la toma de decisiones de forma ágil y rápida.
 
-Las **tecnologías de información** juegan un papel muy relevante en este punto dado que permiten la **recolección, almacenamiento y procesamiento de datos** generados por la actividad de la empresa. No obstante, aunque la información en sí misma es muy importante, lo es igualmente saber manejarla e interpretarla. Para esto existen herramientas muy útiles como la inteligencia de negocios, también llamada ***business intelligence.*** Desarrollar correctamente la capacidad de obtener inteligencia de negocio es un factor estratégico que otorga un **mayor poder sobre los datos** y una **mayor confianza** a la hora de la toma de decisiones. Por lo tanto, la inteligencia de negocios supone una importante ventaja competitiva siempre y cuando la empresa logre gestionar el acopio del *big data* —o datos masivos— que genera su actividad, garantizar su calidad y aplicar las técnicas debidas de análisis de datos.
+Las **tecnologías de información** juegan un papel muy relevante en este punto dado que permiten la **recolección, almacenamiento y procesamiento de datos** generados por la actividad de la empresa. No obstante, aunque la información en sí misma es muy importante, lo es igualmente saber manejarla e interpretarla.. Para esto existen herramientas muy útiles como la inteligencia de negocios, también llamada ***business intelligence.*** Desarrollar correctamente la capacidad de obtener inteligencia de negocio es un factor estratégico que otorga un **mayor poder sobre los datos** y una **mayor confianza** a la hora de la toma de decisiones. Por lo tanto, la inteligencia de negocios supone una importante ventaja competitiva siempre y cuando la empresa logre gestionar el acopio del *big data* —o datos masivos— que genera su actividad, garantizar su calidad y aplicar las técnicas debidas de análisis de datos.
 
 Para las empresas de comercio electrónico esta actividad adquiere una dimensión estratégica especialmente relevante, dado que cifran su actividad en los datos que obtienen a partir de sus clientes en transacciones no presenciales. Por este motivo, la habilidad de extraer conocimiento a partir de los datos estructurados y no estructurados que se generan en la actividad debe suplir especialmente cualquier otra forma de conocimiento que se puede alcanzar en la interacción directa con los clientes.
 
@@ -206,7 +206,7 @@ El uso adecuado de las herramientas de la inteligencia de negocios puede **marca
 []{#_Toc122080912 .anchor}3.3. *Big data*
 :::
 
-***Big data,* macrodatos** o **datos masivos** es un concepto que hace referencia a conjuntos de datos tan grandes que las aplicaciones informáticas tradicionales de procesamiento de datos no son suficientes para tratar con ellos, pues no disponen de los procedimientos para encontrar patrones repetitivos dentro de esos datos. Por este motivo, se han desarrollado tecnologías y herramientas especializadas capaces de capturar, almacenar y procesar grandes cantidades de datos en tiempo y coste asumibles para una organización. La inteligencia de negocio no se centra en capturar y almacenar estos datos o en someterlos a un procesamiento básico, sino en los procesos de análisis de dichos datos para convertirlos en conocimiento y tomar las decisiones de negocio oportunas (Casas et al., 2019).
+***Big data,* macrodatos** o **datos masivos** es un concepto que hace referencia a conjuntos de datos tan grandes que las aplicaciones informáticas tradicionales de procesamiento de datos no son suficientes para tratar con ellos, pues no disponen de los procedimientos para encontrar patrones repetitivos dentro de esos datos. Por este motivo, se han desarrollado tecnologías y herramientas especializadas capaces de capturar, almacenar y procesar grandes cantidades de datos en tiempo y coste asumibles para una organización. La inteligencia de negocio no se centra en capturar y almacenar estos datos, ni en someterlos a un procesamiento básico, sino en los procesos de análisis de dichos datos para convertirlos en conocimiento y tomar las decisiones de negocio oportunas (Casas et al., 2019).
 
 La importancia del *big data* adquiere toda su relevancia si se reflexiona sobre el crecimiento exponencial que ha experimentado la información disponible en el ámbito mundial en los últimos tiempos. Para comprender un poco mejor este fenómeno es preciso tener en cuenta que existen múltiples fuentes en las que se originan los datos. Dichas fuentes, o la **procedencia de los datos,** se puede clasificar en dos grandes categorías:
 
@@ -225,7 +225,7 @@ Ante la avalancha de datos de distinta naturaleza, es fácil comprender que las 
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Velocidad:** los datos se están formando a una velocidad sin precedentes y deben de ser tratados de manera oportuna. La velocidad de análisis requerida por la sociedad actual es una de las características fundamentales de los datos a gran escala. Se trata de datos en constante movimiento, que deben ser procesados a gran velocidad o en tiempo real, ejecutando algoritmos cada vez más complejos en menos tiempo.
+**Velocidad:** los datos se están formando a una velocidad sin precedentes y deben ser tratados de manera oportuna. La velocidad de análisis requerida por la sociedad actual es una de las características fundamentales de los datos a gran escala. Se trata de datos en constante movimiento, que deben ser procesados a gran velocidad o en tiempo real, ejecutando algoritmos cada vez más complejos en menos tiempo.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -237,7 +237,7 @@ Ante la avalancha de datos de distinta naturaleza, es fácil comprender que las 
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Valor:** la densidad del valor de los datos suele ser inversamente proporcional al tamaño total de los datos. Cómo conseguir dicha información de manera eficiente es uno de los retos que afronta día a día el área de la inteligencia de negocio.
+**Valor:** la densidad del valor de los datos suele ser inversamente proporcional al tamaño total de los datos. cómo conseguir dicha información de manera eficiente es uno de los retos que afronta día a día el área de la inteligencia de negocio.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -248,7 +248,7 @@ Ante la avalancha de datos de distinta naturaleza, es fácil comprender que las 
 Gestión de la calidad de los datos
 :::
 
-La falta de **calidad de los datos** es uno de los principales problemas de los sistemas de información y un hecho persistente en muchas empresas. Disponer de datos fiables, sin inconsistencias y libres de error es uno de los mayores retos a los que se enfrentan las empresas en la era del *big data.* Sin embargo, el estudio de los estándares de la calidad de los datos no comenzó hasta los años 90 y no fue hasta 2011 cuando ISO publicó por primera vez las **normas de calidad de los datos ISO 8000.** Hoy en día, todavía no existen criterios unificados sobre lo que representa exactamente la calidad de los datos, menos aún en el contexto del *big data.*
+La falta de **calidad de los datos** es uno de los principales problemas de los sistemas de información y un hecho persistente en muchas empresas. Disponer de datos fiables, sin inconsistencias y libres de errores es uno de los mayores retos a los que se enfrentan las empresas en la era del *big data.* Sin embargo, el estudio de los estándares de la calidad de los datos no comenzó hasta los años 90 y no fue hasta 2011 cuando ISO publicó por primera vez las **normas de calidad de los datos ISO 8000.** Hoy en día, todavía no existen criterios unificados sobre lo que representa exactamente la calidad de los datos, menos aún en el contexto del *big data.*
 
 La **gestión de la calidad de los datos (*Data Quality Management* o DQM)** hace referencia al establecimiento de los procedimientos adecuados para la adquisición, mantenimiento, disposición, distribución y garantía suficiente de supervisión de los datos de una empresa. La gestión de la calidad de los datos **conforma la base** en la que se sustentan los demás esfuerzos de inteligencia empresarial, dado que sin calidad de los datos los esfuerzos de procesamiento para obtener información y generar conocimiento valioso para la empresa resultan infructuosos. Para desarrollar una adecuada gestión de la calidad de los datos es preciso, además, disponer de las personas, los procesos y las tecnologías adecuadas. De este modo, un marco DQM bien establecido garantiza que la calidad de los datos se mantenga durante todo el ciclo de vida de los datos.
 
@@ -256,7 +256,7 @@ La gestión de la calidad de los datos se puede analizar, además, como parte de
 
 En definitiva, la gobernanza o gobierno de los datos se encarga de especificar los procesos, roles, políticas, estándares y métricas para establecer cómo alcanzar el **valor óptimo** de los datos que permitan maximizar el beneficio de la actividad empresarial. La gestión de la calidad de los datos es solo una parte de la gobernanza de los datos, que comporta un enfoque estratégico de la empresa y afecta a sus procedimientos y estructura.
 
-Para poder desarrollar una buena gestión de la calidad de los datos en un entorno de *big data* se requiere definir, en primer lugar, los **criterios de calidad del *big data.***
+No se puede evaluar debido a la regla de ignorar asteriscos *big data* se requiere definir, en primer lugar, los **criterios de calidad del *big data.***
 
 La calidad de los datos depende no solo de sus propias características, sino también del **entorno empresarial** que utiliza los datos, incluidos los procesos y los usuarios. Algunas organizaciones como la **Data Administration Management Association** (DAMA) o el **Data Warehousing Institute** (TDWI) han aportado sus propias clasificaciones y definiciones de la calidad de los datos. A partir de las aportaciones de diversos autores, en la Tabla 1 se recogen los principales **estándares jerárquicos de calidad para *big data:*** cada dimensión se puede dividir en varios elementos típicos asociados a ella y cada elemento tiene sus propios indicadores de calidad correspondientes.
 
@@ -340,7 +340,7 @@ Por tanto, una buena integración de los sistemas de información transaccional,
 
 El uso de inteligencia artificial con los datos que aporta el sistema concreto de CRM permitirá, además, aprender de las interacciones y datos del cliente, para prever sus necesidades, identificar oportunidades y priorizar los mejores *leads.* Los equipos de atención al cliente tendrán instrumentos para desarrollar un comportamiento proactivo, por ejemplo: respondiendo a preguntas frecuentes en una comunidad de clientes antes de que se tornen en reclamaciones. Se podrán crear **recorridos predictivos** para todos los clientes, personalizando experiencias como nunca antes.
 
-La inteligencia de negocio integrada con el SRM contribuye a desarrollar **cadenas de suministro** que funcionan de forma transparente y más eficiente. Aunque la idea de una cadena de suministro completamente autónoma es aún muy lejana, la inteligencia de negocio permite aumentar, complementar, asistir, predecir, mejorar y medir el desempeño optimizando tiempos y recursos para obtener mayor productividad en el aprovisionamiento y en las relaciones con los proveedores.
+La inteligencia de negocio integrada con el SRM contribuye a desarrollar **cadenas de suministro** que funcionan de forma transparente y más eficiente. Aunque la idea de una cadena de suministro completamente autónoma es aún muy lejana, la inteligencia de negocio permite aumentar, complementar, asistir, predecir, mejorar y medir el desempeño, optimizando tiempos y recursos para obtener mayor productividad en el aprovisionamiento y en las relaciones con los proveedores.
 
 ::: {custom-style="Título Apartado 2"}
 CRM como estrategia de negocio
@@ -348,7 +348,7 @@ CRM como estrategia de negocio
 
 Aunque el CRM se estudia en profundidad en la asignatura dedicada a este, en este punto es importante repasar la importancia que el CRM tienen dentro de la estrategia de negocio y las implicaciones que tiene el hecho de implantar este sistema en la empresa.
 
-La decisión de implantar o no este tipo de estrategia es un proceso delicado y que puede marcar el futuro de la empresa. Por ello, antes de iniciar su implantación deberemos llevar a cabo un **análisis profundo del propio proyecto,** partiendo de la idea de que no todas las empresas lo necesitan y, dentro de las que sería adecuado implantarlo, no todas lo necesitan con la misma amplitud.
+La decisión de implantar o no este tipo de estrategia es un proceso delicado que puede marcar el futuro de la empresa. Por ello, antes de iniciar su implantación deberemos llevar a cabo un **análisis profundo del propio proyecto,** partiendo de la idea de que no todas las empresas lo necesitan y, dentro de las que sería adecuado implantarlo, no todas lo necesitan con la misma amplitud.
 
 Este análisis no es más que un paso previo y necesario que no debemos obviar y que constituye realizar un análisis de **viabilidad** del propio proyecto, cuya conclusión deberá ser considerada y tenida muy presente a la hora de tomar la decisión final.
 
@@ -401,34 +401,34 @@ Por último, desde el punto de vista del propio análisis de viabilidad de este 
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Informar y atraer:** si la empresa, así como sus productos o servicios, tiene una posición relevante en el mercado, el CRM será beneficios. En otro caso, será un obstáculo difícilmente salvable.
+**Informar y atraer:** si la empresa, así como sus productos o servicios, tiene una posición relevante en el mercado, el CRM será beneficioso. En otro caso, será un obstáculo difícilmente salvable.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Generar ventas:** si existen importantes dificultades internas que constituyan una dificultad insalvable, será motivo suficiente para desechar esta opción.
+**Generar ventas:** si existen importantes dificultades internas que constituyan un obstáculo insalvable, será motivo suficiente para desechar esta opción.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Satisfacer las necesidades de los clientes:** si la empresa está orientada al producto y no al cliente, la posibilidad de cambio o no en esta orientación será un aspecto que tener presente a la hora de tomar una decisión.
+**Satisfacer las necesidades de los clientes:** si la empresa está orientada al producto y no a los clientes, la posibilidad de cambio o no en esta orientación será un aspecto que tener presente a la hora de tomar una decisión.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Fidelizar a los clientes:** si por razones de negocio existen o no razones por las que los clientes puedan o no repetir la compra realizada, deberemos plantearnos la necesidad real de este tipo de estrategias.
+**Fidelizar a los clientes:** si por razones de negocio existen razones por las que los clientes puedan repetir la compra realizada, deberemos plantearnos la necesidad real de este tipo de estrategias.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Desarrollar a los clientes:** una estrategia CRM es más útil cuanto más probable sea la posibilidad de desarrollar a los clientes en el entorno de nuestro negocio. Si esta posibilidad no existe, no tendrá sentido emprender este camino.
+**Desarrollar a los clientes:** una estrategia CRM es más útil cuanto más probable sea la posibilidad de desarrollar a los clientes en el entorno de nuestro negocio en el entorno de nuestro negocio. Si esta posibilidad no existe, no tendrá sentido emprender este camino.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Crear vínculos con los clientes:** la posibilidad de crear apóstoles, una comunidad de clientes, convencidos de la utilidad que nuestra marca tiene en la consecución de sus objetivos será un elemento importante a la hora de tomar una decisión positiva.
+**Crear vínculos con los clientes:** la posibilidad de crear una comunidad de clientes convencidos de la utilidad que nuestra marca tiene en la consecución de sus objetivos será un elemento importante a la hora de tomar una decisión positiva.
 :::
 
 ::: {custom-style="Título Apartado 2"}
 Los principales sistemas de CRM del mercado
 :::
 
-La Figura 4 muestra los CRM que tuvieron mayor presencia en el mercado en 2021. Como se puede apreciar, los CRM que lideran el mercado son Salesforce, Oracle, Dynamics 365 de Microsoft y SugarCRM.
+La Figura 4 muestra los CRM que tuvieron mayor presencia en el mercado en 2021. Como se puede apreciar, los CRM que lideran el mercado son Salesforce, Oracle, Microsoft Dynamics 365 y SugarCRM.
 
 En un plano distinto encontramos a HubSpot, que trabaja mucho por tener una buena usabilidad y facilitar la experiencia de usuarios con menos técnica.
 
@@ -464,7 +464,7 @@ Esta fortaleza, al mismo tiempo, hace que la plataforma sea más compleja de pro
 Zoho
 :::
 
-Es un CRM que está en la nube y está dirigido a pequeñas empresas que no pueden permitirse uno de pago. Es gratuito para tres usuarios, a partir de ahí sí tiene coste.
+Es un CRM que está en la nube y está dirigido a pequeñas empresas que no pueden permitirse uno de pago, siendo gratuito para tres usuarios. Es gratuito para tres usuarios, a partir de ahí sí tiene coste.
 
 Algunas desventajas son que no todo está en español y la atención al cliente tiene áreas de mejora.
 
@@ -474,7 +474,7 @@ Zoho tiene una mayor presencia en Estados Unidos y su principal fortaleza es la 
 Dynamics 365 de Microsoft
 :::
 
-Este CRM está dirigido a empresas más grandes y especialmente al uso por parte de directivos y puestos de gerencias. Destaca por su enfoque en finanzas y operaciones.
+Este CRM está dirigido a empresas más grandes y especialmente al uso por parte de directivos y puestos de gerencias. Destaca por su enfoque en finanzas y en operaciones.
 
 La interfaz es completa y poco intuitiva, aunque una de sus grandes ventajas es que está integrada con el resto del *software* de Microsoft.
 
@@ -484,7 +484,7 @@ Zendesk
 
 Ofrece un *software* muy simple pero potente a la hora de gestionar *leads.* Es intuitivo y fácil de manejar. En ocasiones, sufre fallos técnicos que pueden afectar al flujo de trabajo.
 
-Tiene una primera versión gratuita y, como la mayoría, para acceder a funcionalidades más avanzadas hay que pagar una cuota. Indicado para empresas pequeñas.
+Tiene una versión gratuita y, como la mayoría, para acceder a funcionalidades más avanzadas hay que pagar una cuota. Indicado para empresas pequeñas.
 
 ::: {custom-style="Título Apartado 2"}
 Oracle Sales Cloud
@@ -494,9 +494,9 @@ Este CRM funciona en la nube y está especialmente enfocado en mejorar la produc
 
 Además de las funciones básicas de almacenamiento de datos, ofrece la posibilidad de personalizar el *dashboard* de cada uno de los usuarios y sistematizar las diferentes fases que deben seguir para conseguir la venta.
 
-Comparado con otros CRM más modernos, su interfaz se ha quedado obsoleta.
+Comparada con otros CRM más modernos, su interfaz se ha quedado obsoleta.
 
-::: {custom-style="Titulo Apartado 1"}
+::: {custom-style="Título Apartado 1"}
 []{#_Toc122080915 .anchor}3.6. Referencias bibliográficas
 :::
 
@@ -701,11 +701,11 @@ Las plataformas modernas de datos *(moderm data platform)* basan todo su funcion
 > D. flexibilidad.
 
 ::: {custom-style="Feedback"}
-Cualquier plataforma de datos ya dispone de diferentes mecanismos para facilitar el acceso y consumo de los datos que gestiona mediante la sincronización y automatización de las fuentes de datos. Algunos ejemplos de aplicaciones son: StitchData, Blendo o Alooma.
+Cualquier plataforma de datos ya dispone de diferentes mecanismos para facilitar el acceso y consumo de los datos que gestiona mediante la sincronización y automatización de las fuentes de datos. Algunos ejemplos de aplicaciones son: Stitch Data, Blendo y Alooma.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Una buena implantación de una cultura de datos permite a las organizaciones disponer de información que les ayuda en la toma de decisiones y en una mejora constante de la actividad del modelo de negocio.
+Una buena implantación de una cultura de datos permite a las organizaciones disponer de información que les ayuda en la toma de decisiones y en una mejora constante de la actividad del modelo del negocio.
 :::
 
 > \_ A. Verdadero.
@@ -713,5 +713,5 @@ Una buena implantación de una cultura de datos permite a las organizaciones dis
 > B. Falso.
 
 ::: {custom-style="Feedback"}
-La afirmación es verdadera. En la actualidad, la capacidad para gestionar datos y convertirlos en valor marcará la diferencia en cualquier sector empresarial.
+La afirmación es verdadera. En la actualidad, la capacidad para gestionar datos y convertirlos en un valor marcará la diferencia en cualquier sector empresarial.
 :::
