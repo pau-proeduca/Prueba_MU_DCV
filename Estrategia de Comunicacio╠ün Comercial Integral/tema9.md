@@ -6,11 +6,11 @@ pandoc-filter: styles.lua
 Tema 9
 :::
 
-::: {custom-style="TtuloTema"}
+::: {custom-style="TítuloTema"}
 El plan de comunicación comercial integral
 :::
 
-::: {custom-style="TtuloAsignatura"}
+::: {custom-style="TítuloAsignatura"}
 Estrategia de Comunicación Comercial Integral
 :::
 
@@ -18,15 +18,15 @@ Estrategia de Comunicación Comercial Integral
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
 ```
 
-::: {custom-style="Nº tema"}
+::: {custom-style="Nº del tema"}
 Tema 9
 :::
 
-::: {custom-style="Título Tema"}
+::: {custom-style="Título del Tema"}
 El plan de comunicación comercial integral
 :::
 
-::: {custom-style="Título Asignatura"}
+::: {custom-style="Título de la Asignatura"}
 Estrategia de Comunicación Comercial Integral
 :::
 
@@ -78,11 +78,11 @@ Estrategia de Comunicación Comercial Integral
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
 ```
 
-::: {custom-style="Secciones Nivel"}
+::: {custom-style="Secciones por Nivel"}
 []{#_Toc122530777 .anchor}Ideas clave
 :::
 
-::: {custom-style="Titulo Apartado 1"}
+::: {custom-style="Título del Apartado 1"}
 []{#_Toc628564 .anchor}9.1. Introducción y objetivos
 :::
 
@@ -108,7 +108,7 @@ Entender la estrategia creativa para poder desarrollar un plan de CCI eficiente.
 Razonar sobre las técnicas existentes de ejecución y evaluación que pueden ayudar a la organización en una implementación eficaz de su plan de CCI.
 :::
 
-::: {custom-style="Titulo Apartado 1"}
+::: {custom-style="Título del Apartado 1"}
 []{#_Toc628565 .anchor}9.2. Definición y etapas del plan de comunicación comercial integral
 :::
 
@@ -177,7 +177,7 @@ Una razón importante para establecer los **objetivos específicos de comunicaci
 :::
 
 ::: {custom-style="Ejemplos"}
-Un plan de CCI extrae todos los elementos del mix de la comunicación. Habitualmente, el plan de comunicación se basa en estrategias claras que ayudan a las organizaciones a alcanzar sus metas y objetivos. Para ello, es necesario que las diferentes herramientas de comunicación transmitan un mensaje unificado y coherente con los objetivos propuestos por la organización. Por lo tanto, las organizaciones se enfrentan a decisiones importantes con respecto a la planificación, organización, implementación y control de su plan de CCI. En este sentido, es preciso que coordinen las diversas actividades de comunicación en un plan de comunicación establecido y organizado. De este modo, las organizaciones tienen que asignar los recursos de financieros que se destinarán a cada herramienta de comunicación y coordinar sus gastos para que todos los puntos de contacto reciban mensajes consistentes.
+Un plan de CCI extrae todos los elementos del mix de la comunicación. Habitualmente, el plan de comunicación se basa en estrategias claras que ayudan a las organizaciones a alcanzar sus metas y objetivos. Para ello, es necesario que las diferentes herramientas de comunicación transmitan un mensaje unificado y coherente con los objetivos propuestos por la organización. Por lo tanto, las organizaciones se enfrentan a decisiones importantes con respecto a la planificación, organización, implementación y control de su plan de CCI. En este sentido, es preciso que coordinen las diversas actividades de comunicación en un plan de comunicación establecido y organizado. De este modo, las organizaciones tienen que asignar los recursos financieros que se destinarán a cada herramienta de comunicación y coordinar sus gastos para que todos los puntos de contacto reciban mensajes consistentes. De este modo, las organizaciones tienen que asignar los recursos de financieros que se destinarán a cada herramienta de comunicación y coordinar sus gastos para que todos los puntos de contacto reciban mensajes consistentes.
 :::
 
 ::: {custom-style="Ejemplos"}
@@ -307,7 +307,7 @@ Doritos participa anualmente en la emisión de comerciales para la Super Bowl, d
 :::
 
 ::: {custom-style="Cuadro enlace"}
-Accede al comercial de Doritos para la Super Bowl de 2024 través del aula virtual o desde la siguiente dirección web: [[https://www.youtube.com/watch?v=V3Y6tW7MoR8]{.hyperlink custom-style="Hyperlink"}](https://www.youtube.com/watch?v=V3Y6tW7MoR8)
+Accede al comercial de Doritos para la Super Bowl de 2024 a través del aula virtual o desde la siguiente dirección web: [[https://www.youtube.com/watch?v=V3Y6tW7MoR8]{.hyperlink custom-style="Hyperlink"}](https://www.youtube.com/watch?v=V3Y6tW7MoR8)
 :::
 
 ::: {custom-style="Título Apartado 2"}
@@ -321,7 +321,7 @@ Sabías que…
 :::
 
 ::: {custom-style="Cuadro enlace"}
-La pieza publicitaria «Robbery» de la campaña “The Power of Fragance» de AXE, creada por la agencia de publicidad Lola Mullenlowe Madrid y rodada por Lionel Goldstein, ganó el León de Cannes en 2024. Esta campaña recurre al humor para representar la atracción que genera la fragancia Lynx de AXE. Para más información puedes ver la noticia en el siguiente enlace:
+La pieza publicitaria «Robbery» de la campaña “The Power of Fragrance» de AXE, creada por la agencia de publicidad Lola Mullenlowe Madrid y rodada por Lionel Goldstein, ganó el León de Cannes en 2024. Esta campaña recurre al humor para representar la atracción que genera la fragancia Lynx de AXE. Para más información puedes ver la noticia en el siguiente enlace:
 :::
 
 ::: {custom-style="Cuadro enlace"}
@@ -330,7 +330,7 @@ La pieza publicitaria «Robbery» de la campaña “The Power of Fragance» de A
 
 Como se ha comentado, implantar un plan de CCI conlleva **unificar el mensaje** que la organización quiere transmitir. Así, una parte importante de la estrategia creativa es determinar el tema central que se convertirá en la principal idea de venta de la campaña de comunicación. En este sentido, es importante que el tema de la campaña sea una idea fuerte, ya que es el mensaje central que se comunicará en todas las actividades que se realicen de comunicación mediante las distintas herramientas disponibles. Para que una campaña de comunicación sea efectiva debe contener una gran idea que atraiga la atención del consumidor, obtenga una reacción y diferencie el producto o servicio del anunciante del de la competencia.
 
-::: {custom-style="Titulo Apartado 1"}
+::: {custom-style="Título Apartado 1"}
 []{#_Toc628568 .anchor}9.5. Ejecución y evaluación del plan de comunicación comercial integral
 :::
 
@@ -391,7 +391,7 @@ Accede al anuncio de Pantene, ejemplo de *slice of life*, a través del aula vir
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Símbolo de personalidad**. Otro tipo de ejecución publicitaria consiste en desarrollar un carácter central o símbolo de personalidad que pueda entregar el mensaje publicitario y con el que se pueda identificar el producto o servicio. Un ejemplo de este tipo de ejecución publicitaria es Don Limpio de Procter & Gamble.
+**Símbolo de personalidad**. Otro tipo de ejecución publicitaria consiste en desarrollar un carácter central o símbolo de personalidad que pueda entregar el mensaje publicitario y con el que se pueda identificar el producto o servicio. Un ejemplo de este tipo de ejecución publicitaria es Mister Proper de Procter & Gamble.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -414,7 +414,7 @@ Accede al anuncio de Pantene, ejemplo de *slice of life*, a través del aula vir
 Evaluación del plan de comunicación integral
 :::
 
-Las organizaciones pueden utilizar diversos criterios para evaluar el enfoque creativo que han decidido seguir en su plan de CCI. En algunos casos la organización puede realizar cuestionarios a los consumidores para obtener información de tipo cuantitativa que le ayude en la evaluación. Sin embargo, el proceso de evaluación suele ser más subjetivo y basarse en **consideraciones cualitativas** como las que se presentan a continuación (Belch y Belch, 2024):
+Las organizaciones pueden utilizar diversos criterios para evaluar el enfoque creativo que han decidido seguir en su plan de CCI. En algunos casos la organización puede realizar cuestionarios a los consumidores para obtener información de tipo cuantitativo que le ayude en la evaluación. Sin embargo, el proceso de evaluación suele ser más subjetivo y basarse en **consideraciones cualitativas** como las que se presentan a continuación (Belch y Belch, 2024):
 
 ::: {custom-style="Viñeta primer nivel"}
 **¿El enfoque creativo es coherente con los objetivos propuestos en el plan de CCI de la organización?** Uno de los factores más importantes que se tiene que considerar al realizar la evaluación es si la estrategia creativa y el estilo de ejecución son consistentes con los objetivos de CCI que ha establecido la organización previamente. Del mismo modo, es necesario que se transmita un mensaje unificado de acuerdo con la idea establecida.
@@ -477,7 +477,7 @@ Five components of a successful strategic communications plan
 :::
 
 ::: {custom-style="Cuadro «Cómo estudiar» y Referencias"}
-Tariq, H. (2021). *Five components of a successful strategic communications plan* \[entada en línea\]. Forbes. [[https://www.forbes.com/sites/forbescommunicationscouncil/2021/06/22/five-components-of-a-successful-strategic-communications-plan/?sh=36409df25813]{.hyperlink custom-style="Hyperlink"}](https://www.forbes.com/sites/forbescommunicationscouncil/2021/06/22/five-components-of-a-successful-strategic-communications-plan/?sh=36409df25813)
+Tariq, H. (2021). *Five components of a successful strategic communications plan* \[entrada en línea\]. Forbes. [[https://www.forbes.com/sites/forbescommunicationscouncil/2021/06/22/five-components-of-a-successful-strategic-communications-plan/?sh=36409df25813]{.hyperlink custom-style="Hyperlink"}](https://www.forbes.com/sites/forbescommunicationscouncil/2021/06/22/five-components-of-a-successful-strategic-communications-plan/?sh=36409df25813)
 :::
 
 En este documento, de carácter más divulgativo, se ofrece una serie de pautas y recomendaciones para que una organización pueda establecer un plan de comunicación con éxito. De este modo, el autor expone que una adecuada estrategia de comunicación debe ser un plan diseñado para comunicarse con su público objetivo. Así, es necesario analizar a quién se dirige la empresa con este plan, por qué, cómo, cuándo, el tipo de contenido que se desea comunicar y los canales en los que se distribuirá el mensaje.
@@ -557,7 +557,7 @@ Entre los principales objetivos que tiene la organización al desarrollar el pla
 > D. Acción.
 
 ::: {custom-style="Feedback"}
-El objetivo de convicción trata de desarrollar una disposición mental en el consumidor para realice la compra del producto y/o servicio de la organización.
+El objetivo de convicción trata de desarrollar una disposición mental en el consumidor para que realice la compra del producto y/o servicio de la organización.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -570,7 +570,7 @@ El objetivo de convicción trata de desarrollar una disposición mental en el co
 >
 > C. Para establecer los objetivos de comunicación, es necesario que la organización conozca el estado actual del público objetivo en relación con las variables de la jerarquía de respuesta.
 >
-> \_ D. Los objetivos de comunicación no necesitan una especificación del tiempo que se necesitan para que se cumplan, ya que no afecta a su implantación en el plan de CCI.
+> \_ D. Los objetivos de comunicación no necesitan una especificación del tiempo que necesitan para que se cumplan, ya que no afecta a su implantación en el plan de CCI.
 
 ::: {custom-style="Feedback"}
 Para establecer los objetivos de comunicación adecuadamente, es recomendable especificar el período de tiempo que se necesita para que se cumplan. Este período de tiempo puede variar dependiendo de la situación a la que se enfrenta la organización y el tipo de respuesta que busca. 
@@ -645,5 +645,5 @@ Para evaluar la efectividad del plan de CCI, las valoraciones cuantitativas, com
 > \_ B. Falso.
 
 ::: {custom-style="Feedback"}
-La afirmación es falsa porque, aunque en algunos casos, la organización puede realizar cuestionarios a los consumidores para obtener información de tipo cuantitativa que le ayude en la evaluación, el proceso de evaluación en el plan de CCI suele ser más subjetivo y basarse en consideraciones más cualitativas.
+La afirmación es falsa porque, aunque en algunos casos, la organización puede realizar cuestionarios a los consumidores para obtener información de tipo cuantitativa que le ayude en la evaluación, el proceso de evaluación en el plan de CCI suele ser más subjetivo y basarse en consideraciones cualitativas.
 :::
