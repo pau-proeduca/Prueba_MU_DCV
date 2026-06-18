@@ -142,7 +142,7 @@ Permite **acelerar la conversión:** al igual que se incrementa el número de cl
 Permite un **mejor ROI:** puesto que se trabaja sobre un panel de usuarios afines a nuestros productos o servicios, es común que los resultados de conversión sean mayores y, por tanto, el retorno de la inversión también lo sea.
 :::
 
-Sin embargo, no todo son ventajas si hablamos de publicidad comportamental. Es necesario que nos familiaricemos con sus **limitaciones** para poder tenerlas en cuenta a la hora de plantear una estrategia de este tipo y poder hacerles frente. Estas limitaciones son:
+Sin embargo, no todo son ventajas si hablamos de la publicidad comportamental. Es necesario que nos familiaricemos con sus **limitaciones** para poder tenerlas en cuenta a la hora de plantear una estrategia de este tipo y poder hacerles frente. Estas limitaciones son:
 
 ::: {custom-style="Viñeta primer nivel"}
 El **precio:** la publicidad comportamental es cara y requiere de inversión previa en conocimiento del consumidor, por lo que no está al alcance de todos los anunciantes. La publicidad comportamental es entre un 20 % y un 30 % más cara que otras estrategias publicitarias tradicionales *online.*
@@ -468,7 +468,7 @@ No visita ninguna página de producto.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-Se descarga un documento, para lo que da una serie de datos personales.
+Se descarga un documento, para lo cual da una serie de datos personales.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -530,7 +530,7 @@ Ahora debemos tener en cuenta que tenemos más información, puesto que ya conta
 
 Tendremos que establecer cuáles son los **objetivos** que queremos conseguir **para cada segmento.** Por ejemplo, acceder a una demo de producto, descargar un *e-book* o asistir a un seminario web *(webinar).* Es muy importante **definir la secuencia en la que lanzaremos las comunicaciones,** el número de *e-mails* a lo largo del tiempo, para no dar pasos atrás y **no volverse demasiado insistentes.**
 
-También es muy importante empezar con las mediciones de contenidos que logran dar pasos adelante, medios por los que acceden y por los que dan los siguientes pasos, en definitiva, las analíticas de todos los pasos.
+También es muy importante empezar con las mediciones de contenidos que logran dar pasos adelante, los medios por los que acceden y por los que dan los siguientes pasos, en definitiva, las analíticas de todos los pasos.
 
 El *lead nurturing* es la herramienta que **mueve los *leads* de un cuadrante a otro** y tiene **muchos beneficios** como, por ejemplo:
 
@@ -742,7 +742,7 @@ Antes de incluir un ID en un segmento, la tecnología comprueba muchos puntos de
 ¿Cuáles son las ventajas de ser propietario de los datos?
 :::
 
-> A. Centralizar todo el dato en una única plataforma permite organizar mejor el dato y trabajarlo de forma más efectiva.
+> A. Centralizar todo el dato en una única plataforma permite organizar mejor los datos y trabajarlos de forma más efectiva.
 >
 > B. Crear tu propia estrategia de data sin depender de agencias ni terceros.
 >
