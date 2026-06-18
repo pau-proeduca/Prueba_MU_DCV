@@ -120,7 +120,7 @@ La Figura 1 proporciona ejemplos de cómo y dónde se pueden aplicar los SI en l
 Figura 1. SI estratégica aplicada a la cadena de valor. Fuente: adaptado de Porter, 2010.
 :::
 
-Los participantes del sector pueden utilizar los SI para desarrollar estándares generales para el intercambio de información o transacciones comerciales por vía electrónica al trabajar con diferentes organizaciones. Analizar la cadena de valor de un sector anima a las organizaciones a determinar cómo utilizar los SI para conectarse más eficientemente con sus proveedores, socios estratégicos y clientes. La ventaja estratégica se deriva de su capacidad para relacionar una cadena de valor de una organización con las cadenas de valor de otros socios en el proceso. Además, las tecnologías web han hecho posible crear cadenas de valor del perfectamente sincronizadas, denominadas webs de valor. Estas webs se consideran un conjunto de empresas independientes que utilizan los SI tecnológicos para coordinar sus cadenas de valor y producir de forma colectiva, ayudando a identificar dónde y cómo aplicar las capacidades estratégicas de los SI para obtener ventajas competitivas en el mercado.
+Los participantes del sector pueden utilizar los SI para desarrollar estándares generales para el intercambio de información o transacciones comerciales por vía electrónica al trabajar con diferentes organizaciones. Analizar la cadena de valor de un sector anima a las organizaciones a determinar cómo utilizar los SI para conectarse más eficientemente con sus proveedores, socios estratégicos y clientes. La ventaja estratégica se deriva de su capacidad para relacionar una cadena de valor de una organización con las cadenas de valor de otros socios en el proceso. Además, las tecnologías web han hecho posible crear cadenas de valor perfectamente sincronizadas, denominadas webs de valor. Estas webs se consideran un conjunto de empresas independientes que utilizan los SI tecnológicos para coordinar sus cadenas de valor y producir de forma colectiva, ayudando a identificar dónde y cómo aplicar las capacidades estratégicas de los SI para obtener ventajas competitivas en el mercado.
 
 La gestión de la cadena de suministro es un sistema interempresarial multifuncional que utiliza la tecnología de la información para apoyar y gestionar los vínculos entre algunos de los procesos clave de una empresa y los procesos de sus proveedores, clientes y socios comerciales. Su **objetivo** es crear una red rápida, eficiente y de bajo coste de relaciones comerciales. Debido a que cada proceso de la cadena de suministro debe agregar valor a los productos o servicios de una empresa, esta cadena se denomina cadena de valor.
 
@@ -246,25 +246,25 @@ Al trabajar internamente en la oferta al cliente, es importante considerar cuál
 
 En resumen, un *account plan* es un documento que recopila toda la información del cliente, nuestra y de nuestros competidores. Con base en eso, se establece un contexto real sobre el que podemos crear una estrategia mucho más dirigida al cliente.
 
-::: {custom-style="Titulo Apartado 1"}
+::: {custom-style="Título Apartado 1"}
 []{#_Toc121995344 .anchor}2.4. Construcción y desarrollo de los sistemas de información
 :::
 
 La creación y el desarrollo de un nuevo SI constituye un cambio organizacional planificado que implica más que un nuevo *hardware* y *software,* ya que incluye cambios en los puestos de trabajo, habilidades, gestión y sistema organizativo. Los nuevos SI son el resultado de un proceso de resolución de problemas organizativos. **Las actividades que participan en la producción de una solución de SI para un problema u oportunidad organizacional se denomina desarrollo de sistemas.** El desarrollo de sistemas es un tipo de problema estructurado que se resuelve con actividades distintas. Estas actividades consisten en el análisis de sistemas, diseño, programación, pruebas, producción y mantenimiento.
 
-::: {custom-style="Título Apartado 2"}
+::: {custom-style="Título Apartado 3"}
 Análisis de sistemas
 :::
 
 Consiste en el análisis de un problema que una empresa intenta resolver con un SI. El analista de sistemas crea una hoja de ruta de la organización y los sistemas existentes, identificando a los principales propietarios y usuarios de los datos junto con el *hardware* y el *software* existentes. A menudo, la solución requiere la construcción de un nuevo SI o la mejora de uno ya existente. El análisis de sistemas también incluye un estudio de factibilidad desde un punto de vista financiero, técnico y organizativo. Una tarea muy importante dentro de esta fase es definir los requisitos de información específicos que debe cumplir la solución de sistema elegida. El análisis de requisitos define los objetivos del sistema nuevo o modificado y desarrolla una descripción detallada de las funciones que el nuevo sistema debe realizar.
 
-::: {custom-style="Título Apartado 2"}
+::: {custom-style="Título Apartado 4"}
 Diseño de sistemas
 :::
 
 El diseño de un SI es el plan o modelo general para ese sistema. El diseñador de sistemas detalla las especificaciones del sistema. Estas especificaciones deben referirse a todos los componentes de gestión, organización y componentes tecnológicos de solución del sistema.
 
-::: {custom-style="Título Apartado 2"}
+::: {custom-style="Título Apartado 5"}
 Completar el proceso de desarrollo de sistemas
 :::
 
@@ -288,7 +288,7 @@ La prueba de unidad, o prueba de programa, consiste en probar cada programa por 
 []{#_Toc121995345 .anchor}2.5. Principales retos de los sistemas de información
 :::
 
-En el entorno actual, las organizaciones deben ser capaces de añadir, cambiar y retirar sus capacidades tecnológicas muy rápidamente para responder a las nuevas oportunidades, incluida la necesidad de proporcionar aplicaciones para plataformas móviles. A continuación, se presentan algunos de los principales retos de los SI:
+En el entorno actual, las organizaciones deben ser capaces de añadir, cambiar y retirar sus capacidades tecnológicas muy rápidamente para responder a las nuevas oportunidades, incluyendo la necesidad de proporcionar aplicaciones para plataformas móviles. A continuación, se presentan algunos de los principales retos de los SI:
 
 ::: {custom-style="Viñeta primer nivel"}
 **Desarrollo rápido de aplicaciones** (RAD en sus siglas en inglés: *Rapid Application Development*). Este término se utiliza para describir un proceso de creación de sistemas viables en un período de tiempo muy corto. RAD puede incluir el uso de programación visual y otras herramientas para construir interfaces gráficas de usuario, prototipos iterativos de elementos clave del sistema, la automatización de la generación de código de programa y el trabajo en equipo entre usuarios finales y especialistas en SI. A veces se utiliza una técnica denominada diseño de aplicación conjunta (JAD) para acelerar la generación de requisitos de información y desarrollar el diseño inicial de los sistemas. JAD reúne a usuarios finales y especialistas en SI en una sesión interactiva para discutir el diseño del sistema. Las sesiones de la JAD pueden acelerar significativamente la fase de diseño e involucrar a los usuarios en un nivel intenso.
@@ -364,7 +364,7 @@ Por otro lado, recomienda también diferentes plantillas y *software* para compa
 El *software* PRM de gestión de relaciones con clientes, se centra en:
 :::
 
-> A. Elementos vinculados con los empleados, como el establecimiento de objetivos, la gestión del rendimiento de los empleados, la remuneración basada en el rendimiento y la formación de los empleados.
+> A. Elementos vinculados a los empleados, como el establecimiento de objetivos, la gestión del rendimiento de los empleados, la remuneración basada en el rendimiento y la formación de los empleados.
 >
 > B. Capturar e integrar los datos de los clientes de la organización, consolidar los datos y analizarlos con el objetivo de distribuir los resultados a varios sistemas y puntos de contacto con los clientes en toda la organización.
 >
