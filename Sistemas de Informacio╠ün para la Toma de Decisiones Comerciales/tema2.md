@@ -6,11 +6,11 @@ pandoc-filter: styles.lua
 Tema 2
 :::
 
-::: {custom-style="TtuloTema"}
+::: {custom-style="TítuloTema"}
 Desarrollo de los sistemas de información
 :::
 
-::: {custom-style="TtuloAsignatura"}
+::: {custom-style="TítuloAsignatura"}
 Sistemas de Información para la Toma de Decisiones Comerciales
 :::
 
@@ -22,11 +22,11 @@ Sistemas de Información para la Toma de Decisiones Comerciales
 Tema 2
 :::
 
-::: {custom-style="Título Tema"}
+::: {custom-style="TítuloTema"}
 Desarrollo de los sistemas de información
 :::
 
-::: {custom-style="Título Asignatura"}
+::: {custom-style="TítuloAsignatura"}
 Sistemas de Información para la Toma de Decisiones Comerciales
 :::
 
@@ -120,13 +120,13 @@ La Figura 1 proporciona ejemplos de cómo y dónde se pueden aplicar los SI en l
 Figura 1. SI estratégica aplicada a la cadena de valor. Fuente: adaptado de Porter, 2010.
 :::
 
-Los participantes del sector pueden utilizar los SI para desarrollar estándares generales para el intercambio de información o transacciones comerciales por vía electrónica al trabajar con diferentes organizaciones. Analizar la cadena de valor de un sector anima a las organizaciones a determinar cómo utilizar los SI para conectarse más eficientemente con sus proveedores, socios estratégicos y clientes. La ventaja estratégica se deriva de su capacidad para relacionar una cadena de valor de una organización con las cadenas de valor de otros socios en el proceso. Además, las tecnologías web han hecho posible crear cadenas de valor del perfectamente sincronizadas, denominadas webs de valor. Estas webs se consideran un conjunto de empresas independientes que utilizan los SI tecnológicos para coordinar sus cadenas de valor y producir de forma colectiva, ayudando a identificar dónde y cómo aplicar las capacidades estratégicas de los SI para obtener ventajas competitivas en el mercado.
+Los participantes del sector pueden utilizar los SI para desarrollar estándares generales para el intercambio de información o transacciones comerciales por vía electrónica al trabajar con diferentes organizaciones. Analizar la cadena de valor de un sector anima a las organizaciones a determinar cómo utilizar los SI para conectarse más eficientemente con sus proveedores, socios estratégicos y clientes. La ventaja estratégica se deriva de su capacidad para relacionar una cadena de valor de una organización con las cadenas de valor de otros socios en el proceso. Además, las tecnologías web han hecho posible crear cadenas de valor perfectamente sincronizadas, denominadas webs de valor. Estas webs se consideran un conjunto de empresas independientes que utilizan los SI tecnológicos para coordinar sus cadenas de valor y producir de forma colectiva, ayudando a identificar dónde y cómo aplicar las capacidades estratégicas de los SI para obtener ventajas competitivas en el mercado.
 
 La gestión de la cadena de suministro es un sistema interempresarial multifuncional que utiliza la tecnología de la información para apoyar y gestionar los vínculos entre algunos de los procesos clave de una empresa y los procesos de sus proveedores, clientes y socios comerciales. Su **objetivo** es crear una red rápida, eficiente y de bajo coste de relaciones comerciales. Debido a que cada proceso de la cadena de suministro debe agregar valor a los productos o servicios de una empresa, esta cadena se denomina cadena de valor.
 
 Las ineficiencias en la cadena de valor, como la escasez de piezas, la capacidad infrautilizada de la planta, el exceso de inventario de productos terminados o los altos costes de transporte, son causadas por información inexacta o inoportuna. Si todos los miembros de la cadena de valor comparten información dinámica sobre niveles de inventario, programas, pronósticos y envíos, tendrían un conocimiento más preciso sobre cómo ajustar sus planes de abastecimiento, fabricación y distribución. Los sistemas de gestión de la cadena de valor proporcionan el tipo de información que ayuda a los miembros a tomar mejores decisiones.
 
-En la actualidad, muchas organizaciones utilizan las nuevas tecnologías para crear sistemas interempresariales en intranet, extranet y comercio electrónico para la gestión de la cadena de valor, de forma que ayuden a una empresa a racionalizar sus procesos tradicionales de la cadena de valor. El **intercambio electrónico de datos** (EDI por sus siglas inglés: *Electronic Data Interchange*) fue uno de los primeros usos de la tecnología de la información para la gestión de la cadena de valor, permitiendo automatizar transacciones repetitivas.
+En la actualidad, muchas organizaciones utilizan las nuevas tecnologías para crear sistemas interempresariales en intranet, extranet y comercio electrónico para la gestión de la cadena de valor, de forma que ayuden a una empresa a racionalizar sus procesos tradicionales de la cadena de valor. El **intercambio electrónico de datos** (EDI por sus siglas en inglés: *Electronic Data Interchange*) fue uno de los primeros usos de la tecnología de la información para la gestión de la cadena de valor, permitiendo automatizar transacciones repetitivas.
 
 **El sistema EDI implica el intercambio electrónico de documentos de transacciones comerciales a través de Internet y otras redes entre socios comerciales** de la cadena de valor (organizaciones, clientes y proveedores). Los datos que representan una variedad de documentos de operaciones comerciales (como pedidos, facturas, solicitudes de oferta y avisos de entrega) se intercambian automáticamente entre ordenadores utilizando formatos de mensaje de documento estándar.
 
@@ -158,7 +158,7 @@ Un ejemplo es el sistema de gestión de almacenes (WMS por sus siglas en inglés
 
 Antes de establecer las líneas maestras de actuación que vamos a seguir con nuestros clientes, debemos comprender muy bien cuál es su situación y toda la información relevante que nos ayude a hacer una mejor aproximación hacia ellos con el fin de cumplir nuestros objetivos. Este planteamiento se suele plasmar en lo que se denomina *account plan.*
 
-Por tanto, un ***account plan*** es un documento que recoge información muy relevante del cliente y que nos ayudará a entender sus objetivos y cómo nosotros podemos participar de ellos. Asimismo, nos mostrará cuáles pueden ser las principales objeciones del cliente y cómo prepararse para las ellas.
+Por tanto, un ***account plan*** es un documento que recoge información muy relevante del cliente y que nos ayudará a entender sus objetivos y cómo nosotros podemos participar de ellos. Asimismo, nos mostrará cuáles pueden ser las principales objeciones del cliente y cómo prepararse para ellas.
 
 Un *account plan* debe incluir los puntos que se describen a continuación.
 
@@ -202,7 +202,7 @@ En este apartado, según nuestro tipo de negocio, deberíamos recoger qué otros
 Organización
 :::
 
-Debemos conocer quiénes son las personas claves que van a influir directa o indirectamente en nuestro negocio con el cliente. Debemos conocer sus nombres, cargos, qué objetivos personales y de departamento tienen; y también definir su influencia en la decisión de compra.
+Debemos conocer quiénes son las personas clave que van a influir directa o indirectamente en nuestro negocio con el cliente. Debemos conocer sus nombres, cargos, qué objetivos personales y de departamento tienen; y también definir su influencia en la decisión de compra.
 
 ::: {custom-style="Título Apartado 2"}
 Competidores de cliente
@@ -240,9 +240,9 @@ Figura 4. Cuadrante mágico de Gartner 2021 para el CRM *Customer Engagement Cen
 La oferta de nuestra compañía
 :::
 
-Con base en toda la información anterior, debemos crear una oferta que cumpla nuestros objetivos como empresa y que se adecue a las necesidades del cliente.
+Con base en toda la información anterior, debemos crear una oferta que cumpla con nuestros objetivos como empresa y que se adecue a las necesidades del cliente.
 
-Al trabajar internamente en la oferta al cliente, es importante considerar cuáles puedes ser sus preocupaciones respecto a ellas y estar preparados para manejarlas y, en caso de ser posible, negociar con contrapartidas.
+Al trabajar internamente en la oferta al cliente, es importante considerar cuáles pueden ser sus preocupaciones respecto a ellas y estar preparados para manejarlas y, en caso de ser posible, negociar con contrapartidas.
 
 En resumen, un *account plan* es un documento que recopila toda la información del cliente, nuestra y de nuestros competidores. Con base en eso, se establece un contexto real sobre el que podemos crear una estrategia mucho más dirigida al cliente.
 
@@ -250,7 +250,7 @@ En resumen, un *account plan* es un documento que recopila toda la información 
 []{#_Toc121995344 .anchor}2.4. Construcción y desarrollo de los sistemas de información
 :::
 
-La creación y el desarrollo de un nuevo SI constituye un cambio organizacional planificado que implica más que un nuevo *hardware* y *software,* ya que incluye cambios en los puestos de trabajo, habilidades, gestión y sistema organizativo. Los nuevos SI son el resultado de un proceso de resolución de problemas organizativos. **Las actividades que participan en la producción de una solución de SI para un problema u oportunidad organizacional se denomina desarrollo de sistemas.** El desarrollo de sistemas es un tipo de problema estructurado que se resuelve con actividades distintas. Estas actividades consisten en el análisis de sistemas, diseño, programación, pruebas, producción y mantenimiento.
+La creación y el desarrollo de un nuevo SI constituye un cambio organizacional planificado que implica más que un nuevo *hardware* y *software,* ya que incluye cambios en los puestos de trabajo, habilidades, gestión y sistema organizativo. Los nuevos SI son el resultado de un proceso de resolución de problemas organizativos. **Las actividades que participan en la producción de una solución de SI para un problema u oportunidad organizacional se denominan desarrollo de sistemas.** El desarrollo de sistemas es un tipo de problema estructurado que se resuelve con actividades distintas. Estas actividades consisten en el análisis de sistemas, diseño, programación, pruebas, producción y mantenimiento.
 
 ::: {custom-style="Título Apartado 2"}
 Análisis de sistemas
@@ -268,7 +268,7 @@ El diseño de un SI es el plan o modelo general para ese sistema. El diseñador 
 Completar el proceso de desarrollo de sistemas
 :::
 
-Los pasos restantes en el proceso de desarrollo de sistemas traducen las especificaciones de la solución establecidas durante el análisis y diseño de sistemas en un SI totalmente operativo. Estos pasos finales consisten en el programa, las pruebas, la conversión, la producción y el mantenimiento:
+Los pasos restantes en el proceso de desarrollo de sistemas traducen las especificaciones de la solución establecidas durante el análisis y diseño de sistemas en un SI totalmente operativo. Estos pasos finales consisten en la programación, las pruebas, la conversión, la producción y el mantenimiento:
 
 ::: {custom-style="Viñeta primer nivel"}
 **Programación.** Durante la fase de programación, las especificaciones del sistema que se prepararon durante la fase de diseño se traducen en código de programa de *software.* Muchas organizaciones compran el *software* que cumple con los requisitos de un proveedor comercial o de empresas que desarrollan *software* de aplicaciones personalizadas para sus clientes.
@@ -278,7 +278,7 @@ Los pasos restantes en el proceso de desarrollo de sistemas traducen las especif
 **Pruebas.** Se deben realizar pruebas exhaustivas para determinar si el sistema produce los resultados correctos. Las pruebas de un SI pueden dividirse en tres tipos de actividades: **pruebas unitarias, pruebas de sistemas y pruebas de aceptación.**
 :::
 
-La prueba de unidad, o prueba de programa, consiste en probar cada programa por separado en el sistema. El propósito de estas pruebas es garantizar que los programas están libres de errores. Las pruebas del sistema prueban el funcionamiento del SI en su conjunto. Intenta determinar si los módulos funcionarán juntos según lo planeado y si existen discrepancias entre la forma en que funciona realmente el sistema y la forma en que fue concebido. Entre las áreas examinadas se encuentran el tiempo de rendimiento, la capacidad de almacenamiento de archivos y el manejo de picos de carga, las capacidades de recuperación y reinicio y los procedimientos manuales. Las pruebas de aceptación proporcionan la certificación final de que el sistema está listo para ser utilizado en un entorno de producción.
+La prueba unitaria, o prueba de programa, consiste en probar cada programa por separado en el sistema. El propósito de estas pruebas es garantizar que los programas están libres de errores. Las pruebas del sistema prueban el funcionamiento del SI en su conjunto. Intenta determinar si los módulos funcionarán juntos según lo planeado y si existen discrepancias entre la forma en que funciona realmente el sistema y la forma en que fue concebido. Entre las áreas examinadas se encuentran el tiempo de rendimiento, la capacidad de almacenamiento de archivos y el manejo de picos de carga, las capacidades de recuperación y reinicio y los procedimientos manuales. Las pruebas de aceptación proporcionan la certificación final de que el sistema está listo para ser utilizado en un entorno de producción.
 
 ::: {custom-style="Viñeta primer nivel"}
 **Producción y mantenimiento.** Durante esta etapa, el sistema será revisado tanto por los usuarios como por especialistas técnicos para determinar si se han cumplido los objetivos originales y si es necesario realizar alguna modificación.
@@ -348,7 +348,7 @@ Pasos para crear un *account plan*
 Currin, D. (23 de agosto de 2022). Two successful approaches to account planning. *HubSpot Blog.* [[https://blog.hubspot.com/sales/account-planning-the-missed-opportunity]{.hyperlink custom-style="Hyperlink"}](https://blog.hubspot.com/sales/account-planning-the-missed-opportunity)
 :::
 
-Este artículo nos habla de qué es un *account plan* y de su importancia, así como profundiza en los diferentes puntos que se deben trabajar, explicando de una forma muy didáctica cada uno ellos.
+Este artículo nos habla de qué es un *account plan* y de su importancia, así como profundiza en los diferentes puntos que se deben trabajar, explicando de una forma muy didáctica cada uno de ellos.
 
 Por otro lado, recomienda también diferentes plantillas y *software* para compartir internamente y realizar un mejor seguimiento del plan.
 
@@ -448,12 +448,12 @@ El *account plan* debe incluir:
 >
 > \_ B. Un análisis de sus competidores.
 >
-> C. Las personas claves de contacto y las que pueden influir de forma indirecta en la decisión de compra.
+> C. Las personas clave de contacto y las que pueden influir de forma indirecta en la decisión de compra.
 >
 > \_ D. Todas las respuestas anteriores son correctas.
 
 ::: {custom-style="Feedback"}
-El *account plan* es un documento que nos debe dar una visión general de la situación del negocio de cliente, sus prioridades, competidores y, con base en ellos, establecer nuestra estrategia para poder ofrecerle un proyecto personalizado ajustado a sus necesidades.
+El *account plan* es un documento que nos debe dar una visión general de la situación del negocio del cliente, sus prioridades, competidores y, con base en ellos, establecer nuestra estrategia para poder ofrecerle un proyecto personalizado ajustado a sus necesidades.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -478,7 +478,7 @@ El propósito de la prueba unitaria en un sistema de información consiste en:
 
 > A. Probar el funcionamiento del SI. Intenta determinar si los módulos funcionarán juntos según lo planeado y si existen discrepancias entre la forma en que funciona realmente el sistema y la forma en que fue concebido.
 >
-> B. Proporcionar una certificación de que le sistema está listo para ser utilizado en un entorno de producción.
+> B. Proporcionar una certificación de que el sistema está listo para ser utilizado en un entorno de producción.
 >
 > \_ C. Probar cada programa por separado en el sistema. El propósito de estas pruebas es garantizar que los programas están libres de errores.
 >
