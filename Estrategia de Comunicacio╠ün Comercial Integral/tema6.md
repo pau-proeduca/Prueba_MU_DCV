@@ -82,7 +82,7 @@ Estrategia de Comunicación Comercial Integral
 []{#_Toc597180 .anchor}6.1. Introducción y objetivos
 :::
 
-Aunque la publicidad y las promociones de ventas pueden contribuir positivamente a las organizaciones en sus estrategias de comunicación, actualmente las empresas buscan una relación más directa y cercana que es difícil de conseguir solo con el uso de publicidad en medios masivos. Además, la transformación tecnológica ha sacado la versión más proactiva del consumidor, que busca empresas o productos sin esperar que lleguen él. Así, a través de Internet y los diferentes dispositivos móviles disponibles, las organizaciones pueden utilizar técnicas de marketing directo que permiten conseguir una respuesta directa de los consumidores, así como fortalecer las relaciones a largo plazo con ellos.
+Aunque la publicidad y las promociones de ventas pueden contribuir positivamente a las organizaciones en sus estrategias de comunicación, actualmente las empresas buscan una relación más directa y cercana, que es difícil de conseguir solo con el uso de publicidad en medios masivos. Además, la transformación tecnológica ha sacado la versión más proactiva del consumidor, que busca empresas o productos sin esperar que lleguen él. Así, a través de Internet y los diferentes dispositivos móviles disponibles, las organizaciones pueden utilizar técnicas de marketing directo que permiten conseguir una respuesta directa de los consumidores, así como fortalecer las relaciones a largo plazo con ellos.
 
 Sin embargo, el marketing directo es una herramienta de comunicación que lleva utilizándose muchos años a través de medios tradicionales como el correo, la televisión o el teléfono. Muchas de estas formas siguen teniendo una gran importancia para la comunicación directa de las organizaciones con los consumidores. Por este motivo, este tema tiene la finalidad de exponer la importancia del marketing directo para las organizaciones, principalmente atribuida por su respuesta directa y capacidad para generar ventas directas, describiendo las herramientas más utilizadas para ello.
 
@@ -127,7 +127,7 @@ Sabías que…
 :::
 
 ::: {custom-style="Cuadro enlace"}
-American Expresss utiliza su base de datos para encontrar formas de atender las necesidades de sus clientes a largo plazo, con el objetivo de crear una cartera de clientes leales.
+American Express utiliza su base de datos para encontrar formas de atender las necesidades de sus clientes a largo plazo, con el objetivo de crear una cartera de clientes leales.
 :::
 
 ::: {custom-style="Cuadro enlace"}
@@ -142,7 +142,7 @@ Clavijo, C. (2023). SGBD: qué es un gestor de bases de datos y qué tipos exist
 [<https://blog.hubspot.es/sales/consejos-gestionar-base-de-datos>]{.hyperlink custom-style="Hyperlink"}
 :::
 
-Actualmente, la recopilación de datos está creciendo a un ritmo exponencial por el gran almacenamiento de datos a través de motores de búsqueda como Google o redes sociales como Facebook, Twitter o Instagram. Los avances en la tecnología están permitiendo cada vez más a las organizaciones conocer mejor a sus audiencias a través de estos medios. Así, mediante la información obtenida a través de las redes sociales, los motores de búsqueda y las capacidades de geolocalización que ofrecen los dispositivos móviles, las organizaciones pueden recoger y almacenar todo tipo de información de los consumidores como hábitos y comportamientos de compra.
+Actualmente, la recopilación de datos está creciendo a un ritmo exponencial por el gran almacenamiento de datos a través de motores de búsqueda como Google o redes sociales como Facebook, Twitter o Instagram. Los avances en la tecnología están permitiendo cada vez más a las organizaciones conocer mejor a sus audiencias a través de estos medios. Así, mediante la información obtenida a través de las redes sociales, los motores de búsqueda y las capacidades de geolocalización que ofrecen los dispositivos móviles, las organizaciones pueden recoger y almacenar todo tipo de información de los consumidores, como hábitos y comportamientos de compra.
 
 ::: {custom-style="Cuadro enlace"}
 Te puede interesar…
@@ -423,7 +423,7 @@ Medidas de eficacia. En comparación con otros medios, se ha observado que el ma
 Sin embargo, como el resto de medios de comunicación, el marketing directo presenta una serie de **desventajas,** entre las que se incluyen las siguientes:
 
 ::: {custom-style="Viñeta primer nivel"}
-Factores de imagen. En muchas ocasiones, el problema al recibir correos ordinarios u *online* es la interpretación de estos mensajes como correos basura o *spam* que pueden molestar a sus receptores. Asimismo, los anuncios relativos al marketing directo emitidos en televisión, como los infomerciales, suelen ser anuncios de bajo presupuesto, contribuyendo negativamente en ocasiones a la imagen de la organización o marca. Del mismo modo, también se ha comentado que el telemarketing puede resultar irritante y molesto para muchos consumidores.
+Factores de imagen. En muchas ocasiones, el problema al recibir correos ordinarios u *online* es la interpretación de estos mensajes como correos basura o *spam* que pueden molestar a sus receptores. Asimismo, los anuncios relativos al marketing directo emitidos en televisión, como los infomerciales, suelen ser anuncios de bajo presupuesto, contribuyendo negativamente en ocasiones a la imagen de la organización o marca. Del mismo modo, también se ha comentado que el telemarketing puede resultar irritante y molesto para muchos de los consumidores.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -603,7 +603,7 @@ Los consumidores tienen la posibilidad de comprar directamente a través de nume
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Internet permite llegar directamente al público objetivo y ofrecer a las organizaciones importantes posibilidades de comunicación y venta. Sin embargo, no es considerado un buen medio de marketing directo a utilizar por parte de las organizaciones.
+Internet permite llegar directamente al público objetivo y ofrecer a las organizaciones importantes posibilidades de comunicación y venta. Sin embargo, no es considerado un buen medio de marketing directo para utilizar por parte de las organizaciones.
 :::
 
 > A. Verdadero.
@@ -643,7 +643,7 @@ La respuesta correcta es la C.
 > D. El método del beneficio por venta.
 
 ::: {custom-style="Feedback"}
-El valor del tiempo de vida del cliente se utiliza para ayudar a las organizaciones a determinar el valor monetario asociado a una relación a largo plazo con un consumidor. Las organizaciones utilizan el método de CLTV con el objetivo de centrarse más en la satisfacción y retención de sus clientes más rentables.
+El valor del tiempo de vida del cliente se utiliza para ayudar a las organizaciones a determinar el valor monetario asociado a una relación a largo plazo con un consumidor. Las organizaciones utilizan el método de CLV con el objetivo de centrarse más en la satisfacción y retención de sus clientes más rentables.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
