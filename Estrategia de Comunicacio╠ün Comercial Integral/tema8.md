@@ -2,7 +2,7 @@
 pandoc-filter: styles.lua
 ---
 
-::: {custom-style="Ntema"}
+::: {custom-style="NTema"}
 Tema 8
 :::
 
@@ -10,7 +10,7 @@ Tema 8
 Relaciones públicas
 :::
 
-::: {custom-style="TtuloAsignatura"}
+::: {custom-style="TítuloAsignatura"}
 Estrategia de Comunicación Comercial Integral
 :::
 
@@ -27,7 +27,7 @@ Relaciones públicas
 :::
 
 ::: {custom-style="Título Asignatura"}
-Estrategia de Comunicación Comercial Integral
+No se necesita corrección en esta línea
 :::
 
 ```{=openxml}
@@ -244,7 +244,7 @@ Figura 2. Herramientas de relaciones públicas. Fuente: adaptado de Esteban y Lo
 Relaciones públicas internas
 :::
 
-La satisfacción y motivación del público interno de la organización es muy importante para la organización. Como ya se ha comentado, los grupos internos, como empleados o accionistas, son los mejores difusores de los productos y servicios de la organización, así como los mejores a la hora de proporcionar una imagen positiva. Por ese motivo, es necesario trabajar de forma conjunta con el departamento de recursos humanos mediante diferentes actividades:
+La satisfacción y la motivación del público interno de la organización son muy importantes para la organización. Como ya se ha comentado, los grupos internos, como empleados o accionistas, son los mejores difusores de los productos y servicios de la organización, así como los mejores a la hora de proporcionar una imagen positiva. Por ese motivo, es necesario trabajar de forma conjunta con el departamento de recursos humanos mediante diferentes actividades:
 
 ::: {custom-style="List Paragraph"}
 Uno de los objetivos esenciales del programa de relaciones públicas dirigido al público interno es mantener la motivación de los empleados mostrando y recompensando de alguna forma los resultados de sus esfuerzos. Algunos de los métodos que puede utilizar la organización para comunicarse con estos grupos son: ***newsletters* organizativos, noticias en tablones de anuncios, cheques de pago, correo directo e informes anuales**.
@@ -365,7 +365,7 @@ Gadhavi, J. (2024). Defined combination of cigital marketing and public relation
 []{#_Toc619376 .anchor}8.5. Evaluación de la eficacia de las relaciones públicas
 :::
 
-Cuando la organización decide elaborar un plan de comunicación, es necesario que tenga conocimiento de las ventajas e inconvenientes que presentan los distintos elementos de comunicación antes de incorporarlos en sus estrategias. Dependiendo del objetivo que se persiga, será más eficaz utilizar una herramienta u otra de comunicación. Así, al igual que el resto de los elementos del mix de la comunicación explicados en los capítulos anteriores, las relaciones públicas presentan una serie de ventajas y desventajas que se comentan a continuación (Belch y Belch, 2024).
+Cuando la organización decide elaborar un plan de comunicación, es necesario que tenga conocimiento de las ventajas y desventajas que presentan los distintos elementos de comunicación antes de incorporarlos en sus estrategias. Dependiendo del objetivo que se persiga, será más eficaz utilizar una u otra herramienta de comunicación. Así, al igual que el resto de los elementos del mix de la comunicación explicados en los capítulos anteriores, las relaciones públicas presentan una serie de ventajas y desventajas que se comentan a continuación (Belch y Belch, 2024).
 
 ::: {custom-style="Cuadro enlace"}
 Te puede interesar…
@@ -382,23 +382,23 @@ Zavo, L. (2021). Public Relations: Understanding its significance and getting st
 Entre las principales **ventajas de las relaciones públicas** se incluyen las siguientes (véase la Figura 3):
 
 ::: {custom-style="Viñeta primer nivel"}
-**Credibilidad**. Los mensajes e información proporcionados por las relaciones públicas son percibidos de manera diferente a los de la publicidad en medios masivos, ya que es más difícil de apreciar para el público si estos mensajes son de pago o no. Cuando los consumidores perciben que los medios de comunicación no están siendo compensados económicamente por proporcionar la información, consideran que las noticias son más fiables y creíbles. Por ejemplo, un artículo sobre los beneficios que proporciona la aspirina puede ser percibido como mucho más creíble que un anuncio en televisión de una marca particular de aspirina.
+**Credibilidad**. Los mensajes e información proporcionados por las relaciones públicas son percibidos de manera diferente que los de la publicidad en medios masivos, ya que es más difícil apreciar para el público si estos mensajes son de pago o no. Cuando los consumidores perciben que los medios de comunicación no están siendo compensados económicamente por proporcionar la información, consideran que las noticias son más fiables y creíbles. Por ejemplo, un artículo sobre los beneficios que proporciona la aspirina puede ser percibido como mucho más creíble que un anuncio en televisión de una marca particular de aspirina.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Costes**. En términos absolutos y relativos el coste de las relaciones públicas es más bajo que el de otras herramientas de comunicación. Las grandes organizaciones pueden emplear fuertes inversiones en actividades de relaciones públicas. Sin embargo, para las pequeñas organizaciones esta forma de comunicación puede ser la alternativa más asequible, ya que muchos programas de relaciones públicas requieren principalmente solo tiempo y gastos asociados con la elaboración y distribución del programa.
+**Costes**. En términos absolutos y relativos, el coste de las relaciones públicas es más bajo que el de otras herramientas de comunicación. Las grandes organizaciones pueden emplear fuertes inversiones en actividades de relaciones públicas. Sin embargo, para las pequeñas organizaciones esta forma de comunicación puede ser la alternativa más asequible, ya que muchos programas de relaciones públicas requieren principalmente solo tiempo y gastos asociados con la elaboración y distribución del programa.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Evitar el desorden publicitario**. Los mensajes emitidos mediante acciones de relaciones públicas, normalmente, se perciben como noticias. Así, este tipo de comunicación no está sujeto al desorden publicitario como en el caso de otras herramientas como la publicidad realizada en televisión. Por ejemplo, la introducción de un nuevo producto o un gran avance se considera más una noticia que un anuncio, por tanto, es probable que reciba una mayor atención.
+**Evitar el desorden publicitario**. Los mensajes emitidos mediante acciones de relaciones públicas se perciben normalmente como noticias. Así, este tipo de comunicación no está sujeto al desorden publicitario como en el caso de otras herramientas como la publicidad realizada en televisión. Por ejemplo, la introducción de un nuevo producto o un gran avance se considera más una noticia que un anuncio, por tanto, es probable que reciba una mayor atención.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Atrae a consumidores potenciales**. Las actividades de relaciones públicas que proporcionan información sobre innovaciones tecnológicas, avances médicos y similares, resulta de gran interés para los consumidores que acaban generando un gran número de consultas. Así, como se ha comentado anteriormente, algunos eventos mundiales realizados por las organizaciones tienen un gran impacto en la audiencia.
+**Atrae a consumidores potenciales**. Las actividades de relaciones públicas que proporcionan información sobre innovaciones tecnológicas, avances médicos y similares resultan de gran interés para los consumidores que acaban generando un gran número de consultas. Así, como se ha comentado anteriormente, algunos eventos mundiales realizados por las organizaciones tienen un gran impacto en la audiencia.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Capacidad de llegar a grupos específicos**. En algunos casos no es posible realizar publicidad con productos que atraen únicamente a pequeños segmentos de mercado. Así, si la organización no tiene la capacidad financiera para realizar grandes gastos de comunicación, puede utilizar ciertas acciones de relaciones públicas que conllevan menores costes para comunicar sus mensajes. En este sentido, las redes sociales y los blogs se han vuelto muy útiles.
+**Capacidad de llegar a grupos específicos**. En algunos casos no es posible realizar publicidad con productos que atraen sólo a pequeños segmentos de mercado. Así, si la organización no tiene la capacidad financiera para realizar grandes gastos de comunicación, puede utilizar ciertas acciones de relaciones públicas que conllevan menores costes para comunicar sus mensajes. En este sentido, las redes sociales y los blogs se han vuelto muy útiles.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -513,10 +513,10 @@ Skard, S. y Thorbjørnsen, H. (2014). Is publicity always better than advertisin
 [[https://www.researchgate.net/publication/271658266_Is_Publicity_Always_Better_than_Advertising_The_Role_of_Brand_Reputation_in_Communicating_Corporate_Social_Responsibility]{.hyperlink custom-style="Hyperlink"}](https://www.researchgate.net/publication/271658266_Is_Publicity_Always_Better_than_Advertising_The_Role_of_Brand_Reputation_in_Communicating_Corporate_Social_Responsibility)
 :::
 
-Este artículo expone que las iniciativas sociales de las organizaciones deben ser comunicadas a través de fuentes externas no corporativas, ya que son percibidas como imparciales y, por lo tanto, reducen la desconfianza de los consumidores. Además, los autores exponen que la reputación, credibilidad y fiabilidad de la fuente del mensaje ayuda a predecir las respuestas de los consumidores. Una fuente no corporativa *(publicity)* genera más evaluaciones de marca positivas que una fuente corporativa (publicidad) cuando el patrocinador tiene una reputación positiva. Sin embargo, el efecto contrario ocurre cuando el patrocinador tiene una mala reputación, en este caso, una fuente corporativa genera evaluaciones de marca más positivas que una fuente no corporativa.
+Este artículo expone que las iniciativas sociales de las organizaciones deben ser comunicadas a través de fuentes externas no corporativas, ya que son percibidas como imparciales y, por lo tanto, reducen la desconfianza de los consumidores.. Además, los autores exponen que la reputación, credibilidad y fiabilidad de la fuente del mensaje ayuda a predecir las respuestas de los consumidores. Una fuente no corporativa *(publicity)* genera más evaluaciones de marca positivas que una fuente corporativa (publicidad) cuando el patrocinador tiene una reputación positiva. Sin embargo, el efecto contrario ocurre cuando el patrocinador tiene una mala reputación, en este caso, una fuente corporativa genera evaluaciones de marca más positivas que una fuente no corporativa.
 
 ::: {custom-style="Cuadro enlace"}
-Accede al documento a través del aula virtual en virtud del artículo 32.4 de la Ley de Propiedad Intelectual
+Accede al documento a través del aula virtual en virtud del artículo 32.4 de la Ley de Propiedad Intelectual.
 :::
 
 **\
@@ -577,7 +577,7 @@ Es necesario para las organizaciones realizar acciones de relaciones públicas d
 > \_ B. Falso.
 
 ::: {custom-style="Feedback"}
-La afirmación es falsa porque, el público interno de la organización puede ser el mejor prescriptor de la marca o producto, ya que la información que publican al exterior tiene mayor credibilidad que la información ofrecida por la organización.
+La afirmación es falsa porque el público interno de la organización puede ser el mejor prescriptor de la marca o producto, ya que la información que publican al exterior tiene mayor credibilidad que la información ofrecida por la organización.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
