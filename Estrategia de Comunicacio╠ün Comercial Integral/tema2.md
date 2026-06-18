@@ -19,7 +19,7 @@ Tema 2
 :::
 
 ::: {custom-style="Título Tema"}
-El papel de la CCI en el proceso de marketing
+El papel de la CCI en el proceso del marketing
 :::
 
 ::: {custom-style="Nº tema"}
@@ -78,7 +78,7 @@ Estrategia de Comunicación Comercial Integral
 []{#_Toc122339510 .anchor}2.1. Introducción y objetivos
 :::
 
-Cada vez son más las organizaciones que compiten en un mercado global para atender las necesidades y deseos de los consumidores. Así, un aspecto importante en el desarrollo de la estrategia de marketing es la obtención de una ventaja competitiva que puede lograrse a través de la comunicación. Debido a que las necesidades del consumidor son heterogéneas y que no todos los productos pueden satisfacer las necesidades de todos los consumidores, las empresas a menudo desarrollan diferentes estrategias de marketing para satisfacer las diferentes necesidades de los consumidores. En este sentido, el uso de las **estrategias de segmentación y de posicionamiento** al comunicar una marca, producto o servicio, establecen un papel muy importante para establecerse en un determinado mercado.
+Cada vez son más las organizaciones que compiten en un mercado global para atender las necesidades y los deseos de los consumidores. Así, un aspecto importante en el desarrollo de la estrategia de marketing es la obtención de una ventaja competitiva que puede lograrse a través de la comunicación. Debido a que las necesidades del consumidor son heterogéneas y que no todos los productos pueden satisfacer las necesidades de todos los consumidores, las empresas a menudo desarrollan diferentes estrategias de marketing para satisfacer las diferentes necesidades de los consumidores. En este sentido, el uso de las **estrategias de segmentación y de posicionamiento** al comunicar una marca, producto o servicio, establecen un papel muy importante para establecerse en un determinado mercado.
 
 Asimismo, es necesario comprender los elementos que influyen en el aprendizaje del consumidor, así como los factores del entorno que afectan a la toma de decisiones de compra del consumidor. De este modo, las estrategias de comunicación se podrán establecer de una forma más efectiva.
 
@@ -117,7 +117,7 @@ Sabías que…
 :::
 
 ::: {custom-style="Cuadro enlace"}
-La rivalidad entre Burger King y McDonald’s se trasladó a sus campañas publicitarias en el año 2016 cuando McDonald’s hizo un anuncio publicitario retando a Burger King, que contratacó aprovechando el mismo anuncio publicitario. En 2023 la I.A. formó parte de esta competencia. Primero, McDonald’s lanzó una campaña preguntando a ChatGPT «¿cuál es la hamburguesa más icónica del mundo?»; la respuesta afirmaba que era la Big Mac. Desde Burger King respondieron preguntándole a la misma herramienta «¿y cuál es el más grande?», la respuesta: «La Whopper de Burger King».
+La rivalidad entre Burger King y McDonald’s se trasladó a sus campañas publicitarias en el año 2016, cuando McDonald’s hizo un anuncio publicitario retando a Burger King, que contratacó aprovechando el mismo anuncio publicitario. En 2023, la I.A. formó parte de esta competencia. Primero, McDonald’s lanzó una campaña preguntando a ChatGPT «¿cuál es la hamburguesa más icónica del mundo?»; la respuesta afirmaba que era la Big Mac. Desde Burger King respondieron preguntándole a la misma herramienta «¿y cuál es el más grande?», la respuesta: «La Whopper de Burger King».
 :::
 
 ::: {custom-style="Cuadro enlace"}
@@ -133,7 +133,7 @@ Sabías que…
 :::
 
 ::: {custom-style="Cuadro enlace"}
-La rivalidad entre Burger King y McDonald’s se trasladó a sus campañas publicitarias en el año 2016 cuando McDonald’s hizo un anuncio publicitario retando a Burger King, que contratacó aprovechando el mismo anuncio publicitario. En el año 2020, con motivo de la pandemia mundial, Burger King hizo una campaña de concienciación para el consumidor incluyendo a McDonald’s con un fin solidario.
+La rivalidad entre Burger King y McDonald’s se trasladó a sus campañas publicitarias en el año 2016, cuando McDonald’s hizo un anuncio publicitario retando a Burger King, que contratacó aprovechando el mismo anuncio publicitario. En el año 2020, con motivo de la pandemia mundial, Burger King hizo una campaña de concienciación para el consumidor, incluyendo a McDonald’s con un fin solidario.
 :::
 
 ::: {custom-style="Cuadro enlace"}
@@ -156,11 +156,11 @@ en el siguiente enlace:
 Selección del mercado objetivo
 :::
 
-Después de evaluar las oportunidades que se presentan en el mercado, entre los que se incluye un análisis competitivo detallado, la organización puede seleccionar uno o más mercados objetivo. Este mercado objetivo se convierte en el centro del esfuerzo de marketing de la organización, así como de sus metas y objetivos, que se establecen de acuerdo con el lugar donde la empresa quiere estar y lo que espera lograr en este mercado. La selección del mercado objetivo, o mercados, en el que la organización competirá es una parte importante de su negocio y **tiene implicaciones directas para sus esfuerzos de comunicación**.
+Después de evaluar las oportunidades que se presentan en el mercado, entre los que se incluye un análisis competitivo detallado; la organización puede seleccionar uno o más mercados objetivo. Este mercado objetivo se convierte en el centro del esfuerzo de marketing de la organización, así como de sus metas y objetivos, que se establecen de acuerdo con el lugar donde la empresa quiere estar y lo que espera lograr en este mercado. La selección del mercado objetivo, o mercados, en el que la organización competirá es una parte importante de su negocio y **tiene implicaciones directas para sus esfuerzos de comunicación**.
 
 Cuando se desarrolla un programa de CCI, es necesario **realizar un análisis de la situación al inicio del proceso del plan de comunicación**. Los objetivos específicos, tanto de marketing como de comunicación, son derivados del análisis de la situación y se desarrollan las estrategias del mix de la comunicación para alcanzar estos objetivos. Las organizaciones raramente penetran en el mercado entero con un solo producto, marca u oferta de servicios. Normalmente, las organizaciones persiguen una serie de estrategias diferentes **dividiendo el mercado en segmentos y dirigiéndose a uno de estos segmentos con esfuerzos concretos de marketing y comunicación**. Esto significa que se pueden establecer diferentes objetivos, pueden utilizarse presupuestos diferentes y las estrategias del mix de la comunicación pueden variar, dependiendo del enfoque de mercado utilizado.
 
-Debido a que pocos productos pueden satisfacer las necesidades de todos los consumidores, las empresas a menudo desarrollan diferentes estrategias de marketing para satisfacer las diferentes necesidades de los consumidores. El proceso por el cual las organizaciones hacen esto se define como **mercado objetivo** e involucra **cuatro pasos básicos:** identificar mercados con necesidades insatisfechas, segmentar el mercado, enfocarse a segmentos específicos y posicionar el producto o servicio a través de estrategias de marketing (Belch et al., 2019).
+Debido a que pocos productos pueden satisfacer las necesidades de todos los consumidores, las empresas a menudo desarrollan diferentes estrategias de marketing para satisfacer las necesidades de los consumidores. El proceso por el cual las organizaciones hacen esto se define como **mercado objetivo** e involucra **cuatro pasos básicos:** identificar mercados con necesidades insatisfechas, segmentar el mercado, enfocarse a segmentos específicos y posicionar el producto o servicio a través de estrategias de marketing (Belch et al., 2019).
 
 **Identificar mercados con necesidades insatisfechas**
 
@@ -175,7 +175,7 @@ Un mayor uso de la segmentación por parte de los competidores.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-Las organizaciones cada vez están más capacitadas en segmentación y se dan cuenta de las ventajas asociadas con esta estrategia.
+Las organizaciones están cada vez más capacitadas en segmentación y se dan cuenta de las ventajas asociadas con esta estrategia.
 :::
 
 La identificación del mercado objetivo agrupa a los consumidores en función de sus estilos de vida, necesidades y similares. Por tanto, es necesario aumentar el conocimiento por parte de las organizaciones de las necesidades específicas de los consumidores para poder atenderlas. Cuanto más puedan las organizaciones establecer esta base común con los consumidores, **más eficaces serán al desarrollar sus programas de comunicación** y de informar o persuadir a los consumidores potenciales de que el producto o servicio que ofrecen satisfará sus necesidades.
@@ -206,7 +206,7 @@ En otras ocasiones, la organización puede identificar un número de segmentos, 
 Otro factor desfavorable es que a veces la organización puede no tener suficientes fondos para desarrollar la campaña de comunicación requerida, un personal de ventas inadecuado para cubrir todas las áreas u otras deficiencias promocionales.
 :::
 
-Además de las estrategias de segmentación, es necesario que la organización establezca su estrategia de comunicación coherentemente con el posicionamiento en la mente del consumidor que quiere obtener. El posicionamiento consiste en adaptar el producto o servicio a uno o más segmentos del amplio mercado, de tal manera que lo diferencie significativamente de la competencia (Kotler y Armstrong, 2023). En este sentido, la posición del producto, servicio o establecimiento son atributos percibidos por el consumidor y la imagen que tiene en su mente del producto, servicio o establecimiento.
+Además de las estrategias de segmentación, es necesario que la organización establezca su estrategia de comunicación de manera coherente con el posicionamiento en la mente del consumidor que quiere obtener. El posicionamiento consiste en adaptar el producto o servicio a uno o más segmentos del amplio mercado, de tal manera que lo diferencie significativamente de la competencia (Kotler y Armstrong, 2023). En este sentido, la posición del producto, servicio o establecimiento son atributos percibidos por el consumidor y la imagen que tiene en su mente del producto, servicio o establecimiento.
 
 ::: {custom-style="Cuadro enlace"}
 Te puede interesar…
@@ -222,13 +222,13 @@ Trefis Team (2018). Can Tesla Maintain Its Positioning As VW Doubles Down On The
 
 Esta comunicación se produce a través del propio mensaje, que explica los beneficios, así como la estrategia mediática empleada para llegar al grupo objetivo. Muchas organizaciones consideran que el posicionamiento en el mercado es el factor más importante para establecer una marca en el mercado. De este modo, **las organizaciones pueden emplear diversas estrategias de posicionamiento para desarrollar un programa de comunicación**.
 
-Pueden encontrarse más detalles teóricos sobre las estrategias de segmentación y posicionamiento en la asignatura Gestión Comercial y Marketing, dónde se realiza una revisión más exhaustiva de estas estrategias.
+Pueden encontrarse más detalles teóricos sobre las estrategias de segmentación y posicionamiento en la asignatura Gestión Comercial y Marketing, donde se realiza una revisión más exhaustiva de estas estrategias.
 
 > **Estrategia de posicionamiento de una marca**
 >
-> El posicionamiento de la marca es una actividad esencial para desarrollar un programa exitoso de comunicación. Al tener un claro posicionamiento, el equipo de gestión de la marca se compromete a transmitir un mensaje coherente en todas las formas de mensajes que utiliza.
+> El posicionamiento de la marca es una actividad esencial para desarrollar un programa exitoso de comunicación. Al tener un claro posicionamiento, el equipo de gestión de la marca se compromete a transmitir un mensaje coherente en todas las formas de mensaje que utiliza.
 >
-> Conceptualmente, el término posicionamiento sugiere dos ideas interrelacionadas. En primer lugar, el posicionamiento de la marca representa la característica clave, el beneficio o la imagen que una marca representa en la mente del público objetivo. En segundo lugar, el significado de la marca en la memoria de los consumidores en comparación con lo que ellos conocen y piensan acerca de las marcas de la competencia.
+>Conceptualmente, el término 'posicionamiento' sugiere dos ideas interrelacionadas. En primer lugar, el posicionamiento de la marca representa la característica clave, el beneficio o la imagen que una marca representa en la mente del público objetivo. En segundo lugar, el significado de la marca en la memoria de los consumidores en comparación con lo que ellos conocen y piensan acerca de las marcas de la competencia.
 >
 > Estratégica y tácticamente, el posicionamiento representa el mensaje que se desea que el consumidor tenga en su mente, estableciendo cómo la marca de la organización difiere y es superior a las marcas de la competencia. El posicionamiento establece una razón por la que los consumidores deberían comprar su marca.
 >
@@ -400,7 +400,7 @@ Urde, M. y Koch, C. (2014). Market and brand-oriented schools of positioning. *J
 [[https://www.researchgate.net/publication/280172880_Market_and_brand-oriented_schools_of_positioning]{.hyperlink custom-style="Hyperlink"}](https://www.researchgate.net/publication/280172880_Market_and_brand-oriented_schools_of_positioning)
 :::
 
-Este artículo realiza una revisión del concepto de posicionamiento con el objetivo de diferenciar entre los diferentes enfoques fundamentales de posicionamiento. Para ello, los autores realizan una revisión de la literatura que traza las raíces y la evolución del concepto. Principalmente, en este documento se exploran dos enfoques de posicionamiento relacionados con los paradigmas de orientación al mercado y a la marca. Basándose en la teoría y la práctica actuales, se identifican y categorizan diferentes teorías o tipos de posicionamiento con metáforas que diferencian estos posicionamientos, ilustradas con ejemplos de casos.
+Este artículo realiza una revisión del concepto de posicionamiento con el objetivo de diferenciar entre los diferentes enfoques fundamentales de posicionamiento. Para ello, los autores realizan una revisión de la literatura que traza las raíces y la evolución del concepto. Principalmente, en este documento se exploran dos enfoques de posicionamiento relacionados con los paradigmas de orientación al mercado y la marca. Basándose en la teoría y la práctica actuales, se identifican y categorizan diferentes teorías o tipos de posicionamiento con metáforas que diferencian estos posicionamientos, ilustradas con ejemplos de casos.
 
 ::: {custom-style="Cuadro enlace"}
 Accede al documento a través del aula virtual en virtud del artículo 32.4 de la Ley de Propiedad Intelectual
@@ -438,7 +438,7 @@ En este vídeo Debbie Millman, escritora, diseñadora, locutora y encargada de l
 ¿Cuál de las siguientes afirmaciones es incorrecta para la obtención, por parte de organizaciones, de una ventaja competitiva desde la comunicación?
 :::
 
-> \_ A. Los programas de marketing de la competencia no tienen un gran impacto en la estrategia de marketing de una organización, por lo que no es necesario ser analizados.
+> \_ A. Los programas de marketing de la competencia no tienen un gran impacto en la estrategia de marketing de una organización, por lo que no es necesario que sean analizados.
 >
 > B. La ventaja competitiva también puede lograrse a través de una comunicación que cree y mantenga la diferenciación del producto y el valor de la marca.
 >
