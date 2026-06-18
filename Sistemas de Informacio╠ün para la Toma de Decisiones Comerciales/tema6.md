@@ -82,7 +82,7 @@ Sistemas de Información para la Toma de Decisiones Comerciales
 []{#_Toc122515952 .anchor}6.1. Introducción y objetivos
 :::
 
-Las series temporales más utilizadas en *marketing* son las series históricas de ventas, aunque también es habitual el análisis temporal de otro tipo de variables, como los precios, el *stock* en almacén o datos procedentes de estudios de mercado continuos (notoriedad, imagen de marca, hábitos de consumo, etc.), entre otros. En este tema nos centramos en el análisis de las ventas, con especial énfasis en el estudio de su comportamiento a lo largo del tiempo.
+Las series temporales más utilizadas en *marketing* son las series históricas de ventas, aunque también es habitual el análisis temporal de otro tipo de variables, como los precios, el *stock* en almacén o datos procedentes de estudios de mercado continuos (notoriedad, imagen de marca, hábitos de consumo, etc.), entre otros. En este tema, nos centramos en el análisis de las ventas, con especial énfasis en el estudio de su comportamiento a lo largo del tiempo.
 
 ::: {custom-style="Destacados"}
 Las series temporales más utilizadas son las series históricas de ventas.
@@ -138,7 +138,7 @@ Los componentes de una serie temporal son características que pueden o no prese
 **Irregular (I~t~).** Variaciones esporádicas de la serie temporal producidas de forma aleatoria, ya sea por acontecimientos inesperados o por falta de datos, por ejemplo.
 :::
 
-**Identificar los componentes de una serie temporal es fundamental;** de ello depende que podamos realizar una previsión de ventas más o menos certera. Dicha previsión es más o menos sencilla en función del número de componentes que tenga nuestra serie de ventas. En este sentido, nos podemos encontrar con series temporales complejas que presentan los cuatro componentes y, por tanto, son difíciles de proyectar en el tiempo. Sin embargo, otras series son más simples, pues solo presentan alguno de los componentes y la previsión de ventas requiere menos esfuerzo.
+**Identificar los componentes de una serie temporal es fundamental.** de ello depende que podamos realizar una previsión de ventas más o menos certera. Dicha previsión es más o menos sencilla en función del número de componentes que tenga nuestra serie de ventas. En este sentido, nos podemos encontrar con series temporales complejas que presentan los cuatro componentes y, por tanto, son difíciles de proyectar en el tiempo. Sin embargo, otras series son más simples, pues solo presentan alguno de los componentes y la previsión de ventas requiere menos esfuerzo.
 
 En la práctica, **lo más habitual es distinguir en una serie temporal los componentes de tendencia y estacionalidad.** Aun así, no es suficiente con su identificación, es decir, afirmar que nuestras ventas presentan o no tendencia y/o estacionalidad; también es de gran utilidad su cuantificación para la toma de decisiones.
 
@@ -146,7 +146,7 @@ En la práctica, **lo más habitual es distinguir en una serie temporal los comp
 []{#_Toc122515954 .anchor}6.3. Cuantificación de la tendencia
 :::
 
-La primera identificación de los componentes de una serie temporal en general, y de la tendencia T~t~ en particular, debemos realizarla mediante la simple observación del gráfico de ventas correspondiente a dicha serie temporal.
+La primera identificación de los componentes de una serie temporal en general, y de la tendencia en particular, debemos realizarla mediante la simple observación del gráfico de ventas correspondiente a dicha serie temporal.
 
 La **representación visual** suele darnos una buena información de la **evolución de la serie,** es decir, de **su tendencia.** En este sentido, podemos «describir» la evolución de las ventas pasadas, que pueden presentar un comportamiento creciente, decreciente o estable. No obstante, este método de análisis visual parece insuficiente, ya que solo nos permite describir qué tipo de tendencia tenemos (creciente, decreciente o estable), pero no determinar «cuánta» tendencia tenemos o si nuestra tendencia es mayor o menor que la de otro producto de la competencia, por ejemplo. Por tanto, además de la identificación visual de la tendencia, es recomendable su cuantificación o determinación numérica mediante ecuaciones matemáticas o indicadores.
 
@@ -176,7 +176,7 @@ Figura 3. Suavizado mediante promedio móvil.
 []{#_Toc122515955 .anchor}6.4. Cuantificación de la estacionalidad
 :::
 
-La **estacionalidad o variación estacional** de una serie temporal de ventas es uno de los patrones estadísticos más importantes para mejorar nuestros pronósticos de ventas. Conocer el comportamiento estacional de la demanda de nuestro producto o servicio es fundamental, sobre todo a la hora de **desarrollar tareas de planificación estratégica y anticiparnos así a las necesidades del mercado.** Por ejemplo, conocer los períodos del año en los que nuestro producto o servicio presenta un comportamiento estacional nos permite adaptar nuestra plantilla o requerimiento de materias primas en función de la demanda. De este modo podemos hacer frente a los picos o caídas de ventas que se producen a lo largo del año de un modo más eficiente.
+La **estacionalidadidad o variación estacional** de una serie temporal de ventas es uno de los patrones estadísticos más importantes para mejorar nuestros pronósticos de ventas. Conocer el comportamiento estacional de la demanda de nuestro producto o servicio es fundamental, sobre todo a la hora de **desarrollar tareas de planificación estratégica y anticiparnos así a las necesidades del mercado.** Por ejemplo, conocer los períodos del año en los que nuestro producto o servicio presenta un comportamiento estacional nos permite adaptar nuestra plantilla o requerimiento de materias primas en función de la demanda. De este modo podemos hacer frente a los picos o caídas de ventas que se producen a lo largo del año de un modo más eficiente.
 
 Al igual que ocurre con la tendencia, podemos identificar visualmente el componente estacional de una serie temporal, E~t~, mediante la observación del gráfico de ventas (Figura 4). Sin embargo, lo que nos es realmente útil es su **cuantificación.** La mayoría de las empresas conocen perfectamente cuál es el patrón estacional que presentan las ventas de su producto o servicio. Sin embargo, lo que muchas no son capaces de determinar es «cuánta estacionalidad» tienen; es decir, cuánto más o menos venden en un período concreto respecto al promedio del año.
 
@@ -202,7 +202,7 @@ El cálculo matemático para obtener el índice de variación estacional a parti
 
 Identificar la tendencia y estacionalidad en una serie histórica de ventas, además de para la realización de un análisis *per se,* también nos sirve para **establecer una clasificación de los métodos cuantitativos univariantes de previsión de ventas** en función de si nuestra serie presenta uno u otro de estos componentes o ambos. Esta clasificación nos ayudará a saber qué técnica de previsión debemos utilizar de acuerdo con el comportamiento histórico de nuestras ventas.
 
-::: {custom-style="Título Apartado 2"}
+::: {custom-style="Título de Apartado 2"}
 Series temporales de ventas sin tendencia ni estacionalidad
 :::
 
@@ -384,7 +384,7 @@ Por el contrario, una **diferencia** importante con los métodos ingenuos es que
 Caso práctico 2
 :::
 
-A partir de los datos de ventas representados en la Figura 7, la estimación de ventas para el período «febrero de 2018» empleando la ecuación de la recta y un modelo AR (1) sería como mostramos en las Figuras 11 y 12.
+A partir de los datos de ventas representados en la Figura 7, la estimación de ventas para el período febrero de 2018 empleando la ecuación de la recta y un modelo AR (1) sería como mostramos en las Figuras 11 y 12.
 
 Ambos métodos nos ofrecen un valor estimado de ventas para el mes de febrero de 2018 diferente. Por tanto, recurrimos al cálculo del error de predicción (PEA) para seleccionar el modelo más preciso (Figura 12), ya que el nivel de ajuste (fiabilidad) de los dos modelos es muy alto y similar \[R2= 92,32 % para la recta y R2= 92,27 % para el AR (1)\].
 
@@ -400,7 +400,7 @@ Figura 11. Estimación de ventas mediante la ecuación de una recta.
 Figura 12. Estimación de ventas mediante un AR (1).
 :::
 
-De acuerdo con el criterio del error de predicción medio, elegimos el modelo AR (1) como mejor método de estimación para las ventas del mes de febrero de 2018, ya que arroja el menor PEA (4,0 %). Por tanto, consideramos el valor 11,13 como el dato más probable para las ventas de febrero de 2018.
+De acuerdo con el criterio del error de predicción medio, elegimos el modelo AR (1) como mejor método de estimación para las ventas del mes de febrero de 2018. ya que arroja el menor PEA (4,0 %). Por tanto, consideramos el valor 11,13 como el dato más probable para las ventas de febrero de 2018.
 
 ![t6_imagen13.jpg](tema6_media/image13.jpeg){height="3.0in" width="4.041666666666667in"}
 
