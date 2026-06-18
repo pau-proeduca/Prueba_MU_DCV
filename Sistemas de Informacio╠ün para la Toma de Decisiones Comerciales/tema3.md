@@ -86,7 +86,7 @@ Sistemas de Información para la Toma de Decisiones Comerciales
 []{#_Toc122080910 .anchor}3.1. Introducción y objetivos
 :::
 
-El mundo de los negocios requiere la toma de decisiones estratégicas de forma correcta y oportuna para garantizar el éxito empresarial, especialmente cuanto más competitivos y dinámicos sean los mercados en los que opera la empresa. Para poder llevar a cabo esta actividad es esencial contar con **información adecuada** y **en el momento preciso** que fundamente la toma de decisiones de forma ágil y rápida.
+El mundo de los negocios requiere la toma de decisiones estratégicas de forma correcta y oportuna para garantizar el éxito empresarial, especialmente cuanto más competitivos y dinámicos sean los mercados en que opera la empresa. Para poder llevar a cabo esta actividad es esencial contar con **información adecuada** y **en el momento preciso** que fundamente la toma de decisiones de forma ágil y rápida.
 
 Las **tecnologías de información** juegan un papel muy relevante en este punto dado que permiten la **recolección, almacenamiento y procesamiento de datos** generados por la actividad de la empresa. No obstante, aunque la información en sí misma es muy importante, lo es igualmente saber manejarla e interpretarla. Para esto existen herramientas muy útiles como la inteligencia de negocios, también llamada ***business intelligence.*** Desarrollar correctamente la capacidad de obtener inteligencia de negocio es un factor estratégico que otorga un **mayor poder sobre los datos** y una **mayor confianza** a la hora de la toma de decisiones. Por lo tanto, la inteligencia de negocios supone una importante ventaja competitiva siempre y cuando la empresa logre gestionar el acopio del *big data* —o datos masivos— que genera su actividad, garantizar su calidad y aplicar las técnicas debidas de análisis de datos.
 
@@ -169,7 +169,7 @@ La inteligencia de negocio, por tanto, es el puente para que las empresas puedan
 La inteligencia de negocios contribuye a la toma de decisiones y a la mejora de los procesos organizativos a **tres niveles** fundamentales en la organización:
 
 ::: {custom-style="Viñeta primer nivel"}
-Apoyo a los procesos de negocio a **nivel operativo:** por ejemplo, para registrar las compras de los clientes, tener al día el inventario, la nómina o las compras. Así, la inteligencia de negocio contribuye a la toma de decisiones diarias acerca de las transacciones que se realizan en el funcionamiento ordinario de la actividad de la empresa.
+Apoyo a los procesos de negocio a **nivel operativo:** por ejemplo, para registrar las compras de los clientes, tener al día el inventario, la nómina y las compras. Así, la inteligencia de negocio contribuye a la toma de decisiones diarias acerca de las transacciones que se realizan en el funcionamiento ordinario de la actividad de la empresa.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -206,7 +206,7 @@ El uso adecuado de las herramientas de la inteligencia de negocios puede **marca
 []{#_Toc122080912 .anchor}3.3. *Big data*
 :::
 
-***Big data,* macrodatos** o **datos masivos** es un concepto que hace referencia a conjuntos de datos tan grandes que las aplicaciones informáticas tradicionales de procesamiento de datos no son suficientes para tratar con ellos, pues no disponen de los procedimientos para encontrar patrones repetitivos dentro de esos datos. Por este motivo, se han desarrollado tecnologías y herramientas especializadas capaces de capturar, almacenar y procesar grandes cantidades de datos en tiempo y coste asumibles para una organización. La inteligencia de negocio no se centra en capturar y almacenar estos datos o en someterlos a un procesamiento básico, sino en los procesos de análisis de dichos datos para convertirlos en conocimiento y tomar las decisiones de negocio oportunas (Casas et al., 2019).
+***Big data,* macrodatos** o **datos masivos** es un concepto que hace referencia a conjuntos de datos tan grandes que las aplicaciones informáticas tradicionales de procesamiento de datos no son suficientes para tratarlos, pues no disponen de los procedimientos para encontrar patrones repetitivos dentro de esos datos. Por este motivo, se han desarrollado tecnologías y herramientas especializadas capaces de capturar, almacenar y procesar grandes cantidades de datos en tiempo y coste asumibles para una organización. La inteligencia de negocio no se centra en capturar y almacenar estos datos o en someterlos a un procesamiento básico, sino en los procesos de análisis de dichos datos para convertirlos en conocimiento y tomar las decisiones de negocio oportunas (Casas et al., 2019).
 
 La importancia del *big data* adquiere toda su relevancia si se reflexiona sobre el crecimiento exponencial que ha experimentado la información disponible en el ámbito mundial en los últimos tiempos. Para comprender un poco mejor este fenómeno es preciso tener en cuenta que existen múltiples fuentes en las que se originan los datos. Dichas fuentes, o la **procedencia de los datos,** se puede clasificar en dos grandes categorías:
 
@@ -225,7 +225,7 @@ Ante la avalancha de datos de distinta naturaleza, es fácil comprender que las 
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Velocidad:** los datos se están formando a una velocidad sin precedentes y deben de ser tratados de manera oportuna. La velocidad de análisis requerida por la sociedad actual es una de las características fundamentales de los datos a gran escala. Se trata de datos en constante movimiento, que deben ser procesados a gran velocidad o en tiempo real, ejecutando algoritmos cada vez más complejos en menos tiempo.
+**Velocidad:** los datos se están formando a una velocidad sin precedentes y deben ser tratados de manera oportuna. La velocidad de análisis requerida por la sociedad actual es una de las características fundamentales de los datos a gran escala. Se trata de datos en constante movimiento, que deben ser procesados a gran velocidad o en tiempo real, ejecutando algoritmos cada vez más complejos en menos tiempo.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -346,9 +346,9 @@ La inteligencia de negocio integrada con el SRM contribuye a desarrollar **caden
 CRM como estrategia de negocio
 :::
 
-Aunque el CRM se estudia en profundidad en la asignatura dedicada a este, en este punto es importante repasar la importancia que el CRM tienen dentro de la estrategia de negocio y las implicaciones que tiene el hecho de implantar este sistema en la empresa.
+Aunque el CRM se estudia en profundidad en la asignatura dedicada a este, en este punto es importante repasar la importancia que el CRM tiene dentro de la estrategia de negocio y las implicaciones que tiene el hecho de implantar este sistema en la empresa.
 
-La decisión de implantar o no este tipo de estrategia es un proceso delicado y que puede marcar el futuro de la empresa. Por ello, antes de iniciar su implantación deberemos llevar a cabo un **análisis profundo del propio proyecto,** partiendo de la idea de que no todas las empresas lo necesitan y, dentro de las que sería adecuado implantarlo, no todas lo necesitan con la misma amplitud.
+La decisión de implantar o no este tipo de estrategia es un proceso delicado que puede marcar el futuro de la empresa. Por ello, antes de iniciar su implantación deberemos llevar a cabo un **análisis profundo del propio proyecto,** partiendo de la idea de que no todas las empresas lo necesitan y, dentro de las que sería adecuado implantarlo, no todas lo necesitan con la misma amplitud.
 
 Este análisis no es más que un paso previo y necesario que no debemos obviar y que constituye realizar un análisis de **viabilidad** del propio proyecto, cuya conclusión deberá ser considerada y tenida muy presente a la hora de tomar la decisión final.
 
@@ -401,23 +401,23 @@ Por último, desde el punto de vista del propio análisis de viabilidad de este 
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Informar y atraer:** si la empresa, así como sus productos o servicios, tiene una posición relevante en el mercado, el CRM será beneficios. En otro caso, será un obstáculo difícilmente salvable.
+**Informar y atraer:** si la empresa, así como sus productos o servicios, tiene una posición relevante en el mercado, el CRM será beneficioso. En otro caso, será un obstáculo difícilmente salvable.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Generar ventas:** si existen importantes dificultades internas que constituyan una dificultad insalvable, será motivo suficiente para desechar esta opción.
+**Generar ventas:** si existen importantes dificultades internas que constituyan un obstáculo insalvable, será motivo suficiente para desechar esta opción.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Satisfacer las necesidades de los clientes:** si la empresa está orientada al producto y no al cliente, la posibilidad de cambio o no en esta orientación será un aspecto que tener presente a la hora de tomar una decisión.
+**Satisfacer las necesidades de los clientes:** si la empresa está orientada al producto en lugar de al cliente, la posibilidad de cambio o no en esta orientación será un aspecto que tener presente a la hora de tomar una decisión.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Fidelizar a los clientes:** si por razones de negocio existen o no razones por las que los clientes puedan o no repetir la compra realizada, deberemos plantearnos la necesidad real de este tipo de estrategias.
+**Fidelizar a los clientes:** si por razones de negocio existen razones para que los clientes puedan repetir la compra realizada, deberemos plantearnos la necesidad real de este tipo de estrategias.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Desarrollar a los clientes:** una estrategia CRM es más útil cuanto más probable sea la posibilidad de desarrollar a los clientes en el entorno de nuestro negocio. Si esta posibilidad no existe, no tendrá sentido emprender este camino.
+**Desarrollar a los clientes:** una estrategia CRM es más útil cuanta más probable sea la posibilidad de desarrollar a los clientes en el entorno de nuestro negocio. Si esta posibilidad no existe, no tendrá sentido emprender este camino.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -428,7 +428,7 @@ Por último, desde el punto de vista del propio análisis de viabilidad de este 
 Los principales sistemas de CRM del mercado
 :::
 
-La Figura 4 muestra los CRM que tuvieron mayor presencia en el mercado en 2021. Como se puede apreciar, los CRM que lideran el mercado son Salesforce, Oracle, Dynamics 365 de Microsoft y SugarCRM.
+La Figura 4 muestra los CRM que tuvieron mayor presencia en el mercado en 2021. Como se puede apreciar, los CRM que lideran el mercado son Salesforce, Oracle, Dynamics 365 de Microsoft y SugarCRM..
 
 En un plano distinto encontramos a HubSpot, que trabaja mucho por tener una buena usabilidad y facilitar la experiencia de usuarios con menos técnica.
 
@@ -448,7 +448,7 @@ Aunque HubSpot es un CRM relativamente nuevo en el mercado, se ha hecho un hueco
 
 Cuenta con una plataforma de soporte técnico, centro de conocimiento y certificaciones.
 
-Está más enfocado a negocios pequeños y medianos. Esta herramienta es gratuita, pero para tener acceso a funcionalidades más avanzadas, necesitaremos la versión *premium.*
+Está más enfocado a negocios pequeños y medianos.. Esta herramienta es gratuita, pero para tener acceso a funcionalidades más avanzadas, necesitaremos la versión *premium.*
 
 ::: {custom-style="Título Apartado 2"}
 Salesforce
@@ -464,7 +464,7 @@ Esta fortaleza, al mismo tiempo, hace que la plataforma sea más compleja de pro
 Zoho
 :::
 
-Es un CRM que está en la nube y está dirigido a pequeñas empresas que no pueden permitirse uno de pago. Es gratuito para tres usuarios, a partir de ahí sí tiene coste.
+Es un CRM en la nube dirigido a pequeñas empresas que no pueden permitirse uno de pago. Es gratuito para tres usuarios, a partir de ahí sí tiene coste.
 
 Algunas desventajas son que no todo está en español y la atención al cliente tiene áreas de mejora.
 
@@ -474,7 +474,7 @@ Zoho tiene una mayor presencia en Estados Unidos y su principal fortaleza es la 
 Dynamics 365 de Microsoft
 :::
 
-Este CRM está dirigido a empresas más grandes y especialmente al uso por parte de directivos y puestos de gerencias. Destaca por su enfoque en finanzas y operaciones.
+Este CRM está dirigido a empresas más grandes y especialmente para el uso por parte de directivos y puestos de gerencias. Destaca por su enfoque en finanzas y operaciones.
 
 La interfaz es completa y poco intuitiva, aunque una de sus grandes ventajas es que está integrada con el resto del *software* de Microsoft.
 
@@ -484,7 +484,7 @@ Zendesk
 
 Ofrece un *software* muy simple pero potente a la hora de gestionar *leads.* Es intuitivo y fácil de manejar. En ocasiones, sufre fallos técnicos que pueden afectar al flujo de trabajo.
 
-Tiene una primera versión gratuita y, como la mayoría, para acceder a funcionalidades más avanzadas hay que pagar una cuota. Indicado para empresas pequeñas.
+Tiene una primera versión gratuita y, como la mayoría, para acceder a funcionalidades más avanzadas, hay que pagar una cuota.. Indicado para empresas pequeñas.
 
 ::: {custom-style="Título Apartado 2"}
 Oracle Sales Cloud
@@ -494,7 +494,7 @@ Este CRM funciona en la nube y está especialmente enfocado en mejorar la produc
 
 Además de las funciones básicas de almacenamiento de datos, ofrece la posibilidad de personalizar el *dashboard* de cada uno de los usuarios y sistematizar las diferentes fases que deben seguir para conseguir la venta.
 
-Comparado con otros CRM más modernos, su interfaz se ha quedado obsoleta.
+Comparado con otros CRM más modernos, su interfaz se ha quedado obsoleta..
 
 ::: {custom-style="Titulo Apartado 1"}
 []{#_Toc122080915 .anchor}3.6. Referencias bibliográficas
@@ -621,7 +621,7 @@ Las 6V son: volumen, velocidad, variedad, veracidad, valor y volatilidad.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Las normas de calidad de los datos son las ISO:
+Las normas de calidad de los datos son las normas ISO:
 :::
 
 > A. 9000.
@@ -633,7 +633,7 @@ Las normas de calidad de los datos son las ISO:
 > D. 14 000.
 
 ::: {custom-style="Feedback"}
-Las ISO 9000 hacen referencia a los sistemas de calidad; las ISO 27 000, a la protección de datos; y las ISO 14 000, al medioambiente.
+Las normas ISO 9000 hacen referencia a los sistemas de calidad; las normas ISO 27 000, a la protección de datos; y las normas ISO 14 000, al medioambiente.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -649,7 +649,7 @@ La diferencia del BI con el *data mining* es la tecnología: los principios se m
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-El proceso de almacenamiento y tratamiento de procesos de datos ELT requiere más capacidad de computación que el proceso ETL.
+El proceso de almacenamiento y tratamiento de datos ELT requiere más capacidad de computación que el proceso ETL.
 :::
 
 > A. Falso.
@@ -661,7 +661,7 @@ El proceso ELT requiere mayor capacidad de computación, ya que necesita ser cap
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Selecciona la afirmación más correcta:
+Selecciona la afirmación más correcta.
 :::
 
 > A. La función del CRM es acumular los datos de los clientes.
