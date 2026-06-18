@@ -26,7 +26,7 @@ Tema 4
 Publicidad
 :::
 
-::: {custom-style="Título Asignatura"}
+::: {custom-style="Título de la Asignatura"}
 Estrategia de Comunicación Comercial Integral
 :::
 
@@ -86,7 +86,7 @@ Estrategia de Comunicación Comercial Integral
 []{#_Toc99719436 .anchor}4.1. Introducción y objetivos
 :::
 
-La publicidad es probablemente la herramienta de comunicación que más ha evolucionado en los últimos años. El avance tecnológico, así como la incorporación de nuevas tecnologías de la información y de la comunicación, ha dado lugar a la aparición de nuevos medios y soportes en la herramienta publicidad. Tradicionalmente, la publicidad estaba representada principalmente por los medios de publicidad convencionales y masivos como la televisión, la radio, la prensa o la publicidad exterior. Sin embargo, actualmente, los medios no convencionales, como la publicidad a través de aplicaciones móviles, redes sociales, blogs y la utilización de herramientas SEO y SEM, están superando a las formas tradicionales de publicidad. Uno de los principales motivos de este cambio viene dado por la existencia de un gran número de dispositivos móviles que permiten el acceso directo a Internet, como *smartphones*, *tablets*, relojes inteligentes o portátiles, que han modificado el comportamiento de un consumidor pasivo a un consumidor proactivo. Es decir, el consumidor ahora busca información sin esperar a que le llegue a través de los medios de publicidad masivos.
+La publicidad es probablemente la herramienta de comunicación que más ha evolucionado en los últimos años. El avance tecnológico, así como la incorporación de nuevas tecnologías de la información y de la comunicación, ha dado lugar a la aparición de nuevos medios y soportes en la herramienta de publicidad. Tradicionalmente, la publicidad estaba representada principalmente por los medios de publicidad convencionales y masivos como la televisión, la radio, la prensa o la publicidad exterior. Sin embargo, actualmente, los medios no convencionales, como la publicidad a través de aplicaciones móviles, redes sociales, blogs y la utilización de herramientas SEO y SEM, están superando a las formas tradicionales de publicidad. Uno de los principales motivos de este cambio viene dado por la existencia de un gran número de dispositivos móviles que permiten el acceso directo a Internet, como *smartphones*, *tablets*, relojes inteligentes o portátiles, que han modificado el comportamiento de un consumidor pasivo a un consumidor proactivo. Es decir, el consumidor ahora busca información sin esperar a que le llegue a través de los medios de publicidad masivos.
 
 Así, en este tema se explica la importancia del **análisis de los medios publicitarios convencionales y no convencionales,** profundizando en los medios disponibles en cada caso.
 
@@ -113,7 +113,7 @@ La publicidad es una forma pagada de comunicación impersonal y unidireccional t
 En términos generales, la publicidad se utiliza para promocionar bienes, servicios, ideas, imágenes, temas, personas y cualquier otra cosa que las organizaciones quieran publicitar o fomentar. Principalmente, la publicidad puede clasificarse en función del objetivo que persigue la organización, dando lugar a diferentes tipos de publicidad (Belch et al., 2019):
 
 ::: {custom-style="Viñeta primer nivel"}
-La **publicidad institucional** promueve imágenes e ideas que pueden utilizarse para crear o mantener una imagen organizativa. Principalmente, la publicidad institucional tiene por objetivo crear una visión más favorable de una organización a las partes interesadas, como los accionistas o el público en general.
+La **publicidad institucional** promueve imágenes e ideas que pueden utilizarse para crear o mantener una imagen organizativa. Principalmente, la publicidad institucional tiene como objetivo crear una visión más favorable de una organización para las partes interesadas, como los accionistas o el público en general.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -128,13 +128,13 @@ Sin embargo, la **publicidad competitiva** intenta estimular la demanda de una m
 []{#_Toc99719438 .anchor}4.3. Publicidad convencional
 :::
 
-En la actualidad, los medios publicitarios convencionales están siendo superados, cada vez en mayor medida, por los medios no convencionales. Los cambios en el entorno y el avance de las tecnologías de la información y la comunicación (TIC) han provocado una disminución de la inversión por parte de las organizaciones en publicidad convencional. La publicidad convencional sobresale por utilizar medios de comunicación masiva, unidireccionales e impersonales, usados tradicionalmente, como la televisión, la radio, la prensa y la publicidad exterior.
+En la actualidad, los medios publicitarios convencionales están siendo superados cada vez en mayor medida por los medios no convencionales. Los cambios en el entorno y el avance de las tecnologías de la información y la comunicación (TIC) han provocado una disminución de la inversión por parte de las organizaciones en publicidad convencional. La publicidad convencional sobresale por utilizar medios de comunicación masiva, unidireccionales e impersonales, usados tradicionalmente, como la televisión, la radio, la prensa y la publicidad exterior.
 
 ::: {custom-style="Título Apartado 2"}
 Televisión
 :::
 
-La televisión ha sido el medio audiovisual por excelencia para informar, persuadir o recordar el valor de un producto u organización a sus públicos objetivos, utilizando sonidos, colores e imágenes en movimiento. Debido a su alta tasa de penetración en todos los hogares y bajo coste por impacto, es el medio más utilizado por las grandes organizaciones para enviar información a un gran número de consumidores heterogéneos. La televisión utiliza como soportes publicitarios las cadenas públicas o privadas, (por ejemplo, Antena 3 TV), autonómicas (por ejemplo, CMM Castilla-La Mancha), locales (ImásTV) o de pago (Movistar + o Vodafone TV).
+La televisión ha sido el medio audiovisual por excelencia para informar, persuadir o recordar el valor de un producto u organización a sus públicos objetivo, utilizando sonidos, colores e imágenes en movimiento. Debido a su alta tasa de penetración en todos los hogares y bajo coste por impacto, es el medio más utilizado por las grandes organizaciones para enviar información a un gran número de consumidores heterogéneos. La televisión utiliza como soportes publicitarios las cadenas públicas o privadas, (por ejemplo, Antena 3 TV), autonómicas (por ejemplo, CMM Castilla-La Mancha), locales (ImásTV) o de pago (Movistar + o Vodafone TV).
 
 ::: {custom-style="Cuadro enlace"}
 Sabías que…
@@ -210,7 +210,7 @@ Fiztgerald, T. (2018). Wow: Millennials watch more online vídeo than traditiona
 Radio
 :::
 
-La radio es el único medio de comunicación masiva tradicional que no utiliza elementos visuales para transmitir el mensaje. Para la distribución de mensajes publicitarios en radio, existen un gran número de emisoras que se pueden diferenciar en función de si ofrecen una programación generalista, como las emisoras Onda Cero o SER, específica de una temática, como Cadena 100 o Radio Intereconomía, o mixtas, habitualmente, radios locales. Las formas publicitarias más habituales en radio son las cuñas, el patrocinio y las ráfagas. Además, la radio tiene muchas **ventajas** sobre otros medios publicitarios, entre las que destacan las siguientes (Andrews y Shimp, 2017):
+La radio es el único medio de comunicación masiva tradicional que no utiliza elementos visuales para transmitir el mensaje. Para la distribución de mensajes publicitarios en radio, existen un gran número de emisoras que se pueden diferenciar en función de si ofrecen una programación generalista, como las emisoras Onda Cero o SER, específica de una temática, como Cadena 100 o Radio Intereconomía, o mixtas, habitualmente radios locales. Las formas publicitarias más habituales en radio son las cuñas, el patrocinio y las ráfagas. Además, la radio tiene muchas **ventajas** sobre otros medios publicitarios, entre las que destacan las siguientes (Andrews y Shimp, 2017):
 
 ::: {custom-style="Viñeta primer nivel"}
 **Coste y eficiencia**. Una de las principales fortalezas de la radio como medio publicitario es su bajo coste.
