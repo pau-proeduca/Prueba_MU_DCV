@@ -86,7 +86,7 @@ Estrategia de Comunicación Comercial Integral
 []{#_Toc633678 .anchor}7.1. Introducción y objetivos
 :::
 
-Este tema tiene como finalidad examinar exhaustivamente las propiedades y características de otro de los elementos que compone el mix de la comunicación: la venta personal. La venta personal es una herramienta de comunicación que ha experimentado un cambio de orientación durante las últimas décadas, pasando de un enfoque centrado únicamente en las ventas y en el beneficio del vendedor a una perspectiva más relacional basada en satisfacer las necesidades del vendedor y del consumidor conjuntamente, manteniendo una relación a largo plazo.
+Este tema tiene como finalidad examinar exhaustivamente las propiedades y características de otro de los elementos que compone el mix de la comunicación: la venta personal. La venta personal es una herramienta de comunicación que ha experimentado un cambio de orientación durante las últimas décadas, pasando de un enfoque centrado únicamente en las ventas y en el beneficio del vendedor a una perspectiva más relacional basada en satisfacer las necesidades del vendedor y del consumidor conjuntamente, manteniendo una relación a largo plazo
 
 La venta personal es considerada como un medio de comunicación interpersonal que permite la creación de relaciones duraderas entre el vendedor y los consumidores, la generación y cierre de ventas. Además, la venta personal permite la obtención de un valioso *feedback* para la organización que puede utilizar para la toma de posteriores decisiones organizacionales. Por este motivo, es importante entender cómo funciona el proceso de venta y sus características como herramienta de comunicación.
 
@@ -158,7 +158,7 @@ Berryhill, J. (2021). *What happens when relationship-based selling goes digital
 []{#_Toc633680 .anchor}7.3. Características y proceso de la venta personal
 :::
 
-Durante las últimas décadas, la venta personal ha experimentado un cambio de orientación pasando de un enfoque tradicional, donde el objetivo únicamente era generar ventas, a un enfoque más relacional que además de realizar la venta, tiene como objetivo establecer relaciones con los consumidores, durante y después de realizar la transacción (véase la Figura 1).
+Durante las últimas décadas, la venta personal ha experimentado un cambio de orientación, pasando de un enfoque tradicional, donde el objetivo únicamente era generar ventas, a un enfoque más relacional que, además de realizar la venta, tiene como objetivo establecer relaciones con los consumidores, durante y después de realizar la transacción (véase la Figura 1).
 
 Desde el punto de vista **tradicional,** la venta personal se realizaba con el objetivo de favorecer únicamente los intereses del vendedor. Así, las características de este enfoque incluían tácticas de venta de alta presión, poco esfuerzo por entender las necesidades y pensamientos del consumidor y escaso seguimiento posventa y de atención al cliente. A pesar de estas características, este enfoque sigue siendo usado por algunas organizaciones, principalmente, cuando operan en un entorno con una alta competencia y márgenes de beneficios muy estrechos.
 
@@ -245,11 +245,11 @@ El desarrollo de las tecnologías de la información y comunicación ha proporci
 :::
 
 ::: {custom-style="Ejemplos"}
-El incremento de dispositivos móviles y uso de las redes sociales está cambiado el proceso de venta. Cada vez son más los consumidores que buscan información y ayuda a través de los recursos sociales y *online* antes de comprar un producto o servicio. Así, los consumidores tienen mayor control sobre el proceso de compra que repercute en las actuaciones de las organizaciones.
+El incremento de dispositivos móviles y el uso de las redes sociales están cambiando el proceso de venta. Cada vez son más los consumidores que buscan información y ayuda a través de los recursos sociales y *online* antes de comprar un producto o servicio. Así, los consumidores tienen mayor control sobre el proceso de compra que repercute en las actuaciones de las organizaciones.
 :::
 
 ::: {custom-style="Ejemplos"}
-Para responder a este entorno digital, las organizaciones están reorientando su proceso de venta, aumentando su presencia en medios sociales, foros digitales o blogs. Las organizaciones utilizan habitualmente diversas herramientas digitales que controlan los intercambios *online* para conocer las nuevas tendencias, identificar los clientes potenciales y conocer las necesidades y deseos de los consumidores. En este sentido, las organizaciones pueden desarrollar una lista de consumidores potenciales a partir de bases de datos *online* y páginas de redes sociales como LinkedIn.
+Para responder a este entorno digital, las organizaciones están reorientando su proceso de venta, aumentando su presencia en medios sociales, foros digitales y blogs. Las organizaciones utilizan habitualmente diversas herramientas digitales que controlan los intercambios *online* para conocer las nuevas tendencias, identificar los clientes potenciales y conocer las necesidades y deseos de los consumidores. En este sentido, las organizaciones pueden desarrollar una lista de consumidores potenciales a partir de bases de datos *online* y páginas de redes sociales como LinkedIn.
 :::
 
 ::: {custom-style="Ejemplos"}
@@ -280,13 +280,13 @@ Solo el 7 % de la información que se recibe son palabras. El resto es comunicac
 []{#_Toc633681 .anchor}7.4. Determinantes del rendimiento del personal de ventas
 :::
 
-Para determinar el rendimiento del personal de ventas, existen una serie de elementos que permiten identificar el desempeño de los vendedores en el proceso de venta como, por ejemplo, la adaptabilidad de vendedor o el nivel de habilidad. En la Figura 2, se exponen los principales factores que definen el rendimiento del personal de ventas y que se explican a continuación más detalladamente.
+Para determinar el rendimiento del personal de ventas, existen una serie de elementos que permiten identificar el desempeño de los vendedores en el proceso de venta, como, por ejemplo, la adaptabilidad del vendedor o el nivel de habilidad. En la Figura 2, se exponen los principales factores que definen el rendimiento del personal de ventas y que se explican a continuación más detalladamente.
 
 ::: {custom-style="Título Apartado 2"}
 Actitud
 :::
 
-La capacidad de un individuo para realizar las tareas relativas a la venta personal depende en gran medida de su actitud, que se basa en sus intereses, su inteligencia y en las características de personalidad de cada vendedor. Debido a que los vendedores son diferentes y además desarrollan funciones diferentes, algunas personas se adaptan mejor a un tipo de trabajo de ventas que a otro. Por ejemplo, los puestos técnicos de ventas requieren personas con una fuerte capacidad analítica y los conocimientos técnicos necesarios para explicar a los consumidores las características complejas de los productos. Sin embargo, la venta comercial requiere individuos que tengan buenas habilidades interpersonales y sean altamente adaptables a cualquier tipo de situación, ya que se reúnen con muchos tipos diferentes de consumidores.
+La capacidad de un individuo para realizar las tareas relativas a la venta personal depende en gran medida de su actitud, que se basa en sus intereses, su inteligencia y en las características de personalidad de cada uno de los vendedores. Debido a que los vendedores son diferentes y además desarrollan funciones diferentes, algunas personas se adaptan mejor a un tipo de trabajo de ventas que a otro. Por ejemplo, los puestos técnicos de ventas requieren personas con una fuerte capacidad analítica y los conocimientos técnicos necesarios para explicar a los consumidores las características complejas de los productos. Sin embargo, la venta comercial requiere individuos que tengan buenas habilidades interpersonales y sean altamente adaptables a cualquier tipo de situación, ya que se reúnen con muchos tipos diferentes de consumidores.
 
 En términos generales, es necesario destacar que, independientemente del tipo de puesto de ventas, todos los vendedores deben estar orientados al consumidor y mostrar cierta empatía con él, es decir, no tener una visión solo en términos de la propia perspectiva del vendedor.
 
@@ -300,7 +300,7 @@ Figura 2. Determinantes del rendimiento del personal de ventas. Fuente: adaptado
 Nivel de habilidad
 :::
 
-El nivel de habilidad se refiere a la habilidad aprendida de un individuo para realizar las tareas de venta necesarias, a diferencia de la actitud, que es una cuestión más referente a una habilidad nativa. Estas habilidades incluyen lo siguiente (Andrews y Shimps, 2017):
+El nivel de habilidad se refiere a la habilidad aprendida de un individuo para realizar las tareas de venta necesarias, a diferencia de la actitud, que es una cuestión más referida a una habilidad nativa. Estas habilidades incluyen lo siguiente (Andrews y Shimps, 2017):
 
 ::: {custom-style="Viñeta primer nivel"}
 **Habilidades de ventas**, por ejemplo, saber cómo hacer una presentación de ventas.
@@ -318,13 +318,13 @@ El nivel de habilidad se refiere a la habilidad aprendida de un individuo para r
 **Habilidades técnicas** **o de conocimiento**, por ejemplo, el conocimiento sobre las características, el rendimiento y los beneficios de un producto.
 :::
 
-Estas habilidades son el resultado de la preparación educativa del vendedor, pero también se aprenden y se fomentan en el trabajo de personal de ventas.
+Estas habilidades son el resultado de la preparación educativa del vendedor, pero también se aprenden y se fomentan en el trabajo del personal de ventas.
 
 ::: {custom-style="Título Apartado 2"}
 Nivel de motivación
 :::
 
-El nivel de motivación se refiere a la cantidad de tiempo y energía que una persona está dispuesta a dedicar a realizar tareas y actividades asociadas con un trabajo. Estas tareas suelen incluir la gestión de la información de ventas, la llamada a nuevos consumidores potenciales, la creación de nuevas presentaciones de ventas o el seguimiento de las ventas, entre otras.
+El nivel de motivación se refiere a la cantidad de tiempo y energía que una persona está dispuesta a dedicar a realizar tareas y actividades asociadas con su trabajo. Estas tareas suelen incluir la gestión de la información de ventas, la llamada a nuevos consumidores potenciales, la creación de nuevas presentaciones de ventas o el seguimiento de las ventas, entre otras.
 
 Es importante destacar que el nivel de motivación está relacionado recíprocamente con el rendimiento del vendedor. Es decir, la motivación es un factor determinante del rendimiento, pero también está determinada por el rendimiento ya que, habitualmente, la motivación del vendedor aumenta a medida que se obtienen resultados positivos.
 
@@ -332,13 +332,13 @@ Es importante destacar que el nivel de motivación está relacionado recíprocam
 Percepción de roles
 :::
 
-Para poder realizar un trabajo adecuado es necesario que los vendedores tengan bien definidos sus roles. Un vendedor está definido por personas tanto internas de la organización (gerentes o directores de venta) como externas (familia o consumidores) que persiguen objetivos diferentes. Por lo tanto, en ocasiones, un vendedor se enfrenta a un conflicto de roles que perjudica su rendimiento de ventas. Por ejemplo, un consumidor puede recriminar al vendedor un precio o una concesión especial que está en contra de la política de la organización. Los vendedores están capacitados para satisfacer las necesidades de los consumidores, pero también tienen que seguir la política de la organización. Además, en ocasiones, la presión del vendedor puede influir en su vida familiar y repercutir negativamente en su rendimiento en la organización.
+Para poder realizar un trabajo adecuado es necesario que los vendedores tengan bien definidos sus roles. Un vendedor está definido por personas tanto internas de la organización (gerentes o directores de venta) como externas (familia o consumidores) que persiguen objetivos diferentes. Por lo tanto, en ocasiones, un vendedor se enfrenta a un conflicto de roles que perjudica su rendimiento en las ventas. Por ejemplo, un consumidor puede recriminar al vendedor un precio o una concesión especial que está en contra de la política de la organización. Los vendedores están capacitados para satisfacer las necesidades de los consumidores, pero también tienen que seguir la política de la organización. Además, en ocasiones, la presión del vendedor puede influir en su vida familiar y repercutir negativamente en su rendimiento en la organización.
 
 ::: {custom-style="Título Apartado 2"}
 Características personales
 :::
 
-Otro factor determinante del rendimiento del vendedor son las características personales del individuo. La edad, el aspecto, la forma de vestir, la raza y el sexo son algunas de las características personales que se espera que afecten al rendimiento de las ventas. En muchas ocasiones, estos factores personales son claves para determinar el rendimiento de las ventas. Por ejemplo, un vendedor con una mala imagen física puede repercutir negativamente en la compra de un producto por parte del consumidor, ya que transmite una mayor inseguridad y desconfianza que un vendedor con una buena presencia física.
+Otro factor determinante del rendimiento del vendedor son las características personales del individuo. La edad, el aspecto, la forma de vestir, la raza y el sexo son algunas de las características personales que se espera que afecten el rendimiento de las ventas. En muchas ocasiones, estos factores personales son claves para determinar el rendimiento de las ventas. Por ejemplo, un vendedor con una mala imagen física puede repercutir negativamente en la compra de un producto por parte del consumidor, ya que transmite una mayor inseguridad y desconfianza que un vendedor con una buena presencia física.
 
 ::: {custom-style="Título Apartado 2"}
 Adaptabilidad
@@ -422,7 +422,7 @@ Para las organizaciones, la asignación de recursos a la venta personal y a los 
 []{#_Toc633683 .anchor}7.6. Referencias bibliográficas
 :::
 
-Andrews, J. C. y Shimp, T.A. (2017). *Advertising, Promotion, and Other Aspects of Integrated Marketing Communications*. South-Western: Cengage.
+Andrews, J. C. y Shimp, T. A. (2017). *Advertising, Promotion, and Other Aspects of Integrated Marketing Communications*. South-Western: Cengage.
 
 Belch, G. y Belch, M. (2024). *Advertising and Promotion: An Integrated Marketing Communications Perspective.* McGraw-Hill (Thirteenth Edition).
 
@@ -581,7 +581,7 @@ Si el vendedor insiste de forma persuasiva, puede obtener un resultado negativo,
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-En la última etapa del proceso de venta personal, la disonancia cognitiva se produce porque el consumidor experimenta una ansiedad posventa que ocurre especialmente cuando se compran productos de consumo no duradero.
+En la última etapa del proceso de venta personal, la disonancia cognitiva se produce porque el consumidor experimenta una ansiedad posventa que ocurre especialmente cuando se compran productos de consumo duradero.
 :::
 
 > A. Verdadero.
@@ -609,7 +609,7 @@ La experiencia del vendedor puede influir en la mejora sus habilidades como vend
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Cuando un vendedor tiene una buena capacidad para la resolución de los conflictos que pueden desarrollarse durante la negociación de la venta de un producto, se considera que el vender tiene una (…)
+Cuando un vendedor tiene una buena capacidad para la resolución de los conflictos que pueden desarrollarse durante la negociación de la venta de un producto, se considera que el vendedor tiene una (…)
 :::
 
 > A. Habilidad de comunicación.
