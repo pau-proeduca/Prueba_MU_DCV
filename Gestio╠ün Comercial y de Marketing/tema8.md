@@ -47,7 +47,7 @@ Gestión Comercial y de Marketing
 :::
 
 ::: {custom-style="toc 2"}
-[8.2. Decisiones de localización de la empresas](#_Toc459888456)
+[8.2. Decisiones de localización de las empresas](#_Toc459888456)
 :::
 
 ::: {custom-style="toc 2"}
@@ -105,7 +105,7 @@ Comprender la importancia de la comunicación de las redes comerciales.
 :::
 
 ::: {custom-style="Titulo Apartado 1"}
-[]{#_Toc459888456 .anchor}8.2. Decisiones de localización de la empresas
+[]{#_Toc459888456 .anchor}8.2. Decisiones de localización de las empresas
 :::
 
 Las empresas deben tener en cuenta los cambios en el **entorno dinámico** de marketing, así como los cambios competitivos y demográficos como base para desarrollar un **plan de localización estratégica**. El procedimiento de toma de decisiones sobre la localización de la empresa implica un modelo que evalúe la conveniencia de la ubicación, un criterio de selección entre los sitios alternativos, y un análisis que favorezca el uso y aplicación de las nuevas tecnologías. Las decisiones de localización forman parte del proceso de formulación estratégica de la empresa. Una buena selección puede contribuir al cumplimiento de los objetivos empresariales, mientras que una localización desacertada puede conllevar un desempeño inadecuado de las operaciones. Según Thomas y Segel (2011), dado que las **decisiones de localización** no son fácilmente reversibles porque son a **largo plazo**, se señalan las decisiones en varias etapas para determinar la ubicación óptima:
@@ -136,17 +136,17 @@ Por otra parte, además de las decisiones sobre la localización de la empresa, 
 ¿Qué tipo de instalaciones se necesitan?, ¿qué tamaño han de tener?, ¿dónde deben estar ubicadas? y ¿cuál debe ser la distribución interna de los elementos?
 :::
 
-Tradicionalmente, la mayoría de los enfoques utilizados para tomar decisiones sobre la localización de las empresas se han basado en un contexto nacional. Sin embargo, con la globalización del siglo XXI cada vez más se considera el **contexto internacional**. En cualquier caso, Zentes, Morschett y Schramm-Klein (2017) que la evaluación y selección del mercado sea el primer paso en la localización, teniendo en cuenta el riesgo y el control del mismo.
+Tradicionalmente, la mayoría de los enfoques utilizados para tomar decisiones sobre la localización de las empresas se han basado en un contexto nacional. Sin embargo, con la globalización del siglo XXI cada vez más se considera el **contexto internacional**. En cualquier caso, Zentes, Morschett y Schramm-Klein (2017) que la evaluación y la selección del mercado sean el primer paso en la localización, teniendo en cuenta el riesgo y el control del mismo.
 
 La importancia de las decisiones sobre la localización tiene su justificación en dos aspectos fundamentales. El primero se refiere a la cantidad de **recursos financieros** **a largo plazo que quedarían inmovilizados**, el tiempo y el esfuerzo empleados. El segundo hace referencia a la **capacidad competitiva de la empresa**, es decir, una decisión acertada puede favorecer el desarrollo de las operaciones de una manera más competitiva y más eficiente.
 
-Las áreas que deben estar informadas de las decisiones de localización son diversas: además del área de operaciones, también afectan a las áreas comercial, financiera o recursos humanos, entre otras. Los efectos de una decisión incorrecta no son siempre los mismos y no están en los manuales del buen funcionamiento de una empresa y depende del tipo de producto (bien tangible o servicio). Por ejemplo, si es un servicio, debe buscarse la proximidad; mientras que si es un bien tangible deben vigilarse la distancia y el tiempo de entrega. Además, los costes también se en influidos por la localización (por ejemplo, la mano de obra o la distribución y el transporte).
+Las áreas que deben estar informadas de las decisiones de localización son diversas: además del área de operaciones, también afectan a las áreas comercial, financiera o recursos humanos, entre otras. Los efectos de una decisión incorrecta no son siempre los mismos y no están en los manuales del buen funcionamiento de una empresa, y depende del tipo de producto (bien tangible o servicio). Por ejemplo, si es un servicio, debe buscarse la proximidad; mientras que si es un bien tangible deben vigilarse la distancia y el tiempo de entrega. Además, los costes también se ven influidos por la localización (por ejemplo, la mano de obra o la distribución y el transporte).
 
 ::: {custom-style="Titulo Apartado 1"}
 []{#_Toc459888457 .anchor}8.3. Decisiones de selección del canal e intermediarios
 :::
 
-Un canal de distribución se encarga de trasladar los bienes desde los productores hasta los consumidores solucionando las desviaciones que se producen entre la fabricación del producto y el momento y lugar donde el consumidor necesita o desea el producto. Para ello se pueden utilizar actividades como el almacenamiento y el transporte, que constituyen un flujo de actividad desde la empresa hacia el cliente, o actividades como los pedidos y los pagos, que constituyen un flujo desde los clientes hacia la organización. Por otro lado, según Kotler y Armstrong (2018) y Zentes, Morschett, y Schramm-Klein (2017) las actividades que incluyen información, negociación, finanzas y asunción de riesgos ocurren en ambas direcciones.
+Un canal de distribución se encarga de trasladar los bienes desde los productores hasta los consumidores solucionando las desviaciones que se producen entre la fabricación del producto y el momento y lugar donde el consumidor necesita o desea el producto. Para ello se pueden utilizar actividades como el almacenamiento y el transporte, que constituyen un flujo de actividad desde la empresa hacia el cliente; o actividades como los pedidos y los pagos, que constituyen un flujo desde los clientes hacia la organización. Por otro lado, según Kotler y Armstrong (2018) y Zentes, Morschett, y Schramm-Klein (2017) las actividades que incluyen información, negociación, finanzas y asunción de riesgos ocurren en ambas direcciones.
 
 La cuestión en este punto es analizar quién llevará a cabo las **funciones propias del canal**, que tienen tres características en común: consumen recursos, a menudo se pueden realizar mejor a través de la especialización, y pueden realizarse por distintos miembros del canal. Por ejemplo, delegar algunas funciones a intermediarios reduce los costes y los precios, aunque el intermediario debe añadir un cargo por su trabajo.
 
@@ -162,7 +162,7 @@ De este modo, si los intermediarios son más eficientes que el fabricante, los p
 Longitud del canal
 :::
 
-Como punto de partida debe considerarse que el productor y el cliente final forman parte de cada canal y se utilizan niveles intermedios para diseñar la longitud de un canal. Teniendo en cuenta estas premisas se distinguen tres tipos básicos de canales, atendiendo a su longitud: directo, corto y largo (ver la Figura 1).
+Como punto de partida, debe considerarse que el productor y el cliente final forman parte de cada canal, y se utilizan niveles intermedios para diseñar la longitud de un canal. Teniendo en cuenta estas premisas se distinguen tres tipos básicos de canales, atendiendo a su longitud: directo, corto y largo (ver la Figura 1).
 
 Un canal de nivel cero, también llamado **canal directo**, consiste en un fabricante que vende directamente al cliente final y no existen intermediarios que ayuden en la venta del producto. Los principales ejemplos son la venta por correo, la venta online, la venta por televisión, y las tiendas que son propiedad de los fabricantes. Actualmente, muchas empresas venden directamente a los clientes finales mediante *e-commerce*, a través de catálogos o abriendo tiendas físicas. Este tipo de canal permite un mayor control y una relación directa con el público objetivo.
 
@@ -179,7 +179,7 @@ PuroMarketing (2018). Directo al consumidor: cómo las marcas eliminan al *retai
 [[https://www.puromarketing.com/13/31374/directo-consumidor-como-marcas-eliminan-retail-abren-asi-nueva-estrategia-marketing.html]{.hyperlink custom-style="Hyperlink"}](https://www.puromarketing.com/13/31374/directo-consumidor-como-marcas-eliminan-retail-abren-asi-nueva-estrategia-marketing.html)
 :::
 
-En los mercados industriales es habitual utilizar canales cortos o directos debido a que el número de compradores es reducido y están localizados, mientras que los mercados de servicios, debido a su naturaleza, utilizan canales directos. En los mercados de consumo, la longitud del canal depende del tipo de producto. Así, los mercados de consumo inmediato utilizan principalmente canales largos, mientas que los de consumo duradero suelen utilizar canales cortos. Sin embargo, debido a las nuevas tecnologías y a la omnicanalidad la longitud del canal también estará determinada por los objetivos de la empresa y su participación en el *e-commerce* y el *m-commerce.*
+En los mercados industriales, es habitual utilizar canales cortos o directos, debido a que el número de compradores es reducido y están localizados; mientras que los mercados de servicios, debido a su naturaleza, utilizan canales directos. En los mercados de consumo, la longitud del canal depende del tipo de producto. Así, los mercados de consumo inmediato utilizan principalmente canales largos, mientas que los de consumo duradero suelen utilizar canales cortos. Sin embargo, debido a las nuevas tecnologías y a la omnicanalidad la longitud del canal también estará determinada por los objetivos de la empresa y su participación en el *e-commerce* y el *m-commerce.*
 
 ![Escala de tiempo
 Descripción generada automáticamente](tema8_media/image1.jpg){width="5.706666666666667in" height="3.3666666666666667in"}
@@ -221,9 +221,9 @@ Los fabricantes se ven constantemente tentados a pasar de la exclusividad o la d
 []{#_Toc68866943 .anchor}8.4. Diseño y estructura de las redes comerciales
 :::
 
-El diseño y la estructura de los canales de distribución presenta similitudes con una red de organizaciones que trabajan de forma coordinada para alcanzar unos objetivos comunes. Los integrantes dependen unos de otros, es decir, son interdependientes debido a la especialización y diferenciación en las funciones que desarrollan. Debido a esta circunstancia, se considera a los canales como redes o sistemas, donde los dos grandes mercados son el organizacional y el consumidor final. La red o sistema comercial incluye un conjunto de organizaciones ordenadas verticalmente (fabricantes, mayoristas, minoristas).
+El diseño y la estructura de los canales de distribución presentan similitudes con una red de organizaciones que trabajan de forma coordinada para alcanzar unos objetivos comunes. Los integrantes dependen unos de otros, es decir, son interdependientes debido a la especialización y diferenciación en las funciones que desarrollan. Debido a esta circunstancia, se considera a los canales como redes o sistemas, donde los dos grandes mercados son el organizacional y el consumidor final. La red o sistema comercial incluye un conjunto de organizaciones ordenadas verticalmente (fabricantes, mayoristas, minoristas).
 
-Por ejemplo, Chrysler encarga a diversos proveedores el diseño y la construcción de componentes con el fin de reducir precios, formando parte de su red comercial. ¿Qué organizaciones forman parte de estas redes de distribución? En realidad, cualquier organización que desempeñe una función propia de la distribución ya puede ser considerada como miembro de una red comercial. Se puede diferenciar entre dos tipos de organizaciones o instituciones según la función que desarrollan (Zentes, Morschett, y Schramm-Klein, 2017):
+Por ejemplo, Chrysler encarga a diversos proveedores el diseño y la construcción de componentes con el fin de reducir precios, lo que forma parte de su red comercial. ¿Qué organizaciones forman parte de estas redes de distribución? En realidad, cualquier organización que desempeñe una función propia de la distribución ya puede ser considerada como miembro de una red comercial. Se puede diferenciar entre dos tipos de organizaciones o instituciones según la función que desarrollan (Zentes, Morschett, y Schramm-Klein, 2017):
 
 ::: {custom-style="Viñeta primer nivel"}
 **Organizaciones o instituciones principales**: son las que realizan actividades esenciales en el canal, por ejemplo, la compra o la venta. Forman parte de las instituciones principales las siguientes organizaciones: productores, mayoristas, minoristas y consumidor final.
@@ -281,7 +281,7 @@ Tradicionalmente, las empresas han comercializado sus productos directamente has
 :::
 
 ::: {custom-style="Ejemplos"}
-Una toma de decisiones correcta sobre el canal de distribución puede permitir a las empresas la obtención de ventajas y mejores resultados. Por ello, el estudio de la distribución es uno los aspectos más relevantes a tener en cuenta dentro de la función comercial de la empresa.
+Una toma de decisiones correcta sobre el canal de distribución puede permitir a las empresas obtener ventajas y mejores resultados. Por ello, el estudio de la distribución es uno los aspectos más relevantes a tener en cuenta dentro de la función comercial de la empresa.
 :::
 
 ::: {custom-style="Ejemplos"}
@@ -296,7 +296,7 @@ Puedes consultar en la sección «A fondo» para ampliar tus conocimientos sobre
 []{#_Toc126835010 .anchor}8.5. Comunicación en las redes comerciales
 :::
 
-Uno de los factores más relevantes de los sistemas o redes de distribución es que el fabricante pueda controlar sus productos a lo largo del canal, porque el poder suele tenerlo quien tenga más peso en el canal. Para ello, los fabricantes suelen utilizar las variables comerciales que les permita alcanzar una posición más favorable frente al resto de empresas distribuidoras.
+Uno de los factores más relevantes de los sistemas o redes de distribución es que el fabricante pueda controlar sus productos a lo largo del canal, porque el poder suele estar en manos de quien tenga más peso en el canal. Para ello, los fabricantes suelen utilizar las variables comerciales que les permita alcanzar una posición más favorable frente al resto de empresas distribuidoras.
 
 En este sentido, la variable comunicación es la que toma un rol más relevante en la influencia de las redes de distribución, y las acciones que el fabricante puede llevar a cabo son: la estrategia de presión o *push*, la estrategia de aspiración o *pull*, y la estrategia mixta (De Juan Vigaray, 2004).
 
@@ -446,7 +446,7 @@ Guilermo Rodríguez. (9 de diciembre 2024). Redefiniendo el marketing a través 
 [[https://america-retail.com/paises/chile/redefiniendo-el-marketing-a-traves-del-retail-media-y-la-omnicanalidad/]{.hyperlink custom-style="Hyperlink"}](https://america-retail.com/paises/chile/redefiniendo-el-marketing-a-traves-del-retail-media-y-la-omnicanalidad/)
 :::
 
-El artículo destaca cómo el Retail Media está transformando la manera en que las marcas se relacionan con sus públicos, conectando los mundos físicos y digitales. En el seminario «Thinking Retail Media» de Metrix, líderes de la industria discutieron cómo esta tendencia impulsa la innovación y consolida el marketing omnicanal1.
+El artículo destaca cómo el Retail Media está transformando la manera en que las marcas se relacionan con sus públicos, conectando los mundos físicos y digitales. En el seminario «Thinking Retail Media» de Metrix, líderes de la industria discutieron cómo esta tendencia impulsa la innovación y consolida el marketing omnicanal.
 
 El Retail Media, que comenzó como una herramienta exclusiva para los gigantes del comercio electrónico, se ha convertido en un elemento crucial para compañías de cualquier tamaño e industria. Esta tendencia permite a las marcas posicionarse en momentos de consumo relevantes y capturar la demanda en horarios específicos.
 
@@ -471,7 +471,7 @@ Es verdadero. Las decisiones de localización forman parte del proceso de formul
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Además de las decisiones sobre la localización de la empresa, entre las decisiones del resto de las instalaciones de las empresas se encuentran:
+Además de las decisiones sobre la localización de la empresa, entre las decisiones del resto de las instalaciones de las empresas, se encuentran:
 :::
 
 > A. Las plantas de producción.
@@ -531,7 +531,7 @@ Exclusiva es la respuesta correcta porque el sector de la automoción opera con 
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Los mayoristas siempre venden al consumidor final.
+Los mayoristas no siempre venden al consumidor final.
 :::
 
 > A. Verdadero.
@@ -539,7 +539,7 @@ Los mayoristas siempre venden al consumidor final.
 > \_ B. Falso.
 
 ::: {custom-style="Feedback"}
-Es falso, porque los mayoristas nunca venden directamente los productos al consumidor final y, debido a este detalle, realizan una serie de funciones específicas relacionadas principalmente con el movimiento de los productos en grandes cantidades (almacenamiento, transporte, creación de surtido y organización de la oferta). Pueden encontrarse los detalles teóricos para esta respuesta en el apartado 8.3 de este documento de ideas clave.
+Es falso, porque los mayoristas nunca venden directamente los productos al consumidor final y y, debido a este detalle, realizan una serie de funciones específicas relacionadas principalmente con el movimiento de los productos en grandes cantidades (almacenamiento, transporte, creación de surtido y organización de la oferta). Pueden encontrarse los detalles teóricos para esta respuesta en el apartado 8.3 de este documento de ideas clave.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -555,11 +555,11 @@ Indique qué tipo de estrategia de distribución es la más aconsejable para pro
 > D. Ninguna respuesta es correcta.
 
 ::: {custom-style="Feedback"}
-La distribución intensiva coloca los productos o servicios en tantos intermediarios como sea posible. Esta estrategia es muy útil para bienes de consumo inmediato, de bajo precio, y que los consumidores compran con frecuencia o en una variedad de lugares. Pueden encontrarse los detalles teóricos para esta respuesta en el apartado 8.3 de este documento de ideas clave.
+La distribución intensiva coloca los productos o servicios en tantos puntos de venta como sea posible. Esta estrategia es muy útil para bienes de consumo inmediato, de bajo precio, y que los consumidores compran con frecuencia o en una variedad de lugares. Pueden encontrarse los detalles teóricos para esta respuesta en el apartado 8.3 de este documento de ideas clave.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-El conflicto que se produce entre empresas del mismo nivel del canal de comercialización, por ejemplo, entre un pequeño comercio y un hipermercado, se conoce como conflicto:
+El conflicto que se produce entre empresas del mismo nivel del canal de distribución, por ejemplo, entre un pequeño comercio y un hipermercado, se conoce como conflicto:
 :::
 
 > A. Múltiple.
