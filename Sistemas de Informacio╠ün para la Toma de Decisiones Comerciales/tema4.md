@@ -10,7 +10,7 @@ Tema 4
 Estrategias comerciales digitales basadas en el dato
 :::
 
-::: {custom-style="TtuloAsignatura"}
+::: {custom-style="TítuloAsignatura"}
 Sistemas de Información para la Toma de Decisiones Comerciales
 :::
 
@@ -22,11 +22,11 @@ Sistemas de Información para la Toma de Decisiones Comerciales
 Tema 4
 :::
 
-::: {custom-style="Título Tema"}
+::: {custom-style="Título del Tema"}
 Estrategias comerciales digitales basadas en el dato
 :::
 
-::: {custom-style="Título Asignatura"}
+::: {custom-style="Título de la Asignatura"}
 Sistemas de Información para la Toma de Decisiones Comerciales
 :::
 
@@ -82,7 +82,7 @@ Sistemas de Información para la Toma de Decisiones Comerciales
 []{#_Toc122344679 .anchor}Ideas clave
 :::
 
-::: {custom-style="Titulo Apartado 1"}
+::: {custom-style="Título Apartado 1"}
 []{#_Toc122344680 .anchor}4.1. Introducción y objetivos
 :::
 
@@ -108,15 +108,15 @@ Comprender qué es una estrategia de *remarketing.*
 Comprender cómo la automatización del *marketing* nos ayuda a organizar estas estrategias.
 :::
 
-::: {custom-style="Titulo Apartado 1"}
+::: {custom-style="Título Apartado 1"}
 []{#_Toc122344681 .anchor}4.2. Estrategia comportamental: estrategias de *prospecting* y *retargeting*
 :::
 
-Cuando hablamos de estrategia comportamental hacemos referencia a aquellas acciones de *marketing,* y más específicamente de publicidad, que se centran en el concepto de la **segmentación** **de clientes** con base en los datos que tenemos de los usuarios.
+Cuando hablamos de estrategia comportamental, hacemos referencia a aquellas acciones de *marketing,* y más específicamente de publicidad, que se centran en el concepto de la **segmentación** **de clientes** con base en los datos que tenemos de los usuarios.
 
 Una estrategia comportamental pasa por segmentar de forma detallada el **perfil del usuario o receptor** de los mensajes, es decir, el perfil del **consumidor,** con el fin de ofrecerle productos y servicios que sean de su interés.
 
-La publicidad comportamental aprovecha la información que los **recursos tecnológicos** han puesto al servicio del anunciante y permite que la eficacia y la notoriedad de los anuncios sea mucho más específica, puesto que se dirige a un público que, de base, tiene un **interés específico en los productos** o servicios del anunciante.
+La publicidad comportamental aprovecha la información que los **recursos tecnológicos** han puesto al servicio del anunciante y permite que la eficacia y la notoriedad de los anuncios sean mucho más específicas, puesto que se dirige a un público que, de base, tiene un **interés específico en los productos** o servicios del anunciante.
 
 La publicidad comportamental se desarrolla debido a la propia **evolución de la publicidad digital.** En un principio, las páginas web se colapsaron de publicidad intrusiva para los usuarios que, muchas veces, llegaba a ser molesta. La sobresaturación publicitaria despertó la necesidad de llamar la atención de los usuarios de una forma menos molesta y masiva, en un intento de crear un **entorno publicitario más eficiente.** Esta necesidad, unida al auge de los medios sociales, que disponían de mucha información concreta del usuario, permitió el desarrollo de lo que denominamos publicidad comportamental y abrió la puerta a una **nueva forma de planificar las estrategias publicitarias.**
 
@@ -153,7 +153,7 @@ La **cuestión de la privacidad:** como veremos más adelante, existen ciertas l
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-La **problemática de las *cookies:*** en línea con los problemas de la privacidad, destacamos cómo las *cookies* afectan en una campaña de publicidad comportamental si tenemos en cuenta que necesitamos de la autorización del usuario para recoger información sobre sus hábitos de consumo, lo que impide que sea una campaña totalmente extensible al público objetivo. Además, hay que tener en cuenta que muchos equipos son de uso compartido, por lo que la información sobre hábitos de consumo y navegación puede no corresponderse con la realidad.
+La **problemática de las *cookies:*** en línea con los problemas de la privacidad, destacamos cómo las *cookies* afectan en una campaña de publicidad comportamental si tenemos en cuenta que necesitamos de la autorización del usuario para recoger información sobre sus hábitos de consumo, lo que impide que sea una campaña totalmente extensible al público objetivo. Además, hay que tener en cuenta que muchos equipos son de uso compartido, por lo que la información sobre hábitos de consumo y navegación puede no corresponder con la realidad.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -177,7 +177,7 @@ Las estrategias de ***prospecting,*** dentro de la publicidad comportamental, se
 Para poder desarrollar una estrategia de este tipo, es necesario cruzar **dos fuentes de información** distintas:
 
 ::: {custom-style="Viñeta primer nivel"}
-La **información sobre el tráfico web:** viene dado por el medio o soporte y nos da información concreta sobre el tipo de visitante que suele recibir, sus frecuencias de usos y hábitos. En este sentido, sería un concepto similar al de audiencia televisiva o de cualquier otro medio.
+La **información sobre el tráfico web:** viene dada por el medio o soporte y nos da información concreta sobre el tipo de visitante que suele recibir, sus frecuencias de usos y hábitos. En este sentido, sería un concepto similar al de audiencia televisiva o de cualquier otro medio.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -347,7 +347,7 @@ Como hemos podido observar, tanto el *retargeting* como el *prospecting* son **e
 Figura 5. Diferencias entre *retargeting* y *prospecting.* Fuente: elaboración propia.
 :::
 
-::: {custom-style="Titulo Apartado 1"}
+::: {custom-style="Título Apartado 1"}
 []{#_Toc122344684 .anchor}4.5. Automatización del *marketing*
 :::
 
@@ -444,7 +444,7 @@ Llega hasta tu *website* desde una búsqueda en Google.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-Pulsa sobre un anuncio en redes sociales.
+Pulsa en un anuncio en redes sociales.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -468,7 +468,7 @@ No visita ninguna página de producto.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-Se descarga un documento, para lo que da una serie de datos personales.
+Se descarga un documento, para lo cual da una serie de datos personales.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -564,9 +564,9 @@ Cyberclick. (s. f.). Lead nurturing: ¿qué es y cómo aplicarlo? *Cyberclick.* 
 
 HubSpot. (2022). [[https://www.hubspot.es/]{.hyperlink custom-style="Hyperlink"}](https://www.hubspot.es/)
 
-Newstyle digital. (15 de julio de 2019). What is retargeting & why your business should be using it. *Newstyle digital.* [[https://newstyledigital.com/what-is-retargeting-why-your-business-should-be-using-it/]{.hyperlink custom-style="Hyperlink"}](https://newstyledigital.com/what-is-retargeting-why-your-business-should-be-using-it/)
+NewStyle Digital. (15 de julio de 2019). What is retargeting & why your business should be using it. *Newstyle digital.* [[https://newstyledigital.com/what-is-retargeting-why-your-business-should-be-using-it/]{.hyperlink custom-style="Hyperlink"}](https://newstyledigital.com/what-is-retargeting-why-your-business-should-be-using-it/)
 
-Sincro Marketing Online. (s. f.). Leads cualificados MQL qué son y cómo convertirlos en SQL. *Sincro.* [[https://www.sincro-online.es/leads-cualificados-mql-que-son-y-como-convertirlos-en-sql/]{.hyperlink custom-style="Hyperlink"}](https://www.sincro-online.es/leads-cualificados-mql-que-son-y-como-convertirlos-en-sql/)
+Sincro Marketing Online. (s. f.). Leads cualificados MQL: qué son y cómo convertirlos en SQL. *Sincro.* [[https://www.sincro-online.es/leads-cualificados-mql-que-son-y-como-convertirlos-en-sql/]{.hyperlink custom-style="Hyperlink"}](https://www.sincro-online.es/leads-cualificados-mql-que-son-y-como-convertirlos-en-sql/)
 
 Zalando. (s. f.). [[https://www.zalando.es/]{.hyperlink custom-style="Hyperlink"}](https://www.zalando.es/)
 
@@ -703,7 +703,7 @@ El *retargeting* hace referencia a:
 > D. Todas son correctas.
 
 ::: {custom-style="Feedback"}
-Se refiere a reimpactar a aquellos usuarios que previamente han estado en contacto con tu marca a través de la web, publicidad, redes sociales, etc.
+Se refiere a reimpactar a aquellos usuarios que previamente han estado en contacto con tu marca a través de la web, la publicidad, las redes sociales, etc.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -742,7 +742,7 @@ Antes de incluir un ID en un segmento, la tecnología comprueba muchos puntos de
 ¿Cuáles son las ventajas de ser propietario de los datos?
 :::
 
-> A. Centralizar todo el dato en una única plataforma permite organizar mejor el dato y trabajarlo de forma más efectiva.
+> A. Centralizar todos los datos en una única plataforma permite organizar mejor los datos y trabajarlo de forma más efectiva.
 >
 > B. Crear tu propia estrategia de data sin depender de agencias ni terceros.
 >
@@ -783,5 +783,5 @@ El *lead nurturing* consiste en ofrecer contenido relevante a los *leads* genera
 > D. Es una metodología para descartar clientes que pueden no ser rentables.
 
 ::: {custom-style="Feedback"}
-El proceso de *lead scoring* ordena a los clientes en función de la fase de compra en la que están y en función de cuales de ellos son más interesantes y, por tanto, necesitan más atención.
+El proceso de *lead scoring* ordena a los clientes en función de la fase de compra en la que están y en función de cuáles de ellos son más interesantes y, por tanto, necesitan más atención.
 :::
