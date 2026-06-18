@@ -2,7 +2,7 @@
 pandoc-filter: styles.lua
 ---
 
-::: {custom-style="Ntema"}
+::: {custom-style="NTema"}
 Tema 5
 :::
 
@@ -18,7 +18,7 @@ Estrategia de Comunicación Comercial Integral
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
 ```
 
-::: {custom-style="Nº tema"}
+::: {custom-style="Nº Tema"}
 Tema 5
 :::
 
@@ -189,7 +189,7 @@ Más del 80 % de los consumidores prefieren las promociones monetarias como desc
 Promociones interiores y exteriores
 :::
 
-Se afirma que, debido a que tanto las situaciones en el momento de producirse la compra como los propios consumidores son diferentes, la respuesta a una determinada promoción se verá modificada en la medida en que varíen estos elementos. En esta tendencia, la clasificación más utilizada es la que diferencian entre promociones exteriores (activas) e interiores (pasivas).
+Se afirma que, debido a que tanto las situaciones en el momento de producirse la compra como los propios consumidores son diferentes, la respuesta a una determinada promoción se verá modificada en la medida que varíen estos elementos. En esta tendencia, la clasificación más utilizada es la que diferencian entre promociones exteriores (activas) e interiores (pasivas).
 
 Las **promociones exteriores** (promociones activas) tienen como base el grado de sensibilidad que tienen los consumidores a aquellas herramientas de promoción de ventas que se distribuyen en el exterior del establecimiento, como son los vales de descuento y los folletos publicitarios. Los consumidores que utilizan este tipo de promociones tienden a involucrarse más y a realizar una búsqueda más intensiva.
 
@@ -366,7 +366,7 @@ Uno de los paquetes promocionales más destacados son las promociones 2x3 o 2x1 
 
 **Incentivos para usuarios frecuentes**
 
-Los incentivos para usuarios frecuentes constituyen otro mecanismo importante para la fidelización del consumidor. Algunas organizaciones desarrollan programas de incentivos para recompensar a aquellos consumidores que participan en compras repetidas. Por tanto, estas acciones tienen como objetivo premiar las compras frecuentes por un mismo individuo o unidad familiar.
+Los incentivos para usuarios frecuentes constituyen otro mecanismo importante para la fidelización del consumidor. Algunas organizaciones desarrollan programas de incentivos para recompensar a aquellos consumidores que participan en compras repetidas. Estas acciones tienen como objetivo premiar las compras frecuentes de un mismo individuo o unidad familiar.
 
 **Cupones o vales de descuento**
 
@@ -377,7 +377,7 @@ Sabías que…
 :::
 
 ::: {custom-style="Cuadro enlace"}
-Los cupones de descuento se consideran una de las tres herramientas de promoción de ventas que más incentiva la compra de los consumidores, junto con las promociones de tipo 2x1 y los regalos.
+Los cupones de descuento se consideran una de las tres herramientas de promoción de ventas que más incentivan la compra de los consumidores, junto con las promociones de tipo 2x1 y los regalos.
 :::
 
 ::: {custom-style="Cuadro enlace"}
@@ -415,7 +415,7 @@ Debido a las numerosas ventajas que ofrecen este tipo de herramientas, en los ú
 :::
 
 ::: {custom-style="Ejemplos"}
-Desde el punto de vista del consumidor, la ventaja principal que supone el uso de cupones es la reducción en el precio de los productos o servicios, Asimismo, para la organización, este tipo de acciones promocionales facilita la realización de estrategias basadas en la discriminación de precios con la intención de captar a aquellos clientes que son más sensibles a sus variaciones. Los cupones, además, permiten llegar a diferentes segmentos de consumidores y realizar estrategias específicas para cada grupo. Por ejemplo, el Grupo Día utiliza como método de promoción cupones específicos basados en las compras anteriores del individuo.
+Desde el punto de vista del consumidor, la ventaja principal que supone el uso de cupones es la reducción en el precio de los productos o servicios; Asimismo, para la organización, este tipo de acciones promocionales facilita la realización de estrategias basadas en la discriminación de precios con la intención de captar a aquellos clientes que son más sensibles a sus variaciones. Los cupones, además, permiten llegar a diferentes segmentos de consumidores y realizar estrategias específicas para cada grupo. Por ejemplo, el Grupo Día utiliza como método de promoción cupones específicos basados en las compras anteriores del individuo.
 :::
 
 ::: {custom-style="Ejemplos"}
@@ -498,7 +498,7 @@ Figura 4. Costes derivados de la promoción de ventas. Fuente: adaptado de Barat
 
 Comprar productos en promoción puede suponer un coste de lealtad respecto a una determinada marca o a un establecimiento concreto. Esto se debe a que los productos que se encuentran en promoción posiblemente no sean de la marca que el consumidor está acostumbrado a comprar y se convierte en un posible problema para aquellos consumidores fieles a dichas marcas o establecimientos.
 
-Por lo tanto, adquirir una promoción concreta puede suponer cambiar de marca o de establecimiento habitual y esos costes se incrementan proporcionalmente en la medida que aumenta o mayor es la lealtad hacia la marca o establecimiento.
+Por lo tanto, adquirir una promoción concreta puede suponer cambiar de marca o de establecimiento habitual y esos costes se incrementan proporcionalmente en la medida en que aumenta o es mayor la lealtad hacia la marca o establecimiento.
 
 **Coste de búsqueda**
 
@@ -506,11 +506,11 @@ El coste de búsqueda es uno de los costes más importantes y complejos, sobre t
 
 **Coste de oportunidad**
 
-El coste de búsqueda, en ocasiones, conlleva un coste de oportunidad que supone gastar tiempo que los consumidores tienen disponible, no les compensa lo suficiente con el esfuerzo que deben realizar para beneficiarse de esa promoción. Sin embargo, en el caso de las promociones interiores ese esfuerzo es menor, ya que suelen darse dentro del establecimiento, aunque sigue suponiendo un gran coste.
+El coste de búsqueda, en ocasiones, conlleva un coste de oportunidad que supone gastar el tiempo que los consumidores tienen disponible, no les compensa lo suficiente con el esfuerzo que deben realizar para beneficiarse de esa promoción. Sin embargo, en el caso de las promociones interiores ese esfuerzo es menor, ya que suelen darse dentro del establecimiento, aunque sigue suponiendo un gran coste.
 
 **Costes de compresión**
 
-El coste de compresión está relacionado con la necesidad que tienen las personas de comprender la información que procesan al usar promociones, afectando en mayor medida a las promociones exteriores o activas, ya que implican un mayor esfuerzo cognitivo que las promociones interiores o pasivas.
+El coste de comprensión está relacionado con la necesidad que tienen las personas de comprender la información que procesan al usar promociones, afectando en mayor medida a las promociones exteriores o activas, ya que implican un mayor esfuerzo cognitivo que las promociones interiores o pasivas.
 
 ::: {custom-style="Titulo Apartado 1"}
 []{#_Toc100066448 .anchor}5.6. Referencias bibliográficas
@@ -717,11 +717,11 @@ El coste de compresión está relacionado con la necesidad que tienen las person
 > \_ B. Falso.
 
 ::: {custom-style="Feedback"}
-La afirmación es falsa porque el coste de compresión afecta en mayor medida a las promociones exteriores o activas, ya que implican un mayor esfuerzo cognitivo que las promociones exteriores o pasivas. 
+La afirmación es falsa porque el coste de compresión afecta en menor medida a las promociones exteriores o activas, ya que implican un menor esfuerzo cognitivo que las promociones interiores o pasivas. 
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-El (…) implican cambiar de marca o de establecimiento habitual al adquirir productos en promoción que no son de la marca que el consumidor está acostumbrado a comprar.
+El cambio implican cambiar de marca o de establecimiento habituales al adquirir productos en promoción que no son de la marca que el consumidor está acostumbrado a comprar.
 :::
 
 > \_ A. Coste de lealtad.
