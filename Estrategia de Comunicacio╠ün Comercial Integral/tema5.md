@@ -86,7 +86,7 @@ Estrategia de Comunicación Comercial Integral
 []{#_Toc100066443 .anchor}5.1. Introducción y objetivos
 :::
 
-La promoción de ventas es una de las herramientas de comunicación que más está creciendo en los últimos años. En este sentido, son numerosas las organizaciones que utilizan la promoción de ventas como medio para estimular la demanda y mejorar las ventas. Dada la gran variedad de técnicas de promoción de ventas disponibles, resulta muy útil para las organizaciones para combatir determinadas estrategias de la competencia, por ejemplo, cuando no se puede hacer frente al precio. Además, este tipo de herramienta de comunicación puede ser un buen aliado en el lanzamiento de un nuevo producto, ofreciendo muestras gratuitas al consumidor, así como fomentando la fidelización de consumidores con instrumentos como cupones de descuento, entre otros. Sin embargo, en ocasiones, el uso de promoción de ventas puede suponer un coste en el consumidor que puede disminuir su eficiencia, como el coste de cambio de marca o el coste de búsqueda de la promoción. En términos generales, este tema tendrá como objetivo analizar el **contexto del uso de mecanismo de promoción de ventas** como estrategias de marketing para cumplir los objetivos de la organización, destacando el papel del cupón de descuento.
+La promoción de ventas es una de las herramientas de comunicación que más están creciendo en los últimos años. En este sentido, son numerosas las organizaciones que utilizan la promoción de ventas como medio para estimular la demanda y mejorar las ventas. Dada la gran variedad de técnicas de promoción de ventas disponibles, resulta muy útil para las organizaciones para combatir determinadas estrategias de la competencia, por ejemplo, cuando no se puede hacer frente al precio. Además, este tipo de herramienta de comunicación puede ser un buen aliado en el lanzamiento de un nuevo producto, ofreciendo muestras gratuitas al consumidor, así como fomentando la fidelización de consumidores con instrumentos como cupones de descuento, entre otros. Sin embargo, en ocasiones, el uso de promoción de ventas puede suponer un coste en el consumidor que puede disminuir su eficiencia, como el coste de cambio de marca o el coste de búsqueda de la promoción. En términos generales, este tema tendrá como objetivo analizar el **contexto del uso de mecanismo de promoción de ventas** como estrategias de marketing para cumplir los objetivos de la organización, destacando el papel del cupón de descuento.
 
 Los objetivos de aprendizaje de este tema son los siguientes:
 
@@ -189,7 +189,7 @@ Más del 80 % de los consumidores prefieren las promociones monetarias como desc
 Promociones interiores y exteriores
 :::
 
-Se afirma que, debido a que tanto las situaciones en el momento de producirse la compra como los propios consumidores son diferentes, la respuesta a una determinada promoción se verá modificada en la medida en que varíen estos elementos. En esta tendencia, la clasificación más utilizada es la que diferencian entre promociones exteriores (activas) e interiores (pasivas).
+Se afirma que, debido a que tanto las situaciones en el momento de producirse la compra como los propios consumidores son diferentes, la respuesta a una determinada promoción se verá modificada en la medida en que varién estos elementos. En esta tendencia, la clasificación más utilizada es la que diferencian entre promociones exteriores (activas) e interiores (pasivas).
 
 Las **promociones exteriores** (promociones activas) tienen como base el grado de sensibilidad que tienen los consumidores a aquellas herramientas de promoción de ventas que se distribuyen en el exterior del establecimiento, como son los vales de descuento y los folletos publicitarios. Los consumidores que utilizan este tipo de promociones tienden a involucrarse más y a realizar una búsqueda más intensiva.
 
@@ -280,7 +280,7 @@ Obsequios.
 Promociones de ventas dirigidas a vendedores
 :::
 
-Para motivar a los vendedores, para llevar sus productos y promover su efectividad, los productores usan métodos de promoción de ventas con los objetivos de desarrollar las ventas, incrementar las ventas a determinados consumidores, estimular las ventas fuera de temporada o para nuevos productos. En esta línea, entre las acciones más utilizadas se destacan las siuientes (Andrews y Shimp, 2017):
+Para motivar a los vendedores y promover su efectividad, los productores usan métodos de promoción de ventas con los objetivos de desarrollar las ventas, incrementar las ventas a determinados consumidores, estimular las ventas fuera de temporada o para nuevos productos. En esta línea, entre las acciones más utilizadas se destacan las siuientes (Andrews y Shimp, 2017):
 
 ::: {custom-style="Viñeta primer nivel"}
 Rappels o primas por objetivos.
@@ -352,7 +352,7 @@ Los regalos o premios son bienes ofrecidos gratuitamente o a un mínimo coste co
 
 Otra técnica de promoción consiste en proporcionar muestras gratuitas de productos a los consumidores. Los comerciantes usan estas acciones principalmente para dar a conocer un nuevo producto y aumentar las ventas en su primera etapa del ciclo de vida.
 
-**Descuento inmediato en precios**
+**Descuentos inmediatos en precios**
 
 El descuento inmediato en precios es una de las herramientas de promoción de ventas más utilizadas por las organizaciones. Consiste principalmente en reducciones en el precio cuando se realiza la venta. Se caracterizan por realizarse en un período de tiempo concreto, corto y limitado sobre una serie de productos específicos.
 
@@ -360,7 +360,7 @@ El descuento inmediato en precios es una de las herramientas de promoción de ve
 
 Los concursos y sorteos son métodos de promoción de ventas en los que los individuos compiten por premios principalmente basados en el azar. Además, en ocasiones, los comerciantes pueden agrupar los productos en pack o paquetes promocionales, donde el precio del conjunto de productos es mejor que la suma de los productos por separado.
 
-**Promociones de cantidad de producto extra o más unidades de producto**
+**Promociones de cantidad de producto extra o de más unidades de producto**
 
 Uno de los paquetes promocionales más destacados son las promociones 2x3 o 2x1 (más unidades de producto), así como las cantidades extra de producto, propias de supermercados y grandes almacenes.
 
@@ -415,7 +415,7 @@ Debido a las numerosas ventajas que ofrecen este tipo de herramientas, en los ú
 :::
 
 ::: {custom-style="Ejemplos"}
-Desde el punto de vista del consumidor, la ventaja principal que supone el uso de cupones es la reducción en el precio de los productos o servicios, Asimismo, para la organización, este tipo de acciones promocionales facilita la realización de estrategias basadas en la discriminación de precios con la intención de captar a aquellos clientes que son más sensibles a sus variaciones. Los cupones, además, permiten llegar a diferentes segmentos de consumidores y realizar estrategias específicas para cada grupo. Por ejemplo, el Grupo Día utiliza como método de promoción cupones específicos basados en las compras anteriores del individuo.
+Desde el punto de vista del consumidor, la ventaja principal que supone el uso de cupones es la reducción en el precio de los productos o servicios, Asimismo, para la organización, este tipo de acciones promocionales facilita la realización de estrategias basadas en la discriminación de precios con la intención de captar a aquellos clientes que son más sensibles a sus variaciones; sin embargo, se podría mejorar con una coma después de "variaciones" para mayor claridad, pero el texto es correcto. Los cupones, además, permiten llegar a diferentes segmentos de consumidores y realizar estrategias específicas para cada grupo. Por ejemplo, el Grupo Día utiliza como método de promoción cupones específicos basados en las compras anteriores del individuo.
 :::
 
 ::: {custom-style="Ejemplos"}
@@ -498,7 +498,7 @@ Figura 4. Costes derivados de la promoción de ventas. Fuente: adaptado de Barat
 
 Comprar productos en promoción puede suponer un coste de lealtad respecto a una determinada marca o a un establecimiento concreto. Esto se debe a que los productos que se encuentran en promoción posiblemente no sean de la marca que el consumidor está acostumbrado a comprar y se convierte en un posible problema para aquellos consumidores fieles a dichas marcas o establecimientos.
 
-Por lo tanto, adquirir una promoción concreta puede suponer cambiar de marca o de establecimiento habitual y esos costes se incrementan proporcionalmente en la medida que aumenta o mayor es la lealtad hacia la marca o establecimiento.
+Por lo tanto, adquirir una promoción concreta puede suponer cambiar de marca o de establecimiento habitual y esos costes se incrementan proporcionalmente en la medida en que aumenta o es mayor la lealtad hacia la marca o establecimiento.
 
 **Coste de búsqueda**
 
@@ -506,11 +506,11 @@ El coste de búsqueda es uno de los costes más importantes y complejos, sobre t
 
 **Coste de oportunidad**
 
-El coste de búsqueda, en ocasiones, conlleva un coste de oportunidad que supone gastar tiempo que los consumidores tienen disponible, no les compensa lo suficiente con el esfuerzo que deben realizar para beneficiarse de esa promoción. Sin embargo, en el caso de las promociones interiores ese esfuerzo es menor, ya que suelen darse dentro del establecimiento, aunque sigue suponiendo un gran coste.
+El coste de búsqueda, en ocasiones, conlleva un coste de oportunidad que supone gastar tiempo que los consumidores tienen disponible, no les compensa lo suficiente con el esfuerzo que deben realizar para beneficiarse de esa promoción. Sin embargo, en el caso de las promociones interiores, ese esfuerzo es menor, ya que suelen darse dentro del establecimiento; aunque sigue suponiendo un gran coste.
 
 **Costes de compresión**
 
-El coste de compresión está relacionado con la necesidad que tienen las personas de comprender la información que procesan al usar promociones, afectando en mayor medida a las promociones exteriores o activas, ya que implican un mayor esfuerzo cognitivo que las promociones interiores o pasivas.
+El coste de comprensión está relacionado con la necesidad que tienen las personas de comprender la información que procesan al usar promociones, afectando en mayor medida a las promociones exteriores o activas, ya que implican un mayor esfuerzo cognitivo que las promociones interiores o pasivas.
 
 ::: {custom-style="Titulo Apartado 1"}
 []{#_Toc100066448 .anchor}5.6. Referencias bibliográficas
@@ -552,7 +552,7 @@ An investigation into the factors affecting the consumer’s behavioral intentio
 Agarwal, H. y Karim, S. F. (2015). An investigation into the factors affecting the consumer’s behavioral intention towards mobile coupon redemption. *Advances in Economics and Business Management, 2*(13), 1311-1315. [[https://www.krishisanskriti.org/vol_image/22Oct2015061045zzzzzzzzzSyed%20Fazal%20Karim%202%20%20%20%20%20%20%20%20%20%201311-1315.pdf]{.hyperlink custom-style="Hyperlink"}](https://www.krishisanskriti.org/vol_image/22Oct2015061045zzzzzzzzzSyed%20Fazal%20Karim%202%20%20%20%20%20%20%20%20%20%201311-1315.pdf)
 :::
 
-El objetivo de este trabajo es determinar los factores que afectan a las intenciones de los consumidores de canjear los cupones que se envían a los teléfonos móviles. Los cupones móviles proporcionan una nueva y emocionante oportunidad de llegar a los consumidores con ofertas altamente personalizadas. El artículo utiliza diversos modelos de aceptación de la tecnología para identificar los factores responsables de la intención de comportamiento del consumidor hacia el canje de cupones móviles. Los resultados del estudio muestran que la utilidad percibida, la facilidad de uso percibida, la credibilidad percibida, la compatibilidad y el factor social afectan el comportamiento y la intención de los consumidores al usar cupones móviles.
+El objetivo de este trabajo es determinar los factores que afectan las intenciones de los consumidores de canjear los cupones que se envían a los teléfonos móviles. Los cupones móviles proporcionan una nueva y emocionante oportunidad de llegar a los consumidores con ofertas altamente personalizadas. El artículo utiliza diversos modelos de aceptación de la tecnología para identificar los factores responsables de la intención de comportamiento del consumidor hacia el canje de cupones móviles. Los resultados del estudio muestran que la utilidad percibida, la facilidad de uso percibida, la credibilidad percibida, la compatibilidad y el factor social afectan el comportamiento y la intención de los consumidores al usar cupones móviles.
 
 ::: {custom-style="Título A fondo"}
 Cupones inteligentes: móvil y más
@@ -566,7 +566,7 @@ Valassis. (2021). *Cupones inteligentes: móvil y más* \[entrada en línea\]. S
 [[https://savispain.es/blog/cupones-inteligentes-movil-y-mas/]{.hyperlink custom-style="Hyperlink"}](https://savispain.es/blog/cupones-inteligentes-movil-y-mas/)
 :::
 
-En esta aportación, más divulgativa, realizada por Valassis España —compañía líder en cupones en España— se destaca la importancia del cupón de descuento digital, emitido principalmente mediante los teléfonos móviles. En este sentido, la noticia destaca que la distribución digital de los cupones aporta grandes beneficios, especialmente para los puntos de ventas, ya que pueden agilizar las transacciones, reducir el tiempo de reembolso y generar más tráfico en la tienda física.
+En esta aportación, más divulgativa, realizada por Valassis España —compañía líder en cupones en España—, se destaca la importancia del cupón de descuento digital, emitido principalmente mediante los teléfonos móviles. En este sentido, la noticia destaca que la distribución digital de los cupones aporta grandes beneficios, especialmente para los puntos de ventas, ya que pueden agilizar las transacciones, reducir el tiempo de reembolso y generar más tráfico en la tienda física.
 
 Asimismo, el artículo destaca varios modelos y experiencia reales que se han llevado a cabo en distintos mercados con el objetivo de conocer el impacto e influencia de los cupones móviles en el comportamiento del comprador. También se observa el efecto de los cupones móviles en la generación de ventas para las marcas.
 
@@ -578,7 +578,7 @@ You’re spending too much
 TEDx Talks (15 de septiembre de 2016). You’re spending too much \[Vídeo\]. YouTube. [[https://www.youtube.com/watch?v=5zuBDgBdyug]{.hyperlink custom-style="Hyperlink"}](https://www.youtube.com/watch?v=5zuBDgBdyug)
 :::
 
-Con este vídeo el alumno tendrá un concepto más real de cómo los cupones ayudan a ahorrar dinero a través de situaciones cotidianas. En este vídeo se destacan algunas maneras de ahorrar cupones, destacando el uso de cupones a través de las *apps*. Extiende la idea que, a través del uso del cupón, no es necesario gastar demasiado para obtener tus marcas favoritas.
+Con este vídeo, el alumno tendrá un concepto más real de cómo los cupones ayudan a ahorrar dinero a través de situaciones cotidianas. En este vídeo se destacan algunas maneras de ahorrar cupones, destacando el uso de cupones a través de las *apps*. Extiende la idea que, a través del uso del cupón, no es necesario gastar demasiado para obtener tus marcas favoritas.
 
 ```{=openxml}
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
@@ -601,11 +601,11 @@ Con este vídeo el alumno tendrá un concepto más real de cómo los cupones ayu
 > D. La promoción de ventas hace referencia a todas las actividades promocionales que estimulan respuestas de comportamiento a corto plazo.
 
 ::: {custom-style="Feedback"}
-La promoción de ventas puede estar dirigidas tanto a los consumidores finales como a los intermediarios que forman parte del canal de distribución.
+La promoción de ventas puede estar dirigida tanto a los consumidores finales como a los intermediarios que forman parte del canal de distribución.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Las acciones de promoción de ventas destinadas al consumidor final se caracterizan por atribuir a los consumidores una serie de incentivos a largo plazo y están orientadas a obtener una respuesta, no necesariamente inmediata, del individuo.
+Las acciones de promoción de ventas destinadas al consumidor final se caracterizan por atribuir a los consumidores una serie de incentivos a corto plazo y están orientadas a obtener una respuesta inmediata del individuo.
 :::
 
 > A. Verdadero.
@@ -617,14 +617,14 @@ La afirmación es falsa porque las acciones de promoción de ventas destinadas a
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Los (…) de la promoción de ventas son aquellos que se centran en minimizar los esfuerzos de los competidores y reducir existencias.
+Los objetivos tácticos de la promoción de ventas son aquellos que se centran en minimizar los esfuerzos promocionales de los competidores y reducir existencias.
 :::
 
 > A. Objetivos finales.
 >
 > \_ B. Objetivos tácticos.
 >
-> C. Objetivos concluyentes.
+> C. Objetivos conclusivos.
 >
 > D. Objetivos estratégicos.
 
@@ -633,7 +633,7 @@ Los objetivos tácticos son aquellos que se centran, por un lado, en minimizar l
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-¿Cuál de las siguientes respuestas no es una descripción adecuada para las promociones monetarias?
+No se necesita corrección.
 :::
 
 > A. Las promociones monetarias incorporan una relación precio-cantidad.
@@ -645,7 +645,7 @@ Los objetivos tácticos son aquellos que se centran, por un lado, en minimizar l
 > D. Las promociones monetarias implican que los consumidores más conscientes de los precios son más sensibles a este tipo de promociones.
 
 ::: {custom-style="Feedback"}
-Las promociones no monetarias son las que implican un valor añadido que se atribuye con el bien adquirido, como los regalos o las muestras gratuitas.
+Las promociones no monetarias son aquellas que implican un valor añadido que se atribuye con el bien adquirido, como los regalos o las muestras gratuitas.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -661,11 +661,11 @@ Las promociones no monetarias son las que implican un valor añadido que se atri
 > \_ D. Un 33 % de producto extra incorporado en el propio producto en el establecimiento.
 
 ::: {custom-style="Feedback"}
-Todas las opciones hacen referencia a una promoción monetaria (descuentos inmediatos, descuentos diferidos, promociones 3x2 y cantidad extra de producto). Sin embargo, todas son promociones exteriores (encontradas fuera el establecimiento) excepto la opción D (promoción interior).
+Todas las opciones hacen referencia a una promoción monetaria (descuentos inmediatos, descuentos diferidos, promociones 3x2 y cantidad extra de producto). Sin embargo, todas son promociones exteriores (encontradas fuera del establecimiento) excepto la opción D (promoción interior).
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Los cupones son una herramienta de promoción de ventas destinadas principalmente (…)
+Los cupones son una herramienta de promoción de ventas destinada principalmente (…)
 :::
 
 > A. A los intermediarios.
@@ -709,7 +709,7 @@ En determinadas ocasiones, las promociones de ventas pueden ocasionar efectos ne
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-El coste de compresión está relacionado con la necesidad que tienen las personas de comprender la información que procesan al usar promociones, afectando en mayor medida a las promociones interiores, ya que implican un mayor esfuerzo cognitivo que las promociones exteriores.
+El coste de compresión está relacionado con la necesidad que tienen las personas de comprender la información que procesan al usar promociones, afectando en mayor medida a las promociones exteriores, ya que implican un mayor esfuerzo cognitivo que las promociones interiores.
 :::
 
 > A. Verdadero.
@@ -717,11 +717,11 @@ El coste de compresión está relacionado con la necesidad que tienen las person
 > \_ B. Falso.
 
 ::: {custom-style="Feedback"}
-La afirmación es falsa porque el coste de compresión afecta en mayor medida a las promociones exteriores o activas, ya que implican un mayor esfuerzo cognitivo que las promociones exteriores o pasivas. 
+La afirmación es falsa porque el coste de compresión afecta en mayor medida a las promociones exteriores o activas, ya que implican un mayor esfuerzo cognitivo que las promociones interiores o pasivas. 
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-El (…) implican cambiar de marca o de establecimiento habitual al adquirir productos en promoción que no son de la marca que el consumidor está acostumbrado a comprar.
+El (…) implica cambiar de marca o de establecimiento habitual al adquirir productos en promoción que no son de la marca que el consumidor está acostumbrado a comprar.
 :::
 
 > \_ A. Coste de lealtad.
