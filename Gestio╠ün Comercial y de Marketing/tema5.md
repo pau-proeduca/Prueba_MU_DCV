@@ -86,14 +86,14 @@ Gestión Comercial y de Marketing
 []{#_Toc126743641 .anchor}5.1. Introducción y objetivos
 :::
 
-Los departamentos comerciales de las empresas otorgan gran importancia al conocimiento y comprensión de los consumidores y del mercado porque es la base para conseguir la venta. El paso siguiente consiste en diseñar la estrategia y las acciones comerciales y de marketing. En la mayoría de los sectores existen numerosas empresas que tienen una oferta de bienes y servicios que podrían cubrir las mismas necesidades. Por ejemplo, en el sector de la alimentación, se conocen marcas como Aldi, Dia, Mercadona, etc. que tienen ofertas diferentes pero que cubren una misma necesidad. Para intentar llegar a los compradores, estas empresas diseñan una estrategia con propuestas de valor diferenciadas (basadas en precios, en servicios, en determinadas marcas, etc.), con el fin de convertirse en la marca que le viene al consumidor a la cabeza cuando piensa en ir a un supermercado.
+Los departamentos comerciales de las empresas otorgan gran importancia al conocimiento y la comprensión de los consumidores y del mercado, porque es la base para conseguir la venta. El paso siguiente consiste en diseñar la estrategia y las acciones comerciales y de marketing. En la mayoría de los sectores existen numerosas empresas que tienen una oferta de bienes y servicios que podrían cubrir las mismas necesidades. Por ejemplo, en el sector de la alimentación, se conocen marcas como Aldi, Dia, Mercadona, etc. que tienen ofertas diferentes pero que cubren una misma necesidad. Para intentar llegar a los compradores, estas empresas diseñan una estrategia con propuestas de valor diferenciadas (basadas en precios, en servicios, en determinadas marcas, etc.), con el fin de convertirse en la marca que le viene al consumidor a la cabeza cuando piensa en ir a un supermercado.
 
 En este tema se estudia el diseño de la estrategia comercial que puede desarrollar una empresa para obtener valor mediante la segmentación del mercado, la diferenciación, el posicionamiento y las estrategias competitivas. El objetivo final es ofrecer las diferentes alternativas que tienen las empresas para dirigirse al mercado y establecer relaciones comerciales con los clientes.
 
 Los objetivos de aprendizaje de este tema son los siguientes:
 
 ::: {custom-style="Viñeta primer nivel"}
-Comprender el mercado para ser capaz de identificar los diferentes segmentos.
+Comprender el mercado para poder identificar los diferentes segmentos.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
