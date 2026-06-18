@@ -108,7 +108,7 @@ La **gestión rentable de las grandes cuentas** o clientes clave es uno de los *
 
 ::: {custom-style="Cuadro enlace"}
 **Te puede interesar…**\
-Sales Business School. (26 de mayo de 2022). Key Account Management: La Venta a Grandes Cuentas sin metodología es un fracaso.\
+Sales Business School. (26 de mayo de 2022). Key Account Management: La venta a grandes cuentas sin metodología es un fracaso.\
 [[https://salesbusinessschool.es/thinking-on-sales/key-account-management-sales-business-school/]{.hyperlink custom-style="Hyperlink"}](https://salesbusinessschool.es/thinking-on-sales/key-account-management-sales-business-school/)
 :::
 
@@ -117,7 +117,7 @@ Así que, cada vez más, los directores de compras están empezando a tener en c
 Por lo tanto, la gestión de cuentas clave es, sin duda, el mayor reto al que se enfrentan hoy en día los negocios y es necesario un cambio organizacional, así como una planificación. Para poner en marcha un programa de grandes cuentas se necesita, en primer lugar, a personas que sean capaces de implantar este programa, porque es muy diferente de la gestión de ventas habitual. Deben ser ejecutivos entrenados en técnicas analíticas, análisis financiero, planificación estratégica, habilidades políticas e interpersonales, y cualquier habilidad propia de un director general de éxito. Se suelen llamar **gestores de grandes cuentas**.
 
 ::: {custom-style="Citas"}
-«La planificación estratégica comienza con el establecimiento de objetivos corporativos, que suelen contener al menos los siguientes elementos: el nivel deseado de rentabilidad; los límites del negocio (en marketing: ¿qué tipo de productos se venderán, en qué tipo de mercados?; en operaciones, I+D o sistemas de distribución: ¿qué tipo de instalaciones se desarrollarán?; en personal: el tamaño y el carácter de la fuerza de trabajo; en finanzas: la financiación); y otros objetivos corporativos, tales como la responsabilidad social o la imagen (McDonald & Woodburn, 2011)».
+«La planificación estratégica comienza con el establecimiento de objetivos corporativos, que suelen contener al menos los siguientes elementos: el nivel deseado de rentabilidad; los límites del negocio (en marketing: ¿qué tipo de productos se venderán, en qué tipo de mercados?; en operaciones, I+D o sistemas de distribución: ¿qué tipo de instalaciones se desarrollarán?; en personal: el tamaño y el carácter de la fuerza de trabajo; en finanzas: la financiación); y otros objetivos corporativos, tales como la responsabilidad social o la imagen (McDonald y Woodburn, 2011)».
 :::
 
 El **plan corporativo**, que contiene las cuentas de pérdidas y ganancias y los balances generales previstos, tiene más probabilidades de proporcionar estabilidad a largo plazo para una empresa que los planes basados en un proceso más intuitivo y que contienen previsiones que tienden a ser poco más que extrapolaciones de las tendencias anteriores.
@@ -236,7 +236,7 @@ Con independencia del tamaño de la organización, se suele hablar de un número
 
 La gerencia o los responsables de la empresa escogerán los **criterios de selección y su importancia ponderada**, y en una etapa posterior serán evaluados o calificados por las personas que conozcan al cliente. Estos criterios se aplican para evaluar el atractivo del cliente para la empresa, y los datos se utilizan en el eje vertical de la matriz de selección/categorización de cuentas clave para crear una imagen de su cartera de clientes (ver la Figura 1).
 
-Para completar la matriz se necesita la visión que tiene el cliente de la empresa como proveedor. Dado que será diferente en cada caso, no es conveniente aplicar un conjunto estándar de criterios en el eje horizontal. Si se hiciera así, únicamente sería un reflejo de lo que una empresa piensa de sí misma y quedarían representados los diferentes puntos de vista ni las diferencias. Según McDonald y Woodburn (2011), la filosofía de las grandes cuentas precisamente es que los clientes no son iguales y no todos quieren las mismas cosas. La matriz identifica **cuatro tipos de clientes clave** y podrían ofrecerse **cuatro estrategias genéricas** que deben guiar el proceso específico de estrategias que se desarrollan para cada cliente individualmente.
+Para completar la matriz se necesita la visión que tiene el cliente de la empresa como proveedor. Dado que será diferente en cada caso, no es conveniente aplicar un conjunto estándar de criterios en el eje horizontal. Si se hiciera así, únicamente sería un reflejo de lo que una empresa piensa de sí misma y quedarían representados los diferentes puntos de vista y las diferencias. Según McDonald y Woodburn (2011), la filosofía de las grandes cuentas precisamente es que los clientes no son iguales y no todos quieren las mismas cosas. La matriz identifica **cuatro tipos de clientes clave** y podrían ofrecerse **cuatro estrategias genéricas** que deben guiar el proceso específico de estrategias que se desarrollan para cada cliente individualmente.
 
 ::: {custom-style="Viñeta primer nivel"}
 **Clientes clave estrella**: son clientes con potencial de crecimiento y se debe aplicar una estrategia de inversión para el crecimiento
@@ -303,11 +303,11 @@ Es muy importante que tanto el **gestor de cuentas clave** como el **proveedor**
 
 ::: {custom-style="Viñeta primer nivel"}
 **Relaciones de interdependencia**: esta es la etapa a la que normalmente aspiran los proveedores que desarrollan cuentas clave con el tipo de cliente adecuado. Estas relaciones implican confianza, mucho más intercambio de información, estrategias proactivas basadas en una comprensión mucho más profunda del cliente y oportunidades para una planificación estratégica conjunta que conduzca a un crecimiento sustancial del negocio.
-:::
+
 
 ::: {custom-style="Viñeta primer nivel"}
-**Relaciones integradas**: estas relaciones están a punto de llegar a una fusión. Los límites entre las dos compañías se disuelven, ya que un alto grado de confianza elimina la necesidad de protección. Las relaciones integradas son pocas porque requieren muchos recursos, no son fáciles de armar y tienden a expulsar a otros clientes en el mismo mercado.
-:::
+**Relaciones integradas**: estas relaciones están a punto de llegar a una fusión.. Los límites entre las dos compañías se disuelven, ya que un alto grado de confianza elimina la necesidad de protección. Las relaciones integradas son pocas porque requieren muchos recursos, no son fáciles de armar y tienden a expulsar a otros clientes en el mismo mercado.
+
 
 Incluso las relaciones más cercanas no necesariamente duran para siempre, aunque hay algunas que han funcionado durante décadas. La desintegración puede estar motivada por cambios en la propiedad o en la posición de mercado de cualquiera de las dos empresas, o por el hecho de que el proveedor no haya desarrollado la relación.
 
@@ -316,7 +316,7 @@ Incluso las relaciones más cercanas no necesariamente duran para siempre, aunqu
 El gestor de grandes cuentas y el captador de negocio son los perfiles profesionales más demandados en el sector de las TIC en España.
 :::
 
-En última instancia, el proveedor tiene que ser capaz de ofrecer al cliente lo que quiere, por lo que una relación, por buena que sea, no puede compensar si el producto o servicio del proveedor no satisface las necesidades del cliente.
+En última instancia, el proveedor tiene que ser capaz de ofrecer al cliente lo que quiere; por lo que una relación, por buena que sea, no puede compensar si el producto o servicio del proveedor no satisface las necesidades del cliente..
 
 ::: {custom-style="Ejemplos"}
 **Las relaciones en la gestión de grandes cuentas**
@@ -378,7 +378,7 @@ Grandes errores comerciales de las principales marcas
 López Rojas, V. (s. f.). Los cinco fracasos comerciales de marcas más sonados de la historia. *Tentulogo.* [[https://tentulogo.com/los-cinco-fracasos-comerciales-mas-sonados-la-historia/]{.hyperlink custom-style="Hyperlink"}](https://tentulogo.com/los-cinco-fracasos-comerciales-mas-sonados-la-historia/)
 :::
 
-Este artículo examina algunos de los errores comerciales más relevantes, explicando sus causes, y con entrevistas a algunos de los protagonistas de estos. Es importante conocer que, a veces, también se puede aprender mucho del fracaso, no volviendo a cometer los mismos errores.
+Este artículo examina algunos de los errores comerciales más relevantes, explicando sus causas, y con entrevistas a algunos de los protagonistas de estos. Es importante conocer que, a veces, también se puede aprender mucho del fracaso, no volviendo a cometer los mismos errores.
 
 ::: {custom-style="Título A fondo"}
 Customer experience
@@ -447,7 +447,7 @@ En este artículo se presentan quince estrategias para poder establecer relacion
 :::
 
 ::: {custom-style="List Paragraph"}
-La gestión rentable de grandes cuentas en uno de los problemas a los que se enfrentan los proveedores en la actualidad.
+La gestión rentable de grandes cuentas es uno de los problemas a los que se enfrentan los proveedores en la actualidad.
 :::
 
 > \_ A. Verdadero.
@@ -459,7 +459,7 @@ Es verdadero. La gestión rentable de las grandes cuentas o clientes clave es un
 :::
 
 ::: {custom-style="List Paragraph"}
-Los directores de compras están empezando a tener en cuenta los beneficios potenciales de fomentar un número grande de relaciones estratégicas con un grupo privilegiado de proveedores.
+Los directores de compras están empezando a tener en cuenta los beneficios potenciales de fomentar un gran número de relaciones estratégicas con un grupo privilegiado de proveedores.
 :::
 
 > A. Verdadero.
@@ -483,7 +483,7 @@ El plan corporativo, que contiene las cuentas de pérdidas y ganancias y los bal
 :::
 
 ::: {custom-style="List Paragraph"}
-Es cierto que una buena estrategia de cuentas clave puede compensar la estrategia de marketing mal pensada.
+Es cierto que una buena estrategia de cuentas clave puede compensar una estrategia de marketing mal pensada.
 :::
 
 > A. Verdadero.
@@ -491,7 +491,7 @@ Es cierto que una buena estrategia de cuentas clave puede compensar la estrategi
 > \_ B. Falso.
 
 ::: {custom-style="Feedback"}
-Es muy poco probable que una buena estrategia de cuentas clave compense la estrategia de marketing mal pensada y, por lo tanto, la estrategia corporativa también mal pensada o desarrollada. Pueden encontrarse los detalles teóricos para esta respuesta en la página 7 de este documento de ideas clave.
+Es muy poco probable que una buena estrategia de cuentas clave compense una estrategia de marketing mal pensada y, por lo tanto, la estrategia corporativa también mal pensada o desarrollada. Pueden encontrarse los detalles teóricos para esta respuesta en la página 7 de este documento de ideas clave.
 :::
 
 ::: {custom-style="List Paragraph"}
@@ -507,7 +507,7 @@ Indique a qué interrogantes se debe dar respuesta antes de establecer una estra
 > \_ D. Todas las respuestas son correctas.
 
 ::: {custom-style="Feedback"}
-Todas las respuestas son correctas. Antes de establecer una estrategia con grandes cuentas se debe dar respuesta a varios interrogantes con el fin de saber si es necesario o no un equipo de ventas para grandes cuentas. Pueden encontrarse los detalles teóricos para esta respuesta en la página 7 de este documento de ideas clave.
+Todas las respuestas son correctas. Antes de establecer una estrategia con grandes cuentas, se debe dar respuesta a varios interrogantes con el fin de saber si es necesario o no un equipo de ventas para grandes cuentas. Pueden encontrarse los detalles teóricos para esta respuesta en la página 7 de este documento de ideas clave.
 :::
 
 ::: {custom-style="List Paragraph"}
@@ -535,7 +535,7 @@ Indique cuál de las siguientes afirmaciones es incorrecta:
 > \_ D. El número de cuentas clave debe superar los 100 para que sea rentable para la empresa.
 
 ::: {custom-style="Feedback"}
-El número de cuentas clave debe superar los 100 para que sea rentable para la empresa es incorrecto y sería arriesgado, porque el primer paso en el proceso de selección y categorización comienza con la decisión de cuántas cuentas clave puede manejar la empresa. Pueden encontrarse los detalles teóricos para esta respuesta en la página 9 de este documento de ideas clave.
+El número de cuentas clave debe superar los 100 para que sea rentable para la empresa, es incorrecto y sería arriesgado, porque el primer paso en el proceso de selección y categorización comienza con la decisión de cuántas cuentas clave puede manejar la empresa. Pueden encontrarse los detalles teóricos para esta respuesta en la página 9 de este documento de ideas clave.
 :::
 
 ::: {custom-style="List Paragraph"}
@@ -571,7 +571,7 @@ Los criterios basados en los resultados del cliente incluyen los resultados que 
 :::
 
 ::: {custom-style="List Paragraph"}
-Las relaciones simples y transaccionales que tienen algunas ventajas como la eficiencia o claridad, y desventajas como vulnerabilidad a la competencia, se corresponde con un tipo de relación denominada.
+Las relaciones simples y transaccionales que tienen algunas ventajas como la eficiencia o claridad, y desventajas como vulnerabilidad a la competencia, se corresponde con un tipo de relación denominado.
 :::
 
 > A. Exploratoria.
@@ -580,7 +580,7 @@ Las relaciones simples y transaccionales que tienen algunas ventajas como la efi
 >
 > C. De cooperación.
 >
-> D. De interdenpendecia.
+> D. De interdependencia.
 
 ::: {custom-style="Feedback"}
 Las relaciones básicas son simples relaciones transaccionales que tienen beneficios de eficiencia, claridad y control de recursos, junto con sus desventajas de vulnerabilidad a la competencia, fragilidad al cambio, potencial de sesgo, comprensión limitada de los unos de los otros y oportunidades limitadas. Pueden encontrarse los detalles teóricos para esta respuesta en el apartado 10.4 de este documento de ideas clave.
