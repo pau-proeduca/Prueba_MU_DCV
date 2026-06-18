@@ -155,7 +155,7 @@ Los intermediarios pueden tener diferente naturaleza. Desde agencias de publicid
 Competidores
 :::
 
-Los competidores comprenden a todas las empresas que operan en el mismo mercado, con la misma categoría de productos u otras diferentes, pero que acceden a los mismos clientes. Por ejemplo, los hoteles de dos estrellas pueden competir con otros hoteles de la misma categoría, o incluso con hoteles de una o tres estrellas u hostales, en algunos casos. Los profesionales del marketing deben no solo adaptarse a las necesidades de los clientes objetivos, sino obtener **ventajas competitivas** posicionando sus ofertas de forma única y fuerte frente a los competidores.
+Los competidores comprenden a todas las empresas que operan en el mismo mercado, con la misma categoría de productos o otras diferentes, pero que acceden a los mismos clientes. Por ejemplo, los hoteles de dos estrellas pueden competir con otros hoteles de la misma categoría, o incluso con hoteles de una o tres estrellas u hostales, en algunos casos. Los profesionales del marketing deben no solo adaptarse a las necesidades de los clientes objetivos, sino obtener **ventajas competitivas** posicionando sus ofertas de forma única y fuerte frente a los competidores.
 
 No existe una única estrategia competitiva de marketing que sea la mejor para todas las empresas. Cada organización debe considerar su tamaño y posición en el sector con relación a sus competidores. Es decir, empresas con posiciones dominantes en la industria pueden utilizar estrategias inadecuadas para empresas de menor tamaño. Además, es necesario tener en cuenta que ser una empresa de gran tamaño no es suficiente. Hay empresas grandes que han alcanzado éxito en sus negocios y otras cuyos resultados no son satisfactorios. Y, por el contrario, hay empresas pequeñas que pueden desarrollar estrategias competitivas que ofrecen mejores resultados que grandes empresas.
 
@@ -184,7 +184,7 @@ Los grupos de interés incluyen cualquier organización que tiene un **interés 
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**De acción ciudadana**: las decisiones de marketing de una empresa pueden esta cuestionadas por los consumidores, las organizaciones, los grupos ecologistas o grupos minoritarios, entre otros.
+**De acción ciudadana**: las decisiones de marketing de una empresa pueden estar cuestionadas por los consumidores, las organizaciones, los grupos ecologistas o grupos minoritarios, entre otros.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -220,7 +220,7 @@ Descripción generada automáticamente](tema3_media/image2.jpg){width="5.7066666
 Figura 2. Factores del macroentorno. Fuente: Adaptado de Kotler y Armstrong (2018).
 :::
 
-::: {custom-style="Título Apartado 2"}
+::: {custom-style="Título del apartado 2"}
 Factores demográficos
 :::
 
@@ -230,9 +230,9 @@ El entorno demográfico incluye la **estructura de la población** y su **evoluc
 Por ejemplo, como consecuencia del descenso de nacimientos de niños en España, la marca de alimentación Hero lanzó una nueva gama de productos dirigidos a niños a partir de un año entre los que se incluyen bolsitas de fruta, zumos con leche o galletas.
 :::
 
-Como consecuencia de los permanentes cambios demográficos se observa la existencia de diferentes generaciones que demanda productos y/o servicios diferentes, como por ejemplo los *baby boomers* o los *millennials*. En este sentido, se plantea un debate entre los profesionales del marketing que pone de manifiesto la necesidad de crear productos y programas de marketing diferentes para cada grupo o segmento de consumidores más allá de su edad. Además, existen diferentes formas familiares como consecuencia de los nuevos modelos del siglo XXI donde son numerosos, por ejemplos, los hogares unipersonales. Los movimientos migratorios entre zonas rurales y urbanas unidos a los avances tecnológicos han potenciado por ejemplo el auge del teletrabajo. Asimismo, los movimientos entre países han incrementado la diversidad racional generando importantes diferencias culturales.
+Como consecuencia de los permanentes cambios demográficos se observa la existencia de diferentes generaciones que demanda productos y/o servicios diferentes, como por ejemplo los *baby boomers* o los *millennials*. En este sentido, se plantea un debate entre los profesionales del marketing que pone de manifiesto la necesidad de crear productos y programas de marketing diferentes para cada grupo o segmento de consumidores más allá de su edad. Además, existen diferentes formas familiares como consecuencia de los nuevos modelos del siglo XXI donde son numerosos, por ejemplos, los hogares unipersonales. Los movimientos migratorios entre zonas rurales y urbanas unidos a los avances tecnológicos han potenciado por ejemplo el auge del teletrabajo. Asimismo, los movimientos entre países han incrementado la diversidad racial generando importantes diferencias culturales.
 
-::: {custom-style="Título Apartado 2"}
+::: {custom-style="Título del apartado 3"}
 Factores económicos
 :::
 
@@ -242,7 +242,7 @@ Existen países con diferentes economías; mercados de alto poder adquisitivo do
 
 Los factores económicos pueden afectar drásticamente al consumo y los patrones de gasto en función de la situación y del ciclo económico del mercado. Con carácter general, las empresas intentan ofrecer a los compradores calidad y buen servicio a un precio justo, actuando con cautela desde el punto de vista financiero.
 
-::: {custom-style="Título Apartado 2"}
+::: {custom-style="Título del apartado 4"}
 Factores naturales
 :::
 
@@ -253,7 +253,7 @@ El entorno natural se basa en el **cuidado y la protección de los recursos natu
 **En el año 2019 coincidiendo con la cumbre del clima, Coca-Cola lanzó su campaña «No me compres si no vamos a reciclar juntos», donde pedía directamente al consumidor que no comprara su producto si no estaba dispuesto a reciclar el envase tras su uso.
 :::
 
-La polución, el cambio climático y el aumento de la intervención gubernamental en la gestión de los recursos naturales forman parte del día a día de los consumidores. Las empresas son conscientes de las tendencias en el medio ambiente y han de actuar en consecuencia. La tendencia general de las empresas gira en torno a la responsabilidad social y a la puesta en marca de productos que permitan reducir la contaminación. Se trata de fabricar productos más responsables con el medio ambiente. Por ejemplo, en estos últimos años se han desarrollado vehículos con combustibles alternativos como la electricidad o el gas natural o se ha potenciado el reciclaje de los envases.
+La polución, el cambio climático y el aumento de la intervención gubernamental en la gestión de los recursos naturales forman parte del día a día de los consumidores Las empresas son conscientes de las tendencias en el medio ambiente y han de actuar en consecuencia. La tendencia general de las empresas gira en torno a la responsabilidad social y a la puesta en marca de productos que permitan reducir la contaminación. Se trata de fabricar productos más responsables con el medio ambiente. Por ejemplo, en estos últimos años se han desarrollado vehículos con combustibles alternativos como la electricidad o el gas natural o se ha potenciado el reciclaje de los envases.
 
 ::: {custom-style="Título Apartado 2"}
 Factores tecnológicos
@@ -267,7 +267,7 @@ La publicidad que vemos en los grandes eventos deportivos cambia en cada país g
 [[https://www.xataka.com/empresas-y-economia/realidad-aumentada-publicidad-asi-funciona-tecnologia-que-adapta-que-vemos-deporte-donde-se-emita]{.hyperlink custom-style="Hyperlink"}](https://www.xataka.com/empresas-y-economia/realidad-aumentada-publicidad-asi-funciona-tecnologia-que-adapta-que-vemos-deporte-donde-se-emita)
 :::
 
-Las nuevas tecnologías crean nuevos mercados y ofrecen oportunidades a los profesionales de los departamentos comerciales y de marketing. Por ejemplo, la aparición de webs especializadas en comparaciones de seguros, hoteles o vuelos, como por ejemplo *Rastreator* o *Trivago*, o modelos de negocio de venta a través de Internet. En algunas ocasiones, una nueva tecnología reemplaza a una antigua, como por ejemplo el desarrollo de la fotografía digital en perjuicio de los sistemas anteriores. Por tanto, los responsables de marketing deben permanecer atentos a los cambios constantes del entorno tecnológico. Las empresas que no actualicen sus productos pueden quedarse obsoletos perdiendo oportunidades en el mercado.
+Las nuevas tecnologías crean nuevos mercados y ofrecen oportunidades a los profesionales de los departamentos comerciales y de marketing Por ejemplo, la aparición de webs especializadas en comparaciones de seguros, hoteles o vuelos, como por ejemplo *Rastreator* o *Trivago*, o modelos de negocio de venta a través de Internet. En algunas ocasiones, una nueva tecnología reemplaza a una antigua, como por ejemplo el desarrollo de la fotografía digital en perjuicio de los sistemas anteriores. Por tanto, los responsables de marketing deben permanecer atentos a los cambios constantes del entorno tecnológico. Las empresas que no actualicen sus productos pueden quedarse obsoletos perdiendo oportunidades en el mercado.
 
 ::: {custom-style="Título Apartado 2"}
 Factores políticos
@@ -290,11 +290,11 @@ El entorno sociocultural se define como el conjunto de valores y normas comparti
 
 Las creencias generan actitudes y comportamientos que determinan el día a día de la sociedad.
 
-Los profesionales del marketing tienen que predecir los cambios socioculturales para detectar nuevas amenazas y oportunidades hacia sus productos o servicios. Los individuos emplean marcas como medios de expresión de sus ideas, y adquieren aquellos productos y servicios que coinciden con sus valores. Por ejemplo, los nuevos hábitos que se han generado en estos últimos años han delimitado cambios en la alimentación, tendiendo hacia productos ecológicos, o en la dedicación al cuerpo.
+Los profesionales del marketing tienen que predecir los cambios socioculturales para detectar nuevas amenazas y oportunidades para sus productos o servicios. Los individuos emplean marcas como medios de expresión de sus ideas, y adquieren aquellos productos y servicios que coinciden con sus valores. Por ejemplo, los nuevos hábitos que se han generado en estos últimos años han delimitado cambios en la alimentación, tendiendo hacia productos ecológicos, o en la dedicación al cuerpo.
 
 ::: {custom-style="Ejemplos"}
 **Conseguir resultados favorables en la empresa conociendo los factores del entorno y la evolución del consumidor\
-**Debemos conocer en profundidad el entorno y cómo el consumidor evoluciona en el mismos. Una vez tengamos esta información podemos definir nuestra reacción ante el mismo desde dos ángulos diferentes:**\
+**Debemos conocer en profundidad el entorno y cómo el consumidor evoluciona en los mismos. Una vez tengamos esta información podemos definir nuestra reacción ante el mismo desde dos ángulos diferentes:**\
 **1. (El más común) **Competir en ese mercado**, buscando una ventaja competitiva o una propuesta mejorada respecto al resto. Esto lo han hecho algunas empresas como Marco Aldany (Cuidado capilar) o Abercrombie (Moda). El objetivo en este caso será conseguir cuota de mercado quitándosela a tus competidores, y la palabra clave que tenemos que buscar es **diferenciación**.**\
 **2. (El más arriesgado) **Innovación/ Transformación**, buscando algo nuevo en un mercado ya existente, o directamente creando un nuevo mercado desde cero. Esto lo han conseguido empresas como Spotify (Música en *streaming*) y Amazon (*Retail*). La palabra clave aquí es **experiencia de cliente**.**\
 **Los cambios demográficos, tecnológicos, sociales o económicos, entre otros, son responsables de la evolución de las ventas de las empresas en el medio y largo plazo. Por ello, el conocimiento y la adaptación a nuevos contextos ayudarán a ofrecer más valor al mercado y a obtener mejores resultados.**\
