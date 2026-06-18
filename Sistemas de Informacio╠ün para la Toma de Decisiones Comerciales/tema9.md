@@ -170,7 +170,7 @@ Para gestionar el cambio organizacional que rodea la introducción de un nuevo S
 
 El **analista** es el catalizador de todo el proceso de cambio y es responsable de asegurar que todas las partes involucradas acepten los cambios creados por un nuevo sistema. El responsable del cambio se comunica con los usuarios, actúa como mediador entre grupos de interés que compiten entre sí y asegura de que el ajuste organizativo a estos cambios sea completo.
 
-Debido a que el propósito de un nuevo sistema es mejorar el desempeño de la organización, los proyectos de sistemas de información deben abordar explícitamente las formas en que la organización cambiará cuando se instale el nuevo sistema, incluyendo la instalación de intranet, extranet y aplicaciones web. Además, deben de planificarse los cambios de procedimiento, las transformaciones en las funciones del puesto de trabajo, la estructura organizativa, las relaciones de poder y el entorno de trabajo. En la Figura 2 se presentan las principales fases llevadas en la implementación de un SI dentro de una organización.
+Debido a que el propósito de un nuevo sistema es mejorar el desempeño de la organización, los proyectos de sistemas de información deben abordar explícitamente las formas en que la organización cambiará cuando se instale el nuevo sistema, incluyendo la instalación de intranet, extranet y aplicaciones web. Además, deben planificarse los cambios de procedimiento, las transformaciones en las funciones del puesto de trabajo, la estructura organizativa, las relaciones de poder y el entorno de trabajo. En la Figura 2 se presentan las principales fases llevadas en la implementación de un SI dentro de una organización.
 
 ![](tema9_media/image2.png){width="3.9402777777777778in" height="2.3069444444444445in"}
 
@@ -217,7 +217,7 @@ Estrategias de conversión de un sistema
 :::
 
 ::: {custom-style="Citas"}
-«La operativa inicial para instalar un nuevo SI empresarial puede ser una tarea difícil. Este hecho requiere un proceso de conversión del uso de un sistema actual a una aplicación nueva o mejorada. Los métodos de conversión pueden suavizar el impacto de la introducción de nuevas tecnologías de la información en una organización. Existen cuatro formas principales de conversión del sistema: directa, paralela, piloto y gradual» (O’Brien y Marakas, 2011).
+«La operativa inicial para instalar un nuevo sistema empresarial puede ser una tarea difícil. Este hecho requiere un proceso de conversión del uso de un sistema actual a una aplicación nueva o mejorada. Los métodos de conversión pueden suavizar el impacto de la introducción de nuevas tecnologías de la información en una organización. Existen cuatro formas principales de conversión del sistema: directa, paralela, piloto y gradual» (O’Brien y Marakas, 2011).
 :::
 
 **Conversión directa**
@@ -245,7 +245,7 @@ La actividad más costosa se produce una vez finalizada la implementación del s
 Los proyectos de desarrollo de sistemas presentan diferencias en cuanto a la asunción de riesgo que conllevan. Según Laudon y Laudon (2016), en líneas generales, el nivel de riesgo del proyecto está influido por el tamaño del proyecto, la estructura del proyecto y el nivel de experiencia técnica del personal de sistemas de información y del equipo del proyecto:
 
 ::: {custom-style="Viñeta primer nivel"}
-**Tamaño del proyecto.** Cuanto mayor sea el proyecto, el tamaño del personal de ejecución, el tiempo asignado para la ejecución y el número de unidades organizacionales afectadas, mayor será el riesgo que conlleva el proyecto. Los proyectos de sistemas a gran escala tienen una tasa de fracaso entre un 50 y un 75 % más alta que la de otros proyectos debido a su complejidad y dificultad. La complejidad organizativa del sistema, es decir, cuántas unidades y grupos lo utilizan y en qué medida influye en los procesos empresariales, contribuye tanto a la complejidad de los proyectos de sistemas a gran escala como a las características técnicas (número de líneas de código de programa, duración del proyecto y presupuesto).
+**Tamaño del proyecto.** Cuanto mayor sea el proyecto, mayor será el tamaño del personal de ejecución, el tiempo asignado para la ejecución y el número de unidades organizacionales afectadas, lo que aumenta el riesgo que conlleva el proyecto. Los proyectos de sistemas a gran escala tienen una tasa de fracaso entre un 50 y un 75 % más alta que la de otros proyectos debido a su complejidad y dificultad. La complejidad organizativa del sistema, es decir, cuántas unidades y grupos lo utilizan y en qué medida influye en los procesos empresariales, contribuye tanto a la complejidad de los proyectos de sistemas a gran escala como a las características técnicas (número de líneas de código de programa, duración del proyecto y presupuesto).
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -262,7 +262,7 @@ Control de los factores de riesgo
 
 Se han desarrollado varias metodologías de gestión de proyectos, recopilación de requisitos y planificación para categorías específicas de problemas de implementación. También se han diseñado estrategias para asegurar que los usuarios desempeñen un rol apropiado durante todo el período de implementación y para gestionar el proceso de cambio organizacional. No todos los aspectos del proceso de implementación pueden ser fácilmente controlados o planificados. Sin embargo, la anticipación de problemas potenciales de implementación y la aplicación de estrategias correctivas apropiadas pueden aumentar las posibilidades de éxito del sistema.
 
-Un paso importante en la gestión del riesgo del proyecto consiste en identificar **la naturaleza y el nivel de riesgo** al que se enfrenta el proyecto. Los ejecutores pueden controlar cada proyecto con las herramientas y los enfoques de gestión de riesgos adaptados a su nivel de riesgo. Los proyectos con tecnología compleja para que los usuarios la dominen deberían de beneficiarse de las herramientas de integración interna. El éxito de estos proyectos depende de la capacidad de gestión de su complejidad técnica. Así, los responsables del proyecto deberían ser capaces de anticiparse a los problemas y desarrollar relaciones de trabajo fluidas entre un equipo predominantemente técnico.
+Un paso importante en la gestión del riesgo del proyecto consiste en identificar **la naturaleza y el nivel de riesgo** al que se enfrenta el proyecto. Los ejecutores pueden controlar cada proyecto con las herramientas y los enfoques de gestión de riesgos adaptados a su nivel de riesgo. Los proyectos con tecnología compleja para que los usuarios la dominen deberían beneficiarse de las herramientas de integración interna. El éxito de estos proyectos depende de la capacidad de gestión de su complejidad técnica. Así, los responsables del proyecto deberían ser capaces de anticiparse a los problemas y desarrollar relaciones de trabajo fluidas entre un equipo predominantemente técnico.
 
 ::: {custom-style="Titulo Apartado 1"}
 []{#_Toc122598453 .anchor}9.6. Referencias bibliográficas
@@ -324,7 +324,7 @@ Chris tiene un Máster en Administración de Empresas de la Ross School of Busin
 []{#_Toc122598455 .anchor}Test
 :::
 
-::: {custom-style="Lista numerada (TEST)"}
+::: {custom-style="Lista numerada"}
 La gestión de proyectos de sistemas de información debe abordar las siguientes variables principales, excepto:
 :::
 
@@ -340,7 +340,7 @@ La gestión de proyectos de sistemas de información debe abordar las siguientes
 La gestión de proyectos de sistemas de información debe abordar las siguientes variables principales: alcance, tiempo, coste, calidad y riesgo.
 :::
 
-::: {custom-style="Lista numerada (TEST)"}
+::: {custom-style="Lista numerada"}
 La asignación de recursos a tareas específicas se realiza dentro de la siguiente etapa de la gestión de un proyecto:
 :::
 
@@ -356,7 +356,7 @@ La asignación de recursos a tareas específicas se realiza dentro de la siguien
 La asignación de recursos a tareas específicas se realiza dentro de la etapa de ejecución de un proyecto de implementación de un nuevo sistema de información.
 :::
 
-::: {custom-style="Lista numerada (TEST)"}
+::: {custom-style="Lista numerada"}
 Se refiere a todas las actividades de la organización que trabajan hacia la adopción y gestión de una innovación, como la incorporación de un nuevo sistema de información:
 :::
 
@@ -372,7 +372,7 @@ Se refiere a todas las actividades de la organización que trabajan hacia la ado
 La implementación se refiere a todas las actividades de la organización que trabajan hacia la adopción y gestión de una innovación, como la incorporación de un nuevo sistema de información.
 :::
 
-::: {custom-style="Lista numerada (TEST)"}
+::: {custom-style="Lista numerada"}
 Las organizaciones formalizan los requisitos de *hardware* y *software* en un documento denominado:
 :::
 
@@ -388,7 +388,7 @@ Las organizaciones formalizan los requisitos de *hardware* y *software* en un do
 Las organizaciones formalizan los requisitos de *hardware* y *software* en un documento denominado solicitud de propuesta o solicitud de cotización.
 :::
 
-::: {custom-style="Lista numerada (TEST)"}
+::: {custom-style="Lista numerada"}
 ¿Cuál de los siguientes elementos no se considera un factor de evaluación de *hardware*?
 :::
 
@@ -404,7 +404,7 @@ Las organizaciones formalizan los requisitos de *hardware* y *software* en un do
 La seguridad no se considera un factor de evaluación de *software.*
 :::
 
-::: {custom-style="Lista numerada (TEST)"}
+::: {custom-style="Lista numerada"}
 Cuando un sistema de información antiguo y el nuevo se ejecutan simultáneamente hasta que los usuarios finales y los coordinadores del proyecto estén plenamente satisfechos con el funcionamiento del nuevo sistema, se denomina:
 :::
 
@@ -433,7 +433,7 @@ Cuando un nuevo sistema puede instalarse en múltiples ubicaciones, se denomina:
 > D. Conversión gradual.
 
 ::: {custom-style="Feedback"}
-La conversión piloto de un nuevo sistema de información se produce cuando el nuevo sistema puede instalarse en múltiples ubicaciones.
+La conversión piloto de un nuevo sistema de información se produce cuando el nuevo sistema se puede instalar en múltiples ubicaciones.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -449,11 +449,11 @@ La fase más costosa de implementación de un nuevo sistema de información se p
 > D. La fase de iniciación.
 
 ::: {custom-style="Feedback"}
-La actividad más costosa se produce una vez finalizada la implementación del sistema: la fase de mantenimiento posterior a la implementación.
+La actividad más costosa se produce una vez que se ha finalizado la implementación del sistema: la fase de mantenimiento posterior a la implementación.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Cuanto menor sea el proyecto, el tamaño del personal de ejecución, el tiempo asignado para la ejecución y el número de unidades organizacionales afectadas, mayor será el riesgo que conlleva el proyecto.
+Cuanto menor sea el proyecto, menor será el riesgo que conlleva, ya que el tamaño del personal de ejecución, el tiempo asignado para la ejecución y el número de unidades organizacionales afectadas serán menores.
 :::
 
 > A. Verdadero.
@@ -461,7 +461,7 @@ Cuanto menor sea el proyecto, el tamaño del personal de ejecución, el tiempo a
 > \_ B. Falso.
 
 ::: {custom-style="Feedback"}
-Cuanto mayor sea el proyecto, el tamaño del personal de ejecución, el tiempo asignado para la ejecución y el número de unidades organizacionales afectadas, mayor será el riesgo que conlleva el proyecto.
+Cuanto mayor sea el proyecto, mayor será el riesgo que conlleva, ya que el tamaño del personal de ejecución, el tiempo asignado para la ejecución y el número de unidades organizacionales afectadas serán mayores.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
