@@ -86,7 +86,7 @@ Estrategia de Comunicación Comercial Integral
 []{#_Toc99719436 .anchor}4.1. Introducción y objetivos
 :::
 
-La publicidad es probablemente la herramienta de comunicación que más ha evolucionado en los últimos años. El avance tecnológico, así como la incorporación de nuevas tecnologías de la información y de la comunicación, ha dado lugar a la aparición de nuevos medios y soportes en la herramienta publicidad. Tradicionalmente, la publicidad estaba representada principalmente por los medios de publicidad convencionales y masivos como la televisión, la radio, la prensa o la publicidad exterior. Sin embargo, actualmente, los medios no convencionales, como la publicidad a través de aplicaciones móviles, redes sociales, blogs y la utilización de herramientas SEO y SEM, están superando a las formas tradicionales de publicidad. Uno de los principales motivos de este cambio viene dado por la existencia de un gran número de dispositivos móviles que permiten el acceso directo a Internet, como *smartphones*, *tablets*, relojes inteligentes o portátiles, que han modificado el comportamiento de un consumidor pasivo a un consumidor proactivo. Es decir, el consumidor ahora busca información sin esperar a que le llegue a través de los medios de publicidad masivos.
+La publicidad es probablemente la herramienta de comunicación que más ha evolucionado en los últimos años, El avance tecnológico, así como la incorporación de nuevas tecnologías de la información y de la comunicación, ha dado lugar a la aparición de nuevos medios y soportes en la herramienta publicidad. Tradicionalmente, la publicidad estaba representada principalmente por los medios de publicidad convencionales y masivos como la televisión, la radio, la prensa o la publicidad exterior. Sin embargo, actualmente, los medios no convencionales, como la publicidad a través de aplicaciones móviles, redes sociales, blogs y la utilización de herramientas SEO y SEM, están superando a las formas tradicionales de publicidad. Uno de los principales motivos de este cambio viene dado por la existencia de un gran número de dispositivos móviles que permiten el acceso directo a Internet, como *smartphones*, *tablets*, relojes inteligentes o portátiles, que han modificado el comportamiento de un consumidor pasivo a un consumidor proactivo. Es decir, el consumidor ahora busca información sin esperar a que le llegue a través de los medios de publicidad masivos.
 
 Así, en este tema se explica la importancia del **análisis de los medios publicitarios convencionales y no convencionales,** profundizando en los medios disponibles en cada caso.
 
@@ -128,13 +128,13 @@ Sin embargo, la **publicidad competitiva** intenta estimular la demanda de una m
 []{#_Toc99719438 .anchor}4.3. Publicidad convencional
 :::
 
-En la actualidad, los medios publicitarios convencionales están siendo superados, cada vez en mayor medida, por los medios no convencionales. Los cambios en el entorno y el avance de las tecnologías de la información y la comunicación (TIC) han provocado una disminución de la inversión por parte de las organizaciones en publicidad convencional. La publicidad convencional sobresale por utilizar medios de comunicación masiva, unidireccionales e impersonales, usados tradicionalmente, como la televisión, la radio, la prensa y la publicidad exterior.
+En la actualidad, los medios publicitarios convencionales están siendo superados, cada vez en mayor medida,, por los medios no convencionales. Los cambios en el entorno y el avance de las tecnologías de la información y la comunicación (TIC) han provocado una disminución de la inversión por parte de las organizaciones en publicidad convencional. La publicidad convencional sobresale por utilizar medios de comunicación masiva, unidireccionales e impersonales, usados tradicionalmente, como la televisión, la radio, la prensa y la publicidad exterior.
 
 ::: {custom-style="Título Apartado 2"}
 Televisión
 :::
 
-La televisión ha sido el medio audiovisual por excelencia para informar, persuadir o recordar el valor de un producto u organización a sus públicos objetivos, utilizando sonidos, colores e imágenes en movimiento. Debido a su alta tasa de penetración en todos los hogares y bajo coste por impacto, es el medio más utilizado por las grandes organizaciones para enviar información a un gran número de consumidores heterogéneos. La televisión utiliza como soportes publicitarios las cadenas públicas o privadas, (por ejemplo, Antena 3 TV), autonómicas (por ejemplo, CMM Castilla-La Mancha), locales (ImásTV) o de pago (Movistar + o Vodafone TV).
+La televisión ha sido el medio audiovisual por excelencia para informar, persuadir o recordar el valor de un producto u organización a sus públicos objetivos, utilizando sonidos, colores y imágenes en movimiento. Debido a su alta tasa de penetración en todos los hogares y bajo coste por impacto, es el medio más utilizado por las grandes organizaciones para enviar información a un gran número de consumidores heterogéneos. La televisión utiliza como soportes publicitarios las cadenas públicas o privadas, (por ejemplo, Antena 3 TV), autonómicas (por ejemplo, CMM Castilla-La Mancha), locales (ImásTV) o de pago (Movistar + o Vodafone TV).
 
 ::: {custom-style="Cuadro enlace"}
 Sabías que…
@@ -191,11 +191,11 @@ A pesar de las ventajas mencionadas anteriormente, la televisión tiene varias *
 :::
 
 ::: {custom-style="List Paragraph"}
-**Atención limitada del espectador**. El tamaño de la audiencia se reduce durante una pausa publicitaria cada vez en mayor medida. En este sentido, el aumento de las TIC ha provocado problemas de dualidad de pantallas, *zipping* y *zapping*. El *zipping* se produce cuando los consumidores avanzan rápidamente los anuncios cuando reproducen un programa que ha sido grabado con anterioridad. El *zapping* se refiere a cambiar de canal en la pausa publicitaria para evitar los anuncios publicitarios. Además, en la actualidad, la gran demanda que adquieren medios de pago como Netflix o HBO para ver películas y series de televisión, sin cortes publicitarios, reduce la visión de canales de televisión tradicionales y, por lo consiguiente, de los anuncios de televisión.
+**Atención limitada del espectador.**. El tamaño de la audiencia se reduce durante una pausa publicitaria cada vez en mayor medida. En este sentido, el aumento de las TIC ha provocado problemas de dualidad de pantallas, *zipping* y *zapping*. El *zipping* se produce cuando los consumidores avanzan rápidamente los anuncios cuando reproducen un programa que ha sido grabado con anterioridad. El *zapping* se refiere a cambiar de canal en la pausa publicitaria para evitar los anuncios publicitarios. Además, en la actualidad, la gran demanda que adquieren medios de pago como Netflix o HBO para ver películas y series de televisión, sin cortes publicitarios, reduce la visión de canales de televisión tradicionales y, por lo consiguiente, de los anuncios de televisión.
 :::
 
 ::: {custom-style="List Paragraph"}
-**Desconfianza y evaluación negativa**. La naturaleza intrusiva de la televisión puede provocar una desconfianza y evaluación negativa por parte del consumidor de determinados anuncios publicitarios.
+**Desconfianza y evaluación negativa**. La naturaleza intrusiva de la televisión puede provocar desconfianza y evaluación negativa por parte del consumidor de determinados anuncios publicitarios.
 :::
 
 ::: {custom-style="Cuadro enlace"}
@@ -203,14 +203,14 @@ Te puede interesar…
 :::
 
 ::: {custom-style="Cuadro enlace"}
-Fiztgerald, T. (2018). Wow: Millennials watch more online vídeo than traditional television \[entrada en línea\]. Recuperado de [[https://www.forbes.com/sites/tonifitzgerald/2018/11/28/wow-millennials-watch-more-online-video-than-traditional-television/]{.hyperlink custom-style="Hyperlink"}](https://www.forbes.com/sites/tonifitzgerald/2018/11/28/wow-millennials-watch-more-online-video-than-traditional-television/)
+Fitzgerald, T. (2018). Wow: Millennials watch more online video than traditional television \[entrada en línea\]. Recuperado de [[https://www.forbes.com/sites/tonifitzgerald/2018/11/28/wow-millennials-watch-more-online-video-than-traditional-television/]{.hyperlink custom-style="Hyperlink"}](https://www.forbes.com/sites/tonifitzgerald/2018/11/28/wow-millennials-watch-more-online-video-than-traditional-television/)
 :::
 
 ::: {custom-style="Título Apartado 2"}
 Radio
 :::
 
-La radio es el único medio de comunicación masiva tradicional que no utiliza elementos visuales para transmitir el mensaje. Para la distribución de mensajes publicitarios en radio, existen un gran número de emisoras que se pueden diferenciar en función de si ofrecen una programación generalista, como las emisoras Onda Cero o SER, específica de una temática, como Cadena 100 o Radio Intereconomía, o mixtas, habitualmente, radios locales. Las formas publicitarias más habituales en radio son las cuñas, el patrocinio y las ráfagas. Además, la radio tiene muchas **ventajas** sobre otros medios publicitarios, entre las que destacan las siguientes (Andrews y Shimp, 2017):
+La radio es el único medio de comunicación masiva tradicional que no utiliza elementos visuales para transmitir el mensaje. Para la distribución de mensajes publicitarios en radio, existen un gran número de emisoras que se pueden diferenciar en función de si ofrecen una programación generalista, como las emisoras Onda Cero o SER, específica de una temática, como Cadena 100 o Radio Intereconomía, o mixtas; habitualmente, radios locales. Las formas publicitarias más habituales en radio son las cuñas, el patrocinio y las ráfagas. Además, la radio tiene muchas **ventajas** sobre otros medios publicitarios, entre las que destacan las siguientes (Andrews y Shimp, 2017):
 
 ::: {custom-style="Viñeta primer nivel"}
 **Coste y eficiencia**. Una de las principales fortalezas de la radio como medio publicitario es su bajo coste.
@@ -243,7 +243,7 @@ Sin embargo, existen diversos **factores que limitan la eficacia** de la radio c
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Dificultad para medir el impacto en la audiencia**. Los datos de audiencia en la radio son a menudo limitados en comparación con la televisión, las revistas o los periódicos.
+**Dificultad para medir el impacto en la audiencia**. Los datos de audiencia en la radio son a menudo limitados en comparación con la televisión, con las revistas o con los periódicos.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -416,7 +416,7 @@ La aparición de Internet ha cambiado la forma en que los individuos se comunica
 
 Además, Internet permite la obtención de *feedback* por los aportes de los consumidores que pueden ser utilizados directamente por las organizaciones. En términos generales, Internet es un medio híbrido que permite a las organizaciones crear conciencia e interés, informar, persuadir y recordar. Los anuncios de *banner*, *display* y *comercials*, instrumentos más convencionales, son comúnmente usados por las organizaciones para cumplir estos propósitos.
 
-Internet es también un medio de respuesta que permite al usuario comprar y vender productos a través del comercio electrónico, como Amazon. Con los medios de comunicación social, las organizaciones cada vez han perseguido otros objetivos adicionales como construir la imagen de marca y desarrollar una relación más directa e implicada con los consumidores.
+Internet es también un medio de respuesta que permite a los usuarios comprar y vender productos a través del comercio electrónico, como Amazon. Con los medios de comunicación social, las organizaciones cada vez han perseguido otros objetivos adicionales como construir la imagen de marca y desarrollar una relación más directa e implicada con los consumidores.
 
 En la Figura 1 se muestran los principales objetivos de las organizaciones asociados a la comunicación en Internet (Belch et al., 2019):
 
@@ -532,7 +532,7 @@ En los últimos años, ha crecido el número de organizaciones que utilizan los 
 
 El **marketing móvil** puede ser definido como la comunicación de marketing que ofrece a los consumidores información personalizada sobre bienes, servicios e ideas a través de dispositivos móviles en una ubicación concreta y utilizando las características propias de la comunicación móvil. Los dispositivos móviles fundamentalmente se caracterizan por su naturaleza personal y por la portabilidad, estando siempre disponibles para los usuarios sin restricciones.
 
-La utilización del marketing móvil permite adaptar y enviar mensajes a los consumidores en un momento concreto, aunque cabe destacar que este método necesita un paso adicional para los distribuidores del mensaje, ya que requiere de un permiso por parte del consumidor. Por ese motivo este tipo de publicidad puede ser considerada publicidad intrusiva y que el consumidor no esté predispuesto a recibirla. Así, considerando su **carácter intrusivo** y el elevado número de *smartphones*, portátiles, tabletas*,* entre otros dispositivos con conexión a Internet, tiene como consecuencia que la publicidad en estos dispositivos se oriente a la comentada anteriormente en el medio Internet.
+La utilización del marketing móvil permite adaptar y enviar mensajes a los consumidores en un momento concreto, aunque cabe destacar que este método necesita un paso adicional para los distribuidores del mensaje, ya que requiere un permiso por parte del consumidor. Por ese motivo este tipo de publicidad puede ser considerada publicidad intrusiva y que el consumidor no esté predispuesto a recibirla. Así, considerando su **carácter intrusivo** y el elevado número de *smartphones*, portátiles, tabletas*,* entre otros dispositivos con conexión a Internet, tiene como consecuencia que la publicidad en estos dispositivos se oriente a la comentada anteriormente en el medio Internet.
 
 ::: {custom-style="Ejemplos"}
 **Las redes sociales como herramienta de comunicación**
@@ -629,7 +629,7 @@ Five ways to use social networks to sell products
 Lubinsky, T. (2018). Five ways to use social networks to sell products \[entrada en línea\]. Forbes. [[https://www.forbes.com/sites/forbeslacouncil/2018/10/26/five-ways-to-use-social-networks-to-sell-products/#4855cfe6102f]{.hyperlink custom-style="Hyperlink"}](https://www.forbes.com/sites/forbeslacouncil/2018/10/26/five-ways-to-use-social-networks-to-sell-products/#4855cfe6102f)
 :::
 
-Dada la importancia de las redes sociales para establecer una comunicación con el consumidor y como soporte para ofrecer los productos y servicios de la organización, en esta aportación, más divulgativa, se ofrecen recomendaciones para las organizaciones de cómo utilizar las redes sociales como plataforma de venta. Así, en este documento se destaca la necesidad de las organizaciones de crear contenido auténtico en la red contando historias que despierten la atención del consumidor. Del mismo modo, este artículo recomienda a las organizaciones maximizar sus medios sociales, ayudarse de la comunicación conjunta con otros usuarios de la red que tengan gran influencia en el consumidor como *bloggers* y aprovechar el contenido generado por el usuario para mejorar y crecer.
+Dada la importancia de las redes sociales para establecer una comunicación con el consumidor y como soporte para ofrecer los productos y servicios de la organización, en esta aportación, más divulgativa, se ofrecen recomendaciones a las organizaciones sobre cómo utilizar las redes sociales como plataforma de venta. Así, en este documento se destaca la necesidad de que las organizaciones creen contenido auténtico en la red, contando historias que despierten la atención del consumidor. Del mismo modo, este artículo recomienda a las organizaciones maximizar sus medios sociales, ayudarse de la comunicación conjunta con otros usuarios de la red que tengan gran influencia en el consumidor como *bloggers* y aprovechar el contenido generado por el usuario para mejorar y crecer.
 
 ::: {custom-style="Título Apartado 3"}
 How to create a social media promotion strategy
@@ -639,7 +639,7 @@ How to create a social media promotion strategy
 Crystal King. (3 de junio de 2020). *How to create a social media promotion strategy* \[Vídeo\]. YouTube. [[https://www.youtube.com/watch?v=Gg-E-NJ10zc]{.hyperlink custom-style="Hyperlink"}](https://www.youtube.com/watch?v=Gg-E-NJ10zc)
 :::
 
-Crystal King, profesora de social media en Hubspot Academy, señala la importancia que las redes sociales están alcanzado en las estrategias de las organizaciones. Asimismo, este recurso expone la importancia del uso de redes sociales para comunicar y promocionar la empresa, así como su uso de manera complementaria con el resto de las acciones de comunicación que la empresa realiza. En términos generales, este vídeo ofrece interesantes recomendaciones de cómo crear un plan que aproveche las tecnologías sociales y digitales para ayudar a fidelizar y a atraer nuevos clientes a la empresa.
+Crystal King, profesora de social media en Hubspot Academy, señala la importancia que las redes sociales están alcanzando en las estrategias de las organizaciones. Asimismo, este recurso expone la importancia del uso de redes sociales para comunicar y promocionar la empresa, así como su uso de manera complementaria con el resto de las acciones de comunicación que la empresa realiza. En términos generales, este vídeo ofrece interesantes recomendaciones de cómo crear un plan que aproveche las tecnologías sociales y digitales para ayudar a fidelizar y a atraer nuevos clientes a la empresa.
 
 ```{=openxml}
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
@@ -650,7 +650,7 @@ Crystal King, profesora de social media en Hubspot Academy, señala la importanc
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-La (…) promueve imágenes e ideas que pueden utilizarse para crear o mantener una imagen organizativa.
+La publicidad promueve imágenes e ideas que pueden utilizarse para crear o mantener una imagen organizativa.
 :::
 
 > A. Publicidad de producto.
@@ -786,7 +786,7 @@ La respuesta correcta es la opción B.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-En términos de venta ¿cuál de las siguientes medidas para valorar la eficacia publicitaria pueden utilizarse para medir los efectos de una campaña publicitaria después de realizarla?
+En términos de ventas ¿cuál de las siguientes medidas para valorar la eficacia publicitaria pueden utilizarse para medir los efectos de una campaña publicitaria después de realizarla?
 :::
 
 > A. Las consultas, las ventas y el reconocimiento.
