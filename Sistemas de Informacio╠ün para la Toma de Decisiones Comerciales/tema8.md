@@ -6,11 +6,11 @@ pandoc-filter: styles.lua
 Tema 8
 :::
 
-::: {custom-style="TtuloTema"}
+::: {custom-style="TítuloTema"}
 Modelos analíticos para la toma de decisiones
 :::
 
-::: {custom-style="TtuloAsignatura"}
+::: {custom-style="TítuloAsignatura"}
 Sistemas de Información para la Toma de Decisiones Comerciales
 :::
 
@@ -18,15 +18,15 @@ Sistemas de Información para la Toma de Decisiones Comerciales
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
 ```
 
-::: {custom-style="Nº tema"}
+::: {custom-style="Nº Tema"}
 Tema 8
 :::
 
-::: {custom-style="Título Tema"}
+::: {custom-style="TítuloTema"}
 Modelos analíticos para la toma de decisiones
 :::
 
-::: {custom-style="Título Asignatura"}
+::: {custom-style="TítuloAsignatura"}
 Sistemas de Información para la Toma de Decisiones Comerciales
 :::
 
@@ -78,7 +78,7 @@ Sistemas de Información para la Toma de Decisiones Comerciales
 []{#_Toc122589625 .anchor}Ideas clave
 :::
 
-::: {custom-style="Titulo Apartado 1"}
+::: {custom-style="Título Apartado 1"}
 []{#_Toc122589626 .anchor}8.1. Introducción y objetivos
 :::
 
@@ -100,7 +100,7 @@ Valorar diferentes modelos analíticos en la toma de decisiones.
 Identificar las diferentes tecnologías de inteligencia artificial aplicadas en las organizaciones.
 :::
 
-::: {custom-style="Titulo Apartado 1"}
+::: {custom-style="Título Apartado 1"}
 []{#_Toc122589627 .anchor}8.2. La toma de decisiones en las organizaciones
 :::
 
@@ -131,7 +131,7 @@ La **elección** consiste en elegir entre alternativas de solución.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-La **implementación** implica hacer que la alternativa elegida funcione y continuar monitorizando el funcionamiento de la solución.
+La **implementación** implica hacer que la alternativa elegida funcione y continuar monitoreando el funcionamiento de la solución.
 :::
 
 Los **sistemas de apoyo a la toma de decisiones** son SI informatizados que proporcionan apoyo de información interactiva a los responsables y profesionales dentro de una organización durante el proceso de toma de decisiones, propiciando una mayor rentabilidad a la organización. Los sistemas de apoyo a la toma de decisiones utilizan:
@@ -158,7 +158,7 @@ A continuación, se presentan algunos de los principales sistemas de apoyo a la 
 Sistemas de apoyo a la toma de decisiones para el nivel de gestión operativo e intermedio
 :::
 
-De forma general, los responsables a nivel operativo e intermedio dentro de la organización se encargan de monitorizar el desempeño de aspectos clave de la empresa, como el tiempo de inactividad de las máquinas en una planta de producción, las ventas diarias o el tráfico diario en el sitio web de una empresa. La mayoría de las decisiones que toman son bastante estructuradas. Los **sistemas de información de gestión** (MIS en sus siglas en inglés: *Management Information Systems*) suelen ser utilizados por los mandos intermedios para apoyar este tipo de toma de decisiones, siendo su principal resultado un conjunto de informes de producción rutinarios basados en datos extraídos y resumidos de los sistemas de procesamiento de transacciones subyacentes de la empresa.
+De forma general, los responsables a nivel operativo e intermedio dentro de la organización se encargan de monitorear el desempeño de aspectos clave de la empresa, como el tiempo de inactividad de las máquinas en una planta de producción, las ventas diarias o el tráfico diario en el sitio web de una empresa. La mayoría de las decisiones que toman son bastante estructuradas. Los **sistemas de información de gestión** (MIS en sus siglas en inglés: *Management Information Systems*) suelen ser utilizados por los mandos intermedios para apoyar este tipo de toma de decisiones, siendo su principal resultado un conjunto de informes de producción rutinarios basados en datos extraídos y resumidos de los sistemas de procesamiento de transacciones subyacentes de la empresa.
 
 Cada vez con mayor frecuencia, los mandos intermedios reciben estos informes *online* en el portal de la empresa y pueden consultar los datos de forma interactiva para averiguar por qué están ocurriendo los eventos.
 
@@ -174,7 +174,7 @@ Actualmente, y según Kaplan y Norton (2004), la metodología líder para compre
 
 Los datos corporativos para el ESS son suministrados por las aplicaciones empresariales existentes de la empresa (planificación de recursos empresariales, gestión de la cadena de suministro y gestión de las relaciones con los clientes). El ESS también proporciona acceso a servicios de noticias, bases de datos de mercados financieros, información económica y cualquier otro dato externo que los altos ejecutivos requieran. Un ESS bien diseñado ayuda a monitorizar el desempeño organizacional, rastrear las actividades de la competencia, reconocer las condiciones cambiantes del mercado e identificar problemas y oportunidades. Los diferentes empleados de la organización pueden utilizar estos sistemas para monitorizar y medir el desempeño del negocio en sus áreas de responsabilidad.
 
-::: {custom-style="Titulo Apartado 1"}
+::: {custom-style="Título Apartado 1"}
 []{#_Toc122589628 .anchor}8.3. Modelos analíticos en la toma de decisiones
 :::
 
@@ -192,7 +192,7 @@ En el análisis de suposición *what-if* **un usuario realiza cambios en las var
 Análisis de sensibilidad
 :::
 
-El análisis de sensibilidad es realmente un caso de análisis hipotético *what-if* que **involucra cambios repetidos en una sola variable en un momento determinado.** Normalmente, los responsables de toma de decisiones utilizan el análisis de sensibilidad cuando no están seguros de los resultados obtenidos al estimar el valor de ciertas variables clave.
+El análisis de sensibilidad es realmente un caso de análisis hipotético *what-if* que **involucra cambios repetidos en una sola variable en un momento determinado.** Normalmente, los responsables de la toma de decisiones utilizan el análisis de sensibilidad cuando no están seguros de los resultados obtenidos al estimar el valor de ciertas variables clave.
 
 En el ejemplo anterior de hoja de cálculo, el valor de los ingresos podría cambiarse repetidamente con pequeños incrementos y los efectos sobre otras variables de la hoja de cálculo podrían observarse y evaluarse. Este proceso ayudaría a un responsable a comprender el impacto de los distintos niveles de ingresos en otros factores que intervienen en las decisiones consideradas. Un ejemplo podría ser determinar en qué momento la tasa de interés de un préstamo hace que un proyecto ya no sea factible.
 
@@ -242,7 +242,7 @@ Redes neuronales
 
 Las redes neuronales se utilizan para **resolver problemas complejos que cuentan con grandes cantidades de datos.** Estos sistemas encuentran patrones y relaciones en cantidades masivas de datos que serían demasiado complicados y difíciles de analizar para un ser humano. Las redes neuronales descubren este conocimiento usando *hardware* y *software* paralelos a los patrones de procesamiento del cerebro humano. Las redes neuronales «aprenden» patrones de grandes cantidades de datos a través de un tamizado de datos, buscando relaciones, construyendo modelos y corrigiendo los propios errores del modelo.
 
-Una red neuronal tiene un gran número de nodos de detección y procesamiento que interactúan continuamente entre sí. Estas redes autoorganizadas pueden ser entrenadas exponiéndolas a grandes cantidades de datos y permitiéndoles descubrir los patrones y relaciones en los datos. Mientras que el sistema experto busca emular o modelar la forma en que un experto humano resuelve problemas. Los constructores de redes neuronales afirman que no programan soluciones y que no buscan resolver problemas específicos. Los diseñadores de redes neuronales buscan poner inteligencia en el *hardware* en forma de **capacidad de aprendizaje generalizada.** Algunos ejemplos de uso de redes neuronales se encuentran en distinguir patrones en grandes grupos de datos que podrían ayudar a predecir el rendimiento de las acciones o una quiebra de una organización.
+Una red neuronal tiene un gran número de nodos de detección y procesamiento que interactúan continuamente entre sí. Estas redes autoorganizadas pueden ser entrenadas exponiéndolas a grandes cantidades de datos y permitiéndoles descubrir los patrones y relaciones en los datos. Mientras que el sistema experto busca emular o modelar la forma en que un experto humano resuelve problemas, Los constructores de redes neuronales afirman que no programan soluciones y que no buscan resolver problemas específicos. Los diseñadores de redes neuronales buscan poner inteligencia en el *hardware* en forma de **capacidad de aprendizaje generalizada.** Algunos ejemplos de uso de redes neuronales se encuentran en distinguir patrones en grandes grupos de datos que podrían ayudar a predecir el rendimiento de las acciones o una quiebra de una organización.
 
 ::: {custom-style="Título Apartado 2"}
 Sistemas de lógica difusa
@@ -284,7 +284,7 @@ Aprendizaje automático
 
 El aprendizaje automático es el **estudio de cómo los programas informáticos pueden mejorar el rendimiento sin necesidad de programación explícita.** Una máquina que aprende es una máquina que puede reconocer patrones en los datos y cambiar su comportamiento basándose en el reconocimiento de patrones, experiencias o aprendizajes previos (una base de datos).
 
-Por ejemplo, cada búsqueda de Google se resuelve utilizando algoritmos que clasifican los millones de páginas web en función de su consulta y cambian los resultados en función de los cambios que realice en su búsqueda. Los resultados de la búsqueda también varían en función de las búsquedas anteriores por el usuario y de los elementos en los que haya hecho clic el usuario. Amazon también lo utiliza en diferentes compras, ya que su motor de recomendaciones sugiere a los usuarios otros artículos en los que podría estar interesado basado en los patrones de su consumo previo, el comportamiento en otros sitios web y las compras de otros usuarios con un comportamiento similar.
+Por ejemplo, cada búsqueda de Google se resuelve utilizando algoritmos que clasifican los millones de páginas web en función de su consulta y cambian los resultados en función de los cambios que realice en su búsqueda. Los resultados de la búsqueda también varían en función de las búsquedas anteriores por el usuario y de los elementos en los que haya hecho clic el usuario. Amazon también lo utiliza en diferentes compras, ya que su motor de recomendaciones sugiere a los usuarios otros artículos en los que podría estar interesado, basándose en los patrones de su consumo previo, el comportamiento en otros sitios web y las compras de otros usuarios con un comportamiento similar.
 
 ::: {custom-style="Titulo Apartado 1"}
 []{#_Toc122589630 .anchor}8.5. Referencias bibliográficas
@@ -314,7 +314,7 @@ La inteligencia artificial para la toma de decisiones empresariales
 Datision. (14 de octubre de 2021). La inteligencia artificial para la toma de decisiones empresariales. Por qué aplicarla, cómo hacerlo y qué conseguimos con ella. *Datision.* [[https://datision.com/blog/inteligencia-artificial-decisiones-empresariales/]{.hyperlink custom-style="Hyperlink"}](https://datision.com/blog/inteligencia-artificial-decisiones-empresariales/)
 :::
 
-Los responsables empresariales deben tomar de forma continua decisiones que son claves para el negocio. Hoy en día, el uso de soluciones de inteligencia artificial ofrece información y pueden hacer previsiones, ayudando así a la toma de decisiones más acertadas. Este artículo profundiza en la necesidad del uso de la inteligencia artificial para el uso de decisiones y sus ventajas.
+Los responsables empresariales deben tomar de forma continua decisiones que son claves para el negocio. Hoy en día, el uso de soluciones de inteligencia artificial ofrece información y pueden hacer previsiones, lo que ayuda así a la toma de decisiones más acertadas. Este artículo profundiza en la necesidad del uso de la inteligencia artificial para la toma de decisiones y sus ventajas.
 
 ::: {custom-style="Título A fondo"}
 Cuando la inteligencia artificial se adapta a las personas
@@ -497,5 +497,5 @@ Las diferentes sugerencias de artículos que Amazon realiza a los usuarios en fu
 > D. Inteligencia competitiva.
 
 ::: {custom-style="Feedback"}
-A partir del aprendizaje automático basado en los patrones de su consumo previo, el comportamiento en otros sitios web y las compras de otros usuarios con un comportamiento similar, Amazon sugiere a los usuarios otros artículos en los que podría estar interesado.
+A partir del aprendizaje automático basado en los patrones de su consumo previo, el comportamiento en otros sitios web y las compras de otros usuarios con comportamiento similar, Amazon sugiere a los usuarios otros artículos en los que podrían estar interesados.
 :::
