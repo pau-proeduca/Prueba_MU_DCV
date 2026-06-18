@@ -116,9 +116,9 @@ Definir los objetivos principales de la comunicación y los elementos que forman
 
 El proceso de comunicación a menudo puede resultar muy complejo. El éxito del proceso de comunicación **depende de factores tales como la naturaleza del mensaje, la interpretación de la audiencia y el entorno en el que es recibido**. La percepción que tiene el receptor de la fuente y del medio usado para transmitir el mensaje también puede afectar a la capacidad de comunicación, al igual que muchos otros factores. Las palabras, imágenes, sonidos y colores pueden tener diferentes significados para diferentes audiencias y variadas percepciones e interpretaciones de las personas. Es necesario que las organizaciones comprendan el significado de las palabras y los símbolos y cómo influyen en la interpretación que hacen los consumidores de los productos y los mensajes.
 
-El **idioma** es una de las principales barreras para una comunicación eficaz, ya que hay diferentes idiomas en diferentes países y diferentes idiomas o dialectos dentro de un mismo país. Esto puede ser particularmente desafiante para las organizaciones que comercializan sus productos en países extranjeros.
+El **idioma** es una de las principales barreras para una comunicación eficaz, ya que hay diferentes idiomas en diferentes países y diferentes dialectos dentro de un mismo país. Esto puede ser particularmente desafiante para las organizaciones que comercializan sus productos en países extranjeros.
 
-A lo largo de los años, ha ido evolucionando un modelo básico de los diversos elementos del proceso de comunicación (véase la Figura 1). Este modelo del proceso de comunicación integral comprende lo siguiente (Andrew y Shimp; 2017; Belch y Belch, 2024):
+A lo largo de los años, ha ido evolucionando un modelo básico de los diversos elementos del proceso de comunicación (véase la Figura 1). Este modelo del proceso de comunicación integral comprende lo siguiente (Andrew y Shimp, 2017; Belch y Belch, 2024):
 
 ::: {custom-style="Viñeta primer nivel"}
 Dos elementos principales que representan el proceso de comunicación: la fuente o emisor y el receptor.
