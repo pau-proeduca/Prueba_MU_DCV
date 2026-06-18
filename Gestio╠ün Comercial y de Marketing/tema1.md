@@ -2,7 +2,7 @@
 pandoc-filter: styles.lua
 ---
 
-::: {custom-style="Ntema"}
+::: {custom-style="NTema"}
 Tema 1
 :::
 
@@ -128,7 +128,7 @@ Es una **función técnica**, es decir, es la forma en la que se establecen las 
 Es una **filosofía** que guía a todos los integrantes de una organización, así como las actividades que la empresa desarrolla para llegar al consumidor.
 :::
 
-Otra definición muy estudiada se refiere a la **satisfacción de las necesidades** de forma rentable. Sin embargo, desde principios del siglo XXI se han producido numerosos cambios sociales y económicos que han generado nuevos avances en marketing y en la dirección comercial. Por ejemplo, cuando Google creó un potente buscador porque se dio cuenta de que los consumidores y las empresas necesitaban acceder a la información en Internet de forma más eficaz. En este contexto, la **definición más formal** corresponde a la *American Marketing Association* que indica que el marketing es la actividad, el conjunto de instituciones y procesos para crear, comunicar, entregar e intercambiar ofertas que tienen valor para los consumidores, los clientes, los socios y la sociedad en general. Por ello, el elemento central del marketing pasa a ser la **creación de valor** en un mercado en el que los consumidores participan activamente y colaboran en el proceso de generación de valor.
+Otra definición muy estudiada se refiere a la **satisfacción de las necesidades** de forma rentable. Sin embargo, desde principios del siglo XXI, se han producido numerosos cambios sociales y económicos que han generado nuevos avances en marketing y en la dirección comercial. Por ejemplo, cuando Google creó un potente buscador porque se dio cuenta de que los consumidores y las empresas necesitaban acceder a la información en Internet de forma más eficaz. En este contexto, la **definición más formal** corresponde a la *American Marketing Association* que indica que el marketing es la actividad, el conjunto de instituciones y procesos para crear, comunicar, entregar e intercambiar ofertas que tienen valor para los consumidores, los clientes, los socios y la sociedad en general. Por ello, el elemento central del marketing pasa a ser la **creación de valor** en un mercado en el que los consumidores participan activamente y colaboran en el proceso de generación de valor.
 
 ::: {custom-style="Cuadro enlace"}
 **Sabías que…\
@@ -157,7 +157,7 @@ Figura 1. El proceso de marketing. Fuente: Adaptado de Kotler y Armstrong (2018)
 Paso 1. Comprensión del mercado y de las necesidades de los clientes
 :::
 
-En primer lugar, los profesionales del marketing deben comprender las necesidades y deseos de los clientes y del mercado en el que operan. Es necesario introducir algunos conceptos básicos relacionados con los clientes y el mercado: necesidades, deseos y demandas; ofertas de mercado (productos, servicios y experiencias); valor y satisfacción; intercambios y relaciones; y mercados.
+En primer lugar, los profesionales del marketing deben comprender las necesidades y los deseos de los clientes y del mercado en el que operan. Es necesario introducir algunos conceptos básicos relacionados con los clientes y el mercado: necesidades, deseos y demandas; ofertas de mercado (productos, servicios y experiencias); valor y satisfacción; intercambios y relaciones; y mercados.
 
 El concepto más básico que subyace al marketing es el de las **necesidades** humanas. Las necesidades humanas son estados de carencia percibida y siguiendo a Maslow (1991) son jerárquicas. Incluyen las necesidades básicas de alimentación, vestido, calor y seguridad; las necesidades sociales de pertenencia y afecto; y las necesidades individuales de conocimiento y autoexpresión. Los responsables de marketing no crearon estas necesidades, sino que son una parte básica del ser humano. Los **deseos** son la forma que toman las necesidades y dependen del entorno cultural y de la personalidad. Las necesidades son limitadas pero los deseos son ilimitados. Por ejemplo, la manera de satisfacer la necesidad de comida es muy distinta entre un americano y un español, o entre un vegetariano y un carnívoro. La **demanda** es la reacción ante un deseo o una necesidad cuando está respaldada por el poder adquisitivo. En función de las necesidades y los recursos, las personas demandan productos con beneficios que pueden añadir más valor y satisfacción.
 
@@ -166,7 +166,7 @@ El concepto más básico que subyace al marketing es el de las **necesidades** h
 **TripAdvisor proporciona cada año casi dos millones de comentarios y opiniones relacionadas con los viajes entre los viajeros de todo el mundo, y millones de los viajeros utilizan sus evaluaciones como factor fundamental en la toma de sus decisiones.
 :::
 
-El marketing puede influir sobre los deseos y la demanda, pero no será el responsable de las necesidades, ya que son características humanas. Por ejemplo, la realización de un viaje a un hotel de gran lujo puede cubrir necesidades de estatus social y un anuncio publicitario puede generar influencia en su compra, pero no ha sido el responsable de crear la necesidad.
+El marketing puede influir sobre los deseos y la demanda, pero no será el responsable de las necesidades, ya que estas son características humanas. Por ejemplo, la realización de un viaje a un hotel de gran lujo puede cubrir necesidades de estatus social y un anuncio publicitario puede generar influencia en su compra, pero no ha sido el responsable de crear la necesidad.
 
 Las necesidades y los deseos de los consumidores se satisfacen a través de **ofertas de mercado** (una combinación de productos, servicios y/o experiencias). Las ofertas de mercado no se limitan a productos físicos, sino que también incluyen servicios (servicios bancarios, aerolíneas, hoteles, servicios de reparación de viviendas, etc.). En ocasiones, se produce el fracaso de algunas ofertas de mercado debido a la miopía de marketing, que consiste en prestar más atención al producto en sí mismo que a sus beneficios o experiencias.
 
@@ -195,7 +195,7 @@ Descripción generada automáticamente con confianza media](tema1_media/image2.j
 Figura 2. Matriz RICE. Fuente: [[https://markobension.com/matriz-rice/]{.hyperlink custom-style="Hyperlink"}](https://markobension.com/matriz-rice/)
 :::
 
-Por último, también se debe tener en cuenta el diseño de la estrategia que un número mayor de clientes no siempre es positivo. En algunas ocasiones se realizan actividades contrarias para reducir el número de clientes de forma temporal o permanente. Un ejemplo sería lo que está ocurriendo en la actualidad en algunos destinos turísticos (Venecia).
+Por último, también se debe tener en cuenta el diseño de la estrategia que un número mayor de clientes no siempre es positivo. En algunas ocasiones se realizan actividades contrarias para reducir el número de clientes, de forma temporal o permanente. Un ejemplo sería lo que está ocurriendo en la actualidad en algunos destinos turísticos, como Venecia.
 
 ::: {custom-style="Título Apartado 2"}
 Paso 3. Creación de un programa de marketing integrado
@@ -209,7 +209,7 @@ Paso 4. Creación de relaciones con los clientes
 
 La **gestión de las relaciones con los clientes** es uno de los conceptos más importantes de marketing. Se conoce comúnmente como **CRM (**por sus siglas en inglés – *Customer Relationship Management*). El elemento más relevante de esta gestión consiste en crear más valor y generar más satisfacción que la competencia. En un sentido más amplio, la gestión de las relaciones con los clientes se refiere a construir y mantener relaciones rentables con los clientes mediante la entrega de servicios de calidad, valor y satisfacción superiores.
 
-Atraer y retener clientes no es una tarea fácil, porque existe una amplia variedad de productos y servicios entre los que elegir. Por ello, un cliente suele comprar a la empresa que le ofrece el mayor valor percibido o los mayores beneficios por un producto. Se debe tener en cuenta que los clientes no emiten juicios objetivos sobre la oferta de una empresa, por ello se hablar del **valor percibido**. El valor puede significar una oferta adecuada a un precio asequible para algunos clientes. Sin embargo, para otros, el valor puede significar pagar más para obtener más.
+Atraer y retener clientes no es una tarea fácil, porque existe una amplia variedad de productos y servicios entre los cuales elegir. Por ello, un cliente suele comprar a la empresa que le ofrece el mayor valor percibido o los mayores beneficios por un producto. Se debe tener en cuenta que los clientes no emiten juicios objetivos sobre la oferta de una empresa, por ello se hablar del **valor percibido**. El valor puede significar una oferta adecuada a un precio asequible para algunos clientes. Sin embargo, para otros, el valor puede significar pagar más para obtener más.
 
 La **satisfacción** del cliente depende del rendimiento percibido de la oferta de productos en relación con sus expectativas. Por ello, las empresas se esfuerzan por mantener satisfechos a los clientes y, principalmente, a los más importantes. Con carácter general, los niveles más altos de satisfacción conducen a una mayor lealtad y, en consecuencia, mayor rendimiento para la empresa, porque los clientes recomendarán los productos de la empresa a otros clientes.
 
@@ -230,7 +230,7 @@ Sheedo Studio. (s. f.).
 Paso 5. Resultados de la creación de valor
 :::
 
-Los resultados de las empresas que han empleado una adecuada gestión de relaciones con clientes ponen de manifiesto que los clientes satisfechos serán más leales y recomendarán sus productos. En ocasiones, una ligera caída en los niveles de satisfacción puede producir caídas en la lealtad. Esto puede ocurrir, por ejemplos, en épocas de recesión económica. Por ello, hay que tener muy presente que el objetivo de la gestión de las relaciones con el cliente es crear la satisfacción completa del cliente, porque es más barato mantener a un cliente antiguo que adquirir uno nuevo. Por lo tanto, las empresas de hoy en día deben crear sus propuestas de valor cuidadosamente y tratar muy bien a sus clientes rentables, porque perder un cliente significa perder más de una venta. Para conocer los resultados de la creación de valor se pueden utilizar tres indicadores:
+Los resultados de las empresas que han empleado una adecuada gestión de relaciones con los clientes ponen de manifiesto que los clientes satisfechos serán más leales y recomendarán sus productos. En ocasiones, una ligera caída en los niveles de satisfacción puede producir caídas en la lealtad. Esto puede ocurrir, por ejemplos, en épocas de recesión económica. Por ello, hay que tener muy presente que el objetivo de la gestión de las relaciones con el cliente es crear la satisfacción completa del cliente, porque es más barato mantener a un cliente antiguo que adquirir uno nuevo. Por lo tanto, las empresas de hoy en día deben crear sus propuestas de valor cuidadosamente y tratar muy bien a sus clientes rentables, porque perder un cliente significa perder más de una venta. Para conocer los resultados de la creación de valor se pueden utilizar tres indicadores:
 
 ::: {custom-style="Viñeta primer nivel"}
 **Valor de vida del cliente** (*customer lifetime value*), que consiste en calcular los flujos de compras que un cliente podría hacer durante toda la vida que durase su relación con la empresa.
@@ -263,7 +263,7 @@ El mercado actual es muy diferente al de hace una década, con nuevos comportami
 Tecnología
 :::
 
-El ritmo del cambio y la escala de los logros tecnológicos no para de sorprender a la sociedad. Por ejemplo, el número de teléfonos móviles en mercados en desarrollo o el número de usuarios de Facebook que superan los miles de millones. Por otra parte, debido al incremento del comercio electrónico, de Internet móvil y de la penetración de la web en los mercados emergentes, la consultora Boston Consulting Group considera que las empresas deben focalizar esfuerzos en los «**balances digitales**». Además, los grandes volúmenes de datos y de información que están disponibles para los consumidores y los profesionales de los departamentos comerciales y de marketing hacen que las decisiones estén cambiando.
+El ritmo del cambio y la escala de los logros tecnológicos no para de sorprender a la sociedad. Por ejemplo, el número de teléfonos móviles en mercados en desarrollo o el número de usuarios de Facebook que superan los miles de millones. Por otra parte, debido al incremento del comercio electrónico, de Internet móvil y de la penetración de la web en los mercados emergentes, la consultora Boston Consulting Group considera que las empresas deben focalizar esfuerzos en los «**balances digitales**». Además, los grandes volúmenes de datos y de información disponibles para los consumidores y los profesionales de los departamentos comerciales y de marketing hacen que las decisiones estén cambiando.
 
 ::: {custom-style="Cuadro enlace"}
 **Sabías que…\
@@ -332,7 +332,7 @@ Importancia del marketing en la estrategia de negocio
 Villalba Mora, A. (29 de septiembre de 2021). ¿Por qué es importante el marketing en las empresas? *Asepyme*. [[https://asepyme.com/importante-marketing-empresas/]{.hyperlink custom-style="Hyperlink"}](https://asepyme.com/importante-marketing-empresas/)
 :::
 
-Este artículo tiene como objetivo explicar la importancia que tiene el plan de marketing dentro de la estrategia de negocio, y como el valor que aporta al mismo es crítico para su éxito o fracaso final.
+Este artículo tiene como objetivo explicar la importancia que tiene el plan de marketing dentro de la estrategia de negocio, y cómo el valor que aporta al mismo es crítico para su éxito o fracaso final.
 
 Conceptos como «cliente», «comunicación», «segmentación» o «marketing digital» son críticos para ser trabajados tanto en una gran empresa con miles de trabajadores, como en una pequeña empresa familiar o nuevo negocio.
 
@@ -348,7 +348,7 @@ Pursell, S. (26 de abril de 2022). Ventaja competitiva: qué es, característica
 
 En este blog podemos acceder a información muy importante sobre el concepto de ventaja competitiva, desde cómo conseguirla hasta algunos ejemplos de éxito.
 
-No estamos solos en el mercado, y es importante que no nos «enamoremos» de nuestra idea pensando que es la mejor porque es nuestra, tenemos que entender donde tenemos una oportunidad o un riesgo vs la competencia, y como podemos explotarlo. Un error muy común es pensar que, porque hagamos algo bien o con cierta calidad, inmediatamente estamos generando una ventaja competitiva, y esto no tiene por qué ser así, ya que la competencia puede estar haciéndolo tan bien o mejor que nosotros, o incluso, quizás eso que creemos que hacemos tan bien, sea algo en realidad absolutamente insignificante para el consumidor final, que nunca nos comprará por ese motivo.
+No estamos solos en el mercado, y es importante que no nos «enamoremos» de nuestra idea pensando que es la mejor porque es nuestra, tenemos que entender dónde tenemos una oportunidad o un riesgo vs la competencia, y cómo podemos explotarlo. Un error muy común es pensar que, porque hagamos algo bien o con cierta calidad, inmediatamente estamos generando una ventaja competitiva, y esto no tiene por qué ser así, ya que la competencia puede estar haciéndolo tan bien o mejor que nosotros, o incluso, quizás eso que creemos que hacemos tan bien, sea algo en realidad absolutamente insignificante para el consumidor final, que nunca nos comprará por ese motivo.
 
 **Cómo productos tradicionales se están transformado en servicios digitales**
 
@@ -474,7 +474,7 @@ Debido al incremento del comercio electrónico, de Internet móvil y de la penet
 Indica de las siguientes afirmaciones cuál es incorrecta:
 :::
 
-> \_ A. Los clientes emiten juicios objetivos sobre la oferta de una empresa, por ello no se debe hablar de valor percibido en marketing.
+> \_ A. Los clientes no emiten juicios objetivos sobre la oferta de una empresa, por ello se debe hablar de valor percibido en marketing.
 >
 > B. La satisfacción del cliente depende del rendimiento percibido de la oferta de productos en relación con sus expectativas.
 >
@@ -483,14 +483,14 @@ Indica de las siguientes afirmaciones cuál es incorrecta:
 > D. Los deseos son la forma que toman las necesidades y dependen del entorno cultural y de la personalidad.
 
 ::: {custom-style="Feedback"}
-La respuesta A es incorrecta porque los clientes no emiten juicios objetivos sobre la oferta de una empresa y por ello se habla de valor percibido. El resto de las afirmaciones son correctas.
+La respuesta A es incorrecta porque los clientes no emiten juicios objetivos sobre la oferta de una empresa, y por ello se habla de valor percibido. El resto de las afirmaciones son correctas.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
 Según el modelo de cinco pasos del proceso de marketing, ¿cuál de los siguientes es el paso final en la creación de valor para los clientes?
 :::
 
-> A. Diseñar una estrategia de marketing orientada al cliente y comprender el mercado y las necesidades de los clientes.
+> A. Diseñar una estrategia de marketing orientada al cliente y comprender el mercado y las necesidades del cliente.
 >
 > B. La construcción de un programa de marketing integrado.
 >
@@ -499,7 +499,7 @@ Según el modelo de cinco pasos del proceso de marketing, ¿cuál de los siguien
 > \_ D. Capturar el valor de los clientes para crear beneficios y capital de cliente.
 
 ::: {custom-style="Feedback"}
-Capturar el valor de los clientes y obtener resultados como el capital de cliente es el final del proceso de marketing. Pueden encontrarse los detalles teóricos para esta respuesta en el epígrafe 1.3 de este documento de ideas clave.
+Capturar el valor de los clientes y obtener resultados como el capital de cliente es el paso final del proceso de marketing. Pueden encontrarse los detalles teóricos para esta respuesta en el epígrafe 1.3 de este documento de ideas clave.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -515,7 +515,7 @@ La medición del incremento de las compras de un cliente sobre una categoría de
 > D. *Customer equity.*
 
 ::: {custom-style="Feedback"}
-La participación del cliente (share of customer) consiste en medir el incremento de las compras de un cliente sobre una categoría de productos. Pueden encontrarse los detalles teóricos para esta respuesta en la página 11 de este documento de ideas clave.
+La participación del cliente (share of customer) consiste en medir el incremento de las compras que un cliente realiza sobre una categoría de productos. Pueden encontrarse los detalles teóricos para esta respuesta en la página 11 de este documento de ideas clave.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -531,5 +531,5 @@ La participación del cliente (share of customer) consiste en medir el increment
 > \_ D. En la tecnología, la globalización y la responsabilidad social.
 
 ::: {custom-style="Feedback"}
-La nueva realidad del marketing está marcada por tres agentes que están transformando el escenario actual: la tecnología, la globalización y la responsabilidad social. Pueden encontrarse los detalles teóricos para esta respuesta en el epígrafe 4.4 de este documento de ideas clave.
+La nueva realidad del marketing está marcada por tres agentes que están transformando el escenario actual: la tecnología, la globalización y, finalmente, la responsabilidad social. Pueden encontrarse los detalles teóricos para esta respuesta en el epígrafe 4.4 de este documento de ideas clave.
 :::
