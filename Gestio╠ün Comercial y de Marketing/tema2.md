@@ -82,7 +82,7 @@ Gestión Comercial y de Marketing
 []{#_Toc126660094 .anchor}2.1. Introducción y objetivos
 :::
 
-Aunque las capacidades de marketing pueden ayudar a las empresas a generar un sentimiento de lealtad en los clientes, el rápido y constante cambio de los consumidores plantea desafíos que requieren de una aproximación más adecuada a cada consumidor. Las empresas más exitosas en el mercado son aquellas que saben cuidar la satisfacción y la lealtad de sus clientes. Por este motivo, las empresas deben conectar con sus clientes para informarlos, involucrarlos, e incluso, incorporarlos al proceso de creación de valor. Las empresas centradas en el cliente podrán construir relaciones con él, no solo mediante los productos, servicios o marcas. Las empresas deberán centrarse más en conseguir una ventaja competitiva gestionando el mercado que en los procesos productivos.
+Aunque las capacidades de marketing pueden ayudar a las empresas a generar un sentimiento de lealtad en los clientes, el rápido y constante cambio de los consumidores plantea desafíos que requieren de una aproximación más adecuada a cada consumidor. Las empresas más exitosas en el mercado son aquellas que saben cuidar la satisfacción y la lealtad de sus clientes. Por este motivo, las empresas deben conectar con sus clientes para informarlos, involucrarlos, e incluso, incorporarlos al proceso de creación de valor. Las empresas centradas en el cliente podrán construir relaciones con ellos, no solo mediante los productos, servicios o marcas. Las empresas deberán centrarse más en conseguir una ventaja competitiva gestionando el mercado que en los procesos productivos.
 
 Por otro lado, en la actualidad, la tecnología juega un papel cada vez más importante para muchas empresas, sectores e industrias, ofreciendo nuevas formas de satisfacer las necesidades latentes y expresadas de los clientes y fidelizarlos. La industria musical es quizá uno de los mejores ejemplos para explicar los cambios en el comportamiento de uso y compra de los consumidores que han obligado a toda una industria a reinventarse para adaptarse a los cambios sociales y tecnológicos ocurridos en la última década.
 
@@ -174,7 +174,7 @@ Figura 2. MSI Research Priorities. Fuente: Marketing Science Institute (2018).
 []{#_Toc459888457 .anchor}2.3. La oferta de valor
 :::
 
-Los consumidores están mejor educados e informados que nunca y tienen las herramientas para verificar la calidad de la información de las empresas y buscar alternativas superiores. Por este motivo, incluso las empresas mejor gestionadas deben tener cuidado de no considerar que tienen ganados a los clientes eternamente. Entonces, ¿cómo eligen los clientes entre las distintas opciones que tienen disponibles? Por lo general, tienden a ser maximizadores de valor, considerando sus costes y beneficios totales. Los clientes eligen por cualquier razón la propuesta que creen que aportará el mayor valor y actuarán en consecuencia (ver la figura siguiente). Si se consigue que la oferta esté a la altura de las expectativas, afectará a la satisfacción del cliente y a la probabilidad de que vuelva a comprar el producto.
+Los consumidores están mejor educados e informados que nunca, y tienen las herramientas para verificar la calidad de la información de las empresas y buscar alternativas superiores. Por este motivo, incluso las empresas mejor gestionadas deben tener cuidado de no considerar que tienen ganados a los clientes eternamente. Entonces, ¿cómo eligen los clientes entre las distintas opciones que tienen disponibles? Por lo general, tienden a ser maximizadores de valor, considerando sus costes y beneficios totales. Los clientes eligen por cualquier razón la propuesta que creen que aportará el mayor valor y actuarán en consecuencia (ver la figura siguiente). Si se consigue que la oferta esté a la altura de las expectativas, afectará a la satisfacción del cliente y a la probabilidad de que vuelva a comprar el producto.
 
 ![Escala de tiempo
 Descripción generada automáticamente con confianza media](tema2_media/image3.jpg){width="5.704545056867891in" height="2.3in"}
@@ -189,12 +189,12 @@ Definir el valor
 
 El **valor percibido** por el cliente es la diferencia entre la evaluación realizada por el consumidor de todos los beneficios y costes de una oferta, y de las alternativas posibles. El **beneficio total** para el cliente es el valor monetario percibido del conjunto de beneficios económicos, funcionales y psicológicos que los clientes esperan de una oferta de mercado concreta de un producto, servicio, personas e imagen. El coste total para el cliente es el conjunto de costes en que los clientes esperan incurrir en la evaluación, obtención, uso y disposición de una oferta concreta, incluyendo costes monetarios, de tiempo, energía y psicológicos.
 
-Es fundamental segmentar nuestro mercado y saber a qué parte nos dirigimos del mismo, dependiendo de si vamos a un grupo masivo o a un nicho del mercado tendremos unas ventajas e inconvenientes que tendremos que asumir.
+Es fundamental segmentar nuestro mercado y saber a qué parte del mismo nos dirigimos, dependiendo de si vamos a un grupo masivo o a un nicho del mercado tendremos unas ventajas e inconvenientes que tendremos que asumir.
 
 ![Tabla
 Descripción generada automáticamente](tema2_media/image4.jpg){width="5.708333333333333in" height="3.216666666666667in"}
 
-::: {custom-style="Pie de foto-tabla"}
+::: {custom-style="Pie de foto o tabla"}
 Figura 4. Segmentación del mercado. Fuente: elaboración propia.
 :::
 
@@ -204,11 +204,11 @@ El valor percibido por el cliente se basa, por lo tanto, en la **diferencia entr
 Aplicando conceptos de valor
 :::
 
-Supongamos que un consumidor quiere comprar un coche eléctrico para sus desplazamientos diarios al trabajo que en su mayoría serán en ciudad. Después de revisar cuidadosamente todas las alternativas disponibles debe elegir entre el Renault Zoe y el Nissan Leaf. Quiere que el coche le ofrezca ciertos niveles de fiabilidad, durabilidad, rendimiento y valor de reventa, decidiendo que el Renault Zoe le aporta mayores beneficios relacionados con aspectos vinculados con el producto con base en sus percepciones de esos atributos. También percibe diferencias en los servicios que ofrece cada marca, como la entrega, el mantenimiento o la garantía, y decide que el Renault proporciona un mejor servicio, así como un personal más preparado, informado y receptivo a los vehículos eléctricos. En último lugar, también decide incorporar a su proceso de evaluación de las propuestas de valor la imagen y la reputación corporativa en España de estas marcas. Finalmente, sumando todos los beneficios económicos, funcionales, y psicológicos de estas cuatro fuentes (producto, servicios, personas e imagen) percibe la marca Renault con su Zoe como la propuesta que ofrece mayores beneficios a sus clientes.
+Supongamos que un consumidor quiere comprar un coche eléctrico para sus desplazamientos diarios al trabajo que en su mayoría serán en ciudad. Después de revisar cuidadosamente todas las alternativas disponibles, debe elegir entre el Renault Zoe y el Nissan Leaf. Quiere que el coche le ofrezca ciertos niveles de fiabilidad, durabilidad, rendimiento y valor de reventa, decidiendo que el Renault Zoe le aporta mayores beneficios relacionados con aspectos vinculados con el producto con base en sus percepciones de esos atributos. También percibe diferencias en los servicios que ofrece cada marca, como la entrega, el mantenimiento o la garantía, y decide que el Renault proporciona un mejor servicio, así como un personal más preparado, informado y receptivo a los vehículos eléctricos. En último lugar, también decide incorporar a su proceso de evaluación de las propuestas de valor la imagen y la reputación corporativa en España de estas marcas. Finalmente, sumando todos los beneficios económicos, funcionales, y psicológicos de estas cuatro fuentes (producto, servicios, personas e imagen) percibe la marca Renault con su Zoe como la propuesta que ofrece mayores beneficios a sus clientes.
 
-Teniendo en cuenta todo lo anterior, ¿se compra el Zoe? No necesariamente. También examina el coste total de sus transacciones para comprar el Renault frente a las de Nissan, un coste que es algo más que dinero. El coste total para el cliente, por lo tanto, también incluye el tiempo, la energía y los costes psicológicos que el comprador invierte en la adquisición del producto, uso, mantenimiento, propiedad y disposición. El comprador evalúa estos elementos junto con el valor monetario para formar un coste total para considerar si el coste total para el cliente de Renault es demasiado alto en comparación con los beneficios totales que obtiene. Si lo es, podría elegir el Nissan Leaf. Por lo tanto, el comprador siempre elegirá aquella fuente que le ofrezca el mayor valor percibido.
+Teniendo en cuenta todo lo anterior, ¿se compra el Zoe? No necesariamente.También examina el costo total de sus transacciones para comprar el Renault frente a las de Nissan, un coste que es algo más que dinero. El coste total para el cliente, por lo tanto, también incluye el tiempo, la energía y los costes psicológicos que el comprador invierte en la adquisición del producto, uso, mantenimiento, propiedad y disposición. El comprador evalúa estos elementos junto con el valor monetario para formar un coste total para considerar si el coste total para el cliente de Renault es demasiado alto en comparación con los beneficios totales que obtiene. Si lo es, podría elegir el Nissan Leaf. Por lo tanto, el comprador siempre elegirá aquella fuente que le ofrezca el mayor valor percibido.
 
-Si se usa esta teoría de toma de decisiones para ayudar a Renault a tener éxito en la venta a este comprador, puede mejorar su oferta de tres maneras. En primer lugar, puede aumentar el beneficio total para el cliente al mejorar los beneficios económicos, funcionales y psicológicos dentro del conjunto de beneficios de sus productos, servicios, personas y/o imagen. En segundo lugar, puede reducir los costes no monetarios del comprador al reducir el tiempo, la energía y la inversión psicológica. Tercero, puede reducir el coste monetario de su producto para el comprador. El precio final del Renault Zoe determinará cuánto valor entrega al comprador y cuánto le devuelve a la marca. Cuanto más bajo fije Renault su precio, mayor será el valor percibido por el cliente y, por lo tanto, mayor es el incentivo para comprar. Para ganar la venta, la empresa debe ofrecer más valor percibido por los clientes que Nissan.
+Si se usa esta teoría de toma de decisiones para ayudar a Renault a tener éxito en la venta a este comprador, puede mejorar su oferta de tres maneras. En primer lugar, puede aumentar el beneficio total para el cliente al mejorar los beneficios económicos, funcionales y psicológicos dentro del conjunto de beneficios de sus productos, servicios, personas y/o imagen. En segundo lugar, puede reducir los costos no monetarios del comprador al reducir el tiempo, la energía y la inversión psicológica. Tercero, puede reducir el coste monetario de su producto para el comprador. El precio final del Renault Zoe determinará cuánto valor entrega al comprador y cuánto le devuelve a la marca. Cuanto más bajo fije Renault su precio, mayor será el valor percibido por el cliente y, por lo tanto, mayor es el incentivo para comprar. Para ganar la venta, la empresa debe ofrecer más valor percibido por los clientes que Nissan.
 
 Por lo tanto, es muy frecuente y recomendable que los responsables de las empresas lleven a cabo análisis del valor del cliente para revelar sus fortalezas y debilidades, en relación con las de varios competidores. Los pasos de este análisis son:
 
@@ -250,7 +250,7 @@ El comprador abandonará el **proceso de evaluación** antes de que se dé cuent
 El comprador tiene una muy buena **relación personal** con el personal de Nissan. En este caso, el vendedor de Renault tiene que demostrar al comprador que el coche eléctrico de Nissan repercutirá en su economía cuando descubra su alto consumo de electricidad y la necesidad de reparaciones frecuentes.
 :::
 
-Considerando estos tres nuevos escenarios, el punto es claro, los compradores operan bajo condiciones muy diversas y ocasionalmente toman decisiones que les reportan un mayor beneficio personal a corto plazo que a nivel global.
+Considerando estos tres nuevos escenarios, el punto es claro: los compradores operan bajo condiciones muy diversas y ocasionalmente toman decisiones que les reportan un mayor beneficio personal a corto plazo que a nivel global.
 
 El valor percibido por el cliente es un marco de trabajo útil que se aplica a muchas situaciones y proporciona una perspectiva muy amplia. Las empresas deben evaluar el beneficio y el coste total para el cliente asociado con los productos de cada competidor con el fin de entender cómo su propuesta de valor está posicionada en la mente del comprador. Además, implica que cualquier empresa que se encuentre en desventaja tiene dos alternativas: aumentar el beneficio total o disminuir su coste total para el cliente. Esto último exige reducir los costes del comprador mediante la reducción del precio o del coste de propiedad y mantenimiento, simplificar el proceso de pedido y entrega, o absorbiendo parte del riesgo del comprador ofreciendo una garantía.
 
@@ -258,9 +258,9 @@ El valor percibido por el cliente es un marco de trabajo útil que se aplica a m
 El impacto de la calidad
 :::
 
-La calidad de los productos y servicios, la satisfacción del cliente y la rentabilidad de la empresa están íntimamente conectados. Los niveles más altos de calidad se traducen en niveles más altos de satisfacción del cliente, que están refrendados con precios más altos y, a menudo, costes más bajos (productos de la marca Apple). Sin embargo, debe cuidarse mucho las estrategias de reducción de costes porque en la mayoría de los casos la calidad de la experiencia del cliente sufre.
+La calidad de los productos y servicios, la satisfacción del cliente y la rentabilidad de la empresa están íntimamente relacionados. Los niveles más altos de calidad se traducen en niveles más altos de satisfacción del cliente, los cuales están asociados con precios más altos y, a menudo, costes más bajos (productos de la marca Apple). Sin embargo, debe cuidarse mucho las estrategias de reducción de costes porque en la mayoría de los casos la calidad de la experiencia del cliente sufre.
 
-La calidad total es el trabajo de todos los integrantes del proceso de intercambio de valor. Sin embargo, el marketing juega un papel especialmente importante papel a la hora de ayudar a las empresas a identificar y entregar bienes y servicios de alta calidad a sus clientes objetivo mediante las siguientes funciones:
+La calidad total es el resultado del trabajo de todos los integrantes del proceso de intercambio de valor. Sin embargo, el marketing juega un papel especialmente importante papel a la hora de ayudar a las empresas a identificar y entregar bienes y servicios de alta calidad a sus clientes objetivo mediante las siguientes funciones:
 
 ::: {custom-style="Viñeta primer nivel"}
 Identifican correctamente las necesidades y requisitos de los clientes.
@@ -271,22 +271,22 @@ Comunican adecuadamente las expectativas del cliente a los responsables de la ge
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-Se encargan de que los pedidos de los clientes se realicen correctamente y a tiempo.
+Se encargan de que los pedidos de los clientes se realicen de manera correcta y a tiempo.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-Verifican que los clientes hayan recibido las instrucciones, la formación y la asistencia técnica adecuada en el uso del producto.
+Verifican que los clientes hayan recibido las instrucciones, la formación y la asistencia técnica necesarias para el uso del producto.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-Se mantienen en contacto con los clientes después de la venta para asegurarse de que están y seguirán estando satisfechos.
+Se mantienen en contacto con los clientes después de la venta para asegurarse de que están satisfechos y seguirán estando satisfechos.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-Recopilan las ideas de los clientes para la mejora de los productos y servicios, y las transmiten a los departamentos correspondientes.
+Recopilan las ideas de los clientes para mejorar los productos y servicios, y las transmiten a los departamentos correspondientes.
 :::
 
-En la figura siguiente se recogen los efectos que tiene en el consumidor una propuesta de valor adecuada.
+En la figura siguiente se presentan los efectos que tiene en el consumidor una propuesta de valor adecuada.
 
 ![Imagen que contiene Calendario
 Descripción generada automáticamente](tema2_media/image5.jpg){width="3.5416666666666665in" height="8.291666666666666in"}
@@ -312,12 +312,12 @@ El concepto de la **gestión de relaciones con clientes** (CRM) es probablemente
 
 ::: {custom-style="Cuadro enlace"}
 **Sabías que…\
-**Con la llegada del *Machine learning* y sobre todo la Inteligencia artificial, las empresas podemos predecir el comportamiento del consumidor antes de que el propio consumidor tenga el deseo de comprar un producto o servicio.
+**Con la llegada del *Machine learning* y sobre todo la Inteligencia artificial, las empresas pueden predecir el comportamiento del consumidor antes de que el propio consumidor tenga el deseo de comprar un producto o servicio el comportamiento del consumidor antes de que el propio consumidor tenga el deseo de comprar un producto o servicio.
 :::
 
 ¿Cómo establecer relaciones con los clientes? Durante los últimos años han emergido numerosas **herramientas digitales** que han servido para ofrecer valor a los clientes y para establecer relaciones con ellos. Hace años las empresas se dirigían al mercado utilizando el marketing de masas, sin embargo, actualmente las empresas utilizan las redes sociales, los teléfonos móviles e Internet para generar lealtad entre los clientes. Se busca una interacción más continuada o una **orientación al compromiso con el cliente** que incentive las conversaciones sobre el producto y la marca.
 
-No se trata de vender la marca sino de que la marca forme parte de la vida de los clientes al estar mejor informados por varios canales. De esta forma, se entrega el poder a los clientes porque pueden compartir la información, lo que provoca que los directores de los departamentos comerciales y de marketing tengan que gestionar las relaciones con los clientes y también las relaciones que los clientes tienen con otras empresas y otros clientes. Por ello, es importante que las empresas utilicen el marketing de atracción creando ofertas y mensajes que fidelicen a los clientes. Un ejemplo muy recurrente que emplean las empresas es cuando cuelgan información en las redes con el fin que se hagan virales. Se pueden utilizar las redes sociales como Twitter, Facebook, Instagram o un canal de YouTube para colgar vídeos entretenidos sobre la marca.
+No se trata de vender la marca sino de que la marca forme parte de la vida de los clientes al estar mejor informados por varios canales. De esta forma, se entrega el poder a los clientes porque pueden compartir la información, lo que provoca que los directores de los departamentos comerciales y de marketing tengan que gestionar las relaciones con los clientes y también las relaciones que los clientes tienen con otras empresas y con otros clientes. Por ello, es importante que las empresas utilicen el marketing de atracción creando ofertas y mensajes que fidelicen a los clientes. Un ejemplo muy recurrente que emplean las empresas es cuando cuelgan información en las redes con el fin que se hagan virales. Se pueden utilizar las redes sociales como Twitter, Facebook, Instagram o un canal de YouTube para colgar vídeos entretenidos sobre la marca.
 
 Cuando la empresa centra su atención en el marketing orientado al compromiso en realidad está buscando formar parte de las conversaciones de los clientes actuales y potenciales, con el fin de hacerles partícipes de mensajes de interés y atractivos sobre la marca. Por ejemplo, Nike es una empresa que sabe comunicar como una marca humana creando imágenes que motivan a los clientes objetivo y generando compromiso.
 
@@ -348,7 +348,7 @@ En este sentido, además de dar poder a los propios clientes, los profesionales 
 :::
 
 ::: {custom-style="Ejemplos"}
-La situación económica y social derivada del COVID-19 han generado una nueva forma de trabajar y de relacionarse con los clientes, el mercado, y la competencia.
+La situación económica y social derivada del COVID-19 ha generado una nueva forma de trabajar y de relacionarse con los clientes, el mercado y la competencia.
 :::
 
 ::: {custom-style="Ejemplos"}
@@ -388,7 +388,7 @@ Metaverso, el futuro que nos viene y la apuesta de Facebook por la tecnología
 :::
 
 ::: {custom-style="Cuadro «Cómo estudiar» y Referencias"}
-Sáez Hurtado, J. (22 de agosto de2022). Qué es el metaverso, ejemplos y como se accede. *IEBS Digital School*. [[https://www.iebschool.com/blog/el-metaverso-origen-definicion-y-la-apuesta-de-facebook-tecnologia/]{.hyperlink custom-style="Hyperlink"}](https://www.iebschool.com/blog/el-metaverso-origen-definicion-y-la-apuesta-de-facebook-tecnologia/)
+Sáez Hurtado, J. (22 de agosto de 2022). Qué es el metaverso, ejemplos y como se accede. *IEBS Digital School*. [[https://www.iebschool.com/blog/el-metaverso-origen-definicion-y-la-apuesta-de-facebook-tecnologia/]{.hyperlink custom-style="Hyperlink"}](https://www.iebschool.com/blog/el-metaverso-origen-definicion-y-la-apuesta-de-facebook-tecnologia/)
 :::
 
 En este artículo vemos una explicación detallada sobre el metaverso: qué es, principales utilidades y cómo ha ido evolucionando en estos últimos años. También vemos la estrategia de Facebook (META) con foco en la tecnología.
@@ -413,7 +413,7 @@ Valor percibido por el cliente
 Meli Rodríguez Conferenciante. (26 de marzo de 2020). *Qué es el valor percibido y cómo construyo el mío* \[Vídeo\]. YouTube. [[https://www.youtube.com/watch?v=P8LdqAxa7f4]{.hyperlink custom-style="Hyperlink"}](https://www.youtube.com/watch?v=P8LdqAxa7f4)
 :::
 
-Vídeo con algunas reglas básicas para entender el concepto de valor percibido, concepto fundamental para entender ¿por qué nos va a comprar nuestro consumidor?
+Vídeo con algunas reglas básicas para entender el concepto de valor percibido, concepto fundamental para entender ¿por qué nos va a comprar nuestro consumidor a nosotros?
 
 ```{=openxml}
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
@@ -452,7 +452,7 @@ La afirmación es verdadera porque el marketing debe gestionar adecuadamente las
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Cuando las empresas establecen unas expectativas bajas para una oferta de valor para el mercado, corren el riesgo de:
+Cuando las empresas establecen expectativas bajas para una oferta de valor en el mercado, corren el riesgo de:
 :::
 
 > A. Identificar incorrectamente a su público objetivo.
@@ -468,7 +468,7 @@ No conseguir atraer suficientes clientes es la respuesta correcta porque el rest
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-¿Cuál de las siguientes preguntas que pueden plantearse los clientes de una empresa es respondida por su propuesta de valor?
+¿Cuál de las siguientes preguntas que se plantean los clientes de una empresa es respondida por su propuesta de valor?
 :::
 
 > A. ¿Cuáles son los costes de producción de su marca?
@@ -480,7 +480,7 @@ No conseguir atraer suficientes clientes es la respuesta correcta porque el rest
 > D. ¿Cómo es la estabilidad financiera de la empresa?
 
 ::: {custom-style="Feedback"}
-¿Por qué debería comprar su marca en lugar de la de un competidor? es la respuesta correcta porque las otras preguntas buscarían datos internos de la empresa que no son útiles en el proceso de la propuesta de valor. Pueden encontrarse los detalles teóricos para esta respuesta en el apartado 2.3.
+¿Por qué debería comprar su marca en lugar de la de un competidor? Es la respuesta correcta porque las otras preguntas buscarían datos internos de la empresa que no son útiles en el proceso de la propuesta de valor. Pueden encontrarse los detalles teóricos para esta respuesta en el apartado 2.3.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -512,7 +512,7 @@ Seur ofrece a sus clientes una entrega de paquetes rápida y fiable. Cuando los 
 > D. El valor del ciclo de vida del cliente.
 
 ::: {custom-style="Feedback"}
-El valor percibido es la respuesta correcta porque la diferencia entre los beneficios que aporta una oferta de valor y sus costes determinan el valor que percibe el consumidor. Pueden encontrarse los detalles teóricos para esta respuesta en la página 9 de este documento de ideas clave.
+El valor percibido es la respuesta correcta porque la diferencia entre los beneficios que aporta una oferta de valor y sus costes determina el valor que percibe el consumidor. Pueden encontrarse los detalles teóricos para esta respuesta en la página 9 de este documento de ideas clave.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -552,7 +552,7 @@ El significado del valor es percibido de manera similar por todos los clientes.
 > \_ B. Falso.
 
 ::: {custom-style="Feedback"}
-La afirmación es falsa porque cada cliente tendrá una percepción de valor según los beneficios y costes asociados a cada cliente. Pueden encontrarse los detalles teóricos para esta respuesta en el apartado 2.3 de este documento de ideas clave.
+La afirmación es falsa porque cada cliente tendrá una percepción de valor según los beneficios y los costes asociados a cada cliente. Pueden encontrarse los detalles teóricos para esta respuesta en el apartado 2.3 de este documento de ideas clave.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
