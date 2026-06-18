@@ -86,7 +86,7 @@ Estrategia de Comunicación Comercial Integral
 []{#_Toc84334053 .anchor}3.1. Introducción y objetivos
 :::
 
-En este tema se trata de poner al alumno en el contexto del proceso de comunicación, partiendo de un modelo básico de comunicación. Es relevante entender cómo funciona y los elementos básicos que se incorporan en este proceso. De este modo, se analizará la importancia del emisor y el receptor del mensaje, el proceso de codificación y descodificación, el canal, el mensaje, el ruido, la respuesta y el *feedback.* Además, se examinan varias teorías y modelos de comunicación sobre cómo responden los consumidores a los mensajes publicitarios y otras formas de comunicación de marketing. Finalmente, se realiza una introducción de los posibles medios existentes para distribuir este mensaje.
+En este tema se trata de poner al alumno en el contexto del proceso de comunicación, partiendo de un modelo básico de comunicación. Es relevante entender cómo funciona y los elementos básicos que se incorporan en este proceso. De este modo, se analizará la importancia del emisor y el receptor del mensaje, el proceso de codificación y descodificación, el canal, el mensaje, el ruido, la respuesta y el *feedback.* Además, se examinan varias teorías y modelos de comunicación sobre cómo responden los consumidores a los mensajes publicitarios y a otras formas de comunicación de marketing. Finalmente, se realiza una introducción de los posibles medios existentes para distribuir este mensaje.
 
 Por tanto, este tema tiene como objetivo principal comprender el funcionamiento del proceso de comunicación y los elementos que participan en él.
 
@@ -162,18 +162,18 @@ En algunos casos, una persona popular o representante puede desempeñar un papel
 
 El proceso de comunicación comienza cuando la fuente o emisor selecciona palabras, símbolos, imágenes y similares para representar el mensaje que se entregará a los receptores. Este proceso es conocido como **codificación**, implica poner pensamientos, ideas o información en una forma simbólica.
 
-En este sentido, **el objetivo del emisor es codificar el mensaje para que sea entendido por el receptor**. Esto implica usar **palabras, signos o símbolos** que son familiares para el público destinatario. Algunos símbolos tienen un significado universal como por ejemplo «el signo de prohibido». Asimismo, algunas compañías también tienen símbolos que son altamente reconocibles por los consumidores alrededor del mundo como Nike, McDonald’s o Coca-Cola (Belch et al., 2019). Por este motivo, las organizaciones tienen que prestar mucha atención a los símbolos asociados con la propia organización o con su marca como los logotipos, ya que a menudo se convierten en una forma abreviada para que el consumidor lo identifique. En algunos casos, las organizaciones pueden cambiar su logotipo como forma de enviar un mensaje diferente a los consumidores, conocido como estrategias de ***rebranding***. Belch y Belch (2024) identifican una serie de **factores asociados con la fuente que afectan en el receptor al recibir el mensaje de la comunicación** (véase la Figura 2):
+En este sentido, **el objetivo del emisor es codificar el mensaje para que sea entendido por el receptor**. Esto implica usar **palabras, signos o símbolos** que son familiares para el público destinatario. Algunos símbolos tienen un significado universal como por ejemplo «el signo de prohibido». Asimismo, algunas compañías también tienen símbolos que son altamente reconocibles para los consumidores alrededor del mundo, como Nike, McDonald’s y Coca-Cola (Belch et al., 2019). Por este motivo, las organizaciones tienen que prestar mucha atención a los símbolos asociados con la propia organización o con su marca como los logotipos, ya que a menudo se convierten en una forma abreviada para que el consumidor lo identifique. En algunos casos, las organizaciones pueden cambiar su logotipo como forma de enviar un mensaje diferente a los consumidores, conocido como estrategias de ***rebranding***. Belch y Belch (2024) identifican una serie de **factores asociados con la fuente que afectan en el receptor al recibir el mensaje de la comunicación** (véase la Figura 2):
 
 ::: {custom-style="Viñeta primer nivel"}
 **Credibilidad de la fuente**. La credibilidad es la medida en la que el receptor ve que la fuente tiene conocimientos, habilidades o experiencia relevantes y confía en que la fuente proporcione información objetiva e imparcial. En este sentido, el receptor destaca dos factores claves para la credibilidad de la fuente: la experiencia y la confianza de la fuente.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Atractivo de la fuente**. Una característica de la fuente que las organizaciones utilizan con frecuencia es el atractivo, que comprende la similitud, la familiaridad y la simpatía. La similitud es una supuesta semejanza entre la fuente y el receptor del mensaje, mientras que la familiaridad se refiere al conocimiento de la fuente a través de la exposición. La simpatía o encanto es un afecto por la fuente como resultado de la apariencia física, el comportamiento u otros rasgos personales. Incluso cuando las fuentes no son famosos y conocidos, los consumidores a menudo admiran su apariencia física, talento o personalidad.
+**Atractivo de la fuente**. Una característica de la fuente que las organizaciones utilizan con frecuencia es el atractivo, el cual comprende la similitud, la familiaridad y la simpatía. La similitud es una supuesta semejanza entre la fuente y el receptor del mensaje, mientras que la familiaridad se refiere al conocimiento de la fuente a través de la exposición. La simpatía o encanto es un afecto por la fuente como resultado de la apariencia física, el comportamiento u otros rasgos personales. Incluso cuando las fuentes no son famosos y conocidos, los consumidores a menudo admiran su apariencia física, talento o personalidad.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Poder de la fuente**. Una fuente tiene poder cuando realmente puede administrar recompensas y penalizaciones al receptor. Como resultado de este poder, la fuente puede inducir a otra u otras personas a responder a la solicitud o posición que está defendiendo.
+**Poder de la fuente**. Una fuente tiene poder cuando puede administrar recompensas y penalizaciones al receptor. Como resultado de este poder, la fuente puede inducir a otra u otras personas a responder a la solicitud o posición que está defendiendo.
 :::
 
 ![](tema3_media/image2.jpeg){width="5.075in" height="2.9583333333333335in"}
@@ -206,7 +206,7 @@ El canal es el método por el cual la comunicación viaja desde el emisor o la f
 
 **Canales de comunicación impersonales**
 
-Los canales de comunicación impersonales son aquellos que llevan un mensaje sin contacto interpersonal entre el emisor y el receptor. Los canales impersonales se denominan generalmente medios de comunicación masivos o comunicación de masas, ya que el mensaje que contienen está dirigido a más de una persona y a menudo se envía a muchas personas a la vez. Estos canales de comunicación impersonales pueden distinguirse en **medios impresos** que incluyen periódicos, revistas, correo directo y vallas publicitarias y **medios de difusión** que incluyen televisión y radio.
+Los canales de comunicación impersonales son aquellos que llevan un mensaje sin contacto interpersonal entre el emisor y el receptor. Los canales impersonales se denominan generalmente medios de comunicación masivos o comunicación de masas, ya que el mensaje que contienen está dirigido a más de una persona y a menudo se envían a muchas personas a la vez. Estos canales de comunicación impersonales pueden distinguirse en **medios impresos** que incluyen periódicos, revistas, correo directo y vallas publicitarias y **medios de difusión** que incluyen televisión y radio.
 
 **Internet tiene formas de comunicación tanto personal como impersonal**. Internet se ha convertido en un vehículo de medios masivos de comunicación, considerándose una importante fuente de información para la mayoría de los consumidores. Muchos mensajes publicitarios se entregan a través de diversas formas de publicidad *online*, incluyendo anuncios en *banners*, SEM (búsqueda pagada) y anuncios en medios sociales. En muchos sentidos, Internet no es de naturaleza personal, ya que los consumidores a menudo solo consumen la información o el contenido proporcionado *online*. En este caso, no hay contacto personal entre los consumidores y la empresa difunde esta información en su sitio web o a través de la publicidad *online*. Sin embargo, Internet se está convirtiendo cada vez más en una forma de comunicación personal, ya que los consumidores pueden interactuar con las organizaciones de forma *online*, así como comunicarse y compartir información entre sí a través del uso de diversas formas de medios sociales.
 
@@ -304,7 +304,7 @@ El **receptor** es la persona con quien el emisor comparte pensamientos e inform
 
 El **marco de referencia o campo de experiencia del receptor** se vincula a las experiencias, percepciones, actividades y valores que el consumidor tiene y aporta a la situación de comunicación. Para que la comunicación sea efectiva, es necesario que el proceso de descodificación del mensaje del receptor coincida con la codificación realizada por el emisor. En este sentido, es preciso que el receptor entienda e interprete correctamente el mensaje que el emisor está intentando comunicar. Como se muestra en la Figura 1, la fuente y el receptor tienen cada uno un marco de referencia que llevan a la situación de comunicación.
 
-**La comunicación efectiva es más probable cuando existe un terreno común** entre las dos partes. Cuanto más conocimiento tenga el emisor sobre los receptores, mejor podrá comprender sus necesidades, identificarse con ellos y comunicarse de manera más eficaz. Aunque esta noción de terreno común entre el emisor y el receptor puede parecer básica, a menudo causa grandes dificultades en el proceso de comunicación publicitaria. **Las organizaciones tienen a menudo campos de experiencia muy diferentes de los de los consumidores con los que tienen que comunicarse**.
+**La comunicación efectiva es más probable cuando exista un terreno común** entre las dos partes. Cuanto más conocimiento tenga el emisor sobre los receptores, mejor podrá comprender sus necesidades, identificarse con ellos y comunicarse de manera más eficaz. Aunque esta noción de terreno común entre el emisor y el receptor puede parecer básica, a menudo causa grandes dificultades en el proceso de comunicación publicitaria. **Las organizaciones tienen a menudo campos de experiencia muy diferentes de los de los consumidores con los que tienen que comunicarse**.
 
 ::: {custom-style="Título Apartado 2"}
 Ruido
@@ -324,7 +324,7 @@ Forbes (2022). Brand Loyalty: How to get it and Keep It, even when times are tou
 [[https://www.forbes.com/councils/forbesbusinessdevelopmentcouncil/2022/12/14/brand-loyalty-how-to-get-it-and-keep-it-even-when-times-are-tough/]{.hyperlink custom-style="Hyperlink"}](https://www.forbes.com/councils/forbesbusinessdevelopmentcouncil/2022/12/14/brand-loyalty-how-to-get-it-and-keep-it-even-when-times-are-tough/)
 :::
 
-El ruido también puede producirse porque los campos de experiencia del emisor y del receptor no se superponen. La **falta de ese campo de experiencia común entre emisor y receptor puede resultar en una codificación inadecuada del mensaje usado** (véase la Figura 1). Así un signo, símbolo o palabras que no son familiares o tienen un significado diferente para el receptor pueden repercutir en una descodificación incorrecta del mensaje. De este modo, cuanta más tierra común tengan el emisor y el receptor, menos probable es que ocurra este tipo de ruido.
+El ruido también puede producirse porque los campos de experiencia del emisor y del receptor no se superponen. La **falta de ese campo de experiencia común entre emisor y receptor puede resultar en una codificación inadecuada del mensaje usado** (véase la Figura 1). Así un signo, símbolo o palabras que no son familiares o tienen un significado diferente para el receptor pueden repercutir en una descodificación incorrecta del mensaje. De este modo, cuanto más terreno común tengan el emisor y el receptor, menos probable es que ocurra este tipo de ruido.
 
 ::: {custom-style="Ejemplos"}
 **La comunicación *word-of-mouth* (WOM)**
@@ -506,7 +506,7 @@ The importance of Word-Of-Mouth Marketing through social media
 Malone, S. (2020). *The importance of Word-Of-Mouth Marketing through social media*. Forbes. [[https://www.forbes.com/sites/forbesbusinesscouncil/2020/12/07/the-importance-of-word-of-mouth-marketing-through-social-media/?sh=1973d73330a3]{.hyperlink custom-style="Hyperlink"}](https://www.forbes.com/sites/forbesbusinesscouncil/2020/12/07/the-importance-of-word-of-mouth-marketing-through-social-media/?sh=1973d73330a3)
 :::
 
-En este artículo de carácter divulgativo se detalla la importancia y potencial actual del «boca-oreja» a través de los medios sociales. De acuerdo con Kantar Media (2020) el 93% de los consumidores de todo el mundo afirma que confían más en las recomendaciones de amigos y familiares que en cualquier otra forma de publicidad y el 83% de los consumidores está dispuesto a recomendar un producto tras una experiencia positiva, pero solo el 29% lo hace.
+En este artículo de carácter divulgativo se detalla la importancia y potencial actual del «boca a oreja» a través de los medios sociales. De acuerdo con Kantar Media (2020) el 93% de los consumidores de todo el mundo afirma que confían más en las recomendaciones de amigos y familiares que en cualquier otra forma de publicidad y el 83% de los consumidores está dispuesto a recomendar un producto tras una experiencia positiva, pero solo el 29% lo hace.
 
 Asimismo, con la pandemia ha incrementado el número de usuario en redes sociales en todo el mundo. Por ese motivo, este artículo destaca la necesidad de fomentar la colaboración entre las marcas y los consumidores a través de las redes sociales.
 
@@ -518,7 +518,7 @@ How word of mouth really works
 TEDx Talks (31 de mayo de 2016). *How word of mouth really works. TEDx London Business School.* \[Vídeo\]. YouTube. [[https://www.youtube.com/watch?v=Z_EERL2hSrg]{.hyperlink custom-style="Hyperlink"}](https://www.youtube.com/watch?v=Z_EERL2hSrg)
 :::
 
-Chris Cowan es un exitoso empresario que después de haber trabajado en empresas como Unilever, Duracell Batteries y Disney, decidió crear Clusters, una agencia de investigación de mercado. En este vídeo se muestra una presentación de Chris Cowan donde expone la mejor forma para transmitir ideas a través de la comunicación boca-oreja y cómo funciona realmente. En este caso, se promueve la segmentación y la evidencia como ideas que tienen que ser entregadas con simplicidad para poder impactar positivamente la forma en que un negocio llega al mercado.
+Chris Cowan es un exitoso empresario que después de haber trabajado en empresas como Unilever, Duracell Batteries y Disney, decidió crear Clusters, una agencia de investigación de mercado. En este vídeo se muestra una presentación de Chris Cowan donde expone la mejor forma para transmitir ideas a través de la comunicación de boca a boca y cómo funciona realmente. En este caso, se promueve la segmentación y la evidencia como ideas que tienen que ser entregadas con simplicidad para poder impactar positivamente la forma en que un negocio llega al mercado.
 
 ```{=openxml}
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
@@ -617,7 +617,7 @@ En este sentido, se destacan tres factores principales que afectan al éxito de 
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Dentro del proceso de comunicación, la persona de la organización que tiene información para compartir con otras personas o grupos de personas se denomina receptor.
+Dentro del proceso de comunicación, la persona de la organización que tiene información para compartir con otras personas o grupos de personas se denomina emisor o fuente.
 :::
 
 > A. Verdadero.
@@ -636,7 +636,7 @@ Identifique si las siguientes afirmaciones relacionadas con el ruido en el proce
 
 2\. Un símbolo o palabra que no son familiares para el receptor pueden repercutir en una descodificación incorrecta del mensaje.
 
-3\. Cuanta más tierra común compartan el emisor y el receptor, más posibilidades de que ocurra ruido.
+3\. Cuanto más tierra común compartan el emisor y el receptor, menos posibilidades de que ocurra ruido.
 
 4\. Los errores o problemas que se producen en la codificación del mensaje son ejemplos de ruido.
 
@@ -655,7 +655,7 @@ La respuesta correcta es la A. 
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-El (…) fue desarrollado para representar las etapas por las que un consumidor pasa en el proceso de venta personal.
+El modelo fue desarrollado para representar las etapas por las que un consumidor pasa en el proceso de venta personal.
 :::
 
 > A. Modelo de adopción de la innovación.
@@ -671,7 +671,7 @@ El (…) fue desarrollado para representar las etapas por las que un consumidor 
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Tradicionalmente, el mix de la comunicación ha incluido cuatro elementos principales de comunicación. Esos elementos son:
+Tradicionalmente, el mix de la comunicación ha incluido cuatro elementos principales de comunicación, que son:
 :::
 
 > A. Publicidad, promoción de ventas, marketing directo y venta personal.
@@ -683,5 +683,5 @@ Tradicionalmente, el mix de la comunicación ha incluido cuatro elementos princi
 > D. Publicidad, marketing directo, promoción de ventas y relaciones públicas.
 
 ::: {custom-style="Feedback"}
-Actualmente, el marketing directo, así como los medios interactivos digitales e Internet, se establecen como elementos principales del mix de la comunicación que utilizan las organizaciones para comunicarse con sus mercados objetivos.
+Actualmente, el marketing directo, así como los medios interactivos digitales y Internet, se establecen como elementos principales del mix de la comunicación que las organizaciones utilizan para comunicarse con sus mercados objetivos.
 :::
