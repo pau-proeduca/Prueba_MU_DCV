@@ -10,7 +10,7 @@ Tema 3
 El proceso de comunicación
 :::
 
-::: {custom-style="TtuloAsignatura"}
+::: {custom-style="TítuloAsignatura"}
 Estrategia de Comunicación Comercial Integral
 :::
 
@@ -22,11 +22,11 @@ Estrategia de Comunicación Comercial Integral
 Tema 3
 :::
 
-::: {custom-style="Título Tema"}
+::: {custom-style="Título del Tema"}
 El proceso de comunicación
 :::
 
-::: {custom-style="Título Asignatura"}
+::: {custom-style="Título de la Asignatura"}
 Estrategia de Comunicación Comercial Integral
 :::
 
@@ -78,15 +78,15 @@ Estrategia de Comunicación Comercial Integral
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
 ```
 
-::: {custom-style="Secciones Nivel"}
+::: {custom-style="Secciones por Nivel"}
 []{#_Toc126569628 .anchor}Ideas clave
 :::
 
-::: {custom-style="Titulo Apartado 1"}
+::: {custom-style="Título del Apartado 1"}
 []{#_Toc84334053 .anchor}3.1. Introducción y objetivos
 :::
 
-En este tema se trata de poner al alumno en el contexto del proceso de comunicación, partiendo de un modelo básico de comunicación. Es relevante entender cómo funciona y los elementos básicos que se incorporan en este proceso. De este modo, se analizará la importancia del emisor y el receptor del mensaje, el proceso de codificación y descodificación, el canal, el mensaje, el ruido, la respuesta y el *feedback.* Además, se examinan varias teorías y modelos de comunicación sobre cómo responden los consumidores a los mensajes publicitarios y otras formas de comunicación de marketing. Finalmente, se realiza una introducción de los posibles medios existentes para distribuir este mensaje.
+En este tema se trata de poner al alumno en el contexto del proceso de comunicación, partiendo de un modelo básico de la comunicación. Es relevante entender cómo funciona y los elementos básicos que se incorporan en este proceso. De este modo, se analizará la importancia del emisor y el receptor del mensaje, el proceso de codificación y descodificación, el canal, el mensaje, el ruido, la respuesta y el *feedback.* Además, se examinan varias teorías y modelos de comunicación sobre cómo responden los consumidores a los mensajes publicitarios y otras formas de comunicación de marketing. Finalmente, se realiza una introducción de los posibles medios existentes para distribuir este mensaje.
 
 Por tanto, este tema tiene como objetivo principal comprender el funcionamiento del proceso de comunicación y los elementos que participan en él.
 
@@ -97,7 +97,7 @@ Comprender los elementos básicos del proceso de comunicación.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-Descubrir el importante papel de la influencia de boca-oreja y del marketing viral.
+Descubrir el importante papel de la influencia de boca a oreja y del marketing viral.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -158,18 +158,18 @@ Codificación
 
 **La fuente (o el emisor)** de la comunicación es la persona u organización que tiene información para compartir con otras personas o grupos de personas. El emisor o la fuente puede ser un individuo (tanto un vendedor, un portavoz o representante, como una *celebrity* que aparece en los anuncios de una empresa) o una entidad no personal (como la propia organización). En muchas ocasiones, la fuente de numerosos anuncios es la empresa, ya que no se muestra ningún representante o fuente específica. Sin embargo, en otras ocasiones, muchas organizaciones utilizan a un portavoz para aparecer en sus anuncios y para entregar sus mensajes publicitarios.
 
-En algunos casos, una persona popular o representante puede desempeñar un papel muy importante en la atracción de la atención a la publicidad de una organización y en la difusión del mensaje. Además, también puede influir en como el mensaje es recibido por la audiencia objetiva. Debido a que las percepciones del receptor influyen en la forma en que se recibe la comunicación, las organizaciones tienen que seleccionar un comunicador que el receptor crea que es conocedor y confiable o con quien el receptor puede identificar o relacionarse de alguna manera.
+En algunos casos, una persona popular o representante puede desempeñar un papel muy importante en la atracción de la atención a la publicidad de una organización y en la difusión del mensaje. Además, también puede influir en como el mensaje es recibido por la audiencia objetivo. Debido a que las percepciones del receptor influyen en la forma en que se recibe la comunicación, las organizaciones tienen que seleccionar un comunicador que el receptor crea que es conocedor y confiable o con quien el receptor puede identificar o relacionarse de alguna manera.
 
 El proceso de comunicación comienza cuando la fuente o emisor selecciona palabras, símbolos, imágenes y similares para representar el mensaje que se entregará a los receptores. Este proceso es conocido como **codificación**, implica poner pensamientos, ideas o información en una forma simbólica.
 
-En este sentido, **el objetivo del emisor es codificar el mensaje para que sea entendido por el receptor**. Esto implica usar **palabras, signos o símbolos** que son familiares para el público destinatario. Algunos símbolos tienen un significado universal como por ejemplo «el signo de prohibido». Asimismo, algunas compañías también tienen símbolos que son altamente reconocibles por los consumidores alrededor del mundo como Nike, McDonald’s o Coca-Cola (Belch et al., 2019). Por este motivo, las organizaciones tienen que prestar mucha atención a los símbolos asociados con la propia organización o con su marca como los logotipos, ya que a menudo se convierten en una forma abreviada para que el consumidor lo identifique. En algunos casos, las organizaciones pueden cambiar su logotipo como forma de enviar un mensaje diferente a los consumidores, conocido como estrategias de ***rebranding***. Belch y Belch (2024) identifican una serie de **factores asociados con la fuente que afectan en el receptor al recibir el mensaje de la comunicación** (véase la Figura 2):
+En este sentido, **el objetivo del emisor es codificar el mensaje para que sea entendido por el receptor**. Esto implica usar **palabras, signos o símbolos** que son familiares para el público destinatario. Algunos símbolos tienen un significado universal como por ejemplo «el signo de prohibido». Asimismo, algunas compañías también tienen símbolos que son altamente reconocibles por los consumidores alrededor del mundo como Nike, McDonald’s o Coca-Cola (Belch et al., 2019). Por este motivo, las organizaciones tienen que prestar mucha atención a los símbolos asociados con la propia organización o con su marca como los logotipos, ya que a menudo se convierten en una forma abreviada para que el consumidor lo identifique. En algunos casos, las organizaciones pueden cambiar su logotipo como forma de enviar un mensaje diferente a los consumidores, conocido como estrategias de ***rebranding***. Belch y Belch (2024) identifican una serie de **factores asociados con la fuente que afectan en el receptor al recibir el mensaje de la comunicación.** (véase la Figura 2):
 
 ::: {custom-style="Viñeta primer nivel"}
 **Credibilidad de la fuente**. La credibilidad es la medida en la que el receptor ve que la fuente tiene conocimientos, habilidades o experiencia relevantes y confía en que la fuente proporcione información objetiva e imparcial. En este sentido, el receptor destaca dos factores claves para la credibilidad de la fuente: la experiencia y la confianza de la fuente.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Atractivo de la fuente**. Una característica de la fuente que las organizaciones utilizan con frecuencia es el atractivo, que comprende la similitud, la familiaridad y la simpatía. La similitud es una supuesta semejanza entre la fuente y el receptor del mensaje, mientras que la familiaridad se refiere al conocimiento de la fuente a través de la exposición. La simpatía o encanto es un afecto por la fuente como resultado de la apariencia física, el comportamiento u otros rasgos personales. Incluso cuando las fuentes no son famosos y conocidos, los consumidores a menudo admiran su apariencia física, talento o personalidad.
+**Atractivo de la fuente**. Una característica de la fuente que las organizaciones utilizan con frecuencia es el atractivo, que comprende la similitud, la familiaridad y la simpatía. La similitud es una supuesta semejanza entre la fuente y el receptor del mensaje, mientras que la familiaridad se refiere al conocimiento de la fuente a través de la exposición. La simpatía o encanto es un afecto por la fuente como resultado de la apariencia física, el comportamiento u otros rasgos personales. Incluso cuando las fuentes no son famosas y conocidas, los consumidores a menudo admiran su apariencia física, talento o personalidad.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -183,7 +183,7 @@ Figura 2. Factores de la fuente. Fuente: elaboración propia a partir de Belch e
 :::
 
 ::: {custom-style="Título Apartado 2"}
-Mensaje
+Mensaje.
 :::
 
 El proceso de codificación conduce al desarrollo de un mensaje que contiene la información y el significado que la fuente espera transmitir. El mensaje puede ser **verbal o no verbal, oral o escrito, o simbólico**. Es necesario que los mensajes estén colocados en una forma transmisible apropiada para el canal de comunicación utilizado. En la publicidad, esto puede variar desde simplemente escribir algunas palabras o copias que se leerán como un mensaje de radio hasta producir un anuncio publicitario de televisión. Para muchos productos, no son las palabras reales del mensaje las que determinan su eficacia comunicativa, sino más bien la impresión o imagen que crea el anuncio.
@@ -273,7 +273,7 @@ Además del mensaje, las **características del consumidor** individual también
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-En cuanto a las **características de las redes sociales**, la estructura de las redes a través de las cuales se difunde un mensaje, así como la posición de los consumidores en la red social, definida por las relaciones con los demás, puede influir en la difusión de un mensaje viral. En este sentido, muchas organizaciones intentan identificar a personas muy influyentes en medios sociales, como *bloggers* y personas con un gran número de fans de Facebook para que transmitan sus mensajes a través de su red social.
+En cuanto a las **características de las redes sociales**, la estructura de las redes a través de las cuales se difunde un mensaje, así como la posición de los consumidores en la red social, definida por las relaciones con los demás, pueden influir en la difusión de un mensaje viral. En este sentido, muchas organizaciones intentan identificar a personas muy influyentes en medios sociales, como *bloggers* y personas con un gran número de fans de Facebook para que transmitan sus mensajes a través de su red social.
 :::
 
 ::: {custom-style="Cuadro enlace"}
@@ -281,11 +281,11 @@ Sabías que…
 :::
 
 ::: {custom-style="Cuadro enlace"}
-La Lotería de Navidad en España cobró gran popularidad cuando el «Calvo» (Clive Arrindell) apareció por primera vez en televisión en 1998. Esta campaña publicitaria tuvo tanto éxito que hasta 2005 no hubo otro protagonista.
+La Lotería de Navidad en España cobró gran popularidad cuando el «Calvo» (Clive Arrindell) apareció por primera vez en la televisión en 1998. Esta campaña publicitaria tuvo tanto éxito que hasta 2005 no hubo otro protagonista.
 :::
 
 ::: {custom-style="Cuadro enlace"}
-Desde entonces, los anuncios de la Lotería de Navidad se convierten en vídeos virales llenos de contenido y emoción, creando una gran expectación y consiguiendo más de un millón de visualizaciones en YouTube cada año.
+Desde entonces, los anuncios de la Lotería de Navidad se han convertido en vídeos virales llenos de contenido y emoción, creando una gran expectación y consiguiendo más de un millón de visualizaciones en YouTube cada año.
 :::
 
 ::: {custom-style="Cuadro enlace"}
@@ -324,7 +324,7 @@ Forbes (2022). Brand Loyalty: How to get it and Keep It, even when times are tou
 [[https://www.forbes.com/councils/forbesbusinessdevelopmentcouncil/2022/12/14/brand-loyalty-how-to-get-it-and-keep-it-even-when-times-are-tough/]{.hyperlink custom-style="Hyperlink"}](https://www.forbes.com/councils/forbesbusinessdevelopmentcouncil/2022/12/14/brand-loyalty-how-to-get-it-and-keep-it-even-when-times-are-tough/)
 :::
 
-El ruido también puede producirse porque los campos de experiencia del emisor y del receptor no se superponen. La **falta de ese campo de experiencia común entre emisor y receptor puede resultar en una codificación inadecuada del mensaje usado** (véase la Figura 1). Así un signo, símbolo o palabras que no son familiares o tienen un significado diferente para el receptor pueden repercutir en una descodificación incorrecta del mensaje. De este modo, cuanta más tierra común tengan el emisor y el receptor, menos probable es que ocurra este tipo de ruido.
+El ruido también puede producirse porque los campos de experiencia del emisor y del receptor no se superponen. La **falta de ese campo de experiencia común entre emisor y receptor puede resultar en una codificación inadecuada del mensaje usado** (véase la Figura 1). Así, un signo, símbolo o palabras que no son familiares o tienen un significado diferente para el receptor pueden repercutir en una descodificación incorrecta del mensaje. De este modo, cuanta más tierra común tengan el emisor y el receptor, menos probable es que ocurra este tipo de ruido.
 
 ::: {custom-style="Ejemplos"}
 **La comunicación *word-of-mouth* (WOM)**
@@ -358,7 +358,7 @@ La **respuesta** en el proceso de comunicación es entendida como el conjunto de
 
 Las organizaciones están muy interesadas en la **retroalimentación o *feedback***, que es la parte de la respuesta del receptor que se le comunica al emisor. El *feedback* puede adoptar diversas formas, cierra el flujo de comunicaciones y permite al emisor supervisar cómo se está descodificando y recibiendo el mensaje que ha enviado. Por ejemplo, en una situación de venta personal, los consumidores pueden plantear preguntas, comentarios, objeciones o indicar sus reacciones a través de **respuestas no verbales,** como gestos. En este caso, el vendedor tiene la ventaja de recibir un *feedback* instantáneo a través de las reacciones del consumidor.
 
-Sin embargo, este no es el caso cuando se utilizan los medios de comunicación masivos. En esta situación, debido a que los anunciantes no están en contacto con los consumidores, es necesario que utilicen otros medios para determinar cómo se han recibido sus mensajes. Así, en este caso, las organizaciones utilizan otras formas de *feedback* como encuestas a consumidores, visitas a establecimientos y número de cupones canjeados, entre otros. Además, las empresas pueden hacer una **investigación** en profundidad dirigida a sus consumidores donde analice el número de receptores y el recuerdo de los anuncios, la comprensión de los mensajes, el cambio de actitud y otras formas de respuesta. Con esta información, **las organizaciones pueden determinar las razones de éxito o fracaso en el proceso de comunicación y realizar ajustes**.
+Sin embargo, este no es el caso cuando se utilizan los medios de comunicación masivos. En esta situación, debido a que los anunciantes no están en contacto con los consumidores, es necesario que utilicen otros medios para determinar cómo se han recibido sus mensajes. Así, en este caso, las organizaciones utilizan otras formas de *feedback* como encuestas a consumidores, visitas a establecimientos y número de cupones canjeados, entre otros. Además, las empresas pueden hacer una **investigación** en profundidad dirigida a sus consumidores donde analicen el número de receptores y el recuerdo de los anuncios, la comprensión de los mensajes, el cambio de actitud y otras formas de respuesta. Con esta información, **las organizaciones pueden determinar las razones de éxito o fracaso en el proceso de comunicación y realizar ajustes**.
 
 Por tanto, una **comunicación exitosa** se consigue cuando la organización selecciona una fuente apropiada, desarrolla un mensaje efectivo y atractivo que se codifica correctamente, seleccionando los canales o medios que mejor lleguen al público objetivo para que el mensaje pueda ser descodificado y entregado de manera efectiva.
 
@@ -366,7 +366,7 @@ Por tanto, una **comunicación exitosa** se consigue cuando la organización sel
 Modelos del proceso de respuesta
 :::
 
-Uno de los aspectos más importante del desarrollo de programas de comunicación efectivos involucra el **entendimiento del proceso de respuesta que el receptor puede experimentar al moverse hacia un comportamiento específico** (como comprar un producto) y cómo los esfuerzos promocionales de la organización influyen en las respuestas del consumidor. En muchos casos, el único objetivo del anunciante puede ser crear conciencia de propia organización o marca, lo que a menudo despierta el interés por el producto. En otras situaciones, el anunciante puede querer transmitir información detallada para cambiar el conocimiento y las actitudes de los consumidores hacia la marca y, en última instancia, cambiar su comportamiento.
+Uno de los aspectos más importantes del desarrollo de programas de comunicación efectivos involucra el **entendimiento del proceso de respuesta que el receptor puede experimentar al moverse hacia un comportamiento específico** (como comprar un producto) y cómo los esfuerzos promocionales de la organización influyen en las respuestas del consumidor. En muchos casos, el único objetivo del anunciante puede ser crear conciencia de propia organización o marca, lo que a menudo despierta el interés por el producto. En otras situaciones, el anunciante puede querer transmitir información detallada para cambiar el conocimientos y las actitudes de los consumidores hacia la marca y, en última instancia, cambiar su comportamiento.
 
 Se han desarrollado varios modelos para representar las **etapas por las que un consumidor puede experimentar al pasar de un estado de desconocimiento de una compañía, producto o marca a un comportamiento de compra real**. La Figura 4 muestra cuatro de los modelos jerárquicos de respuesta más conocidos. Aunque estos modelos de respuesta pueden parecer similares, fueron desarrollados por diferentes razones.
 
@@ -374,7 +374,7 @@ Se han desarrollado varios modelos para representar las **etapas por las que un 
 
 Figura 4. Modelos del proceso de respuesta. Fuente: adaptado de Belch y Belch (2024).
 
-Un primer modelo es el **modelo AIDA**. Este modelo fue desarrollado para representar las etapas por las que un consumidor pasa en el **proceso de venta personal**. Este modelo representa las etapas de atención, el interés, el deseo y la acción. Así, en primer lugar, el vendedor primero tiene que obtener la atención del consumidor y luego despertar algún interés en el producto o servicio de la empresa. En este sentido, además del interés, es necesario el deseo de poseer o usar el producto. Finalmente, se establece la etapa de acción en el modelo AIDA que consiste en conseguir que el consumidor se comprometa a realizar la compra y así cerrar la venta. Para el vendedor, esta es la etapa más importante en el proceso de venta, pero también puede ser la más difícil de conseguir.
+Un primer modelo es el **modelo AIDA**. Este modelo fue desarrollado para representar las etapas por las que un consumidor pasa en el **proceso de venta personal**. Este modelo representa las etapas de atención, interés, deseo y acción. Así, en primer lugar, el vendedor primero tiene que obtener la atención del consumidor y luego despertar algún interés en el producto o servicio de la empresa. En este sentido, además del interés, es necesario el deseo de poseer o usar el producto. Finalmente, se establece la etapa de acción en el modelo AIDA que consiste en conseguir que el consumidor se comprometa a realizar la compra y así cerrar la venta. Para el vendedor, esta es la etapa más importante en el proceso de venta, pero también puede ser la más difícil de conseguir.
 
 Otro modelo que se presenta es el **modelo de jerarquía de efectos***.* En este caso se muestra el **proceso por el cual funciona la publicidad** asumiendo el camino del consumidor desde el conocimiento inicial de un producto o servicio hasta la compra real. Una premisa básica de este modelo es que los efectos publicitarios se producen a lo largo de un período de tiempo. **La comunicación publicitaria puede no conducir a una respuesta inmediata de comportamiento** **o compra**. Primero, es necesario que sucedan una serie de efectos con cada paso cumplido antes de que el consumidor pueda pasar a la siguiente etapa en la jerarquía. Este modelo es también el básico para la **metáfora clásica del embudo de compra** que a menudo se utiliza para representar el proceso de decisión por el que pasan los consumidores. El consumidor comienza en la parte superior del embudo con un número de marcas en la mente, reduce metódicamente ese número a medida que se familiariza con ellas, evalúa estas alternativas y elige la marca que desea comprar. El modelo de jerarquía de efectos, así como el embudo de compra, se han convertido en la base para establecer objetivos y medir la efectividad de la publicidad y otras herramientas de CCI en muchas empresas.
 
@@ -462,7 +462,7 @@ Tradicionalmente, el mix de la comunicación ha incluido cuatro elementos: publi
 
 Cada elemento del mix de la comunicación es visto como una herramienta de CCI que desempeña un papel distinto dentro del programa de CCI de la organización. De este modo, cada herramienta puede tomar una variedad de formas, así como ciertas ventajas. Se ofrecerá una explicación más desarrollada de cada uno de los elementos del mix de la comunicación en los próximos temas.
 
-::: {custom-style="Titulo Apartado 1"}
+::: {custom-style="Título Apartado 1"}
 []{#_Toc84334058 .anchor}3.6. Referencias bibliográficas
 :::
 
@@ -508,7 +508,7 @@ Malone, S. (2020). *The importance of Word-Of-Mouth Marketing through social med
 
 En este artículo de carácter divulgativo se detalla la importancia y potencial actual del «boca-oreja» a través de los medios sociales. De acuerdo con Kantar Media (2020) el 93% de los consumidores de todo el mundo afirma que confían más en las recomendaciones de amigos y familiares que en cualquier otra forma de publicidad y el 83% de los consumidores está dispuesto a recomendar un producto tras una experiencia positiva, pero solo el 29% lo hace.
 
-Asimismo, con la pandemia ha incrementado el número de usuario en redes sociales en todo el mundo. Por ese motivo, este artículo destaca la necesidad de fomentar la colaboración entre las marcas y los consumidores a través de las redes sociales.
+Asimismo, con la pandemia ha incrementado el número de usuarios en redes sociales en todo el mundo. Por ese motivo, este artículo destaca la necesidad de fomentar la colaboración entre las marcas y los consumidores a través de las redes sociales.
 
 ::: {custom-style="Título A fondo"}
 How word of mouth really works
@@ -613,11 +613,11 @@ Entre los factores principales que afectan al éxito del programa de marketing v
 > \_ D. Todos son factores principales de éxito del marketing viral.
 
 ::: {custom-style="Feedback"}
-En este sentido, se destacan tres factores principales que afectan al éxito de un programa de marketing viral, incluyendo las características del mensaje, las características del emisor o receptor, así como las características de la red social en el que se difunde el mensaje. 
+En este sentido, se destacan tres factores principales que afectan al éxito de un programa de marketing viral, incluyendo las características del mensaje, las características del emisor o receptor, así como las características de la red social en la que se difunde el mensaje. 
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Dentro del proceso de comunicación, la persona de la organización que tiene información para compartir con otras personas o grupos de personas se denomina receptor.
+Dentro del proceso de comunicación, la persona de la organización que tiene información para compartir con otras personas o grupos de personas se denomina emisor.
 :::
 
 > A. Verdadero.
@@ -632,15 +632,15 @@ La afirmación es falsa porque el receptor es la persona con quien el emisor com
 Identifique si las siguientes afirmaciones relacionadas con el ruido en el proceso de comunicación son verdaderas o falsas:
 :::
 
-1\. La falta de tierra común entre emisor y receptor puede resultar en una codificación adecuada del mensaje usado.
+1\. La falta de tierra común entre emisor y receptor puede resultar en una codificación inadecuada del mensaje usado.
 
 2\. Un símbolo o palabra que no son familiares para el receptor pueden repercutir en una descodificación incorrecta del mensaje.
 
-3\. Cuanta más tierra común compartan el emisor y el receptor, más posibilidades de que ocurra ruido.
+3\. Cuanta más tierra común compartan el emisor y el receptor, menos posibilidades habrá de que ocurra ruido.
 
 4\. Los errores o problemas que se producen en la codificación del mensaje son ejemplos de ruido.
 
-5\. El ruido se define como factores extraños que pueden distorsionar o interferir la recepción del mensaje en el proceso de comunicación.
+5\. El ruido se define como factores extraños que pueden distorsionar o interferir en la recepción del mensaje en el proceso de comunicación.
 
 > \_ A. F, V, F, V, V.
 >
