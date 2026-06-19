@@ -117,7 +117,7 @@ Sabías que…
 :::
 
 ::: {custom-style="Cuadro enlace"}
-La rivalidad entre Burger King y McDonald’s se trasladó a sus campañas publicitarias en el año 2016 cuando McDonald’s hizo un anuncio publicitario retando a Burger King, que contratacó aprovechando el mismo anuncio publicitario. En 2023 la I.A. formó parte de esta competencia. Primero, McDonald’s lanzó una campaña preguntando a ChatGPT «¿cuál es la hamburguesa más icónica del mundo?»; la respuesta afirmaba que era la Big Mac. Desde Burger King respondieron preguntándole a la misma herramienta «¿y cuál es el más grande?», la respuesta: «La Whopper de Burger King».
+La rivalidad entre Burger King y McDonald’s se trasladó a sus campañas publicitarias en el año 2016 cuando McDonald’s hizo un anuncio publicitario retando a Burger King, que contratacó aprovechando el mismo anuncio publicitario. En 2023, la I.A. formó parte de esta competencia. Primero, McDonald’s lanzó una campaña preguntando a ChatGPT: «¿cuál es la hamburguesa más icónica del mundo?», la respuesta afirmaba que era la Big Mac. Desde Burger King respondieron preguntándole a la misma herramienta «¿y cuál es el más grande?», la respuesta: «La Whopper de Burger King».
 :::
 
 ::: {custom-style="Cuadro enlace"}
@@ -160,7 +160,7 @@ Después de evaluar las oportunidades que se presentan en el mercado, entre los 
 
 Cuando se desarrolla un programa de CCI, es necesario **realizar un análisis de la situación al inicio del proceso del plan de comunicación**. Los objetivos específicos, tanto de marketing como de comunicación, son derivados del análisis de la situación y se desarrollan las estrategias del mix de la comunicación para alcanzar estos objetivos. Las organizaciones raramente penetran en el mercado entero con un solo producto, marca u oferta de servicios. Normalmente, las organizaciones persiguen una serie de estrategias diferentes **dividiendo el mercado en segmentos y dirigiéndose a uno de estos segmentos con esfuerzos concretos de marketing y comunicación**. Esto significa que se pueden establecer diferentes objetivos, pueden utilizarse presupuestos diferentes y las estrategias del mix de la comunicación pueden variar, dependiendo del enfoque de mercado utilizado.
 
-Debido a que pocos productos pueden satisfacer las necesidades de todos los consumidores, las empresas a menudo desarrollan diferentes estrategias de marketing para satisfacer las diferentes necesidades de los consumidores. El proceso por el cual las organizaciones hacen esto se define como **mercado objetivo** e involucra **cuatro pasos básicos:** identificar mercados con necesidades insatisfechas, segmentar el mercado, enfocarse a segmentos específicos y posicionar el producto o servicio a través de estrategias de marketing (Belch et al., 2019).
+Debido a que pocos productos pueden satisfacer las necesidades de todos los consumidores, las empresas a menudo desarrollan diferentes estrategias de marketing para satisfacer las necesidades diferentes de los consumidores. El proceso por el cual las organizaciones hacen esto se define como **mercado objetivo** e involucra **cuatro pasos básicos:** identificar mercados con necesidades insatisfechas, segmentar el mercado, enfocarse a segmentos específicos y posicionar el producto o servicio a través de estrategias de marketing (Belch et al., 2019).
 
 **Identificar mercados con necesidades insatisfechas**
 
@@ -222,13 +222,13 @@ Trefis Team (2018). Can Tesla Maintain Its Positioning As VW Doubles Down On The
 
 Esta comunicación se produce a través del propio mensaje, que explica los beneficios, así como la estrategia mediática empleada para llegar al grupo objetivo. Muchas organizaciones consideran que el posicionamiento en el mercado es el factor más importante para establecer una marca en el mercado. De este modo, **las organizaciones pueden emplear diversas estrategias de posicionamiento para desarrollar un programa de comunicación**.
 
-Pueden encontrarse más detalles teóricos sobre las estrategias de segmentación y posicionamiento en la asignatura Gestión Comercial y Marketing, dónde se realiza una revisión más exhaustiva de estas estrategias.
+Pueden encontrarse más detalles teóricos sobre las estrategias de segmentación y posicionamiento en la asignatura Gestión Comercial y Marketing, donde se realiza una revisión más exhaustiva de estas estrategias.
 
 > **Estrategia de posicionamiento de una marca**
 >
-> El posicionamiento de la marca es una actividad esencial para desarrollar un programa exitoso de comunicación. Al tener un claro posicionamiento, el equipo de gestión de la marca se compromete a transmitir un mensaje coherente en todas las formas de mensajes que utiliza.
+> El posicionamiento de la marca es una actividad esencial para desarrollar un programa exitoso de comunicación. Al tener un claro posicionamiento, el equipo de gestión de la marca se compromete a transmitir un mensaje coherente en todas las formas de mensaje que utiliza.
 >
-> Conceptualmente, el término posicionamiento sugiere dos ideas interrelacionadas. En primer lugar, el posicionamiento de la marca representa la característica clave, el beneficio o la imagen que una marca representa en la mente del público objetivo. En segundo lugar, el significado de la marca en la memoria de los consumidores en comparación con lo que ellos conocen y piensan acerca de las marcas de la competencia.
+> Conceptualmente, el término posicionamiento sugiere dos ideas interrelacionadas. En primer lugar, el posicionamiento de la marca representa la característica clave, el beneficio o la imagen que una marca representa en la mente del público objetivo. En segundo lugar, el significado de la marca en la memoria de los consumidores, en comparación con lo que ellos conocen y piensan acerca de las marcas de la competencia.
 >
 > Estratégica y tácticamente, el posicionamiento representa el mensaje que se desea que el consumidor tenga en su mente, estableciendo cómo la marca de la organización difiere y es superior a las marcas de la competencia. El posicionamiento establece una razón por la que los consumidores deberían comprar su marca.
 >
@@ -266,7 +266,7 @@ Figura 1. Proceso de condicionamiento clásico. Fuente: adaptado de Belch y Belc
 
 **Condicionamiento operante**
 
-La perspectiva del condicionamiento clásico anterior presenta al consumidor como un participante pasivo en el proceso de aprendizaje que simplemente recibe estímulos. El condicionamiento ocurre como resultado de la exposición a un estímulo que ocurre antes de la respuesta. En el enfoque de condicionamiento operante, **el consumidor debe operar o actuar activamente en algún otro aspecto del entorno para que ocurra el aprendizaje**. El condicionamiento operante a veces se denomina condicionamiento instrumental porque la respuesta del individuo es instrumental para obtener un refuerzo positivo (recompensa) o negativo.
+La perspectiva del condicionamiento clásico anterior presenta al consumidor como un participante pasivo en el proceso de aprendizaje que simplemente recibe estímulos. El condicionamiento ocurre como resultado de la exposición a un estímulo que ocurre antes de la respuesta. En el enfoque de condicionamiento operante, **el consumidor debe operar o actuar activamente en algún otro aspecto del entorno para que ocurra el aprendizaje.**. El condicionamiento operante a veces se denomina condicionamiento instrumental porque la respuesta del individuo es instrumental para obtener un refuerzo positivo (recompensa) o negativo.
 
 **El refuerzo, la recompensa o consecuencia favorable asociada con una respuesta particular es un elemento importante del condicionamiento instrumental.** Así, si un consumidor compra un producto en respuesta a un anuncio y experimenta un resultado positivo, la probabilidad de que el consumidor vuelva a utilizarlo aumenta. Si el resultado no es favorable, la probabilidad de comprar el producto de nuevo disminuye (véase la Figura 2).
 
@@ -282,7 +282,7 @@ Figura 2. Proceso de condicionamiento operante. Fuente: adaptado de Belch y Belc
 Teoría del aprendizaje cognitivo
 :::
 
-Las teorías de aprendizaje conductual anteriores han sido criticadas por asumir una visión mecanicista del consumidor que se centra en factores de estímulo externos, ignorando los procesos psicológicos internos como la motivación, el pensamiento y la percepción.
+Las teorías de aprendizaje conductual anteriores han sido criticadas por asumir una visión mecanicista del consumidor que se centra en factores de estímulo externos, ignorando los procesos psicológicos internos, como la motivación, el pensamiento y la percepción.
 
 El enfoque cognitivo, para estudiar el aprendizaje y la toma de decisiones del consumidor, ha dominado el campo del comportamiento del consumidor en los últimos años. Este enfoque se centra en los **procesos mentales que subyacen en la toma de decisiones de los consumidores** (véase la Figura 3).
 
@@ -312,7 +312,7 @@ Cultura
 
 En primer lugar, se destaca el entorno cultural en el que se encuentra el consumidor. **La cultura es un factor muy importante que las organizaciones tienen que considerar al realizar la comunicación de sus productos o servicio.** La cultura ejerce una influencia importante en el comportamiento del consumidor y, sin embargo, en ocasiones, resulta difícil responder a las diferencias culturales presentes en los distintos mercados.
 
-Las sutilezas de las diversas culturas son a menudo difíciles de entender y apreciar, no obstante, es necesario que las organizaciones **entiendan el contexto cultural en el que se sitúa el consumidor y adapten sus programas de comunicación en consecuencia**. Las diferencias culturales pueden tener como consecuencia que un mensaje publicitario no se descodifique adecuadamente y, por tanto, tenga un efecto negativo en los consumidores. Por ejemplo, algunas compañías multinacionales han tenido que cambiar sus campañas de comunicación al expandirse a otros países por las diferencias culturales existentes, así como realizar una adaptación de sus productos. En este caso, la cultura existente en la India produce un impacto directo en la imagen principal de comunicación de McDonald’s. En este sentido, McDonald’s ha tenido que centrar sus campañas publicitarias en este país en comida vegetariana, cambiando su famoso Big Mac por el menú vegetariano McVeggie.
+Las sutilezas de las diversas culturas son a menudo difíciles de entender y apreciar, no obstante, es necesario que las organizaciones **entiendan el contexto cultural en el que se sitúa el consumidor y adapten sus programas de comunicación en consecuencia**. Las diferencias culturales pueden tener como consecuencia que un mensaje publicitario no se descodifique adecuadamente, y por tanto, tenga un efecto negativo en los consumidores. Por ejemplo, algunas compañías multinacionales han tenido que cambiar sus campañas de comunicación al expandirse a otros países por las diferencias culturales existentes, así como realizar una adaptación de sus productos. En este caso, la cultura existente en la India produce un impacto directo en la imagen principal de comunicación de McDonald’s. En este sentido, McDonald’s ha tenido que centrar sus campañas publicitarias en este país en comida vegetariana, cambiando su famoso Big Mac por el menú vegetariano McVeggie.
 
 ::: {custom-style="Cuadro enlace"}
 Sabías que…
@@ -334,7 +334,7 @@ Entender las diferencias existentes entre las diversas subculturas es importante
 Clase social
 :::
 
-Prácticamente todas las sociedades exhiben alguna forma de estratificación mediante la cual los individuos pueden ser asignados a una categoría social específica sobre la base de criterios importantes para los miembros de esa sociedad.
+Prácticamente, todas las sociedades exhiben alguna forma de estratificación mediante la cual los individuos pueden ser asignados a una categoría social específica sobre la base de criterios importantes para los miembros de esa sociedad.
 
 La clase social se refiere a divisiones relativamente homogéneas en una sociedad en la que la gente comparte estilos de vida, valores, normas e intereses similares y los comportamientos pueden ser agrupados. En este sentido, **las organizaciones utilizan los medios de comunicación para llegar a las diferentes clases sociales**.
 
@@ -350,7 +350,7 @@ El grupo de referencia es un grupo cuyas perspectivas o valores están siendo ut
 Elementos determinantes de la situación
 :::
 
-La situación específica en la que se encuentra el consumidor al recibir un mensaje publicitario afecta directamente a su aceptación, percepción y respuesta sobre el mismo.
+La situación específica en la que se encuentra el consumidor al recibir un mensaje publicitario afecta directamente su aceptación, percepción y respuesta sobre el mismo.
 
 La **situación de la comunicación** es la condición en el que se produce una exposición publicitaria. Esto puede ser muy relevante para el desarrollo de estrategias de comunicación, ya que el impacto en el consumidor variará según la situación particular. Algunos momentos y estados de ánimo tienen como consecuencia que los consumidores sean más receptivos a los mensajes de las organizaciones y/o marcas que otros. Por ejemplo, un consumidor puede prestar más atención a un anuncio que se escucha solo en casa, a un anuncio que escucha en presencia de amigos o en el trabajo. Del mismo modo, un buen estado de humor hace que el mensaje se reciba mejor y que el consumidor sea más proclive al responderlo.
 
