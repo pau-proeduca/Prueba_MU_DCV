@@ -6,11 +6,11 @@ pandoc-filter: styles.lua
 Tema 5
 :::
 
-::: {custom-style="TtuloTema"}
+::: {custom-style="TítuloTema"}
 Los sistemas de información en el contexto de la transformación digital
 :::
 
-::: {custom-style="TtuloAsignatura"}
+::: {custom-style="TítuloAsignatura"}
 Sistemas de Información para la Toma de Decisiones Comerciales
 :::
 
@@ -18,15 +18,15 @@ Sistemas de Información para la Toma de Decisiones Comerciales
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
 ```
 
-::: {custom-style="Nº tema"}
+::: {custom-style="Nº Tema"}
 Tema 5
 :::
 
-::: {custom-style="Título Tema"}
+::: {custom-style="Título del Tema"}
 Los sistemas de información en el contexto de la transformación digital
 :::
 
-::: {custom-style="Título Asignatura"}
+::: {custom-style="Título de la Asignatura"}
 Sistemas de Información para la Toma de Decisiones Comerciales
 :::
 
@@ -78,7 +78,7 @@ Sistemas de Información para la Toma de Decisiones Comerciales
 []{#_Toc122504552 .anchor}Ideas clave
 :::
 
-::: {custom-style="Titulo Apartado 1"}
+::: {custom-style="Título del Apartado 1"}
 []{#_Toc122504553 .anchor}5.1. Introducción y objetivos
 :::
 
@@ -110,7 +110,7 @@ Invitar a la reflexión sobre cómo este nuevo panorama afecta a los futuros sis
 
 El *blockchain* es una tecnología que permite llevar un **registro** seguro, descentralizado, sincronizado y distribuido **de las operaciones digitales,** sin necesidad de intermediación de terceros.
 
-Podríamos decir que es una especie de libro de contable donde quedan registrados todos los movimientos. Cada movimiento es un bloque y, una vez creado, ya no se puede deshacer, es inmutable.
+Podríamos decir que es una especie de libro contable donde quedan registrados todos los movimientos. Cada movimiento es un bloque y, una vez creado, ya no se puede deshacer, es inmutable.
 
 Se trata de que en ese libro quede constancia de todos los movimientos y todos los usuarios que participan en esa red tengan acceso a la información, lo que asegura la **transparencia.**
 
@@ -156,7 +156,7 @@ Cuando un bloque ya no admite más transacciones, los usuarios deben **sellarlo 
 
 Los **mineros** en *blockchain* son las personas encargadas de sellar los bloques, de modo que estos queden registrados de forma permanente y vinculados a los bloques anteriores y posteriores.
 
-La Figura 2 muestra cómo un bloque ya ha sido sellado y vinculado al bloque anterior y posterior, haciendo crecer así la cadena de bloques.
+La figura 2 muestra cómo un bloque ya ha sido sellado y vinculado al bloque anterior y posterior, haciendo crecer así la cadena de bloques.
 
 ![](tema5_media/image2.png){width="4.68503937007874in" height="2.9881889763779528in"}
 
@@ -188,7 +188,7 @@ Según el nivel de acceso y participación de los usuarios, las redes pueden ser
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Privadas:** una sola organización es la que administra la red. Los organizadores de la red deciden quién puede participar en ella y en qué transiciones.
+**Privadas:** una sola organización es la que administra la red. Los organizadores de la red deciden quién puede participar en ella y en qué transacciones.
 :::
 
 ::: {custom-style="Título Apartado 2"}
@@ -265,7 +265,7 @@ Un ***token*** es una unidad de valor que una organización crea para gobernar s
 
 Loyyal es una compañía que utiliza el *blockchain* para ayudar a otras empresas con sus programas de fidelización.
 
-La plataforma de Loyyal permite a las empresas monitorizar los *tokens* (ofrecidos como incentivos a los consumidores) a través de todo el proceso de recompensa de sus **planes de fidelización** y ayuda a los equipos de *marketing* a crear promociones personalizadas basadas en el comportamiento de los usuarios y cómo estos redimen sus *tokens.*
+La plataforma de Loyyal permite a las empresas monitorizar los *tokens* (ofrecidos como incentivos a los consumidores) a través de todo el proceso de recompensa de sus **planes de fidelización** y ayuda a los equipos de *marketing* a crear promociones personalizadas basadas en el comportamiento de los usuarios y cómo estos canjean sus *tokens.*
 
 La siguiente imagen muestra cómo una empresa de cervezas utiliza *tokens* en su programa de fidelización.
 
@@ -279,7 +279,7 @@ Figura 5. Ejemplo de programa de fidelización con *tokens.* Fuente: PerfectDraf
 
 El *blockchain* permite al anunciante hacer seguimiento de **cómo se está gestionando su presupuesto,** en qué *sites* y con qué formatos está impactando a los usuarios, así como los resultados que está obteniendo.
 
-De la misma manera, al conocer la identidad del usuario, el anunciante podría analizar el camino desde que el usuario es impactado por la primera impresión publicitaria hasta que realiza la conversión sin necesidad de la utilización de *cookies.*
+De la misma manera, al conocer la identidad del usuario, el anunciante podría analizar el camino desde que el usuario es impactada por la primera impresión publicitaria hasta que realiza la conversión sin necesidad de la utilización de *cookies.*
 
 **Lucidity** es una empresa que ofrece su plataforma de *blockchain* para almacenar y verificar cada uno de los hitos de *marketing* asegurando la transparencia y calidad de la información. Esta compañía se apoya en los *smart contracts* para ofrecer a los equipos de *marketing* información en tiempo real de campañas y pagos a los *publishers.* Además, previene el fraude avisando de la presencia de robots que generan clics o *views* falsas.
 
@@ -321,7 +321,7 @@ Figura 7. Potencial del mercado global del metaverso. Fuente: Alsop, 2022.
 :::
 
 ::: {custom-style="Título Apartado 2"}
-Características claves del metaverso
+Características clave del metaverso
 :::
 
 A continuación, se enumeran las características claves que definen el metaverso:
@@ -439,7 +439,7 @@ Desde el punto de vista de negocio, ya han aparecido **nuevos negocios** que ven
 Figura 11. Earth 2. Fuente: Earth 2, s. f.
 :::
 
-Ejemplos de empresas que venden terrenos son Metaestate y Voxel Architects. Algunas de las propiedades construidas alquilan parte de sus fachadas para vender espacios publicitarios.
+Ejemplos de empresas que venden terrenos son MetaEstate y Voxel Architects. Algunas de las propiedades construidas alquilan parte de sus fachadas para vender espacios publicitarios.
 
 En resumen, el mundo virtual persigue emular el mundo real y las personas persiguen diferenciarse en el metaverso igual que lo hacen en el mundo físico.
 
@@ -492,7 +492,7 @@ Un ejemplo de patrocinio en el metaverso es el que llevó a cabo la cerveza Stel
 Figura 14. Patrocinio en el mundo virtual. Fuente: Lepitak, 2021.
 :::
 
-![Imagen de la pantalla de un video juego con letras blancas
+![Imagen de la pantalla de un videojuego con letras blancas
 Descripción generada automáticamente con confianza baja](tema5_media/image15.jpeg){width="5.708661417322834in" height="2.1102362204724407in"}
 
 ::: {custom-style="Pie de foto-tabla"}
@@ -503,7 +503,7 @@ Figura 15. Zed Run. Fuente: Zed Run, s. f.
 
 Las marcas podrán crear sus propios *influencers* virtuales o asociarse con aquellos avatares que sean muy relevantes en el mundo virtual.
 
-Tanto es la influencia de estos personajes virtuales que la Organización Mundial de la Salud difundió mensajes informativos sobre la COVID a través de Knox Frost, un personaje ficticio seguido por 700 000 personas en Instagram.
+Tanto es la influencia de estos personajes virtuales que la Organización Mundial de la Salud difundió mensajes informativos sobre la COVID-19 a través de Knox Frost, un personaje ficticio seguido por 700 000 personas en Instagram.
 
 ![](tema5_media/image16.png){width="4.362204724409449in" height="3.0196850393700787in"}
 
@@ -626,7 +626,7 @@ Figura 22. Sensores. Fuente: Harwood, s. f.
 El crecimiento del Internet de las cosas
 :::
 
-El crecimiento de los dispositivos conectados a Internet será exponencial. Según Business Insider (ver Figura 23), se calcula que en 2027 habrá más de 40 billones de dispositivos conectados.
+El crecimiento de los dispositivos conectados a Internet será exponencial. Según Business Insider (ver Figura 23), se calcula que en 2027 habrá más de 40 mil millones de dispositivos conectados.
 
 ![Gráfico
 Descripción generada automáticamente](tema5_media/image23.png){width="3.3976377952755907in" height="2.5118110236220472in"}
@@ -649,7 +649,7 @@ Los avances en **inteligencia artificial,** que nos permiten conectar los distin
 El **5G,** el cual aumentará el nivel de computación, permitiendo tener multitud de dispositivos conectados al mismo tiempo. También aumentará la rapidez y prácticamente no existirá ningún tipo de latencia.
 :::
 
-Una de las grandes consecuencias del desarrollo del IOT será un **volumen masivo de datos** generados *(big data)* que, una vez procesados, facilitarán el *machine learning.*
+Una de las grandes consecuencias del desarrollo del IoT será un **volumen masivo de datos** generados *(big data)* que, una vez procesados, facilitarán el *machine learning.*
 
 La unión de datos y *machine learning* es un caldo de cultivo extraordinario para la creación de nuevos modelos de negocio.
 
@@ -657,12 +657,12 @@ La unión de datos y *machine learning* es un caldo de cultivo extraordinario pa
 Aplicación del Internet de las cosas a los negocios
 :::
 
-Realmente el IOT se puede aplicar a cualquier tipo de negocio o de industria: salud, transporte, hogar, comercio, *wearables,* analítica de datos, etc.
+Realmente el IoT se puede aplicar a cualquier tipo de negocio o de industria: salud, transporte, hogar, comercio, *wearables,* analítica de datos, etc.
 
 Dicho esto, actualmente las áreas de la empresa donde está teniendo mayor impacto son:
 
 ::: {custom-style="Viñeta primer nivel"}
-El área de operaciones y *fullfilment:*
+El área de operaciones y *fulfillment:*
 :::
 
 ::: {custom-style="Viñeta segundo nivel"}
@@ -706,7 +706,7 @@ El mHealth es la práctica de la medicina y la salud pública a través de dispo
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-El termómetro inteligente envía información de la temperatura y localización de los usuarios a un centro de datos, permitiendo a epidemiólogos detectar y predecir pandemias.
+El termómetro inteligente envía información de la temperatura y localización de los usuarios a un centro de datos, permitiendo a los epidemiólogos detectar y predecir pandemias.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -730,7 +730,7 @@ Monsanto ha creado el *smart tractor,* un tractor cuya tecnología informa al ag
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-Los investigadores del Instituto de Massachusetts han creado un nanosensor capaz de detectar una hormona de crecimiento que generan las plantas y así hacer el seguimiento de la frescura de los alimentos, evitando su desperdicio mediante el control de la maduración.
+Los investigadores del Instituto Tecnológico de Massachusetts han creado un nanosensor capaz de detectar una hormona de crecimiento que generan las plantas y así hacer el seguimiento de la frescura de los alimentos, evitando su desperdicio mediante el control de la maduración.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -753,7 +753,7 @@ Alsop, T. (30 de septiembre de 2022). Metaverse potential market opportunity wor
 
 Álvarez, C. y Carrasco, Á. (14 de febrero de 2022). ¿Qué es un metaverso? *Gómez-Acebo & Pombo.* [[https://www.ga-p.com/publicaciones/que-es-el-metaverso/]{.hyperlink custom-style="Hyperlink"}](https://www.ga-p.com/publicaciones/que-es-el-metaverso/)
 
-Bitpanda. (s. f.). What is «Bitcoin mining» and how does mi Ning work? *Bitpanda.* [[https://www.bitpanda.com/academy/en/lessons/what-is-bitcoin-mining-and-how-does-mining-work/]{.hyperlink custom-style="Hyperlink"}](https://www.bitpanda.com/academy/en/lessons/what-is-bitcoin-mining-and-how-does-mining-work/)
+Bitpanda. (s. f.). What is «Bitcoin mining» and how does mining work? *Bitpanda.* [[https://www.bitpanda.com/academy/en/lessons/what-is-bitcoin-mining-and-how-does-mining-work/]{.hyperlink custom-style="Hyperlink"}](https://www.bitpanda.com/academy/en/lessons/what-is-bitcoin-mining-and-how-does-mining-work/)
 
 Boyd, C. (7 de noviembre de 2021). What is the Metaverse? *Medium.* [[https://clarkboyd.medium.com/what-is-the-metaverse-60343a441588]{.hyperlink custom-style="Hyperlink"}](https://clarkboyd.medium.com/what-is-the-metaverse-60343a441588)
 
@@ -775,7 +775,7 @@ Harwood, T. (s. f.). What is the «Internet of Things»? *Postscapes.* [[http://
 
 Instagram. (s. f.). [[https://www.instagram.com/]{.hyperlink custom-style="Hyperlink"}](https://www.instagram.com/)
 
-Lastra, E. (15 de diciembre de 2021). De la ciencia ficción a la ciencia a secas: la publicidad exterior asoma la pata en el «metaverso». *Marketing directo.* [[https://www.marketingdirecto.com/marketing-general/publicidad/publicidad-exterior-asoma-pata-metaverso]{.hyperlink custom-style="Hyperlink"}](https://www.marketingdirecto.com/marketing-general/publicidad/publicidad-exterior-asoma-pata-metaverso)
+Lastra, E. (15 de diciembre de 2021). De la ciencia ficción a la ciencia a secas: la publicidad exterior asoma la pata en el «metaverso». *Marketing Directo.* [[https://www.marketingdirecto.com/marketing-general/publicidad/publicidad-exterior-asoma-pata-metaverso]{.hyperlink custom-style="Hyperlink"}](https://www.marketingdirecto.com/marketing-general/publicidad/publicidad-exterior-asoma-pata-metaverso)
 
 Lepitak, S. (16 de junio de 2021). Stella Artois uses NFTs to auction virtual racing horses in branded experience. *Adweek.* [[https://www.adweek.com/brand-marketing/stella-artois-uses-nfts-to-auction-virtual-racing-horses-in-branded-experience/]{.hyperlink custom-style="Hyperlink"}](https://www.adweek.com/brand-marketing/stella-artois-uses-nfts-to-auction-virtual-racing-horses-in-branded-experience/)
 
@@ -785,11 +785,11 @@ Martínez, R. \[Rubén Martínez - CÓDIGO RUVENMB\]. (24 de junio de 2021). *Fo
 
 Melcher, N. (19 de enero de 2022). Deep dive: early metaverse players – data on demographics, socializing, playing, & spending. *Newzoo.* [[https://newzoo.com/insights/articles/deep-dive-metaverse-gamers-data-on-metaverse-demographics-socializing-playing-spending-2]{.hyperlink custom-style="Hyperlink"}](https://newzoo.com/insights/articles/deep-dive-metaverse-gamers-data-on-metaverse-demographics-socializing-playing-spending-2)
 
-Ministerio de asuntos económicos y transformación digital. (11 de enero de 2018). El potencial transformador de blockchain en el uso de los datos. *datos.gob.es.* [[https://datos.gob.es/es/blog/el-potencial-transformador-de-blockchain-en-el-uso-de-los-datos]{.hyperlink custom-style="Hyperlink"}](https://datos.gob.es/es/blog/el-potencial-transformador-de-blockchain-en-el-uso-de-los-datos)
+Ministerio de Asuntos Económicos y Transformación Digital. (11 de enero de 2018). El potencial transformador de blockchain en el uso de los datos. *datos.gob.es.* [[https://datos.gob.es/es/blog/el-potencial-transformador-de-blockchain-en-el-uso-de-los-datos]{.hyperlink custom-style="Hyperlink"}](https://datos.gob.es/es/blog/el-potencial-transformador-de-blockchain-en-el-uso-de-los-datos)
 
 Newman, P. (6 de marzo de 2020). The Internet of things 2020: Here's what over 400 IoT decision-makers say about the future of enterprise connectivity and how IoT companies can use it to grow revenue. *Business Insider.* [[https://www.businessinsider.com/internet-of-things-report]{.hyperlink custom-style="Hyperlink"}](https://www.businessinsider.com/internet-of-things-report)
 
-Pastor, J. (23 de septiembre de 2018). Qué es blockchain: la explicación definitiva para la tecnología más de moda. *Xataca.* [[https://www.xataka.com/especiales/que-es-blockchain-la-explicacion-definitiva-para-la-tecnologia-mas-de-moda]{.hyperlink custom-style="Hyperlink"}](https://www.xataka.com/especiales/que-es-blockchain-la-explicacion-definitiva-para-la-tecnologia-mas-de-moda)
+Pastor, J. (23 de septiembre de 2018). Qué es blockchain: la explicación definitiva para la tecnología más de moda. *Xataka.* [[https://www.xataka.com/especiales/que-es-blockchain-la-explicacion-definitiva-para-la-tecnologia-mas-de-moda]{.hyperlink custom-style="Hyperlink"}](https://www.xataka.com/especiales/que-es-blockchain-la-explicacion-definitiva-para-la-tecnologia-mas-de-moda)
 
 PerfectDraft. (2022). Beer tokens. *Beer Hawk.* [[https://www.beerhawk.co.uk/beer-tokens]{.hyperlink custom-style="Hyperlink"}](https://www.beerhawk.co.uk/beer-tokens)
 
@@ -819,7 +819,7 @@ Communications. (23 de diciembre de 2021). Qué es un 'token' y para qué sirve.
 
 Un *token* puede servir para otorgar un derecho, para pagar por un trabajo o por ceder unos datos, como incentivo, como puerta de entrada a unos servicios extra o a una mejor experiencia de usuario.
 
-Este artículo del BBVA nos explica qué es un *token* y qué usos se le está dando en la industria.
+Este artículo del BBVA nos explica qué es un *token* y qué usos se le están dando en la industria.
 
 ::: {custom-style="Título A fondo"}
 La aplicabilidad del *blockchain* y los *tokens* en los programas de fidelización
@@ -867,7 +867,7 @@ Con motivo de la semana de la moda de Milán, United Colors of Benetton ha adapt
 >
 > B. Distribuido.
 >
-> C. Sincronizado.
+> C. C. Sincronizado.
 >
 > \_ D. Todas las anteriores son correctas.
 
@@ -931,7 +931,7 @@ El metaverso existe en tiempo real, por tanto, cuando no estamos dentro, siguen 
 >
 > \_ B. Aquel que pertenece a una empresa y, por tanto, se rige por sus normas.
 >
-> C. Aquel en el que las funciones y la gobernanza es decidida por todos los usuarios.
+> C. Aquel en el que las funciones y la gobernanza son decididas por todos los usuarios.
 >
 > D. Aquel que unifica distintas plataformas.
 
@@ -952,7 +952,7 @@ Un metaverso centralizado es el que pertenece a una empresa y se rige por sus no
 > D. La moneda de cambio o *token* que existe en la plataforma.
 
 ::: {custom-style="Feedback"}
-Una marca debe estar presente allí donde esté su consumidor, por tanto, el primer paso para decidir si una marca debe estar presente o no en el metaverso es averiguar si su consumidor esta allí.
+Una marca debe estar presente allí donde esté su consumidor, por tanto, el primer paso para decidir si una marca debe estar presente o no en el metaverso es averiguar si su consumidor está allí.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
