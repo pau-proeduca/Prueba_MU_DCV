@@ -166,7 +166,7 @@ La **Asociación Americana de Agencias de Publicidad** define la CCI como un con
 
 Otra perspectiva más amplia de este concepto considera **todas las fuentes de contacto de la marca u organización que un consumidor tiene con un producto o servicio** (Schultz, 2004). Así, se señala que el proceso de CCI requiere un enfoque de «gran imagen» para planificar programas de marketing y comunicación, y así coordinar las diversas funciones de comunicación. Esto requiere que las organizaciones desarrollen una estrategia total de comunicaciones de marketing reconociendo cómo todas las actividades de marketing de la organización se comunican con los consumidores.
 
-**Las percepciones de los consumidores sobre una organización o sus diversas marcas son una síntesis del conjunto de mensajes que reciben**, como los anuncios en los medios de comunicación, los precios, el envase, los esfuerzos de marketing directo, la publicidad, las promociones de ventas, los sitios web, las exhibiciones en los puntos de venta e incluso el tipo de establecimiento donde se vende un producto o servicio. **El enfoque de la CCI busca que todas las actividades de marketing y comunicación de una organización proyecten una imagen coherente y unificada al mercado** (véase la Figura 1).
+**Las percepciones de los consumidores sobre una organización o sus diversas marcas son una síntesis del conjunto de mensajes que reciben.**, como los anuncios en los medios de comunicación, los precios, el envase, los esfuerzos de marketing directo, la publicidad, las promociones de ventas, los sitios web, las exhibiciones en los puntos de venta e incluso el tipo de establecimiento donde se vende un producto o servicio. **El enfoque de la CCI busca que todas las actividades de marketing y comunicación de una organización proyecten una imagen coherente y unificada al mercado** (véase la Figura 1).
 
 ![Diagrama
 Descripción generada automáticamente](tema1_media/image1.jpeg){height="2.779527559055118in" width="5.7047244094488185in"}
@@ -245,7 +245,7 @@ Carmicheal, K. (2021). *The Best Integrated Marketing Campaigns, According to Hu
 Integración de las funciones de comunicación
 :::
 
-Una razón fundamental es que las organizaciones entienden **el valor de integrar estratégicamente las diversas funciones de comunicación**. Al coordinar sus esfuerzos de comunicación comercial, las organizaciones pueden evitar la duplicación, aprovechar las sinergias entre las herramientas de comunicación y desarrollar programas de comunicación comercial más eficientes y efectivos. Así, las organizaciones pueden maximizar el rendimiento de su inversión en marketing y comunicación más fácilmente.
+Una razón fundamental es que las organizaciones entienden **el valor de integrar estratégicamente las diversas funciones de la comunicación**. Al coordinar sus esfuerzos de comunicación comercial, las organizaciones pueden evitar la duplicación, aprovechar las sinergias entre las herramientas de comunicación y desarrollar programas de comunicación comercial más eficientes y efectivos. Así, las organizaciones pueden maximizar el rendimiento de su inversión en marketing y comunicación más fácilmente.
 
 ::: {custom-style="Título Apartado 2"}
 Cambios en los medios de comunicación
@@ -258,7 +258,7 @@ Sabías que…
 :::
 
 ::: {custom-style="Cuadro enlace"}
-El consumo en televisión medio para Europa occidental fue de 218 minutos al día para el año 2018, siendo inferior a los años anteriores. Para el año 2021, esta cifra bajo a 212 minutos al día para Europa occidental y 205 para Europa central y del este (Statista, 2021a.)
+El consumo en televisión medio para Europa occidental fue de 218 minutos al día en el año 2018, siendo inferior a los de los años anteriores. Para el año 2021, esta cifra bajo a 212 minutos al día para Europa occidental y 205 para Europa central y del este (Statista, 2021a.)
 :::
 
 ::: {custom-style="Cuadro enlace"}
