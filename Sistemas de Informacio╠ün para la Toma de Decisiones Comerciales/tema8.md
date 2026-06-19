@@ -82,7 +82,7 @@ Sistemas de Información para la Toma de Decisiones Comerciales
 []{#_Toc122589626 .anchor}8.1. Introducción y objetivos
 :::
 
-La toma de decisiones desempeña un papel clave en la gestión organizacional. Sin embargo, para poder llegar a tomar decisiones que beneficien a la organización, los responsables tienen que analizar con frecuencia grandes cantidades de datos, extraer y sintetizar solo la información relevante. En este sentido, a medida que aumenta la cantidad de datos disponibles también se incrementa la necesidad de emplear determinados modelos analíticos y herramientas informáticas que ayuden a los responsables de las organizaciones en su proceso de toma de decisiones.
+La toma de decisiones desempeña un papel clave en la gestión organizacional. Sin embargo, para poder llegar a tomar decisiones que beneficien a la organización, los responsables tienen que analizar con frecuencia grandes cantidades de datos, extraer y sintetizar solo la información más relevante. En este sentido, a medida que aumenta la cantidad de datos disponibles también se incrementa la necesidad de emplear determinados modelos analíticos y herramientas informáticas que ayuden a los responsables de las organizaciones en su proceso de toma de decisiones.
 
 En concreto, las tecnologías de inteligencia artificial se están utilizando en muchas aplicaciones comerciales con el propósito de apoyar a la toma de decisiones y mejorar la ventaja competitiva de la organización. Los principales dominios de aplicación de la inteligencia artificial incluyen la ciencia cognitiva, la robótica e inclusión de interfaces naturales. Así, dentro de este tema se presentan aspectos clave como el proceso de toma de decisiones en las organizaciones, se describen algunos modelos analíticos en la toma de decisiones y se examinan las principales tecnologías de inteligencia artificial aplicadas en las organizaciones.
 
@@ -164,7 +164,7 @@ Cada vez con mayor frecuencia, los mandos intermedios reciben estos informes *on
 
 Algunos gerentes son superusuarios y analistas entusiastas que quieren crear sus propios informes, utilizando análisis y modelos más sofisticados para encontrar patrones en los datos con el objetivo de modelar escenarios de negocio alternativos o para probar hipótesis específicas. Los **sistemas de soporte de decisiones** (DSS por sus siglas en inglés: *Decision-Support Systems*) son la plataforma de entrega de inteligencia competitiva para esta categoría de usuarios, con la capacidad de apoyar la toma de decisiones semiestructurada. El DSS depende en mayor medida del modelado que el MIS realiza con los datos utilizando modelos matemáticos o analíticos. Este sistema permite al usuario variar ciertos valores para examinar otros posibles resultados.
 
-::: {custom-style="Título Apartado 2"}
+::: {custom-style="Título del apartado 2"}
 Sistemas de apoyo a la toma de decisiones para la alta dirección
 :::
 
@@ -174,7 +174,7 @@ Actualmente, y según Kaplan y Norton (2004), la metodología líder para compre
 
 Los datos corporativos para el ESS son suministrados por las aplicaciones empresariales existentes de la empresa (planificación de recursos empresariales, gestión de la cadena de suministro y gestión de las relaciones con los clientes). El ESS también proporciona acceso a servicios de noticias, bases de datos de mercados financieros, información económica y cualquier otro dato externo que los altos ejecutivos requieran. Un ESS bien diseñado ayuda a monitorizar el desempeño organizacional, rastrear las actividades de la competencia, reconocer las condiciones cambiantes del mercado e identificar problemas y oportunidades. Los diferentes empleados de la organización pueden utilizar estos sistemas para monitorizar y medir el desempeño del negocio en sus áreas de responsabilidad.
 
-::: {custom-style="Titulo Apartado 1"}
+::: {custom-style="Título del apartado 1"}
 []{#_Toc122589628 .anchor}8.3. Modelos analíticos en la toma de decisiones
 :::
 
@@ -222,7 +222,7 @@ La inteligencia artificial (IA) proporciona una serie de **técnicas inteligente
 Figura 2. Principales áreas de aplicación de la inteligencia artificial. Fuente: adaptado de Laudon y Laudon, 2018.
 :::
 
-::: {custom-style="Título Apartado 2"}
+::: {custom-style="Título del apartado 2"}
 Sistema experto
 :::
 
@@ -260,10 +260,10 @@ Algoritmos genéticos
 
 Los algoritmos genéticos son útiles para **encontrar la solución óptima** para un problema específico **examinando un gran número de posibles** soluciones para ese problema. El *software* de algoritmos genéticos utiliza conjuntos de reglas de procesos matemáticos (algoritmos) que especifican cómo deben formarse las combinaciones de componentes de proceso o pasos. Este proceso puede implicar probar combinaciones aleatorias de procesos (mutación), combinar partes de varios procesos buenos *(crossover)* y seleccionar conjuntos de procesos adecuados y descartar los menos adecuados (selección) para generar soluciones cada vez mejores.
 
-El *software* de algoritmos genéticos se está utilizando para modelar una variedad de procesos científicos, técnicos y empresariales. Los algoritmos genéticos son especialmente útiles para situaciones en las que son posibles miles de soluciones, problemas muy dinámicos y complejos que involucran muchas variables y fórmulas y que deben ser evaluados para producir una solución óptima.
+El *software* de algoritmos genéticos se está utilizando para modelar una variedad de procesos científicos, técnicos y empresariales. Los algoritmos genéticos son especialmente útiles para situaciones en las que son posibles miles de soluciones, problemas muy dinámicos y complejos que involucran muchas variables y fórmulas, y que deben ser evaluados para producir una solución óptima.
 
 ::: {custom-style="Ejemplos"}
-Por ejemplo, los ingenieros de General Electric utilizaron algoritmos genéticos para ayudar a optimizar el diseño de los motores de aviones de reacción, donde cada cambio de diseño requería cambios de hasta 100 variables.
+Por ejemplo, los ingenieros de General Electric utilizaron algoritmos genéticos para ayudar a optimizar el diseño de los motores de aviones de reacción, donde cada cambio de diseño requería cambios en hasta 100 variables.
 :::
 
 ::: {custom-style="Título Apartado 2"}
@@ -275,7 +275,7 @@ La tecnología de agentes inteligentes ayuda a las empresas a navegar a través 
 En la actualidad, existen muchas aplicaciones de agentes inteligentes en sistemas operativos, *software* de aplicación, sistemas de correo electrónico, *software* de dispositivos móviles y herramientas de red. Por ejemplo, los asistentes que se encuentran en las herramientas de *software* de Microsoft Office tienen capacidades incorporadas para mostrar a los usuarios cómo realizar diversas tareas, como formatear documentos o crear gráficos. Aunque algunos agentes inteligentes están programados para seguir un conjunto simple de reglas, otros son capaces de aprender de la experiencia y ajustar su comportamiento.
 
 ::: {custom-style="Ejemplos"}
-Por ejemplo, Procter & Gamble (P&G) utilizó modelos basados en agentes para mejorar la coordinación entre los diferentes miembros de su cadena de suministro en respuesta a las cambiantes condiciones comerciales.
+Por ejemplo, Procter & Gamble (P&G) utilizó modelos basados en agentes para mejorar la coordinación entre los diferentes miembros de su cadena de suministro en respuesta a las cambiantes condiciones comerciales..
 :::
 
 ::: {custom-style="Título Apartado 2"}
@@ -314,7 +314,7 @@ La inteligencia artificial para la toma de decisiones empresariales
 Datision. (14 de octubre de 2021). La inteligencia artificial para la toma de decisiones empresariales. Por qué aplicarla, cómo hacerlo y qué conseguimos con ella. *Datision.* [[https://datision.com/blog/inteligencia-artificial-decisiones-empresariales/]{.hyperlink custom-style="Hyperlink"}](https://datision.com/blog/inteligencia-artificial-decisiones-empresariales/)
 :::
 
-Los responsables empresariales deben tomar de forma continua decisiones que son claves para el negocio. Hoy en día, el uso de soluciones de inteligencia artificial ofrece información y pueden hacer previsiones, ayudando así a la toma de decisiones más acertadas. Este artículo profundiza en la necesidad del uso de la inteligencia artificial para el uso de decisiones y sus ventajas.
+Los responsables empresariales deben tomar de forma continua decisiones que son clave para el negocio. Hoy en día, el uso de soluciones de inteligencia artificial ofrece información y pueden hacer previsiones, ayudando así a la toma de decisiones más acertadas. Este artículo profundiza en la necesidad del uso de la inteligencia artificial para el uso de decisiones y sus ventajas.
 
 ::: {custom-style="Título A fondo"}
 Cuando la inteligencia artificial se adapta a las personas
@@ -354,7 +354,7 @@ Son aquellas donde la persona que toma la decisión debe proporcionar juicio y e
 >
 > C. Las decisiones definidas.
 >
-> \_ D. Las decisiones no estructuradas.
+> D. Las decisiones no estructuradas.
 
 ::: {custom-style="Feedback"}
 Las decisiones no estructuradas son aquellas donde la persona que toma la decisión debe proporcionar juicio y evaluación para resolver el problema.
@@ -366,7 +366,7 @@ La toma de decisiones implica un proceso compuesto por cuatro etapas definidas c
 
 > A. Competitividad, personalización, determinación e implementación.
 >
-> \_ B. Inteligencia, diseño, elección e implementación.
+> B. Inteligencia, diseño, elección e implementación.
 >
 > C. Razonamiento, diseño, elección e implementación.
 >
@@ -400,7 +400,7 @@ El método del cuadro de mando integral o BPM se define como:
 >
 > B. Un sistema de apoyo a la toma de decisiones utilizado por los responsables intermedios.
 >
-> \_ C. Una metodología para comprender la información realmente importante que necesitan los ejecutivos de una empresa.
+> C. Una metodología para comprender la información realmente importante que necesitan los ejecutivos de una empresa.
 >
 > D. Una metodología para que los operarios de la organización conozcan las acciones que realizar en cada momento.
 
@@ -418,7 +418,7 @@ Involucra cambios repetidos en una sola variable en un momento determinado.
 >
 > C. El análisis de suposición *what-if.*
 >
-> \_ D. El análisis de sensibilidad.
+> D. El análisis de sensibilidad.
 
 ::: {custom-style="Feedback"}
 El análisis de sensibilidad es realmente un caso de análisis hipotético *what-if* que involucra cambios repetidos en una sola variable en un momento determinado.
