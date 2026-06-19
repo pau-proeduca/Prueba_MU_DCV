@@ -6,11 +6,11 @@ pandoc-filter: styles.lua
 Tema 7
 :::
 
-::: {custom-style="TtuloTema"}
+::: {custom-style="TítuloTema"}
 Venta personal
 :::
 
-::: {custom-style="TtuloAsignatura"}
+::: {custom-style="TítuloAsignatura"}
 Estrategia de Comunicación Comercial Integral
 :::
 
@@ -22,11 +22,11 @@ Estrategia de Comunicación Comercial Integral
 Tema 7
 :::
 
-::: {custom-style="Título Tema"}
+::: {custom-style="TítuloTema"}
 Venta personal
 :::
 
-::: {custom-style="Título Asignatura"}
+::: {custom-style="TítuloAsignatura"}
 Estrategia de Comunicación Comercial Integral
 :::
 
@@ -78,11 +78,11 @@ Estrategia de Comunicación Comercial Integral
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
 ```
 
-::: {custom-style="Secciones Nivel"}
+::: {custom-style="SeccionesNivel"}
 []{#_Toc122521238 .anchor}Ideas clave
 :::
 
-::: {custom-style="Titulo Apartado 1"}
+::: {custom-style="TítuloApartado1"}
 []{#_Toc633678 .anchor}7.1. Introducción y objetivos
 :::
 
@@ -245,7 +245,7 @@ El desarrollo de las tecnologías de la información y comunicación ha proporci
 :::
 
 ::: {custom-style="Ejemplos"}
-El incremento de dispositivos móviles y uso de las redes sociales está cambiado el proceso de venta. Cada vez son más los consumidores que buscan información y ayuda a través de los recursos sociales y *online* antes de comprar un producto o servicio. Así, los consumidores tienen mayor control sobre el proceso de compra que repercute en las actuaciones de las organizaciones.
+El incremento de dispositivos móviles y uso de las redes sociales está cambiando el proceso de venta. Cada vez son más los consumidores que buscan información y ayuda a través de los recursos sociales y *online* antes de comprar un producto o servicio. Así, los consumidores tienen mayor control sobre el proceso de compra que repercute en las actuaciones de las organizaciones.
 :::
 
 ::: {custom-style="Ejemplos"}
@@ -280,7 +280,7 @@ Solo el 7 % de la información que se recibe son palabras. El resto es comunicac
 []{#_Toc633681 .anchor}7.4. Determinantes del rendimiento del personal de ventas
 :::
 
-Para determinar el rendimiento del personal de ventas, existen una serie de elementos que permiten identificar el desempeño de los vendedores en el proceso de venta como, por ejemplo, la adaptabilidad de vendedor o el nivel de habilidad. En la Figura 2, se exponen los principales factores que definen el rendimiento del personal de ventas y que se explican a continuación más detalladamente.
+Para determinar el rendimiento del personal de ventas, existen una serie de elementos que permiten identificar el desempeño de los vendedores en el proceso de venta como, por ejemplo, la adaptabilidad del vendedor o el nivel de habilidad. En la Figura 2, se exponen los principales factores que definen el rendimiento del personal de ventas y que se explican a continuación más detalladamente.
 
 ::: {custom-style="Título Apartado 2"}
 Actitud
@@ -300,7 +300,7 @@ Figura 2. Determinantes del rendimiento del personal de ventas. Fuente: adaptado
 Nivel de habilidad
 :::
 
-El nivel de habilidad se refiere a la habilidad aprendida de un individuo para realizar las tareas de venta necesarias, a diferencia de la actitud, que es una cuestión más referente a una habilidad nativa. Estas habilidades incluyen lo siguiente (Andrews y Shimps, 2017):
+El nivel de habilidad se refiere a la habilidad aprendida de un individuo para realizar las tareas de venta necesarias, a diferencia de la actitud, que es una cuestión más referente a una habilidad innata. Estas habilidades incluyen lo siguiente (Andrews y Shimps, 2017):
 
 ::: {custom-style="Viñeta primer nivel"}
 **Habilidades de ventas**, por ejemplo, saber cómo hacer una presentación de ventas.
@@ -324,7 +324,7 @@ Estas habilidades son el resultado de la preparación educativa del vendedor, pe
 Nivel de motivación
 :::
 
-El nivel de motivación se refiere a la cantidad de tiempo y energía que una persona está dispuesta a dedicar a realizar tareas y actividades asociadas con un trabajo. Estas tareas suelen incluir la gestión de la información de ventas, la llamada a nuevos consumidores potenciales, la creación de nuevas presentaciones de ventas o el seguimiento de las ventas, entre otras.
+El nivel de motivación se refiere a la cantidad de tiempo y energía que una persona está dispuesta a dedicar a realizar tareas y actividades asociadas con un trabajo. Estas tareas suelen incluir la gestión de la información de ventas, la llamada a consumidores potenciales, la creación de nuevas presentaciones de ventas o el seguimiento de las ventas, entre otras.
 
 Es importante destacar que el nivel de motivación está relacionado recíprocamente con el rendimiento del vendedor. Es decir, la motivación es un factor determinante del rendimiento, pero también está determinada por el rendimiento ya que, habitualmente, la motivación del vendedor aumenta a medida que se obtienen resultados positivos.
 
@@ -332,13 +332,13 @@ Es importante destacar que el nivel de motivación está relacionado recíprocam
 Percepción de roles
 :::
 
-Para poder realizar un trabajo adecuado es necesario que los vendedores tengan bien definidos sus roles. Un vendedor está definido por personas tanto internas de la organización (gerentes o directores de venta) como externas (familia o consumidores) que persiguen objetivos diferentes. Por lo tanto, en ocasiones, un vendedor se enfrenta a un conflicto de roles que perjudica su rendimiento de ventas. Por ejemplo, un consumidor puede recriminar al vendedor un precio o una concesión especial que está en contra de la política de la organización. Los vendedores están capacitados para satisfacer las necesidades de los consumidores, pero también tienen que seguir la política de la organización. Además, en ocasiones, la presión del vendedor puede influir en su vida familiar y repercutir negativamente en su rendimiento en la organización.
+Para poder realizar un trabajo adecuado es necesario que los vendedores tengan bien definidos sus roles. Un vendedor está definido por personas tanto internas de la organización (gerentes o directores de ventas) como externas (familia o consumidores) que persiguen objetivos diferentes. Por lo tanto, en ocasiones, un vendedor se enfrenta a un conflicto de roles que perjudica su rendimiento de ventas. Por ejemplo, un consumidor puede recriminar al vendedor un precio o una concesión especial que está en contra de la política de la organización. Los vendedores están capacitados para satisfacer las necesidades de los consumidores, pero también tienen que seguir la política de la organización. Además, en ocasiones, la presión del vendedor puede influir en su vida familiar y repercutir negativamente en su rendimiento en la organización.
 
 ::: {custom-style="Título Apartado 2"}
 Características personales
 :::
 
-Otro factor determinante del rendimiento del vendedor son las características personales del individuo. La edad, el aspecto, la forma de vestir, la raza y el sexo son algunas de las características personales que se espera que afecten al rendimiento de las ventas. En muchas ocasiones, estos factores personales son claves para determinar el rendimiento de las ventas. Por ejemplo, un vendedor con una mala imagen física puede repercutir negativamente en la compra de un producto por parte del consumidor, ya que transmite una mayor inseguridad y desconfianza que un vendedor con una buena presencia física.
+Otro factor determinante del rendimiento del vendedor son las características personales del individuo. La edad, el aspecto, la forma de vestir, la raza y el sexo son algunas de las características personales que se espera que afecten al rendimiento de las ventas. En muchas ocasiones, estos factores personales son claves para determinar el rendimiento de las ventas. Por ejemplo, un vendedor con una mala imagen física puede repercutir negativamente en la compra de un producto por parte del consumidor, ya que transmite una mayor inseguridad y desconfianza que un vendedor con una presencia física.
 
 ::: {custom-style="Título Apartado 2"}
 Adaptabilidad
@@ -434,7 +434,7 @@ Cuesta Picazo, Q., Alcaraz Criado, J. I., & Escribano Ruiz, G. (2022). *Polític
 
 Esteban, A. y Lorenzo, C. (2013). *Dirección Comercial*. Madrid: ESIC Editorial.
 
-Kotler, P. y Armstrong, G. (2023). *Principles of Marketing.* New Jersey: Pearson. 19th edition
+Kotler, P. y Armstrong, G. (2023). *Principles of Marketing.* New Jersey: Pearson. 19th Edition
 
 ```{=openxml}
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
@@ -478,7 +478,7 @@ LinkedIn Sales Connect: The science of social selling
 LinkedIn Sales Solutions (6 de noviembre de 2015). LinkedIn Sales Connect: The science of social selling \[Vídeo\]. YouTube [[https://www.youtube.com/@LISalesSolutions/playlists]{.hyperlink custom-style="Hyperlink"}](https://www.youtube.com/@LISalesSolutions/playlists)
 :::
 
-Dada la importancia de los medios sociales virtuales en la venta personal, en este recurso, varios profesionales exponen ejemplos reales de cómo las organizaciones están adoptando los medios sociales en sus estrategias de venta. El objetivo este vídeo es aprender cómo las organizaciones están cuantificando y probando el impacto de la venta social en sus resultados.
+Dada la importancia de los medios sociales virtuales en la venta personal, en este recurso, varios profesionales exponen ejemplos reales de cómo las organizaciones están adoptando los medios sociales en sus estrategias de venta. El objetivo de este vídeo es aprender cómo las organizaciones están cuantificando y probando el impacto de la venta social en sus resultados.
 
 ```{=openxml}
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
@@ -568,7 +568,7 @@ La opción A hace referencia a información obtenida dentro de la organización,
 En la etapa de cierre de una negociación de venta, ¿cuál de las siguientes acciones no es recomendable que realice el vendedor?
 :::
 
-> A. Reconocer los indicios no verbales como gestos o expresiones fáciles de que existe posibilidad de cierre de la venta.
+> A. Reconocer los indicios no verbales como gestos o expresiones faciales de que existe posibilidad de cierre de la venta.
 >
 > B. Detallar ciertas características de la compra como las condiciones de pago.
 >
