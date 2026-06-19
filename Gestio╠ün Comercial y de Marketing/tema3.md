@@ -6,11 +6,11 @@ pandoc-filter: styles.lua
 Tema 3
 :::
 
-::: {custom-style="TtuloTema"}
+::: {custom-style="TítuloTema"}
 El entorno de la empresa
 :::
 
-::: {custom-style="TtuloAsignatura"}
+::: {custom-style="TítuloAsignatura"}
 Gestión Comercial y de Marketing
 :::
 
@@ -22,11 +22,11 @@ Gestión Comercial y de Marketing
 Tema 3
 :::
 
-::: {custom-style="Título Tema"}
+::: {custom-style="Título del Tema"}
 El entorno de la empresa
 :::
 
-::: {custom-style="Título Asignatura"}
+::: {custom-style="Título de la Asignatura"}
 Gestión Comercial y de Marketing
 :::
 
@@ -78,7 +78,7 @@ Gestión Comercial y de Marketing
 []{#_Toc126741832 .anchor}Ideas clave
 :::
 
-::: {custom-style="Titulo Apartado 1"}
+::: {custom-style="Título del Apartado 1"}
 []{#_Toc126741833 .anchor}3.1. Introducción y objetivos
 :::
 
@@ -104,7 +104,7 @@ Analizar cómo pueden reaccionar las empresas frente al entorno.
 Distinguir entre oportunidades y amenazas para comercializar sus productos y servicios.
 :::
 
-::: {custom-style="Titulo Apartado 1"}
+::: {custom-style="Título del Apartado 1"}
 []{#_Toc459888456 .anchor}3.2. Marketing y entorno
 :::
 
@@ -141,13 +141,13 @@ Los proveedores representan un eslabón importante en la entrega de valor a los 
 
 Los problemas de los proveedores pueden afectar notablemente a los resultados de marketing. Problemas o retrasos en el suministro de las materias primas, huelgas u otros acontecimientos pueden suponer un perjuicio en costes y fechas de entrega afectando negativamente en la satisfacción de los clientes a largo plazo. Por ello, es importante tratar a los proveedores como socios en la generación de valor a los clientes y generación de ventajas competitivas.
 
-La creación de un **clima de cooperación** y el marketing de relaciones son elementos clave para consecución de los objetivos de captación y fidelización de clientes en las empresas. De forma particular, algunas empresas llevan a cabo reconocimientos de premios de desempeño a los proveedores, gestionan actividades de mejora conjuntas u ofrecen retroalimentación diaria de las ventas o resultados de la empresa.
+La creación de un **clima de cooperación** y el marketing de relaciones son elementos clave para la consecución de los objetivos de captación y fidelización de clientes en las empresas. De forma particular, algunas empresas llevan a cabo reconocimientos de premios de desempeño a los proveedores, gestionan actividades de mejora conjuntas u ofrecen retroalimentación diaria de las ventas o resultados de la empresa.
 
 ::: {custom-style="Título Apartado 2"}
 Intermediarios
 :::
 
-Los intermediarios representan las organizaciones necesarias para que el producto llegue desde el fabricante hasta el consumidor final. Son elementos fundamentales en el proceso de promoción, venta y distribución de los productos a los consumidores finales. Los intermediarios realizan funciones de transporte, almacenaje o investigación de mercados, entre otras. En este sentido, aliarse con distribuidores eficientes y bien posicionados en el mercado es un condicionante necesario para que empresa optimice su propio negocio, genere una buena imagen y aporte valor a los clientes.
+Los intermediarios representan las organizaciones necesarias para que el producto llegue desde el fabricante hasta el consumidor final. Son elementos fundamentales en el proceso de promoción, venta y distribución de los productos a los consumidores finales. Los intermediarios realizan funciones de transporte, almacenaje o investigación de mercados, entre otras. En este sentido, aliarse con distribuidores eficientes y bien posicionados en el mercado es un condicionante necesario para que la empresa optimice su propio negocio, genere una buena imagen y aporte valor a los clientes.
 
 Los intermediarios pueden tener diferente naturaleza. Desde agencias de publicidad, empresas de investigación, compañías logísticas, hasta intermediarios financieros. En cualquier caso, es recomendable trabajar con los **intermediarios como socios** y no como simples canales a través de los cuales se venden los productos.
 
@@ -159,9 +159,9 @@ Los competidores comprenden a todas las empresas que operan en el mismo mercado,
 
 No existe una única estrategia competitiva de marketing que sea la mejor para todas las empresas. Cada organización debe considerar su tamaño y posición en el sector con relación a sus competidores. Es decir, empresas con posiciones dominantes en la industria pueden utilizar estrategias inadecuadas para empresas de menor tamaño. Además, es necesario tener en cuenta que ser una empresa de gran tamaño no es suficiente. Hay empresas grandes que han alcanzado éxito en sus negocios y otras cuyos resultados no son satisfactorios. Y, por el contrario, hay empresas pequeñas que pueden desarrollar estrategias competitivas que ofrecen mejores resultados que grandes empresas.
 
-::: {custom-style="Cuadro enlace"}
+::: {custom-style="Cuadro de enlace"}
 **Te puede interesar…\
-**Anuor Aguilar. (16 de agosto de 2016). *¿Cuáles son las 5 fuerzas de Porter?* \[Vídeo\]. YouTube.**\
+**Anuar Aguilar. (16 de agosto de 2016). *¿Cuáles son las 5 fuerzas de Porter?* \[Vídeo\]. YouTube.**\
 **[[https://www.youtube.com/watch?v=cn23xm9x9_A]{.hyperlink custom-style="Hyperlink"}](https://www.youtube.com/watch?v=cn23xm9x9_A)
 :::
 
@@ -184,7 +184,7 @@ Los grupos de interés incluyen cualquier organización que tiene un **interés 
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**De acción ciudadana**: las decisiones de marketing de una empresa pueden esta cuestionadas por los consumidores, las organizaciones, los grupos ecologistas o grupos minoritarios, entre otros.
+**De acción ciudadana**: las decisiones de marketing de una empresa pueden estar cuestionadas por los consumidores, las organizaciones, los grupos ecologistas o grupos minoritarios, entre otros.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -230,7 +230,7 @@ El entorno demográfico incluye la **estructura de la población** y su **evoluc
 Por ejemplo, como consecuencia del descenso de nacimientos de niños en España, la marca de alimentación Hero lanzó una nueva gama de productos dirigidos a niños a partir de un año entre los que se incluyen bolsitas de fruta, zumos con leche o galletas.
 :::
 
-Como consecuencia de los permanentes cambios demográficos se observa la existencia de diferentes generaciones que demanda productos y/o servicios diferentes, como por ejemplo los *baby boomers* o los *millennials*. En este sentido, se plantea un debate entre los profesionales del marketing que pone de manifiesto la necesidad de crear productos y programas de marketing diferentes para cada grupo o segmento de consumidores más allá de su edad. Además, existen diferentes formas familiares como consecuencia de los nuevos modelos del siglo XXI donde son numerosos, por ejemplos, los hogares unipersonales. Los movimientos migratorios entre zonas rurales y urbanas unidos a los avances tecnológicos han potenciado por ejemplo el auge del teletrabajo. Asimismo, los movimientos entre países han incrementado la diversidad racional generando importantes diferencias culturales.
+Como consecuencia de los permanentes cambios demográficos se observa la existencia de diferentes generaciones que demanda productos y/o servicios diferentes, como por ejemplo los *baby boomers* o los *millennials*. En este sentido, se plantea un debate entre los profesionales del marketing que pone de manifiesto la necesidad de crear productos y programas de marketing diferentes para cada grupo o segmento de consumidores más allá de su edad. Además, existen diferentes formas familiares como consecuencia de los nuevos modelos del siglo XXI donde son numerosos, por ejemplo, los hogares unipersonales. Los movimientos migratorios entre zonas rurales y urbanas unidos a los avances tecnológicos han potenciado por ejemplo el auge del teletrabajo. Asimismo, los movimientos entre países han incrementado la diversidad racial generando importantes diferencias culturales.
 
 ::: {custom-style="Título Apartado 2"}
 Factores económicos
@@ -238,7 +238,7 @@ Factores económicos
 
 El entorno económico hace referencia a las **magnitudes económicas**, como el tipo de cambio o el IPC (Índice de Precios de Consumo) que influyen en los patrones de consumo generando oportunidades y amenazas en diferentes sectores.
 
-Existen países con diferentes economías; mercados de alto poder adquisitivo donde se comercializan distintos tipos de bienes; mercados con economías de subsistencia con pocas oportunidades de mercado, y economías con un grado de desarrollo medio que pueden suponer grandes oportunidades de marketing diferentes productos y servicios. Por ejemplo, durante periodos de crisis o recesión, se ha generalizado el auge de las marcas blancas o de distribuidor.
+Existen países con diferentes economías; mercados de alto poder adquisitivo donde se comercializan distintos tipos de bienes; mercados con economías de subsistencia con pocas oportunidades de mercado, y economías con un grado de desarrollo medio que pueden suponer grandes oportunidades de marketing para diferentes productos y servicios. Por ejemplo, durante periodos de crisis o recesión, se ha generalizado el auge de las marcas blancas o de distribuidor.
 
 Los factores económicos pueden afectar drásticamente al consumo y los patrones de gasto en función de la situación y del ciclo económico del mercado. Con carácter general, las empresas intentan ofrecer a los compradores calidad y buen servicio a un precio justo, actuando con cautela desde el punto de vista financiero.
 
@@ -253,7 +253,7 @@ El entorno natural se basa en el **cuidado y la protección de los recursos natu
 **En el año 2019 coincidiendo con la cumbre del clima, Coca-Cola lanzó su campaña «No me compres si no vamos a reciclar juntos», donde pedía directamente al consumidor que no comprara su producto si no estaba dispuesto a reciclar el envase tras su uso.
 :::
 
-La polución, el cambio climático y el aumento de la intervención gubernamental en la gestión de los recursos naturales forman parte del día a día de los consumidores. Las empresas son conscientes de las tendencias en el medio ambiente y han de actuar en consecuencia. La tendencia general de las empresas gira en torno a la responsabilidad social y a la puesta en marca de productos que permitan reducir la contaminación. Se trata de fabricar productos más responsables con el medio ambiente. Por ejemplo, en estos últimos años se han desarrollado vehículos con combustibles alternativos como la electricidad o el gas natural o se ha potenciado el reciclaje de los envases.
+La polución, el cambio climático y el aumento de la intervención gubernamental en la gestión de los recursos naturales forman parte del día a día de los consumidores. Las empresas son conscientes de las tendencias en el medio ambiente y han de actuar en consecuencia. La tendencia general de las empresas gira en torno a la responsabilidad social y a la puesta en marcha de productos que permitan reducir la contaminación. Se trata de fabricar productos más responsables con el medio ambiente. Por ejemplo, en estos últimos años se han desarrollado vehículos con combustibles alternativos como la electricidad o el gas natural o se ha potenciado el reciclaje de los envases.
 
 ::: {custom-style="Título Apartado 2"}
 Factores tecnológicos
@@ -267,7 +267,7 @@ La publicidad que vemos en los grandes eventos deportivos cambia en cada país g
 [[https://www.xataka.com/empresas-y-economia/realidad-aumentada-publicidad-asi-funciona-tecnologia-que-adapta-que-vemos-deporte-donde-se-emita]{.hyperlink custom-style="Hyperlink"}](https://www.xataka.com/empresas-y-economia/realidad-aumentada-publicidad-asi-funciona-tecnologia-que-adapta-que-vemos-deporte-donde-se-emita)
 :::
 
-Las nuevas tecnologías crean nuevos mercados y ofrecen oportunidades a los profesionales de los departamentos comerciales y de marketing. Por ejemplo, la aparición de webs especializadas en comparaciones de seguros, hoteles o vuelos, como por ejemplo *Rastreator* o *Trivago*, o modelos de negocio de venta a través de Internet. En algunas ocasiones, una nueva tecnología reemplaza a una antigua, como por ejemplo el desarrollo de la fotografía digital en perjuicio de los sistemas anteriores. Por tanto, los responsables de marketing deben permanecer atentos a los cambios constantes del entorno tecnológico. Las empresas que no actualicen sus productos pueden quedarse obsoletos perdiendo oportunidades en el mercado.
+Las nuevas tecnologías crean nuevos mercados y ofrecen oportunidades a los profesionales de los departamentos comerciales y de marketing. Por ejemplo, la aparición de webs especializadas en comparaciones de seguros, hoteles o vuelos, como por ejemplo *Rastreator* o *Trivago*, o modelos de negocio de venta a través de Internet. En algunas ocasiones, una nueva tecnología reemplaza a una antigua, como por ejemplo el desarrollo de la fotografía digital en perjuicio de los sistemas anteriores. Por tanto, los responsables de marketing deben permanecer atentas a los cambios constantes del entorno tecnológico. Las empresas que no actualicen sus productos pueden quedarse obsoletos perdiendo oportunidades en el mercado.
 
 ::: {custom-style="Título Apartado 2"}
 Factores políticos
@@ -294,7 +294,7 @@ Los profesionales del marketing tienen que predecir los cambios socioculturales 
 
 ::: {custom-style="Ejemplos"}
 **Conseguir resultados favorables en la empresa conociendo los factores del entorno y la evolución del consumidor\
-**Debemos conocer en profundidad el entorno y cómo el consumidor evoluciona en el mismos. Una vez tengamos esta información podemos definir nuestra reacción ante el mismo desde dos ángulos diferentes:**\
+**Debemos conocer en profundidad el entorno y cómo el consumidor evoluciona en el mismo. Una vez tengamos esta información podemos definir nuestra reacción ante el mismo desde dos ángulos diferentes:**\
 **1. (El más común) **Competir en ese mercado**, buscando una ventaja competitiva o una propuesta mejorada respecto al resto. Esto lo han hecho algunas empresas como Marco Aldany (Cuidado capilar) o Abercrombie (Moda). El objetivo en este caso será conseguir cuota de mercado quitándosela a tus competidores, y la palabra clave que tenemos que buscar es **diferenciación**.**\
 **2. (El más arriesgado) **Innovación/ Transformación**, buscando algo nuevo en un mercado ya existente, o directamente creando un nuevo mercado desde cero. Esto lo han conseguido empresas como Spotify (Música en *streaming*) y Amazon (*Retail*). La palabra clave aquí es **experiencia de cliente**.**\
 **Los cambios demográficos, tecnológicos, sociales o económicos, entre otros, son responsables de la evolución de las ventas de las empresas en el medio y largo plazo. Por ello, el conocimiento y la adaptación a nuevos contextos ayudarán a ofrecer más valor al mercado y a obtener mejores resultados.**\
@@ -326,7 +326,7 @@ Análisis CAME en detalle
 :::
 
 ::: {custom-style="Cuadro «Cómo estudiar» y Referencias"}
-Javier Lafuente Bresca. (1 de mayo de 2016). *Explicacion Matriz CAME para Emprendedores* \[Vídeo\]. YouTube. [[https://www.youtube.com/watch?v=PvkMOs9_w0o]{.hyperlink custom-style="Hyperlink"}](https://www.youtube.com/watch?v=PvkMOs9_w0o)
+Javier Lafuente Bresca. (1 de mayo de 2016). *Explicación Matriz CAME para Emprendedores* \[Vídeo\]. YouTube. [[https://www.youtube.com/watch?v=PvkMOs9_w0o]{.hyperlink custom-style="Hyperlink"}](https://www.youtube.com/watch?v=PvkMOs9_w0o)
 :::
 
 Vídeo que explica como realizar un CAME tras el análisis DAFO. Es importante para el alumno poder ver el siguiente paso al análisis DAFO, no solo quedarse en la fase de identificar debilidades y oportunidades.
@@ -353,7 +353,7 @@ LHH. (25 de enero de 2023). Cómo se han transformado las ventas a causa de la C
 
 ¿Cómo ha evolucionado el comportamiento del consumidor con el paso del tiempo?
 
-El comportamiento de los consumidores inevitablemente se ha visto modificado en los últimos años. No solo la pandemia por el covid-19, sino que, además, el uso cada vez más masivo de la tecnología, múltiples formas de pago y convenios entre los diferentes actores del comercio.
+El comportamiento de los consumidores inevitablemente se ha visto modificado en los últimos años. No solo la pandemia por el COVID-19, sino que, además, el uso cada vez más masivo de la tecnología, múltiples formas de pago y convenios entre los diferentes actores del comercio.
 
 ```{=openxml}
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
@@ -392,7 +392,7 @@ El entorno de marketing es la respuesta correcta porque las otras opciones no se
 > \_ D. Intermediarios de comercialización.
 
 ::: {custom-style="Feedback"}
-La respuesta correcta en la D, intermediarios de comercialización, ya que el resto de los términos (datos demográficos de los clientes, recesiones económicas y cambios en la población) corresponden al macroentorno. Pueden encontrarse más detalles teóricos para esta respuesta en las páginas 4 y 8 de este documento de ideas clave.
+La respuesta correcta es la D, intermediarios de comercialización, ya que el resto de los términos (datos demográficos de los clientes, recesiones económicas y cambios en la población) corresponden al macroentorno. Pueden encontrarse más detalles teóricos para esta respuesta en las páginas 4 y 8 de este documento de ideas clave.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
