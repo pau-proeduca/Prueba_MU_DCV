@@ -120,7 +120,7 @@ El crecimiento y la evolución del dato ha hecho necesaria una evolución tambi�
 *Data mining*
 :::
 
-El *data mining* es el conjunto de técnicas y tecnología que permite explorar grandes bases de datos, de manera automática o semiautomática, con el objetivo de encontrar **patrones repetitivos o tendencias** que expliquen el comportamiento de los datos y, con base en ello, **tomar decisiones.** En los años 60, los estadísticos ya manejaban este término.
+El *data mining* es el conjunto de técnicas y tecnología que permite explorar grandes bases de datos, de manera automática o semiautomática, con el objetivo de encontrar **patrones repetitivos o tendencias** que expliquen el comportamiento de los datos y, con base en ello, **tomar decisiones.** En los años 60, los estadísticos ya manejaban este término;
 
 ::: {custom-style="Ejemplos"}
 **Ejemplo de *data mining***
@@ -312,18 +312,18 @@ Este tipo de tratamiento es más moderno que el *data wharehouse,* trabaja con d
 Figura 2. Representación de ETL y ELT. Fuente: Fragmadata, 2020.
 :::
 
-El **enfoque actual del almacenamiento y tratamiento de datos está basado en la nube** y ya no es necesario invertir en *hardware,* en potentes conexiones a Internet o disponer de capital humano capaz de gestionar estos sistemas. Los inicios de este modelo en la nube comenzaron con el servicio AWS (Amazon Web Services) en 2006. A esta tendencia se sumaron rápidamente Microsoft (Microsoft Azure) y Google (Google Cloud) para aprovechar sus centros de datos y su capacidad tecnológica en estos servicios.
+El **enfoque actual del almacenamiento y el tratamiento de datos están basados en la nube** y ya no es necesario invertir en *hardware,* en potentes conexiones a Internet o disponer de capital humano capaz de gestionar estos sistemas. Los inicios de este modelo en la nube comenzaron con el servicio AWS (Amazon Web Services) en 2006. A esta tendencia se sumaron rápidamente Microsoft (Microsoft Azure) y Google (Google Cloud) para aprovechar sus centros de datos y su capacidad tecnológica en estos servicios.
 
 ::: {custom-style="Titulo Apartado 1"}
 []{#_Toc122080914 .anchor}3.5. Integración de la inteligencia de negocio con los sistemas ERP, CRM y SRM
 :::
 
-Los **sistemas de información para la gestión empresarial** se dividen en dos tipos: los procesos transaccionales y los procesos estratégicos. Los primeros son aquellos que se encargan de gestionar la información de forma muy detallada. Por ejemplo: la parte contable de una empresa, que almacena y trata la información financiera. Los procesos estratégicos son los que se encargan de gestionar la información de forma más agregada e integrada, con la finalidad de interpretar y decidir a partir de los resultados obtenidos de las diversas operaciones claves de la empresa. Como se ha señalado al comienzo de este tema, los *software* de gestión empresarial ERP, RCM o SRM desarrollan procesos transaccionales que acopian datos de tipo operacional, por lo cual no son capaces de ofrecer análisis, tendencias o visiones del mercado. Son herramientas que ofrecen conocimientos operativos que permiten incrementar la eficiencia y el ahorro de costes, pero sobre los que se debe desarrollar la inteligencia de negocio para obtener conocimiento.
+Los **sistemas de información para la gestión empresarial** se dividen en dos tipos: los procesos transaccionales y los procesos estratégicos. Los primeros son aquellos que se encargan de gestionar la información de forma muy detallada, Por ejemplo: la parte contable de una empresa, que almacena y trata la información financiera. Los procesos estratégicos son los que se encargan de gestionar la información de forma más agregada e integrada, con la finalidad de interpretar y decidir a partir de los resultados obtenidos de las diversas operaciones claves de la empresa. Como se ha señalado al comienzo de este tema, los *software* de gestión empresarial ERP, RCM o SRM desarrollan procesos transaccionales que acopian datos de tipo operacional, por lo cual no son capaces de ofrecer análisis, tendencias o visiones del mercado. Son herramientas que ofrecen conocimientos operativos que permiten incrementar la eficiencia y el ahorro de costes, pero sobre los que se debe desarrollar la inteligencia de negocio para obtener conocimiento.
 
 Las características principales de los principales *software* de gestión empresarial existentes en el mercado (ERP, CRM y SRM) son las siguientes:
 
 ::: {custom-style="Viñeta primer nivel"}
-**ERP:** es el ***software* de gestión empresarial por excelencia.** Cuenta con una serie de módulos diseñados especialmente para automatizar y facilitar e integrar las tareas relacionadas con los diferentes departamentos de los que se compone una empresa (como el de recursos humanos, producción, logística o finanzas). Es un programa perteneciente a la categoría de los denominados ***back office,*** ya que el usuario final no entra en contacto con las herramientas y funcionalidades que ofrece, aunque sí se beneficia de ellas.
+**ERP:** es el ***software* de gestión empresarial por excelencia.** Cuenta con una serie de módulos diseñados especialmente para automatizar, facilitar e integrar las tareas relacionadas con los diferentes departamentos de los que se compone una empresa (como el de recursos humanos, producción, logística o finanzas). Es un programa perteneciente a la categoría de los denominados ***back office,*** ya que el usuario final no entra en contacto con las herramientas y funcionalidades que ofrece, aunque sí se beneficia de ellas.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -331,7 +331,7 @@ Las características principales de los principales *software* de gestión empre
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**SRM:** permite **mejorar los mecanismos de suministro de los proveedores.** El propósito del SRM es mejorar la comunicación con sus proveedores y compartir una metodología de trabajo que afiance sus relaciones comerciales.
+**SRM:** permite **mejorar los mecanismos de suministro de los proveedores.** El propósito del SRM es mejorar la comunicación con los proveedores y compartir una metodología de trabajo que afiance sus relaciones comerciales.
 :::
 
 Hoy en día, el ERP incluye en muchos casos módulos específicos para gestionar las **relaciones con el cliente** (CRM) y la administración de la **cadena de suministros** (SRM), además de las utilidades tradicionales para la gestión de proyectos, control y planificación de la producción, adquisición de materias primas, inventario, gestión de capital humano y otros módulos.
@@ -350,7 +350,7 @@ Aunque el CRM se estudia en profundidad en la asignatura dedicada a este, en est
 
 La decisión de implantar o no este tipo de estrategia es un proceso delicado y que puede marcar el futuro de la empresa. Por ello, antes de iniciar su implantación deberemos llevar a cabo un **análisis profundo del propio proyecto,** partiendo de la idea de que no todas las empresas lo necesitan y, dentro de las que sería adecuado implantarlo, no todas lo necesitan con la misma amplitud.
 
-Este análisis no es más que un paso previo y necesario que no debemos obviar y que constituye realizar un análisis de **viabilidad** del propio proyecto, cuya conclusión deberá ser considerada y tenida muy presente a la hora de tomar la decisión final.
+Este análisis no es más que un paso previo y necesario que no debemos obviar y que constituye realizar un análisis de **viabilidad** del propio proyecto, cuya conclusión deberá ser considerada y tenida en cuenta a la hora de tomar la decisión final.
 
 En un principio, a la hora de evaluar la necesidad o no de este tipo de proyectos es necesario **identificar y analizar** los siguientes elementos:
 
@@ -394,14 +394,14 @@ De manera esquemática, los **aspectos adicionales a estos errores** se muestran
 Figura 3. Errores comunes al implantar CRM. Fuente: elaboración propia.
 :::
 
-Por último, desde el punto de vista del propio análisis de viabilidad de este tipo de estrategias, esta viabilidad será posible en función de las respuestas a determinadas cuestiones, relativas cada una de ellas a un **objetivo de negocio.** Estos objetivos y las respuestas asociadas son:
+Por último, desde el punto de vista del propio análisis de viabilidad de este tipo de estrategias, esta viabilidad será posible en función de las respuestas a determinadas cuestiones, relativas cada una de ellas a un **objetivo de negocio.** Estos objetivos y las respuestas asociadas son.
 
 ::: {custom-style="Viñeta primer nivel"}
 **Identificar:** si disponemos de los datos de contacto de los clientes o si existe la posibilidad de obtenerlos de una manera coste/eficiente, tendrá sentido implantar una estrategia CRM. En caso contrario, se hará necesario pensar en otro tipo de estrategias.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Informar y atraer:** si la empresa, así como sus productos o servicios, tiene una posición relevante en el mercado, el CRM será beneficios. En otro caso, será un obstáculo difícilmente salvable.
+**Informar y atraer:** si la empresa, así como sus productos o servicios, tiene una posición relevante en el mercado, el CRM será beneficioso. En otro caso, será un obstáculo difícilmente salvable.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -409,19 +409,19 @@ Por último, desde el punto de vista del propio análisis de viabilidad de este 
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Satisfacer las necesidades de los clientes:** si la empresa está orientada al producto y no al cliente, la posibilidad de cambio o no en esta orientación será un aspecto que tener presente a la hora de tomar una decisión.
+**Satisfacer las necesidades de los clientes:** si la empresa está orientada al producto y no al cliente, la posibilidad de cambio o no en esta orientación será un aspecto a tener presente a la hora de tomar una decisión.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Fidelizar a los clientes:** si por razones de negocio existen o no razones por las que los clientes puedan o no repetir la compra realizada, deberemos plantearnos la necesidad real de este tipo de estrategias.
+**Fidelizar a los clientes:** si por razones de negocio existen o no razones por las que los clientes puedan o no repetir la compra realizada, debemos plantearnos la necesidad real de este tipo de estrategias.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Desarrollar a los clientes:** una estrategia CRM es más útil cuanto más probable sea la posibilidad de desarrollar a los clientes en el entorno de nuestro negocio. Si esta posibilidad no existe, no tendrá sentido emprender este camino.
+**Desarrollar a los clientes:** una estrategia CRM es más útil cuanto más probable sea que podamos desarrollar a los clientes en el entorno de nuestro negocio. Si esta posibilidad no existe, no tendrá sentido emprender este camino.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Crear vínculos con los clientes:** la posibilidad de crear apóstoles, una comunidad de clientes, convencidos de la utilidad que nuestra marca tiene en la consecución de sus objetivos será un elemento importante a la hora de tomar una decisión positiva.
+**Crear vínculos con los clientes:** la posibilidad de crear apóstoles, una comunidad de clientes convencidos de la utilidad que nuestra marca tiene en la consecución de sus objetivos, será un elemento importante a la hora de tomar una decisión positiva.
 :::
 
 ::: {custom-style="Título Apartado 2"}
@@ -448,7 +448,7 @@ Aunque HubSpot es un CRM relativamente nuevo en el mercado, se ha hecho un hueco
 
 Cuenta con una plataforma de soporte técnico, centro de conocimiento y certificaciones.
 
-Está más enfocado a negocios pequeños y medianos. Esta herramienta es gratuita, pero para tener acceso a funcionalidades más avanzadas, necesitaremos la versión *premium.*
+Está más enfocada a negocios pequeños y medianos. Esta herramienta es gratuita, pero para tener acceso a funcionalidades más avanzadas, necesitaremos la versión *premium.*
 
 ::: {custom-style="Título Apartado 2"}
 Salesforce
@@ -464,7 +464,7 @@ Esta fortaleza, al mismo tiempo, hace que la plataforma sea más compleja de pro
 Zoho
 :::
 
-Es un CRM que está en la nube y está dirigido a pequeñas empresas que no pueden permitirse uno de pago. Es gratuito para tres usuarios, a partir de ahí sí tiene coste.
+Es un CRM que está en la nube y está dirigido a pequeñas empresas que no pueden permitirse uno de pago, es decir, una opción de pago. Es gratuito para tres usuarios, a partir de ahí sí tiene coste.
 
 Algunas desventajas son que no todo está en español y la atención al cliente tiene áreas de mejora.
 
@@ -474,7 +474,7 @@ Zoho tiene una mayor presencia en Estados Unidos y su principal fortaleza es la 
 Dynamics 365 de Microsoft
 :::
 
-Este CRM está dirigido a empresas más grandes y especialmente al uso por parte de directivos y puestos de gerencias. Destaca por su enfoque en finanzas y operaciones.
+Este CRM está dirigido a empresas más grandes y especialmente para el uso por parte de directivos y puestos de gerencia. Destaca por su enfoque en finanzas y operaciones.
 
 La interfaz es completa y poco intuitiva, aunque una de sus grandes ventajas es que está integrada con el resto del *software* de Microsoft.
 
@@ -494,9 +494,9 @@ Este CRM funciona en la nube y está especialmente enfocado en mejorar la produc
 
 Además de las funciones básicas de almacenamiento de datos, ofrece la posibilidad de personalizar el *dashboard* de cada uno de los usuarios y sistematizar las diferentes fases que deben seguir para conseguir la venta.
 
-Comparado con otros CRM más modernos, su interfaz se ha quedado obsoleta.
+Comparado con otros CRM más modernos, su interfaz se ha quedado obsoleta..
 
-::: {custom-style="Titulo Apartado 1"}
+::: {custom-style="Título Apartado 1"}
 []{#_Toc122080915 .anchor}3.6. Referencias bibliográficas
 :::
 
