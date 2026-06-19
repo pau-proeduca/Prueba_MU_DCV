@@ -11,7 +11,7 @@ Fuentes de información y gestión del conocimiento
 :::
 
 ::: {custom-style="TtuloAsignatura"}
-Sistemas de Información para la Toma de Decisiones Comerciales
+Sistemas de Información para la toma de decisiones comerciales
 :::
 
 ```{=openxml}
@@ -22,11 +22,11 @@ Sistemas de Información para la Toma de Decisiones Comerciales
 Tema 7
 :::
 
-::: {custom-style="Título Tema"}
+::: {custom-style="Título del Tema"}
 Fuentes de información y gestión del conocimiento
 :::
 
-::: {custom-style="Título Asignatura"}
+::: {custom-style="Título de la Asignatura"}
 Sistemas de Información para la Toma de Decisiones Comerciales
 :::
 
@@ -128,7 +128,7 @@ Figura 1. Cadena de valor del conocimiento en la organización. Fuente: adaptado
 []{#_Toc122525720 .anchor}7.3. Sistemas de gestión del conocimiento en las organizaciones
 :::
 
-En la actualidad, muchas organizaciones solo pueden obtener una ventaja competitiva duradera si se convierten en empresas de creación de conocimiento u organizaciones de aprendizaje. Esto significa crear constantemente nuevos conocimientos empresariales, difundirlos ampliamente por toda la organización e incorporar rápidamente los nuevos conocimientos en sus productos y servicios.
+En la actualidad, muchas organizaciones solo pueden obtener una ventaja competitiva duradera si se convierten en empresas de creación de conocimiento o en organizaciones de aprendizaje. Esto significa crear constantemente nuevos conocimientos empresariales, difundirlos ampliamente por toda la organización e incorporar rápidamente los nuevos conocimientos en sus productos y servicios.
 
 «La gestión del conocimiento es la combinación de actividades involucradas en la recopilación, organización, intercambio, análisis y difusión del conocimiento para mejorar el desempeño de una organización» (Sousa y Oz, 2015). En general, poner el conocimiento personal **a disposición de los demás** es la actividad central de la organización creadora de conocimiento. Este proceso se realiza de forma continua y a todos los niveles de la organización. Como se ilustra en la Figura 2, la gestión del conocimiento puede verse como tres niveles de técnicas, tecnologías y sistemas que promueven la recopilación, organización, acceso, intercambio y uso del conocimiento en el lugar de trabajo y en la organización.
 
@@ -204,7 +204,7 @@ La gestión del conocimiento también incluye un grupo diverso de **técnicas in
 []{#_Toc122525722 .anchor}7.5. Sistemas de trabajo para la gestión del conocimiento
 :::
 
-Las organizaciones cuentan con sistemas especializados para los empleados de la gestión del conocimiento que les ayudan a crear nuevo conocimiento y garantizan que este se integre adecuadamente en la empresa. Estos trabajadores incluyen investigadores, diseñadores, arquitectos de sistemas, científicos e ingenieros que principalmente crean conocimiento e información para la organización. Por ejemplo, los trabajadores del conocimiento crean nuevos productos o encuentran formas de mejorar los existentes. Estos empleados desempeñan tres funciones principales para la organización:
+Las organizaciones cuentan con sistemas especializados para empleados de la gestión del conocimiento que les ayudan a crear nuevo conocimiento y garantizan que este se integre adecuadamente en la empresa. Estos trabajadores incluyen investigadores, diseñadores, arquitectos de sistemas, científicos e ingenieros que principalmente crean conocimiento e información para la organización. Por ejemplo, los trabajadores del conocimiento crean nuevos productos o encuentran formas de mejorar los existentes. Estos empleados desempeñan tres funciones principales para la organización:
 
 ::: {custom-style="Viñeta primer nivel"}
 **Mantener actualizada a la organización** en el conocimiento a medida que se desarrolla en el mundo externo (en tecnología, ciencia, pensamiento social y artes).
@@ -218,7 +218,7 @@ Las organizaciones cuentan con sistemas especializados para los empleados de la 
 **Actuar como agentes de cambio,** evaluando, iniciando y promoviendo proyectos de cambio.
 :::
 
-La mayoría de los trabajadores del conocimiento dependen de sistemas administrativos de oficina, tales como procesadores de texto, correo de voz, correo electrónico, videoconferencia y sistemas de programación, diseñados para aumentar la productividad de los trabajadores. Sin embargo, los trabajadores del conocimiento también requieren de sistemas de trabajo de conocimiento altamente especializados con potentes gráficos, herramientas analíticas y capacidades de comunicación y gestión de documentos. Estos sistemas también deben proporcionar al trabajador un acceso rápido y fácil a las bases de datos externas. Por lo general, cuentan con interfaces fáciles de usar que permiten a los usuarios realizar las tareas necesarias sin tener que dedicar demasiado tiempo a aprender a utilizar el sistema.
+La mayoría de los trabajadores del conocimiento dependen de sistemas administrativos de oficina, como procesadores de texto, correo de voz, correo electrónico, videoconferencia y sistemas de programación, diseñados para aumentar la productividad de los trabajadores. Sin embargo, los trabajadores del conocimiento también requieren de sistemas de trabajo de conocimiento altamente especializados con potentes gráficos, herramientas analíticas y capacidades de comunicación y gestión de documentos. Estos sistemas también deben proporcionar al trabajador un acceso rápido y fácil a las bases de datos externas. Por lo general, cuentan con interfaces fáciles de usar que permiten a los usuarios realizar las tareas necesarias sin tener que dedicar demasiado tiempo a aprender a utilizar el sistema.
 
 Las estaciones de trabajo que gestionan el conocimiento a menudo se diseñan y optimizan para las tareas específicas que se van a realizar. Por ejemplo, un ingeniero de diseño requiere una configuración de estación de trabajo diferente a la de un analista financiero. Los ingenieros de diseño necesitan sistemas gráficos con suficiente potencia para utilizar CAD tridimensionales (3D). Sin embargo, los analistas financieros están más interesados en el acceso a bases de datos externas y *big data* para almacenar y acceder de forma eficiente a grandes cantidades de datos financieros.
 
@@ -258,7 +258,7 @@ La gestión del conocimiento interno en la empresa
 Gustavo. (4 de enero de 2022). Por qué creemos que la gestión del conocimiento interno será fundamental en 2022, según Gartner®. *KW Foundation.* [[https://kwfoundation.org/blog/2022/01/04/por-que-creemos-que-la-gestion-del-conocimiento-interno-sera-fundamental-en-2022-segun-gartner/]{.hyperlink custom-style="Hyperlink"}](https://kwfoundation.org/blog/2022/01/04/por-que-creemos-que-la-gestion-del-conocimiento-interno-sera-fundamental-en-2022-segun-gartner/)
 :::
 
-Retener el conocimiento institucional y ayudar a los nuevos integrantes a bordo será fundamental para el éxito en 2022. Para ellos es importante integrar dentro de los sistemas de la empresa plataformas colaborativas que ayuden a que el conocimiento viaje más rápido, así como almacenamiento en la nube que retenga el conocimiento dentro de la empresa.
+Retener el conocimiento institucional y ayudar a los nuevos integrantes a bordo será fundamental para el éxito en 2022. Para ellos es importante integrar, dentro de los sistemas de la empresa, plataformas colaborativas que ayuden a que el conocimiento viaje más rápido, así como almacenamiento en la nube que retenga el conocimiento dentro de la empresa.
 
 ::: {custom-style="Título A fondo"}
 Estrategias de la gestión del conocimiento
@@ -369,7 +369,7 @@ Existen tres tipos principales de sistemas de gestión del conocimiento: sistema
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Se define como la creación de un esquema de clasificación apropiado para organizar la información en categorías significativas de manera que pueda ser fácilmente accesible.
+Se define como la creación de un esquema de clasificación apropiado para organizar la información en categorías significativas, de manera que pueda ser fácilmente accesible.
 :::
 
 > A. Conocimiento estructurado.
@@ -381,7 +381,7 @@ Se define como la creación de un esquema de clasificación apropiado para organ
 > D. Ninguno de los conceptos anteriores se corresponde con la definición aportada.
 
 ::: {custom-style="Feedback"}
-La taxonomía se describe como la creación de un esquema de clasificación apropiado para organizar la información en categorías significativas de manera que pueda ser fácilmente accesible.
+La taxonomía se describe como la creación de un esquema de clasificación apropiado para organizar la información en categorías significativas, de manera que pueda ser fácilmente accesible.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -425,7 +425,7 @@ Los sistemas CAD pueden suministrar datos para la impresión en 3D, también con
 > B. Falso.
 
 ::: {custom-style="Feedback"}
-Los sistemas CAD tienen esta capacidad. Además, la impresión en 3D se utiliza actualmente para producir prototipos y trabajos de fabricación personalizados.
+Los sistemas CAD tienen esta capacidad; además, la impresión en 3D se utiliza actualmente para producir prototipos y trabajos de fabricación personalizados.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
