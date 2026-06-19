@@ -10,7 +10,7 @@ Tema 2
 Desarrollo de los sistemas de información
 :::
 
-::: {custom-style="TtuloAsignatura"}
+::: {custom-style="Título Asignatura"}
 Sistemas de Información para la Toma de Decisiones Comerciales
 :::
 
@@ -22,11 +22,11 @@ Sistemas de Información para la Toma de Decisiones Comerciales
 Tema 2
 :::
 
-::: {custom-style="Título Tema"}
+::: {custom-style="Título del Tema"}
 Desarrollo de los sistemas de información
 :::
 
-::: {custom-style="Título Asignatura"}
+::: {custom-style="Título de la Asignatura"}
 Sistemas de Información para la Toma de Decisiones Comerciales
 :::
 
@@ -86,7 +86,7 @@ Sistemas de Información para la Toma de Decisiones Comerciales
 []{#_Toc121995341 .anchor}2.1. Introducción y objetivos
 :::
 
-En una economía que produce y consume tanta información, los profesionales deben saber cómo utilizar los sistemas de información en las diferentes actividades empresariales. Los responsables de la organización deben tener una comprensión general de todos los elementos de un sistema, de modo que sepan qué opciones están disponibles para controlar la calidad, los costes y los recursos. Por otro lado, un importante desafío para los sistemas de información actuales es la **construcción de nuevos sistemas de información.** Estos cambios no solo implican incorporar un nuevo *hardware* y *software,* sino la modificación en puestos de trabajo, habilidades, gestión y cambios en el ámbito organizativo.
+En una economía que produce y consume tanta información, los profesionales deben saber cómo utilizar los sistemas de información en las diferentes actividades empresariales. Los responsables de la organización deben tener una comprensión general de todos los elementos de un sistema, para que sepan qué opciones están disponibles para controlar la calidad, los costes y los recursos. Por otro lado, un importante desafío para los sistemas de información actuales es la **construcción de nuevos sistemas de información.** Estos cambios no solo implican incorporar un nuevo *hardware* y *software,* sino la modificación en puestos de trabajo, habilidades, gestión y cambios en el ámbito organizativo.
 
 Este tema examina las principales aplicaciones de sistemas de información que las organizaciones emplean para mejorar la excelencia operativa y la toma de decisiones. Estas aplicaciones incluyen sistemas empresariales, sistemas para la gestión de la cadena de suministro, la gestión de las relaciones con los clientes y aplicaciones de comercio electrónico. Finalmente, se analiza la construcción y gestión de sistemas de información, así como sus principales retos dentro de las organizaciones.
 
@@ -120,7 +120,7 @@ La Figura 1 proporciona ejemplos de cómo y dónde se pueden aplicar los SI en l
 Figura 1. SI estratégica aplicada a la cadena de valor. Fuente: adaptado de Porter, 2010.
 :::
 
-Los participantes del sector pueden utilizar los SI para desarrollar estándares generales para el intercambio de información o transacciones comerciales por vía electrónica al trabajar con diferentes organizaciones. Analizar la cadena de valor de un sector anima a las organizaciones a determinar cómo utilizar los SI para conectarse más eficientemente con sus proveedores, socios estratégicos y clientes. La ventaja estratégica se deriva de su capacidad para relacionar una cadena de valor de una organización con las cadenas de valor de otros socios en el proceso. Además, las tecnologías web han hecho posible crear cadenas de valor del perfectamente sincronizadas, denominadas webs de valor. Estas webs se consideran un conjunto de empresas independientes que utilizan los SI tecnológicos para coordinar sus cadenas de valor y producir de forma colectiva, ayudando a identificar dónde y cómo aplicar las capacidades estratégicas de los SI para obtener ventajas competitivas en el mercado.
+Los participantes del sector pueden utilizar los SI para desarrollar estándares generales para el intercambio de información o transacciones comerciales por vía electrónica al trabajar con diferentes organizaciones. Analizar la cadena de valor de un sector anima a las organizaciones a determinar cómo utilizar los SI para conectarse más eficientemente con sus proveedores, socios estratégicos y clientes. La ventaja estratégica se deriva de su capacidad para relacionar una cadena de valor de una organización con las cadenas de valor de otros socios en el proceso. Además, las tecnologías web han hecho posible crear cadenas de valor perfectamente sincronizadas, denominadas webs de valor. Estas webs se consideran un conjunto de empresas independientes que utilizan los SI tecnológicos para coordinar sus cadenas de valor y producir de forma colectiva, ayudando a identificar dónde y cómo aplicar las capacidades estratégicas de los SI para obtener ventajas competitivas en el mercado.
 
 La gestión de la cadena de suministro es un sistema interempresarial multifuncional que utiliza la tecnología de la información para apoyar y gestionar los vínculos entre algunos de los procesos clave de una empresa y los procesos de sus proveedores, clientes y socios comerciales. Su **objetivo** es crear una red rápida, eficiente y de bajo coste de relaciones comerciales. Debido a que cada proceso de la cadena de suministro debe agregar valor a los productos o servicios de una empresa, esta cadena se denomina cadena de valor.
 
@@ -156,7 +156,7 @@ Un ejemplo es el sistema de gestión de almacenes (WMS por sus siglas en inglés
 []{#_Toc121995343 .anchor}2.3. Información y análisis de los clientes
 :::
 
-Antes de establecer las líneas maestras de actuación que vamos a seguir con nuestros clientes, debemos comprender muy bien cuál es su situación y toda la información relevante que nos ayude a hacer una mejor aproximación hacia ellos con el fin de cumplir nuestros objetivos. Este planteamiento se suele plasmar en lo que se denomina *account plan.*
+Antes de establecer las líneas maestras de actuación que vamos a seguir con nuestros clientes, debemos comprender muy bien cuál es su situación y toda la información relevante que nos ayude a hacer una mejor aproximación hacia ellos, con el fin de cumplir nuestros objetivos. Este planteamiento se suele plasmar en lo que se denomina *account plan.*
 
 Por tanto, un ***account plan*** es un documento que recoge información muy relevante del cliente y que nos ayudará a entender sus objetivos y cómo nosotros podemos participar de ellos. Asimismo, nos mostrará cuáles pueden ser las principales objeciones del cliente y cómo prepararse para las ellas.
 
@@ -166,7 +166,7 @@ Un *account plan* debe incluir los puntos que se describen a continuación.
 La descripción del cliente
 :::
 
-¿En qué mercado y en qué categorías está jugando? ¿Cuál es su porfolio de productos o servicios? ¿Cuáles son sus principales marcas? ¿Cuánto representa su negocio, en total y por categorías? ¿Cuál está siendo la evolución de su negocio y las causas del crecimiento o decrecimiento? ¿Cuál es su situación financiera? ¿Qué prioridades tiene en términos de marcas, productos o mercados geográficos, etc.?
+¿En qué mercado y en qué categorías está jugando? ¿Cuál es su portafolio de productos o servicios? ¿Cuáles son sus principales marcas? ¿Cuánto representa su negocio, en total y por categorías? ¿Cuál está siendo la evolución de su negocio y las causas del crecimiento o decrecimiento? ¿Cuál es su situación financiera? ¿Qué prioridades tiene en términos de marcas, productos o mercados geográficos, etc.?
 
 A continuación, se muestra un ejemplo de las categorías en las que está presente la empresa Henkel.
 
@@ -196,7 +196,7 @@ Si mis productos fueran productos tecnológicos aplicados a publicidad, estaría
 Plataformas y tecnologías que utilizan
 :::
 
-En este apartado, según nuestro tipo de negocio, deberíamos recoger qué otros puntos pueden afectar a nuestro negocio con ellos. Quizá pueda estar relacionado con las tecnologías que utilizan, con su sistema de almacenamiento y de logística, con el funcionamiento del área de compras etc.
+En este apartado, según nuestro tipo de negocio, deberíamos recoger qué otros puntos pueden afectar a nuestro negocio con ellos. Quizá pueda estar relacionado con las tecnologías que utilizan, con su sistema de almacenamiento y de logística, con el funcionamiento del área de compras, etc.
 
 ::: {custom-style="Título Apartado 2"}
 Organización
@@ -278,7 +278,7 @@ Los pasos restantes en el proceso de desarrollo de sistemas traducen las especif
 **Pruebas.** Se deben realizar pruebas exhaustivas para determinar si el sistema produce los resultados correctos. Las pruebas de un SI pueden dividirse en tres tipos de actividades: **pruebas unitarias, pruebas de sistemas y pruebas de aceptación.**
 :::
 
-La prueba de unidad, o prueba de programa, consiste en probar cada programa por separado en el sistema. El propósito de estas pruebas es garantizar que los programas están libres de errores. Las pruebas del sistema prueban el funcionamiento del SI en su conjunto. Intenta determinar si los módulos funcionarán juntos según lo planeado y si existen discrepancias entre la forma en que funciona realmente el sistema y la forma en que fue concebido. Entre las áreas examinadas se encuentran el tiempo de rendimiento, la capacidad de almacenamiento de archivos y el manejo de picos de carga, las capacidades de recuperación y reinicio y los procedimientos manuales. Las pruebas de aceptación proporcionan la certificación final de que el sistema está listo para ser utilizado en un entorno de producción.
+La prueba de unidad, o prueba de programa, consiste en probar cada programa por separado en el sistema. El propósito de estas pruebas es garantizar que los programas están libres de errores. Las pruebas del sistema prueban el funcionamiento del SI en su conjunto. Intenta determinar si los módulos funcionarán juntos según lo planeado y si existen discrepancias entre la forma en que funciona realmente el sistema y la forma en que fue concebido. Entre las áreas examinadas se encuentran el tiempo de rendimiento, la capacidad de almacenamiento de archivos y el manejo de picos de carga; las capacidades de recuperación y reinicio, y los procedimientos manuales. Las pruebas de aceptación proporcionan la certificación final de que el sistema está listo para ser utilizado en un entorno de producción.
 
 ::: {custom-style="Viñeta primer nivel"}
 **Producción y mantenimiento.** Durante esta etapa, el sistema será revisado tanto por los usuarios como por especialistas técnicos para determinar si se han cumplido los objetivos originales y si es necesario realizar alguna modificación.
@@ -288,10 +288,10 @@ La prueba de unidad, o prueba de programa, consiste en probar cada programa por 
 []{#_Toc121995345 .anchor}2.5. Principales retos de los sistemas de información
 :::
 
-En el entorno actual, las organizaciones deben ser capaces de añadir, cambiar y retirar sus capacidades tecnológicas muy rápidamente para responder a las nuevas oportunidades, incluida la necesidad de proporcionar aplicaciones para plataformas móviles. A continuación, se presentan algunos de los principales retos de los SI:
+En el entorno actual, las organizaciones deben ser capaces de añadir, cambiar y retirar sus capacidades tecnológicas muy rápidamente para responder a las nuevas oportunidades; incluida la necesidad de proporcionar aplicaciones para plataformas móviles. A continuación, se presentan algunos de los principales retos de los SI:
 
 ::: {custom-style="Viñeta primer nivel"}
-**Desarrollo rápido de aplicaciones** (RAD en sus siglas en inglés: *Rapid Application Development*). Este término se utiliza para describir un proceso de creación de sistemas viables en un período de tiempo muy corto. RAD puede incluir el uso de programación visual y otras herramientas para construir interfaces gráficas de usuario, prototipos iterativos de elementos clave del sistema, la automatización de la generación de código de programa y el trabajo en equipo entre usuarios finales y especialistas en SI. A veces se utiliza una técnica denominada diseño de aplicación conjunta (JAD) para acelerar la generación de requisitos de información y desarrollar el diseño inicial de los sistemas. JAD reúne a usuarios finales y especialistas en SI en una sesión interactiva para discutir el diseño del sistema. Las sesiones de la JAD pueden acelerar significativamente la fase de diseño e involucrar a los usuarios en un nivel intenso.
+**Desarrollo rápido de aplicaciones** (RAD en sus siglas en inglés: *Rapid Application Development*). Este término se utiliza para describir un proceso de creación de sistemas viables en un período de tiempo muy corto. RAD puede incluir el uso de programación visual y otras herramientas para construir interfaces gráficas de usuario, prototipos iterativos de elementos clave del sistema; la automatización de la generación de código de programa y el trabajo en equipo entre usuarios finales y especialistas en SI. A veces se utiliza una técnica denominada diseño de aplicación conjunta (JAD) para acelerar la generación de requisitos de información y desarrollar el diseño inicial de los sistemas. JAD reúne a usuarios finales y especialistas en SI en una sesión interactiva para discutir el diseño del sistema. Las sesiones de la JAD pueden acelerar significativamente la fase de diseño e involucrar a los usuarios en un nivel intenso.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -421,7 +421,7 @@ Todas las opciones son características de los sistemas EDI con excepción de la
 > D. Realizan un seguimiento del estado físico de las mercancías, la gestión de los materiales, las operaciones de almacenamiento y transporte.
 
 ::: {custom-style="Feedback"}
-Los sistemas de ejecución gestionan el flujo de productos a través de centros de distribución y almacenes para garantizar que los productos se entregan en las ubicaciones adecuadas de la manera más eficiente posible. Realizan un seguimiento del estado físico de las mercancías, la gestión de los materiales, las operaciones de almacenamiento y transporte y la información financiera que involucra a todas las partes.
+Los sistemas de ejecución gestionan el flujo de productos a través de centros de distribución y almacenes para garantizar que los productos se entreguen en las ubicaciones adecuadas de la manera más eficiente posible. Realizan un seguimiento del estado físico de las mercancías, la gestión de los materiales, las operaciones de almacenamiento y transporte, y la información financiera que involucra a todas las partes.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -457,7 +457,7 @@ El *account plan* es un documento que nos debe dar una visión general de la sit
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-El desarrollo de un sistema de información se compone de las actividades:
+El desarrollo de un sistema de información se compone de las siguientes actividades:
 :::
 
 > A. Análisis de sistemas, diseño, pruebas y creación del sistema.
