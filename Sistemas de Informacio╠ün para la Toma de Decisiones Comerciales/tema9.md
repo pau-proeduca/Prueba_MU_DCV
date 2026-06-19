@@ -7,7 +7,7 @@ Tema 9
 :::
 
 ::: {custom-style="TtuloTema"}
-Gestión de proyectos e informes
+Gestión de proyectos y informes
 :::
 
 ::: {custom-style="TtuloAsignatura"}
@@ -23,7 +23,7 @@ Tema 9
 :::
 
 ::: {custom-style="Título Tema"}
-Gestión de proyectos e informes
+Gestión de proyectos y informes
 :::
 
 ::: {custom-style="Título Asignatura"}
