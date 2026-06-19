@@ -211,7 +211,7 @@ Las fases de una estrategia de *prospecting*
 A la hora de desarrollar una estrategia de ***prospecting*** debemos tener en cuenta una serie de pasos organizados que permitirán la aplicación adecuada de la misma. Estos pasos son:
 
 ::: {custom-style="Viñeta primer nivel"}
-**Paso 1.** **Investigar la industria:** es necesario conocer el entorno en el que nos vamos a anunciar, es decir, la disponibilidad de medios y soportes existentes, su adecuación a nuestros objetivos y públicos y, sobre todo, conocer dónde se está anunciando nuestra competencia y bajo qué premisas. Toda esta información nos permitirá hacer una radiografía del ecosistema publicitario en el que nos vamos a desenvolver.
+**Paso 1.** **Investigar la industria:** es necesario conocer el entorno en el que nos vamos a anunciar; es decir, la disponibilidad de medios y soportes existentes, su adecuación a nuestros objetivos y públicos, y sobre todo, conocer dónde se está anunciando nuestra competencia y bajo qué premisas. Toda esta información nos permitirá hacer una radiografía del ecosistema publicitario en el que nos vamos a desenvolver.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -249,7 +249,7 @@ El **volumen del tráfico:** las búsquedas que hemos recibido y las visitas a l
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-La **calidad del tráfico:** es necesario conocer las conversiones reales que se han realizado, es decir, cuántos usuarios han comprado finalmente, y la tasa de rebote o número de visitantes que han llegado desde el anuncio a nuestra web pero que, sin embargo, no han realizado ninguna acción.
+La **calidad del tráfico:** es necesario conocer las conversiones reales que se han realizado; es decir, cuántos usuarios han comprado finalmente, y la tasa de rebote o el número de visitantes que han llegado desde el anuncio a nuestra web pero que, sin embargo, no han realizado ninguna acción.
 :::
 
 ::: {custom-style="Título Apartado 2"}
@@ -277,7 +277,7 @@ Descripción generada automáticamente](tema4_media/image2.png){height="3.238194
 Figura 2. Ejemplo de *retargeting.* Fuente: Zalando, s. f.
 :::
 
-Esta estrategia de publicidad comportamental nos permite **convertir a los usuarios** que visitan el escaparate de una tienda *online* en compradores, redirigiéndoles de nuevo al *site* del anunciante de manera que puedan ejecutar la transacción. Además, el *retargeting* **impulsa las ventas y las conversiones,** manteniendo la marca en la mente del consumidor, de manera que esté presente cuando el internauta desee realizar la compra. Se trata, pues, de una acción recuerdo que «persigue» en forma de anuncio al usuario en su navegación, tras haber manifestado este un **interés** por un producto, servicio o marca determinado.
+Esta estrategia de publicidad comportamental nos permite **convertir a los usuarios en compradores** que visitan el escaparate de una tienda *online* en compradores, redirigiéndoles de nuevo al *site* del anunciante de manera que puedan ejecutar la transacción. Además, el *retargeting* **impulsa las ventas y las conversiones,** manteniendo la marca en la mente del consumidor, de manera que esté presente cuando el internauta desee realizar la compra. Se trata, pues, de una acción recuerdo que «persigue» en forma de anuncio al usuario en su navegación, tras haber manifestado este un **interés** por un producto, servicio o marca determinado.
 
 ::: {custom-style="Destacados"}
 El objetivo fundamental del *retargeting* es recordar a los usuarios interesados en ciertos servicios o productos que siguen disponibles, es decir, fomentar el recuerdo para conseguir la conversión final.
@@ -307,7 +307,7 @@ El funcionamiento del *retargeting* resulta un poco más complejo que el del *pr
 **Fase 4:** esta *cookie* deja un rastro de datos sobre la navegación del usuario, por lo que el anunciante puede enviarle sus anuncios incluso cuando haya abandonado su página web.
 :::
 
-Esta publicidad, a pesar de su complejidad a nivel informático, ofrece unas posibilidades de conversión muy interesantes para aquellos anunciantes interesados en aumentar las ventas, el tráfico o mejorar su notoriedad de marca. No obstante, también presenta una serie de limitaciones para tener en cuenta:
+Esta publicidad, a pesar de su complejidad a nivel informático, ofrece unas posibilidades de conversión muy interesantes para aquellos anunciantes interesados en aumentar las ventas, el tráfico o mejorar su notoriedad de marca. No obstante, también presenta una serie de limitaciones que tener en cuenta:
 
 ![](tema4_media/image4.png){height="3.5805555555555557in" width="3.673611111111111in"}
 
@@ -468,11 +468,11 @@ No visita ninguna página de producto.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-Se descarga un documento, para lo que da una serie de datos personales.
+Se descarga un documento, para lo cual da una serie de datos personales.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-No visita tu web ni tu blog por algún tiempo.
+No visita tu web ni tu blog durante algún tiempo.
 :::
 
 El objetivo del *lead scoring* es **conocer mejor los *leads,*** pero no de una forma directa, sino mediante el valor que le hemos dado. Cuanto mejor los conozcamos, mayores son las posibilidades de contactar con ellos más cerca del momento de la decisión. Los **beneficios** de esto son:
@@ -596,7 +596,7 @@ Cómo Coco Village logró mayor retorno utilizando en sus campañas el UID 2.0
 Slefo, G. P. (7 de abril de 2022). How toymaker Coco Village achieved a 1,000 percent return on ad spend after incorporating UID 2.0. *The Current.* [[https://www.thetradedesk.com/us/news/how-toymaker-coco-village-achieved-a-1-000-percent-return-on-ad-spend-after-incorporating-uid-2-0]{.hyperlink custom-style="Hyperlink"}](https://www.thetradedesk.com/us/news/how-toymaker-coco-village-achieved-a-1-000-percent-return-on-ad-spend-after-incorporating-uid-2-0)
 :::
 
-Este artículo muestra con un caso real cómo algunas marcas están experimentando con los identificadores únicos y probando resultados. En este caso, se trata de la empresa Coco Village, la cual ha implementado una campaña utilizando como dato el UID 2.0.
+Este artículo muestra con un caso real cómo algunas marcas están experimentando con los identificadores únicos y probando resultados. En este caso, se trata de la empresa Coco Village, que ha implementado una campaña utilizando como dato el UID 2.0.
 
 ::: {custom-style="Título A fondo"}
 Optimización de campañas de *prospecting*
@@ -606,14 +606,14 @@ Optimización de campañas de *prospecting*
 López, A. (2022). Aumenta la optimización de tus campañas de prospecting cruzando datos de Analytics y Facebook. *Roas Hunter.* [[https://roashunter.com/mejora-tus-campanas-de-prospecting/]{.hyperlink custom-style="Hyperlink"}](https://roashunter.com/mejora-tus-campanas-de-prospecting/)
 :::
 
-Este artículo ofrece una versión más técnica de cómo poder optimizar nuestras campañas utilizando los datos de Facebook y de Google Analytics. El autor explica la importancia de crear etiquetas UTM para el seguimiento del anuncio y crear un reporte específico en Google Analytics para el control de los resultados de cada campaña.
+Este artículo ofrece una versión más técnica de cómo poder optimizar nuestras campañas utilizando los datos de Facebook y de Google Analytics. El autor explica la importancia de crear etiquetas UTM para el seguimiento del anuncio y de crear un reporte específico en Google Analytics para el control de los resultados de cada campaña.
 
 ::: {custom-style="Título A fondo"}
 Publicidad conductual
 :::
 
 ::: {custom-style="Cuadro «Cómo estudiar» y Referencias"}
-Romero, D. (7 de enero de 2022). Publicidad y marketing comportamental: qué es y cómo hacerlo *SaleCycle.* [[https://www.salecycle.com/es/blog/guias/publicidad-marketing-comportamental/]{.hyperlink custom-style="Hyperlink"}](https://www.salecycle.com/es/blog/guias/publicidad-marketing-comportamental/)
+Romero, D. (7 de enero de 2022): Publicidad y marketing comportamental: qué es y cómo hacerlo *SaleCycle.* [[https://www.salecycle.com/es/blog/guias/publicidad-marketing-comportamental/]{.hyperlink custom-style="Hyperlink"}](https://www.salecycle.com/es/blog/guias/publicidad-marketing-comportamental/)
 :::
 
 Este artículo te permitirá profundizar en el *marketing* comportamental o conductual (también recibe este nombre). El recurso explica a qué se refiere este tipo de publicidad, cómo funciona y muestra varios ejemplos que ayudan a una mejor comprensión del contenido.
@@ -655,7 +655,7 @@ Una campaña de *prospecting:*
 > D. Solo debe segmentar de forma geográfica.
 
 ::: {custom-style="Feedback"}
-Aunque el objetivo sea el descubrimiento de clientes nuevos, la marca debe tener claro el perfil de clientes que está buscando y plasmarlo en la segmentación.
+Aunque el objetivo sea el descubrimiento de clientes nuevos, la marca debe tener claro el perfil de clientes que está buscando y plasmarlo en la segmentación y plasmarlo en la segmentación.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -671,7 +671,7 @@ En la fase de *prospecting* es importante:
 > \_ D. Todas las anteriores son ciertas.
 
 ::: {custom-style="Feedback"}
-Todas las acciones que lleven a atraer la atención del consumidor potencial son importantes, especialmente las citadas en las respuestas anteriores.
+Todas las acciones que llevan a atraer la atención del consumidor potencial son importantes, especialmente las citadas en las respuestas anteriores.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -703,7 +703,7 @@ El *retargeting* hace referencia a:
 > D. Todas son correctas.
 
 ::: {custom-style="Feedback"}
-Se refiere a reimpactar a aquellos usuarios que previamente han estado en contacto con tu marca a través de la web, publicidad, redes sociales, etc.
+Se refiere a reimpactar a aquellos usuarios que previamente han estado en contacto con tu marca a través de la web, la publicidad, las redes sociales, etc.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -735,14 +735,14 @@ Hasta el 2023 los distintos segmentos de audiencias se han compuesto, mayormente
 > D. Ninguna de las anteriores.
 
 ::: {custom-style="Feedback"}
-Antes de incluir un ID en un segmento, la tecnología comprueba muchos puntos de contactos para asegurar el verdadero interés del usuario.
+Antes de incluir un ID en un segmento, la tecnología comprueba muchos puntos de contacto para asegurar el verdadero interés del usuario.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
 ¿Cuáles son las ventajas de ser propietario de los datos?
 :::
 
-> A. Centralizar todo el dato en una única plataforma permite organizar mejor el dato y trabajarlo de forma más efectiva.
+> A. Centralizar todos los datos en una única plataforma permite organizar mejor los datos y trabajarlos de forma más efectiva.
 >
 > B. Crear tu propia estrategia de data sin depender de agencias ni terceros.
 >
@@ -751,7 +751,7 @@ Antes de incluir un ID en un segmento, la tecnología comprueba muchos puntos de
 > \_ D. Todas las anteriores son ciertas.
 
 ::: {custom-style="Feedback"}
-Ser el propietario de los datos nos permite un mayor aprendizaje y optimización de las campañas, aunque es cierto que generalmente debemos acudir a datos de terceros para alcanzar mayores audiencias.
+Ser el propietario de los datos nos permite un mayor aprendizaje y optimización de las campañas, aunque es cierto que generalmente debemos acudir a los datos de terceros para alcanzar mayores audiencias.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
