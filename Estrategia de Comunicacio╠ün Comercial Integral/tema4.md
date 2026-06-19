@@ -6,11 +6,11 @@ pandoc-filter: styles.lua
 Tema 4
 :::
 
-::: {custom-style="TtuloTema"}
+::: {custom-style="TítuloTema"}
 Publicidad
 :::
 
-::: {custom-style="TtuloAsignatura"}
+::: {custom-style="TítuloAsignatura"}
 Estrategia de Comunicación Comercial Integral
 :::
 
@@ -82,7 +82,7 @@ Estrategia de Comunicación Comercial Integral
 []{#_Toc122353840 .anchor}Ideas clave
 :::
 
-::: {custom-style="Titulo Apartado 1"}
+::: {custom-style="Título Apartado 1"}
 []{#_Toc99719436 .anchor}4.1. Introducción y objetivos
 :::
 
@@ -104,7 +104,7 @@ Analizar las características de diferentes herramientas de publicidad convencio
 Estudiar los métodos existentes para valorar la eficacia de la publicidad.
 :::
 
-::: {custom-style="Titulo Apartado 1"}
+::: {custom-style="Título Apartado 1"}
 []{#_Toc459888456 .anchor}4.2. La publicidad: definición y objetivos
 :::
 
@@ -134,7 +134,7 @@ En la actualidad, los medios publicitarios convencionales están siendo superado
 Televisión
 :::
 
-La televisión ha sido el medio audiovisual por excelencia para informar, persuadir o recordar el valor de un producto u organización a sus públicos objetivos, utilizando sonidos, colores e imágenes en movimiento. Debido a su alta tasa de penetración en todos los hogares y bajo coste por impacto, es el medio más utilizado por las grandes organizaciones para enviar información a un gran número de consumidores heterogéneos. La televisión utiliza como soportes publicitarios las cadenas públicas o privadas, (por ejemplo, Antena 3 TV), autonómicas (por ejemplo, CMM Castilla-La Mancha), locales (ImásTV) o de pago (Movistar + o Vodafone TV).
+La televisión ha sido el medio audiovisual por excelencia para informar, persuadir o recordar el valor de un producto u organización a sus públicos objetivos, utilizando sonidos, colores e imágenes en movimiento. Debido a su alta tasa de penetración en todos los hogares y bajo coste por impacto, es el medio más utilizado por las grandes organizaciones para enviar información a un gran número de consumidores heterogéneos. La televisión utiliza como soportes publicitarios las cadenas públicas o privadas, (por ejemplo, Antena 3 TV), autonómicas (por ejemplo, CMM Castilla-La Mancha), locales (Imás TV) o de pago (Movistar+ o Vodafone TV).
 
 ::: {custom-style="Cuadro enlace"}
 Sabías que…
@@ -144,7 +144,7 @@ Sabías que…
 La televisión es el medio publicitario tradicional más consumido en España, con un uso de aproximadamente 118 minutos al día, seguido por Internet y la radio.
 :::
 
-Dentro de estos soportes, se emplean variadas formas publicitarias para enviar el mensaje, tanto convencionales como no convencionales. La forma publicitaria convencional más utilizada es el **spot publicitario**. Entre las formas de comunicación no convencionales destacan los **patrocinios televisivos** y el ***product placement***, que consiste en la colocación de marcas en programas de televisión. Este método publicitario no convencional, utilizado en televisión, es más eficaz cuando los espectadores se sienten más conectados con el programa de televisión, es decir, se identifican con los personajes o el tema de programa.
+Dentro de estos soportes, se emplean variadas formas publicitarias para enviar el mensaje, tanto convencionales como no convencionales. La forma publicitaria convencional más utilizada es el **spot publicitario**. Entre las formas de comunicación no convencionales destacan los **patrocinios televisivos** y el ***product placement***, que consiste en la colocación de marcas en programas de televisión. Este método publicitario no convencional, utilizado en televisión, es más eficaz cuando los espectadores se sienten más conectados con el programa de televisión, es decir, se identifican con los personajes o el tema del programa.
 
 ::: {custom-style="Cuadro enlace"}
 Te puede interesar…
@@ -350,7 +350,7 @@ Internet ha permitido que la prensa escrita se transforme en prensa digital con 
 Publicidad exterior
 :::
 
-La publicidad exterior es aquella publicidad que se encuentra en espacios abiertos, fuera de establecimientos y edificios, e incluye una gran variedad de formatos alternativos de publicidad que pueda captar la atención del público objetivo. Entre los soportes publicitarios más frecuentes se encuentran las vallas publicitarias, las marquesinas en las paradas de autobuses, las cabinas telefónicas, la publicidad en medios de transporte y los monopostes, entre otros.
+La publicidad exterior es aquella publicidad que se encuentra en espacios abiertos, fuera de establecimientos y edificios, e incluye una gran variedad de formatos alternativos de publicidad que pueden captar la atención del público objetivo. Entre los soportes publicitarios más frecuentes se encuentran las vallas publicitarias, las marquesinas en las paradas de autobuses, las cabinas telefónicas, la publicidad en medios de transporte y los monopostes, entre otros.
 
 Una de las principales razones del éxito de la publicidad exterior es su capacidad de seguir innovando a través de la tecnología. Las vallas publicitarias pueden utilizar extensiones tridimensionales para atraer la atención de los consumidores. Además, la digitalización de los mensajes permite que más organizaciones participen en una misma valla publicitaria, ya que los mensajes se pueden cambiar rápida y frecuentemente. Asimismo, el desarrollo tecnológico permite que la publicidad exterior aparezca en lugares que antes no estaban disponibles.
 
@@ -406,15 +406,15 @@ Sin embargo, la publicidad exterior también presenta una serie de **inconvenien
 **Problemas de medición**. Uno de los problemas más difíciles de la publicidad exterior viene dado por la dificultad en definir el alcance de medición y de la frecuencia de visualización, entre otros factores.
 :::
 
-**Problemas de imagen**. En ocasiones, la publicidad exterior puede perjudicar o dañar la imagen de un lugar y causar negativas entre los consumidores.
+**Problemas de imagen**. En ocasiones, la publicidad exterior puede perjudicar o dañar la imagen de un lugar y causar opiniones negativas entre los consumidores.
 
 ::: {custom-style="Titulo Apartado 1"}
 []{#_Toc99719439 .anchor}4.4. Publicidad no convencional
 :::
 
-La aparición de Internet ha cambiado la forma en que los individuos se comunican y cómo las organizaciones establecen vínculos con sus consumidores. Cuando las grandes organizaciones comenzaron a utilizar por primera vez Internet, crearon sitios web con fines informativos y se realizaba un flujo de información unidireccional. Sin embargo, actualmente los sitios web están diseñados para logar una serie de objetivos y se han vuelto mucho más creativos. En este sentido, los sitios web permiten la comunicación de la marca, así como la realización de diversas promociones de productos y servicios con el objetivo de aumentar las ventas.
+La aparición de Internet ha cambiado la forma en que los individuos se comunican y cómo las organizaciones establecen vínculos con sus consumidores. Cuando las grandes organizaciones comenzaron a utilizar por primera vez Internet, crearon sitios web con fines informativos y se realizaba un flujo de información unidireccional. Sin embargo, actualmente los sitios web están diseñados para lograr una serie de objetivos y se han vuelto mucho más creativos. En este sentido, los sitios web permiten la comunicación de la marca, así como la realización de diversas promociones de productos y servicios con el objetivo de aumentar las ventas.
 
-Además, Internet permite la obtención de *feedback* por los aportes de los consumidores que pueden ser utilizados directamente por las organizaciones. En términos generales, Internet es un medio híbrido que permite a las organizaciones crear conciencia e interés, informar, persuadir y recordar. Los anuncios de *banner*, *display* y *comercials*, instrumentos más convencionales, son comúnmente usados por las organizaciones para cumplir estos propósitos.
+Además, Internet permite la obtención de *feedback* por los aportes de los consumidores que pueden ser utilizados directamente por las organizaciones. En términos generales, Internet es un medio híbrido que permite a las organizaciones crear conciencia e interés, informar, persuadir y recordar. Los anuncios de *banner*, *display* y *commercials*, instrumentos más convencionales, son comúnmente usados por las organizaciones para cumplir estos propósitos.
 
 Internet es también un medio de respuesta que permite al usuario comprar y vender productos a través del comercio electrónico, como Amazon. Con los medios de comunicación social, las organizaciones cada vez han perseguido otros objetivos adicionales como construir la imagen de marca y desarrollar una relación más directa e implicada con los consumidores.
 
@@ -435,7 +435,7 @@ Sabías que…
 Red Bull es un ejemplo de cómo un sitio web puede ser utilizado para generar interés. Su página web ofrece noticias, directos y vídeos con diferentes elementos de contenido y no solo información del propio producto.
 :::
 
-Asimismo, al igual que en otros medios publicitarios, Internet presenta una serie de ventajas y desventajas para la organización que pueden resumirse en la Figura 2:
+Asimismo, al igual que en otros medios publicitarios, Internet presenta una serie de ventajas y desventajas para la organización, las cuales pueden resumirse en la Figura 2:
 
 ![Interfaz de usuario gráfica, Texto
 Descripción generada automáticamente con confianza media](tema4_media/image2.jpeg){height="4.228346456692913in" width="5.708661417322834in"}
@@ -508,9 +508,9 @@ Conocer los factores que influyen en el funcionamiento.
 Establecer una estrategia y realizar las acciones.
 :::
 
-Asimismo, al realizar estrategias de SEO, es necesario **valorar elementos específicos** de la página web, como los siguientes: analizar y cuidar el contenido de la página, la calidad de la página web, incorporar palabras claves, evaluar los enlaces externos (*backlinks*), cuidar limpieza y claridad de la web, incluir texto mejor que imágenes o etiquetar las imágenes, utilizar metaetiquetas (*metatags*) y mapa del sitio (*sitemap*) e incluir referencias sociales.
+Asimismo, al realizar estrategias de SEO, es necesario **valorar elementos específicos** de la página web, como los siguientes: analizar y cuidar el contenido de la página, la calidad de la página web, incorporar palabras clave, evaluar los enlaces externos (*backlinks*), cuidar limpieza y claridad de la web, incluir texto mejor que imágenes o etiquetar las imágenes, utilizar metaetiquetas (*metatags*) y mapa del sitio (*sitemap*) e incluir referencias sociales.
 
-Las organizaciones también intentan llegar a los consumidores a través de búsquedas no orgánicas o pagadas como la publicidad de pago por clic. El objetivo del **SEM** (por sus siglas en inglés *Search Engine Marketing*) consiste en identificar y analizar las palabras claves y los términos más buscados por los usuarios, planificar y ejecutar campañas publicitarias, así como realizar una evaluación de los resultados. Google Adwords (Google Ads) es el programa que utiliza Google para establecer la publicidad de la organización en esas primeras posiciones de su buscador.
+Las organizaciones también intentan llegar a los consumidores a través de búsquedas no orgánicas o pagadas como la publicidad de pago por clic. El objetivo del **SEM** (por sus siglas en inglés *Search Engine Marketing*) consiste en identificar y analizar las palabras clave y los términos más buscados por los usuarios, planificar y ejecutar campañas publicitarias, así como realizar una evaluación de los resultados. Google Adwords (Google Ads) es el programa que utiliza Google para establecer la publicidad de la organización en esas primeras posiciones de su buscador.
 
 ::: {custom-style="Cuadro enlace"}
 Te puede interesar…
@@ -547,7 +547,7 @@ En los últimos años, las redes sociales se han convertido en una gran oportuni
 :::
 
 ::: {custom-style="Ejemplos"}
-A través de las redes sociales, las organizaciones también tienen la posibilidad de realizar comunicación bidireccional y obtener un *feedback* por parte de los consumidores, algo que es difícil de conseguir en medios de publicidad convencional como la televisión o la radio. Gracias a esta comunicación bidireccional, las organizaciones pueden solucionar problemas directamente con los consumidores, ofrecerles información directa y obtener comentarios para posibles mejoras y modificaciones en sus productos o servicios. Esta relación directa entre organización y consumidor pueden tener como resultado un aumento de la lealtad del consumidor hacia la organización.
+A través de las redes sociales, las organizaciones también tienen la posibilidad de realizar comunicación bidireccional y obtener un *feedback* por parte de los consumidores, algo que es difícil de conseguir en medios de publicidad convencional como la televisión o la radio. Gracias a esta comunicación bidireccional, las organizaciones pueden solucionar problemas directamente con los consumidores, ofrecerles información directa y obtener comentarios para posibles mejoras y modificaciones en sus productos o servicios. Esta relación directa entre organización y consumidor puede tener como resultado un aumento de la lealtad del consumidor hacia la organización.
 :::
 
 ::: {custom-style="Ejemplos"}
@@ -639,7 +639,7 @@ How to create a social media promotion strategy
 Crystal King. (3 de junio de 2020). *How to create a social media promotion strategy* \[Vídeo\]. YouTube. [[https://www.youtube.com/watch?v=Gg-E-NJ10zc]{.hyperlink custom-style="Hyperlink"}](https://www.youtube.com/watch?v=Gg-E-NJ10zc)
 :::
 
-Crystal King, profesora de social media en Hubspot Academy, señala la importancia que las redes sociales están alcanzado en las estrategias de las organizaciones. Asimismo, este recurso expone la importancia del uso de redes sociales para comunicar y promocionar la empresa, así como su uso de manera complementaria con el resto de las acciones de comunicación que la empresa realiza. En términos generales, este vídeo ofrece interesantes recomendaciones de cómo crear un plan que aproveche las tecnologías sociales y digitales para ayudar a fidelizar y a atraer nuevos clientes a la empresa.
+Crystal King, profesora de social media en Hubspot Academy, señala la importancia que las redes sociales están alcanzando en las estrategias de las organizaciones. Asimismo, este recurso expone la importancia del uso de redes sociales para comunicar y promocionar la empresa, así como su uso de manera complementaria con el resto de las acciones de comunicación que la empresa realiza. En términos generales, este vídeo ofrece interesantes recomendaciones de cómo crear un plan que aproveche las tecnologías sociales y digitales para ayudar a fidelizar y a atraer nuevos clientes a la empresa.
 
 ```{=openxml}
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
@@ -678,7 +678,7 @@ Si la empresa Red Bull solo quiere emplear formas publicitarias no convencionale
 > D. Un spot en televisión.
 
 ::: {custom-style="Feedback"}
-La cuña, el encarte y el spot son formas publicitarias convencionales. Un patrocinio televisivo es una forma publicitaria no convencional utilizada en televisión. 
+El patrocinio televisivo, al igual que la cuña, el encarte y el spot, son formas publicitarias convencionales. Un patrocinio televisivo es una forma publicitaria no convencional utilizada en televisión. 
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -690,7 +690,7 @@ Un patrocinio televisivo consiste en la colocación de marcas en programas de te
 > \_ B. Falso.
 
 ::: {custom-style="Feedback"}
-La afirmación es falsa porque, la colocación de marcas en programas de televisión se denomina *product placement[.]{custom-style="normaltextrun"}*
+La afirmación es falsa porque la colocación de marcas en programas de televisión se denomina *product placement[.]{custom-style="normaltextrun"}*
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -706,7 +706,7 @@ La afirmación es falsa porque, la colocación de marcas en programas de televis
 > D. Ofrece a las organizaciones una variedad de oportunidades de CCI.
 
 ::: {custom-style="Feedback"}
-Un inconveniente de la radio es el alto nivel de fraccionamiento de la audiencia debido al gran número de emisoras.
+Un inconveniente de la radio es el alto nivel de fragmentación de la audiencia debido al gran número de emisoras.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -738,7 +738,7 @@ La afirmación es verdadera. La digitalización de los mensajes permite que más
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-¿Cuál de los siguientes objetivos no se corresponden con Internet como medio de comunicación?
+¿Cuál de los siguientes objetivos no se corresponde con Internet como medio de comunicación?
 :::
 
 > A. Crear imagen de marca.
@@ -786,7 +786,7 @@ La respuesta correcta es la opción B.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-En términos de venta ¿cuál de las siguientes medidas para valorar la eficacia publicitaria pueden utilizarse para medir los efectos de una campaña publicitaria después de realizarla?
+En términos de venta, ¿cuál de las siguientes medidas para valorar la eficacia publicitaria pueden utilizarse para medir los efectos de una campaña publicitaria después de realizarla?
 :::
 
 > A. Las consultas, las ventas y el reconocimiento.
@@ -798,5 +798,5 @@ En términos de venta ¿cuál de las siguientes medidas para valorar la eficacia
 > \_ D. El recuerdo, el reconocimiento y las ventas.
 
 ::: {custom-style="Feedback"}
-Para los objetivos de la campaña indicados en términos de ventas, las organizaciones pueden determinar el cambio en las ventas o en la cuota de mercado atribuible a la campaña. Además, las organizaciones evalúan los anuncios de acuerdo a la memoria del consumidor que incluyen factores como el reconocimiento y el recuerdo.
+Para los objetivos de la campaña indicados en términos de ventas, las organizaciones pueden determinar el cambio en las ventas o en la cuota de mercado atribuible a la campaña. Además, las organizaciones evalúan los anuncios de acuerdo con la memoria del consumidor que incluyen factores como el reconocimiento y el recuerdo.
 :::
