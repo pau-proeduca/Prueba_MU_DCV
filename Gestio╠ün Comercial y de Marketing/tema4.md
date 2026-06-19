@@ -112,7 +112,7 @@ Por último, una tercera perspectiva en el estudio de las características del c
 
 Por una parte, el estudio del **comportamiento de compra del consumidor final** ha sido objeto de interés para numerosos investigadores con el fin de establecer recomendaciones que puedan ayudar a las empresas a definir sus acciones comerciales y de marketing. De esta forma, se puede observar que el desarrollo de enfoques basados en aspectos psicosociológicos son los que han predominado, utilizando variables como la satisfacción de las necesidades.
 
-Por ello, las empresas tienen que realizar un esfuerzo para conocer el comportamiento (necesidades y preferencias), así como el valor que esperan obtener tras la compra de un producto o servicio cuando persiguen aprovechar oportunidades de mercado y obtener un beneficio (ver la siguiente figura). De esta forma, se puede definir el comportamiento del consumidor de la siguiente forma (Esteban-Talaya y Mondéjar-Jiménez, 2017 y Kotler y Armstrong, 2018): comportamiento humano que, mediante un proceso racional o irracional, selecciona, compra y usa productos o servicios para la satisfacción de sus necesidades y deseos.
+Por ello, las empresas tienen que realizar un esfuerzo para conocer el comportamiento (necesidades y preferencias), así como el valor que esperan obtener tras la compra de un producto o servicio cuando persiguen aprovechar oportunidades de mercado y obtener un beneficio (ver la siguiente figura). De esta forma, se puede definir el comportamiento del consumidor de la siguiente manera (Esteban-Talaya y Mondéjar-Jiménez, 2017 y Kotler y Armstrong, 2018): comportamiento humano que, mediante un proceso racional o irracional, selecciona, compra y usa productos o servicios para la satisfacción de sus necesidades y deseos.
 
 ![Diagrama
 Descripción generada automáticamente con confianza baja](tema4_media/image1.jpg){height="3.04in" width="5.706666666666667in"}
@@ -230,7 +230,7 @@ Las principales características que diferencian ambos mercados respecto al tipo
 []{#_Toc126742777 .anchor}4.3. Proceso de decisión de compra
 :::
 
-Es necesario conocer qué variables intervienen en el proceso de decisión de compra y qué interrelaciones se producen para lograr la respuesta del consumidor y para optimizar el proceso de compra dentro de las organizaciones. Por ello, en este apartado se desarrollan brevemente las etapas que configuran el proceso de decisión de compra y comportamiento del consumidor final y las etapas del proceso de decisión de compra organizacional (Esteban-Talaya y Mondéjar-Jiménez, 2017 y Kotler y Armstrong, 2018).
+Es necesario conocer qué variables intervienen en el proceso de decisión de compra y qué interrelaciones se producen para lograr la respuesta del consumidor y para optimizar el proceso de compra dentro de las organizaciones. Por ello, en este apartado se desarrollan brevemente las etapas que configuran el proceso de decisión de compra y el comportamiento del consumidor final, y las etapas del proceso de decisión de compra organizacional (Esteban-Talaya y Mondéjar-Jiménez, 2017, y Kotler y Armstrong, 2018).
 
 ::: {custom-style="Título Apartado 2"}
 El proceso de decisión de compra del consumidor final
@@ -274,7 +274,7 @@ Economía y Desarrollo. (9 de enero de 2016). *Elasticidad de la demanda \| Cap.
 Tipos de decisión de compra
 :::
 
-En el proceso de decisión de compra se pueden dar tres posibles decisiones en función del grado de conocimiento sobre el producto, servicio o marca, que influyen sobre las etapas del proceso (Esteban-Talaya y Mondéjar-Jiménez, 2017). Ver la siguiente tabla.
+En el proceso de decisión de compra, se pueden dar tres posibles decisiones en función del grado de conocimiento sobre el producto, servicio o marca, que influyen sobre las etapas del proceso (Esteban-Talaya y Mondéjar-Jiménez, 2017). Ver la siguiente tabla.
 
 ![Tabla
 Descripción generada automáticamente](tema4_media/image2.jpg){height="2.2in" width="5.706666666666667in"}
@@ -299,7 +299,7 @@ Tabla 1. Etapas del proceso de decisión según las situaciones de compra. Fuent
 El proceso de decisión de compra organizacional
 :::
 
-El proceso de decisión de compra organizacional incluye un proceso en varias etapas que va desde el reconocimiento de la necesidad hasta la evaluación del desempeño y la revisión de la compra, adquiriendo especial relevancia la selección de proveedores (Johnston y Marshall, 2016; Kotler y Armstrong, 2018).
+El proceso de decisión de compra organizacional incluye un proceso en varias etapas que va desde el reconocimiento de la necesidad hasta la evaluación del desempeño y la revisión de la compra. Adquiere especial relevancia la selección de proveedores (Johnston y Marshall, 2016; Kotler y Armstrong, 2018).
 
 Existen diferencias en el proceso según el tipo de compra, ya que, en algunas ocasiones, como la recompra modificada, no se pasa por todas ellas. Aunque la descripción del proceso de compra organizacional se ve con detalle en la asignatura de Dirección de la Fuerza de Ventas, es importante señalar que los principales **criterios de evaluación de los proveedores** suelen ser distintos según el sector y el tipo de compra, aunque generalmente se clasifican en función de cuatro criterios: técnicos, financieros, organizativos y operativos (Esteban-Talaya y Mondéjar-Jiménez, 2017). Ver la siguiente tabla:
 
@@ -336,7 +336,7 @@ Creando sus propios sitios de compra de empresas.
 Desarrollando vínculos en la extranet con proveedores clave.
 :::
 
-Las compras organizacionales a través de Internet permiten **ventajas** como una mayor eficiencia para las empresas compradoras y vendedoras reduciendo el tiempo entre el pedido y la entrega; permiten un mejor seguimiento del pedido; eliminan la documentación asociada a los procedimientos tradicionales de compra; y hacen que las empresas se centren en cuestiones más estratégicas. Sin embargo, este tipo de compras también plantea una serie de **problemas** como el deterioro de las relaciones entre clientes y proveedores; o dificultades con la seguridad en las transacciones bancarias.
+Las compras organizacionales a través de Internet permiten **ventajas** como una mayor eficiencia para las empresas compradoras y vendedoras, reduciendo el tiempo entre el pedido y la entrega; permiten un mejor seguimiento del pedido; eliminan la documentación asociada a los procedimientos tradicionales de compra, y hacen que las empresas se centren en cuestiones más estratégicas. Sin embargo, este tipo de compras también plantea una serie de **problemas** como el deterioro de las relaciones entre clientes y proveedores; o dificultades con la seguridad en las transacciones bancarias.
 
 ::: {custom-style="Titulo Apartado 1"}
 []{#_Toc68866942 .anchor}4.4. Factores del proceso de decisión de compra
@@ -364,7 +364,7 @@ Figura 2. Factores que influyen en el comportamiento del consumidor. Fuente: Ada
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Factores psicológicos**: el comportamiento de compra está influido por cuatro factores psicológicos principales: motivación, percepción, aprendizaje, y creencias y actitudes. Por ejemplo, el impulso de una persona por la autorrealización podría motivarlo a comprar una cámara.
+**Factores psicológicos**: el comportamiento de compra está influido por cuatro factores psicológicos principales: motivación, percepción, aprendizaje y creencias y actitudes. Por ejemplo, el impulso de una persona por la autorrealización podría motivarlo a comprar una cámara.
 :::
 
 En el **modelo de compra organizacional** influyen una serie de factores y estímulos que afectan a la organización compradora y generan respuestas del comprador. Para diseñar estrategias comerciales y de marketing adecuadas, los profesionales de los departamentos comerciales y de marketing deben comprender lo que sucede dentro de la empresa y los factores que influyen en la decisión.
@@ -604,7 +604,7 @@ La respuesta correcta es la C ya que en ambos mercados las personas asumen roles
 El vendedor de las compras organizacionales normalmente trata:
 :::
 
-> \_ A. Un número mucho menor de compradores que el vendedor de las compras finales.
+> \_ A. Un número mucho menor de compradores que el vendedor de las compras de consumo finales.
 >
 > B. Compradores mucho más numerosos, pero mucho más pequeños que el vendedor de las compras finales.
 >
@@ -620,7 +620,7 @@ Tal y como se establece en la estructura y demanda del mercado (páginas 7-8), e
 En los mercados organizacionales con demanda inelástica:
 :::
 
-> \_ A. La demanda total de productos no se ve muy afectada por las variaciones de precios.
+> \_ A. La demanda total de productos no se ve muy afectada por las variaciones en los precios.
 >
 > B. Los compradores son muy sensibles a los cambios de precios.
 >
@@ -636,7 +636,7 @@ Las compras entre empresas suelen presentar una demanda más inelástica al prec
 ¿Cuál de lo siguiente es más probable que sea cierto acerca de una recompra directa?
 :::
 
-> A. Se producto solo cuando un comprador quiere determinar y obtener mejor oferta en el mercado.
+> A. Se produce solo cuando un comprador quiere determinar y obtener una mejor oferta en el mercado.
 >
 > B. Es más compleja que una compra nueva.
 >
