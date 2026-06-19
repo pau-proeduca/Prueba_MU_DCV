@@ -82,7 +82,7 @@ Estrategia de Comunicación Comercial Integral
 []{#_Toc597180 .anchor}6.1. Introducción y objetivos
 :::
 
-Aunque la publicidad y las promociones de ventas pueden contribuir positivamente a las organizaciones en sus estrategias de comunicación, actualmente las empresas buscan una relación más directa y cercana que es difícil de conseguir solo con el uso de publicidad en medios masivos. Además, la transformación tecnológica ha sacado la versión más proactiva del consumidor, que busca empresas o productos sin esperar que lleguen él. Así, a través de Internet y los diferentes dispositivos móviles disponibles, las organizaciones pueden utilizar técnicas de marketing directo que permiten conseguir una respuesta directa de los consumidores, así como fortalecer las relaciones a largo plazo con ellos.
+Aunque la publicidad y las promociones de ventas pueden contribuir positivamente a las organizaciones en sus estrategias de comunicación, actualmente las empresas buscan una relación más directa y cercana que es difícil de conseguir solo con el uso de publicidad en medios masivos. Además, la transformación tecnológica ha sacado la versión más proactiva del consumidor, que busca empresas o productos sin esperar a que lleguen ellos. Así, a través de Internet y los diferentes dispositivos móviles disponibles, las organizaciones pueden utilizar técnicas de marketing directo que permiten conseguir una respuesta directa de los consumidores, así como fortalecer las relaciones a largo plazo con ellos.
 
 Sin embargo, el marketing directo es una herramienta de comunicación que lleva utilizándose muchos años a través de medios tradicionales como el correo, la televisión o el teléfono. Muchas de estas formas siguen teniendo una gran importancia para la comunicación directa de las organizaciones con los consumidores. Por este motivo, este tema tiene la finalidad de exponer la importancia del marketing directo para las organizaciones, principalmente atribuida por su respuesta directa y capacidad para generar ventas directas, describiendo las herramientas más utilizadas para ello.
 
@@ -127,7 +127,7 @@ Sabías que…
 :::
 
 ::: {custom-style="Cuadro enlace"}
-American Expresss utiliza su base de datos para encontrar formas de atender las necesidades de sus clientes a largo plazo, con el objetivo de crear una cartera de clientes leales.
+American Express utiliza su base de datos para encontrar formas de atender las necesidades de sus clientes a largo plazo, con el objetivo de crear una cartera de clientes leales.
 :::
 
 ::: {custom-style="Cuadro enlace"}
