@@ -86,9 +86,9 @@ Estrategia de Comunicación Comercial Integral
 []{#_Toc628564 .anchor}9.1. Introducción y objetivos
 :::
 
-Una vez estudiado el concepto de CCI, el proceso de comunicación de la organización y cada una de las herramientas que forman el mix de la comunicación es necesario analizar y estudiar exhaustivamente las pautas y características que implica la realización de un plan de CCI para la organización.
+Una vez estudiado el concepto de CCI, el proceso de comunicación de la organización y cada una de las herramientas que forman el mix de la comunicación, es necesario analizar y estudiar exhaustivamente las pautas y características que implica la realización de un plan de CCI para la organización.
 
-Un plan de CCI implica, principalmente, la necesidad de implantar las herramientas de comunicación que la organización utilizará para conseguir sus objetivos específicos de comunicación, de manera conjunta y coherente para aumentar su efectividad. Es decir, la CCI implica que la organización transmita la misma idea y el mismo mensaje, independientemente de la herramienta de comunicación que utilice para ello. Aunque cada instrumento de comunicación tiene sus propios objetivos, es necesario que trabajen de manera coordinada para establecer una imagen positiva y fuerte de la organización en la mente del consumidor. Para ello, es preciso utilizar una estrategia creativa que sea coherente con los objetivos de comunicación propuestos, así como realizar una adecuada ejecución del mensaje de comunicación para cumplir dichos objetivos.
+Un plan de CCI implica, principalmente, la necesidad de implantar las herramientas de comunicación que la organización utilizará para conseguir sus objetivos específicos de comunicación; de manera conjunta y coherente para aumentar su efectividad. Es decir, la CCI implica que la organización transmita la misma idea y el mismo mensaje, independientemente de la herramienta de comunicación que utilice para ello. Aunque cada instrumento de comunicación tiene sus propios objetivos, es necesario que trabajen de manera coordinada para establecer una imagen positiva y fuerte de la organización en la mente del consumidor. Para ello, es preciso utilizar una estrategia creativa que sea coherente con los objetivos de comunicación propuestos, así como realizar una adecuada ejecución del mensaje de comunicación para cumplir dichos objetivos.
 
 Los objetivos de aprendizaje de este tema son los siguientes:
 
@@ -164,9 +164,9 @@ Presupuesto.
 Control y evaluación.
 :::
 
-Además, para conseguir la efectividad del plan de CCI es necesario que también estén coordinados todos los participantes en él. Es preciso que exista una coordinación desde dentro de la organización, dentro de la agencia encargada de las campañas de comunicación y entre ambas. Cualquier otra parte involucrada en la realización del plan de CCI, como organizaciones de relaciones públicas o promoción de ventas, especialistas en investigación u otras organizaciones, también tiene que ser informada de los objetivos que espera conseguir la organización a través de su plan de CCI. De este modo, puede establecerse una base común entre todos los implicados en el plan, evitar conflictos entre las partes y compartir sinergias entre los distintos grupos.
+Además, para conseguir la efectividad del plan de CCI, es necesario que también estén coordinados todos los participantes en él. Es preciso que exista una coordinación desde dentro de la organización, dentro de la agencia encargada de las campañas de comunicación y entre ambas. Cualquier otra parte involucrada en la realización del plan de CCI, como organizaciones de relaciones públicas o promoción de ventas, especialistas en investigación u otras organizaciones, también tiene que ser informada de los objetivos que espera conseguir la organización a través de su plan de CCI. De este modo, puede establecerse una base común entre todos los implicados en el plan, evitar conflictos entre las partes y compartir sinergias entre los distintos grupos.
 
-Al elaborar un plan de CCI, es necesario que la organización realice una planificación del programa. En este sentido, los objetivos específicos de comunicación guían el desarrollo del plan de CCI. Para establecer un plan de CCI eficaz y eficiente, **todas las fases de la estrategia de comunicación de una organización tienen que basarse en los objetivos establecidos**, incluyendo el presupuesto, la estrategia de creatividad, las decisiones de los medios de comunicación, así como los programas de apoyo de las diferentes herramientas de comunicación.
+Al elaborar un plan de CCI, es necesario que la organización realice una planificación del programa,. En este sentido, los objetivos específicos de comunicación guían el desarrollo del plan de CCI. Para establecer un plan de CCI eficaz y eficiente, **todas las fases de la estrategia de comunicación de una organización tienen que basarse en los objetivos establecidos**, incluyendo el presupuesto, la estrategia de creatividad, las decisiones de los medios de comunicación, así como los programas de apoyo de las diferentes herramientas de comunicación.
 
 Los objetivos de comunicación propuestos también pueden ser una guía útil para la toma de decisiones. Al realizar la planificación de un plan de CCI, la organización a menudo se enfrenta a una serie de opciones estratégicas y tácticas en términos de elección de opciones creativas, selección de medios de comunicación y distribución del presupuesto entre los diversos elementos del mix de la comunicación. En este sentido, las decisiones deben tomarse en función de la adecuación de una estrategia concreta a los objetivos de comunicación de la organización.
 
@@ -177,15 +177,15 @@ Una razón importante para establecer los **objetivos específicos de comunicaci
 :::
 
 ::: {custom-style="Ejemplos"}
-Un plan de CCI extrae todos los elementos del mix de la comunicación. Habitualmente, el plan de comunicación se basa en estrategias claras que ayudan a las organizaciones a alcanzar sus metas y objetivos. Para ello, es necesario que las diferentes herramientas de comunicación transmitan un mensaje unificado y coherente con los objetivos propuestos por la organización. Por lo tanto, las organizaciones se enfrentan a decisiones importantes con respecto a la planificación, organización, implementación y control de su plan de CCI. En este sentido, es preciso que coordinen las diversas actividades de comunicación en un plan de comunicación establecido y organizado. De este modo, las organizaciones tienen que asignar los recursos de financieros que se destinarán a cada herramienta de comunicación y coordinar sus gastos para que todos los puntos de contacto reciban mensajes consistentes.
+Un plan de CCI extrae todos los elementos del mix de la comunicación. Habitualmente, el plan de comunicación se basa en estrategias claras que ayudan a las organizaciones a alcanzar sus metas y objetivos. Para ello, es necesario que las diferentes herramientas de comunicación transmitan un mensaje unificado y coherente con los objetivos que la organización propone. Por lo tanto, las organizaciones se enfrentan a decisiones importantes con respecto a la planificación, organización, implementación y control de su plan de CCI. En este sentido, es preciso que coordinen las diversas actividades de comunicación en un plan de comunicación establecido y organizado. De este modo, las organizaciones tienen que asignar los recursos de financieros que se destinarán a cada herramienta de comunicación y coordinar sus gastos para que todos los puntos de contacto reciban mensajes consistentes.
 :::
 
 ::: {custom-style="Ejemplos"}
-Las actividades de CCI se planificarán de acuerdo con el tiempo en que la organización espera alcanzar todos o algunos de sus objetivos de comunicación. Además, es preciso que las organizaciones también se aseguren de que cada una de sus actividades de comunicación represente realmente sus productos o servicios, de manera coherente. De no ser así, la organización puede confundir a los consumidores y perjudicar su imagen. Así, la organización puede evitar estas incoherencias revisando periódicamente su plan de CCI.
+Las actividades de CCI se planificarán de acuerdo con el tiempo en el que la organización espera alcanzar todos o algunos de sus objetivos de comunicación. Además, es preciso que las organizaciones también se aseguren de que cada una de sus actividades de comunicación represente realmente sus productos o servicios, de manera coherente. De no ser así, la organización puede confundir a los consumidores y perjudicar su imagen. Así, la organización puede evitar estas incoherencias revisando periódicamente su plan de CCI.
 :::
 
 ::: {custom-style="Ejemplos"}
-La realización de un plan de CCI coherente se ha vuelto cada vez una actividad más compleja debido al número de opciones, variaciones y combinaciones que la organización puede considerar. Por ejemplo, un anuncio de televisión es estrictamente un mensaje unidireccional, que puede crear conciencia y ofrecer información sobre las características y beneficios del producto. La venta personal, implica una relación bidireccional donde los vendedores pueden describir las características y atributos de sus productos o servicios. Al mismo tiempo, los consumidores pueden solicitar información más específica de los productos. Los vendedores y los consumidores potenciales pueden negociar y pueden concluir con la venta. Por lo tanto, los métodos de comunicación bidireccional son eficaces para obtener la venta del producto. De manera similar, el marketing directo y las comunicaciones interactivas mediante los medios sociales ofrecen algunas de las ventajas de las comunicaciones bidireccionales.
+La realización de un plan de CCI coherente se ha vuelto cada vez más una actividad compleja debido al número de opciones, variaciones y combinaciones que la organización puede considerar. Por ejemplo, un anuncio de televisión es estrictamente un mensaje unidireccional, que puede crear conciencia y ofrecer información sobre las características y beneficios del producto. La venta personal, implica una relación bidireccional donde los vendedores pueden describir las características y atributos de sus productos o servicios. Al mismo tiempo, los consumidores pueden solicitar información más específica de los productos. Los vendedores y los consumidores potenciales pueden negociar y pueden concluir con la venta. Por lo tanto, los métodos de comunicación bidireccional son eficaces para obtener la venta del producto. De manera similar, el marketing directo y las comunicaciones interactivas mediante los medios sociales ofrecen algunas de las ventajas de las comunicaciones bidireccionales.
 :::
 
 ::: {custom-style="Ejemplos"}
@@ -307,7 +307,7 @@ Doritos participa anualmente en la emisión de comerciales para la Super Bowl, d
 :::
 
 ::: {custom-style="Cuadro enlace"}
-Accede al comercial de Doritos para la Super Bowl de 2024 través del aula virtual o desde la siguiente dirección web: [[https://www.youtube.com/watch?v=V3Y6tW7MoR8]{.hyperlink custom-style="Hyperlink"}](https://www.youtube.com/watch?v=V3Y6tW7MoR8)
+Accede al comercial de Doritos para la Super Bowl de 2024 a través del aula virtual o desde la siguiente dirección web: [[https://www.youtube.com/watch?v=V3Y6tW7MoR8]{.hyperlink custom-style="Hyperlink"}](https://www.youtube.com/watch?v=V3Y6tW7MoR8)
 :::
 
 ::: {custom-style="Título Apartado 2"}
@@ -334,7 +334,7 @@ Como se ha comentado, implantar un plan de CCI conlleva **unificar el mensaje** 
 []{#_Toc628568 .anchor}9.5. Ejecución y evaluación del plan de comunicación comercial integral
 :::
 
-Una vez establecidos los objetivos de comunicación y expuesta la planificación y el desarrollo del programa de CCI, es necesario proceder a la ejecución y evaluación del plan de CCI.
+Una vez establecidos los objetivos de comunicación y expuestos la planificación y el desarrollo del programa de CCI, es necesario proceder a la ejecución y evaluación del plan de CCI.
 
 Así, en primer lugar, se describe cómo las organizaciones pueden proceder a la ejecución del plan de CCI. **La ejecución creativa es la forma en que se presenta un mensaje publicitario**. Del mismo modo que es importante que un mensaje tenga un atractivo o significatividad, la forma en que se ejecuta el mensaje que la organización quiere transmitir también es importante. Al ejecutar un mensaje, la organización puede optar por numerosas vías (Belch y Belch, 2024) (véase la Figura 2):
 
@@ -432,19 +432,19 @@ Las organizaciones pueden utilizar diversos criterios para evaluar el enfoque cr
 []{#_Toc628569 .anchor}9.6. Referencias bibliográficas
 :::
 
-Alard, J. y Monfort, A. (2017). *Plan de Comunicación On y Off en la Práctica.* Madrid: ESIC.
+Alard, J. y Monfort, A., (2017). *Plan de Comunicación On y Off en la Práctica.* Madrid: ESIC.
 
-Ang, L. (2021). *Principles of integrated marketing communications.* Cambridge University Press.
+Ang, L., (2021). *Principles of integrated marketing communications.* Cambridge University Press.
 
-Belch, G. y Belch, M. (2024). *Advertising and Promotion: An Integrated Marketing Communications Perspective.* McGraw-Hill (Thirteenth Edition).
+Belch, G. y Belch, M., (2024). *Advertising and Promotion: An Integrated Marketing Communications Perspective.* McGraw-Hill (Thirteenth Edition).
 
-Belch, G., Belch, M., Kerr, G., Waller, D. y Powell, I. (2019). *Advertising: An integrated marketing communication perspective*. South Melbourne, Victoria Australia: McGraw-Hill Education Australia.
+Belch, G., Belch, M., Kerr, G., Waller, D. y Powell, I., (2019). *Advertising: An integrated marketing communication perspective*. South Melbourne, Victoria Australia: McGraw-Hill Education Australia.
 
-Kitchen, P. J., & Tourky, M. E. (2022). *Integrated marketing communications: A global brand-driven approach (2a ed.).* Switzerland: Springer Nature.
+Kitchen, P. J., & Tourky, M. E., (2022). *Integrated marketing communications: A global brand-driven approach (2a ed.).* Switzerland: Springer Nature.
 
-Percy, L. (2018). *Strategic Integrated Marketing Communications*. New York: Routledge.
+Percy, L., (2018). *Strategic Integrated Marketing Communications*. New York: Routledge.
 
-Young, J. W. (2011). *A Technique for Producing Ideas: The Book that Demystified the Art of Creativity*. London: Thinking Ink.
+Young, J. W., (2011). *A Technique for Producing Ideas: The Book that Demystified the Art of Creativity*. London: Thinking Ink.
 
 ```{=openxml}
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
@@ -466,7 +466,7 @@ Valos, M.J., Haji Habibi, F., Casidy, R., Driesener, C.B. y Maplestone, V.L. (20
 [[https://www.researchgate.net/publication/291379047_Exploring_the_integration_of_social_media_within_integrated_marketing_communication_frameworks]{.hyperlink custom-style="Hyperlink"}](https://www.researchgate.net/publication/291379047_Exploring_the_integration_of_social_media_within_integrated_marketing_communication_frameworks)
 :::
 
-En este artículo, los autores analizan la incorporación de los medios sociales y herramientas digitales en un plan de comunicación comercial integrada (CCI) para empresas del sector servicios. Los autores de este estudio tratan de obtener respuestas a través de entrevistas en profundidad realizadas a directivos de empresas de servicios con el objetivo específico de identificar el impacto del social media en la planificación, implementación y medición de la CCI.
+En este artículo, los autores analizan la incorporación de los medios sociales y las herramientas digitales en un plan de comunicación comercial integrada (CCI) para empresas del sector servicios. Los autores de este estudio tratan de obtener respuestas a través de entrevistas en profundidad realizadas a directivos de empresas de servicios con el objetivo específico de identificar el impacto del social media en la planificación, implementación y medición de la CCI.
 
 ::: {custom-style="Cuadro enlace"}
 Accede al documento a través del aula virtual
@@ -490,7 +490,7 @@ The gap between planning and doing
 TEDx Talks (8 de enero de 2017). The gap between planning and doing \[Vídeo\]. Youtube. [[https://www.youtube.com/watch?v=AzW2iKd-ITM]{.hyperlink custom-style="Hyperlink"}](https://www.youtube.com/watch?v=AzW2iKd-ITM)
 :::
 
-Este vídeo de una presentación de una charla TEDx por Kirsten Rohde, profesora de Economía del Comportamiento en la Universidad Erasmus de Rotterdam, expone la brecha existente entre la planificación y la acción en todos los sentidos, desde hábitos diarios a desarrollos empresariales. En muchas ocasiones, los planes que se desarrollan no terminan de completarse. En este sentido, Kirsten Rohde intenta explicar cómo solucionar ese problema. Dada la importancia de la planificación y la acción en el plan de CCI, estas recomendaciones pueden resultar interesantes para todos los miembros implicados en el programa de comunicación.
+Este vídeo de una presentación de una charla TEDx por Kirsten Rohde, profesora de Economía del Comportamiento en la Universidad Erasmus de Róterdam, expone la brecha existente entre la planificación y la acción en todos los sentidos, desde hábitos diarios a desarrollos empresariales. En muchas ocasiones, los planes que se desarrollan no terminan de completarse. En este sentido, Kirsten Rohde intenta explicar cómo solucionar ese problema. Dada la importancia de la planificación y la acción en el plan de CCI, estas recomendaciones pueden resultar interesantes para todos los miembros implicados en el programa de comunicación.
 
 ```{=openxml}
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
@@ -637,7 +637,7 @@ Un formato publicitario muy utilizado es la ejecución de *slice of life*, que g
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Para evaluar la efectividad del plan de CCI, las valoraciones cuantitativas, como los resultados obtenidos mediante encuestas realizadas al consumidor, son más apropiadas que las valoraciones cualitativas, como comprobar si la estrategia creativa y el estilo de ejecución son consistentes con los objetivos de CCI establecidos por la organización.
+Para evaluar la efectividad del plan de CCI, las valoraciones cuantitativas, como los resultados obtenidos mediante encuestas realizadas a los consumidores, son más apropiadas que las valoraciones cualitativas, como comprobar si la estrategia creativa y el estilo de ejecución son consistentes con los objetivos de CCI establecidos por la organización.
 :::
 
 > A. Verdadero.
