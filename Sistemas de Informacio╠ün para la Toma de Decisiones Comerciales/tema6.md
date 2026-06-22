@@ -6,7 +6,7 @@ pandoc-filter: styles.lua
 Tema 6
 :::
 
-::: {custom-style="TtuloTema"}
+::: {custom-style="Título Tema"}
 El uso de datos para predecir ventas
 :::
 
