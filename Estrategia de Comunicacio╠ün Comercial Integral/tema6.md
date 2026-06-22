@@ -82,7 +82,7 @@ Estrategia de Comunicación Comercial Integral
 []{#_Toc597180 .anchor}6.1. Introducción y objetivos
 :::
 
-Aunque la publicidad y las promociones de ventas pueden contribuir positivamente a las organizaciones en sus estrategias de comunicación, actualmente las empresas buscan una relación más directa y cercana que es difícil de conseguir solo con el uso de publicidad en medios masivos. Además, la transformación tecnológica ha sacado la versión más proactiva del consumidor, que busca empresas o productos sin esperar que lleguen él. Así, a través de Internet y los diferentes dispositivos móviles disponibles, las organizaciones pueden utilizar técnicas de marketing directo que permiten conseguir una respuesta directa de los consumidores, así como fortalecer las relaciones a largo plazo con ellos.
+Aunque la publicidad y las promociones de ventas pueden contribuir positivamente a las organizaciones en sus estrategias de comunicación, actualmente las empresas buscan una relación más directa y cercana que es difícil de conseguir solo con el uso de publicidad en medios masivos,. Además, la transformación tecnológica ha sacado la versión más proactiva del consumidor, que busca empresas o productos sin esperar que lleguen él. Así, a través de Internet y los diferentes dispositivos móviles disponibles, las organizaciones pueden utilizar técnicas de marketing directo que permiten conseguir una respuesta directa de los consumidores, así como fortalecer las relaciones a largo plazo con ellos.
 
 Sin embargo, el marketing directo es una herramienta de comunicación que lleva utilizándose muchos años a través de medios tradicionales como el correo, la televisión o el teléfono. Muchas de estas formas siguen teniendo una gran importancia para la comunicación directa de las organizaciones con los consumidores. Por este motivo, este tema tiene la finalidad de exponer la importancia del marketing directo para las organizaciones, principalmente atribuida por su respuesta directa y capacidad para generar ventas directas, describiendo las herramientas más utilizadas para ello.
 
@@ -127,7 +127,7 @@ Sabías que…
 :::
 
 ::: {custom-style="Cuadro enlace"}
-American Expresss utiliza su base de datos para encontrar formas de atender las necesidades de sus clientes a largo plazo, con el objetivo de crear una cartera de clientes leales.
+American Express utiliza su base de datos para encontrar formas de atender las necesidades de sus clientes a largo plazo, con el objetivo de crear una cartera de clientes leales.
 :::
 
 ::: {custom-style="Cuadro enlace"}
@@ -218,7 +218,7 @@ Forbes, (2024). Por qué el email marketing es imprescindible en las ventas y lo
 
 **Catálogos**
 
-Otro de los soportes de marketing directo que utilizan habitualmente las organizaciones son los catálogos. Normalmente, las organizaciones utilizan el correo para enviar sus catálogos, que pueden tener soporte en papel, pero también pueden ser digitales. En muchas ocasiones, se utilizan los catálogos junto con sus estrategias de ventas y de comunicación más tradicionales. Actualmente, los catálogos también están ahora disponibles en Internet y, en algunos casos, en el mismo establecimiento físico.
+Otro de los soportes de marketing directo que utilizan habitualmente las organizaciones son los catálogos. Normalmente, las organizaciones utilizan el correo para enviar sus catálogos, que pueden tener soporte en papel, pero también pueden ser digitales. En muchas ocasiones, se utilizan los catálogos junto con sus estrategias de ventas y comunicación más tradicionales. Actualmente, los catálogos también están ahora disponibles en Internet y, en algunos casos, en el mismo establecimiento físico.
 
 Cada vez son más las empresas que utilizan catálogos *online.* Con el desarrollo tecnológico ha surgido una amplia variedad de catálogos impresos que han añadido catálogos en la web y en las aplicaciones móviles. Los catálogos *online* tienen una serie de ventajas con respecto a los catálogos tradicionales en papel, por ejemplo, la eliminación de los costes de impresión y de envío por correo. Además, los catálogos *online* presentan menos problemas de espacio que los catálogos impresos en papel, así como la posibilidad de incorporar un surtido más amplio en diversos formatos de presentación. Así mismo, el uso de catálogos *online* permite a las organizaciones agregar o eliminar productos o realizar modificaciones de precio según sea necesario por los cambios del entorno y en las estrategias de la organización.
 
@@ -266,7 +266,7 @@ La teletienda es otra forma en la que las organizaciones pueden realizar marketi
 *Vending*
 :::
 
-Actualmente, los consumidores tienen la posibilidad de comprar directamente a través de numerosas máquinas expendedoras que están disponibles en una gran variedad de formatos con un horario interrumpido. Este tipo de marketing directo denominado *vending* es muy común en productos como *snacks* o bebidas. Así, en zonas concurridas y de fácil acceso, como universidades u hospitales, es muy común encontrar este tipo máquinas de *vending* donde, a cambio de la inserción de una cantidad de dinero, se obtiene el producto deseado. El objetivo del *vending* es promocionar las marcas que están disponibles en las máquinas expendedoras, además de conseguir ventas del producto.
+Actualmente, los consumidores tienen la posibilidad de comprar directamente a través de numerosas máquinas expendedoras que están disponibles en una gran variedad de formatos y con un horario interrumpido. Este tipo de marketing directo denominado *vending* es muy común en productos como *snacks* o bebidas. Así, en zonas concurridas y de fácil acceso, como universidades u hospitales, es muy común encontrar este tipo máquinas de *vending* donde, a cambio de la inserción de una cantidad de dinero, se obtiene el producto deseado. El objetivo del *vending* es promocionar las marcas que están disponibles en las máquinas expendedoras, además de conseguir ventas del producto.
 
 Aunque los tipos de productos más adecuados para este medio de marketing directo son artículos de bajo precio, como refrescos, *snacks* o café, también se dispensan otros tipos de productos más duraderos como cargadores móviles o productos de parafarmacia.
 
@@ -286,7 +286,7 @@ Samsung, C. (2023). *Marketing móvil: qué es y cómo implementarlo* \[entrada 
 Marketing directo en Internet y dispositivos móviles
 :::
 
-Actualmente, el marketing directo tradicional ha experimentado una gran transformación con el desarrollo de las tecnologías de la información y comunicación (TIC) que ha dado lugar a nuevas formas de marketing directo a través de las redes sociales y los teléfonos móviles. Grandes empresas como Amazon, Duolingo, Google o Netflix han creado todo su enfoque de comercialización alrededor del marketing directo a través de Internet.
+Actualmente, el marketing directo tradicional ha experimentado una gran transformación con el desarrollo de las tecnologías de la información y la comunicación (TIC), que ha dado lugar a nuevas formas de marketing directo a través de las redes sociales y los teléfonos móviles. Grandes empresas como Amazon, Duolingo, Google o Netflix han creado todo su enfoque de comercialización alrededor del marketing directo a través de Internet.
 
 ::: {custom-style="Cuadro enlace"}
 Te puede interesar…
@@ -379,14 +379,14 @@ Para evaluar la eficacia del marketing directo también se puede utilizar el mé
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-Otra medida comúnmente empleada para medir la efectividad es el **valor del tiempo de vida del cliente (CLV)** (Belch y Belch, 2018). Esta medida se utiliza para ayudar a las organizaciones a determinar el valor monetario asociado a una relación a largo plazo con un consumidor. Las organizaciones utilizan el método de CLV con el objetivo de centrarse más en la satisfacción y retención de sus clientes más rentables (Venkatesan, Farris y Wilcox, 2021).
+Otra medida comúnmente empleada para medir la efectividad es el **valor del tiempo de vida del cliente (CLV)** (Belch y Belch, 2018). Esta medida se utiliza para ayudar a las organizaciones a determinar el valor monetario asociado a una relación a largo plazo con un cliente. Las organizaciones utilizan el método de CLV con el objetivo de centrarse más en la satisfacción y retención de sus clientes más rentables (Venkatesan, Farris y Wilcox, 2021).
 :::
 
 ::: {custom-style="Título Apartado 2"}
 Ventajas y desventajas del marketing directo
 :::
 
-Muchos de los aspectos que favorecen el uso del marketing directo ya han sido presentadas anteriormente. A continuación, se presenta un resumen de las **ventajas** más destacables y se añaden algunas adicionales (Belch y Belch, 2024).
+Muchos de los aspectos que favorecen el uso del marketing directo ya han sido presentados anteriormente. A continuación, se presenta un resumen de las **ventajas** más destacables y se añaden algunas adicionales (Belch y Belch, 2024).
 
 ::: {custom-style="Viñeta primer nivel"}
 Alcance selectivo. El marketing directo permite a la organización llegar a un gran número de personas y reduce o elimina aquellos consumidores que no son posibles compradores, ya que solo se dirige a consumidores con mayor potencial de compra.
@@ -413,7 +413,7 @@ Personalización. Como se ha comentado anteriormente, el marketing directo permi
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-Costes. El coste absoluto del marketing directo puede ser muy alto, sin embargo, la capacidad para dirigirse específicamente al público objetivo reduce esos costes.
+Costes. El coste absoluto del marketing directo puede ser muy alto; sin embargo, la capacidad para dirigirse específicamente al público objetivo reduce esos costes.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -454,7 +454,7 @@ Belch, G. y Belch, M. (2024). *Advertising and Promotion: An Integrated Marketin
 
 Belch, G., Belch, M., Kerr, G., Waller, D. y Powell, I. (2019). *Advertising: An integrated marketing communication perspective*. South Melbourne, Victoria Australia: McGraw-Hill Education Australia.
 
-España. Real Decreto Ley 5/2018, de 27 de julio, de medidas urgentes para la adaptación del Derecho español a la normativa de la Unión Europea en materia de protección de datos. BOE, núm. 183, de 30 de julio de 2018, pp. 76249-76257. Recuperado de [[https://www.boe.es/buscar/doc.php?id=BOE-A-2018-10751]{.hyperlink custom-style="Hyperlink"}](https://www.boe.es/buscar/doc.php?id=BOE-A-2018-10751)
+España: Real Decreto Ley 5/2018, de 27 de julio, de medidas urgentes para la adaptación del derecho español a la normativa de la Unión Europea en materia de protección de datos. BOE, núm. 183, de 30 de julio de 2018, pp. 76249-76257. Recuperado de [[https://www.boe.es/buscar/doc.php?id=BOE-A-2018-10751]{.hyperlink custom-style="Hyperlink"}](https://www.boe.es/buscar/doc.php?id=BOE-A-2018-10751)
 
 Kotler, P. y Armstrong, G. (2023). Principles of Marketing. New Jersey: Pearson. 19th edition.
 
@@ -478,7 +478,7 @@ Email Marketing: Advantages, Disadvantages and Improving Techniques
 Fariborzi, E. y Zahedifard, M. (2016). Email Marketing: Advantages, Disadvantages and Improving Techniques. *International Journal of e-Education, e-Business, e-Management and e-Learning, 2*(3), 232. [[http://www.ijeeee.org/Papers/116-CZ02024.pdf]{.hyperlink custom-style="Hyperlink"}](http://www.ijeeee.org/Papers/116-CZ02024.pdf)
 :::
 
-La generalización del uso del correo electrónico ha cambiado la forma en la que las organizaciones realizan su comunicación. El *e-mailing* es una forma de marketing directo que utiliza el correo electrónico como medio de comunicar mensajes comerciales con el objetivo de obtener nuevos consumidores y aumentar las ventas. El *e-mail* cambia la forma en la que las organizaciones realizan la comunicación. En este sentido, este trabajo presenta algunas de las ventajas y desventajas más destacables de esta herramienta de comunicación, así como posibles tácticas de mejora que pueden realizar las organizaciones al utilizar esta forma de marketing directo.
+La generalización del uso del correo electrónico ha cambiado la forma en la que las organizaciones realizan su comunicación. El *e-mailing* es una forma de marketing directo que utiliza el correo electrónico como medio de comunicar mensajes comerciales con el objetivo de obtener nuevos consumidores y aumentar las ventas. El *e-mail* cambia la forma en la que las organizaciones realizan la comunicación. En este sentido, este trabajo presenta algunas de las ventajas y desventajas más destacadas de esta herramienta de comunicación, así como posibles tácticas de mejora que las organizaciones pueden realizar al utilizar esta forma de marketing directo.
 
 ::: {custom-style="Título A fondo"}
 How to implement an effective email marketing strategy
@@ -603,7 +603,7 @@ Los consumidores tienen la posibilidad de comprar directamente a través de nume
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Internet permite llegar directamente al público objetivo y ofrecer a las organizaciones importantes posibilidades de comunicación y venta. Sin embargo, no es considerado un buen medio de marketing directo a utilizar por parte de las organizaciones.
+Internet permite llegar directamente al público objetivo y ofrecer a las organizaciones importantes posibilidades de comunicación y venta. Sin embargo, es considerado un buen medio de marketing directo a utilizar por parte de las organizaciones.
 :::
 
 > A. Verdadero.
@@ -643,7 +643,7 @@ La respuesta correcta es la C.
 > D. El método del beneficio por venta.
 
 ::: {custom-style="Feedback"}
-El valor del tiempo de vida del cliente se utiliza para ayudar a las organizaciones a determinar el valor monetario asociado a una relación a largo plazo con un consumidor. Las organizaciones utilizan el método de CLTV con el objetivo de centrarse más en la satisfacción y retención de sus clientes más rentables.
+El valor del tiempo de vida del cliente se utiliza para ayudar a las organizaciones a determinar el valor monetario asociado a una relación a largo plazo con un consumidor. Las organizaciones utilizan el método del CLTV con el objetivo de centrarse más en la satisfacción y retención de sus clientes más rentables.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -659,5 +659,5 @@ El valor del tiempo de vida del cliente se utiliza para ayudar a las organizacio
 > D. Personalización.
 
 ::: {custom-style="Feedback"}
-La eficacia de diversas formas del marketing directo como el *telemarketing* o el *mailing* dependen en gran medida de la precisión y eficacia de la base de datos. Por ese motivo es necesario que las bases de datos estén actualizadas, de no ser así, la selectividad a través de este medio disminuirá.
+La eficacia de diversas formas del marketing directo como el *telemarketing* o el *mailing* dependen en gran medida de la precisión y eficacia de la base de datos. Por ese motivo es necesario que las bases de datos estén actualizadas; de no ser así, la selectividad a través de este medio disminuirá.
 :::
