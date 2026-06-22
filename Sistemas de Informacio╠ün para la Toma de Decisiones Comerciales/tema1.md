@@ -121,7 +121,7 @@ A continuación, se definen cada uno de estos recursos (Laudon y Laudon, 2018):
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-***Hardware:*** este recurso incluye los dispositivos físicos y materiales utilizados en el tratamiento de la información. Para ello se consideran los sistemas informáticos constituidos por microprocesadores y una variedad de dispositivos periféricos interconectados como impresoras, escáneres o monitores. Finalmente, para el soporte y almacenamiento de los datos se pueden emplear unidades de disco magnético u óptico y hojas de papel.
+***Hardware:*** este recurso incluye los dispositivos físicos y materiales utilizados en el tratamiento de la información. Para ello se consideran los sistemas informáticos constituidos por microprocesadores y una variedad de dispositivos periféricos interconectados, como impresoras, escáneres o monitores. Finalmente, para el soporte y almacenamiento de los datos se pueden emplear unidades de disco magnético u óptico y hojas de papel.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -141,7 +141,7 @@ Wiesche, M., Jurisch, M. C., Yetton, P. W. y Krcmar, H. (2017). Grounded theory 
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Redes de comunicación:** dentro de este recurso se encuentran los medios de comunicación (fibra óptica o tecnologías inalámbricas) y la infraestructura de red. Esta última categoría incluye los procesadores de comunicaciones, tales como el módem y procesadores entre redes, sistemas operativos de red y los paquetes de navegadores de Internet. Las tecnologías y redes de comunicación como Internet, intranet y extranet son esenciales para el éxito de las operaciones de comercio electrónico de todo tipo de organizaciones y sus SI.
+**Redes de comunicación:** dentro de este recurso se encuentran los medios de comunicación (fibra óptica o tecnologías inalámbricas) y la infraestructura de red. Esta última categoría incluye los procesadores de comunicaciones, tales como el módem y procesadores entre redes, sistemas operativos de red y los paquetes de navegadores de Internet. Las tecnologías y redes de comunicación, como Internet, intranet y extranet, son esenciales para el éxito de las operaciones de comercio electrónico de todo tipo de organizaciones y sus sistemas de información.
 :::
 
 ::: {custom-style="Título Apartado 2"}
@@ -188,7 +188,7 @@ Los datos describen hechos empíricos, sucesos o eventos dentro de la organizaci
 []{#_Toc121985690 .anchor}1.3. Tipos de sistemas de información
 :::
 
-Los SI que se implementan en la actualidad en el ámbito empresarial se clasifican dentro de dos categorías: **SI de soporte a las operaciones y SI de soporte a la gestión.** Además, existe un criterio de clasificación mixto donde se incorporan SI que pueden tener un efecto tanto sobre las operaciones y como sobre la gestión de la organización (ver Figura 3). Se considera importante tener en cuenta que las aplicaciones empresariales de los SI son realmente combinaciones integradas de diferentes tipos de sistemas. Además, cada SI puede proporcionar información para diferentes niveles de gestión y funciones dentro de la organización (O’Brien y Marakas, 2011).
+Los SI que se implementan en la actualidad en el ámbito empresarial se clasifican dentro de dos categorías: **SI de soporte a las operaciones y SI de soporte a la gestión.** Además, existe un criterio de clasificación mixto donde se incorporan SI que pueden tener un efecto tanto sobre las operaciones y como sobre la gestión de la organización (ver Figura 3). Se considera importante tener en cuenta que las aplicaciones empresariales de los SI son realmente combinaciones integradas de diferentes tipos de sistemas. Además, cada SI puede proporcionar información para diferentes niveles de gestión y funciones dentro de la organización (O'Brien y Marakas, 2011).
 
 ![](tema1_media/image3.png){height="2.4805555555555556in" width="5.667361111111111in"}
 
@@ -234,7 +234,7 @@ Por último, los **sistemas de información estratégica** (SIS por sus siglas e
 []{#_Toc121985691 .anchor}1.4. Los sistemas de información desde una perspectiva empresarial
 :::
 
-Las aplicaciones empresariales de los diferentes tipos de SI se han incrementado significativamente a lo largo de los años (ver Figura 4). Las organizaciones actuales cuentan con un nivel elevado de integración de las funciones del sistema, una mayor conectividad y capacidad de reasignar informáticamente tareas críticas, como el almacenamiento, procesamiento y presentación de datos para generar oportunidades estratégicas y de negocio. Sin embargo, los SI actuales continúan realizando tareas básicas como el procesamiento de transacciones, mantenimiento de registros, proporción de informes útiles para la gestión o soporte a los procesos dentro de la organización (O’Brien y Marakas, 2011).
+Las aplicaciones empresariales de los diferentes tipos de SI se han incrementado significativamente a lo largo de los años (ver Figura 4). Las organizaciones actuales cuentan con un nivel elevado de integración de las funciones del sistema, una mayor conectividad y la capacidad de reasignar informáticamente tareas críticas, como el almacenamiento, el procesamiento y la presentación de datos para generar oportunidades estratégicas y de negocio. Sin embargo, los SI actuales continúan realizando tareas básicas como el procesamiento de transacciones, mantenimiento de registros, proporción de informes útiles para la gestión o soporte a los procesos dentro de la organización (O’Brien y Marakas, 2011).
 
 ![](tema1_media/image4.png){height="4.602362204724409in" width="4.728346456692913in"}
 
@@ -242,7 +242,7 @@ Las aplicaciones empresariales de los diferentes tipos de SI se han incrementado
 Figura 4. Evolución de las aplicaciones empresariales de los SI. Fuente: adaptado de O’Brien y Marakas, 2011.
 :::
 
-Hasta la década de 1960, las funciones de la mayoría de los SI eran sencillas: el proceso de transacción, mantenimiento de registros, contabilidad y otras aplicaciones de procesamiento electrónico de datos (EDP). Posteriormente, en la década de los años 60 se incorporó una función a los SI basada en el desarrollo de aplicaciones empresariales que proporcionaban a los usuarios finales informes de gestión predefinidos y útiles para la toma de decisiones a partir del procesamiento de los datos. Así, surgió el concepto de **Sistemas de Información de Gestión (MIS).**
+Hasta la década de 1960, las funciones de la mayoría de los SI eran sencillas: el proceso de transacción, el mantenimiento de registros, la contabilidad y otras aplicaciones de procesamiento electrónico de datos (EDP). Posteriormente, en la década de los años 60 se incorporó una función a los SI basada en el desarrollo de aplicaciones empresariales que proporcionaban a los usuarios finales informes de gestión predefinidos y útiles para la toma de decisiones a partir del procesamiento de los datos. Así, surgió el concepto de **Sistemas de Información de Gestión (MIS).**
 
 En la década de los años 70 se observó que los productos de información obtenidos por los Sistemas de Información de Gestión no satisfacían de forma adecuada las necesidades de gestión para la toma de decisiones, apareciendo el concepto de **Sistemas de Apoyo a la Toma de Decisiones.** El nuevo rol de los SI consistía en proporcionar a los responsables de gestión apoyo personalizado e interactivo en sus procesos de toma de decisiones.
 
@@ -250,7 +250,7 @@ En los años 80 aparecieron varias funciones nuevas para los SI. En primer lugar
 
 Estos sistemas fueron creados para ofrecer información de forma sencilla, en el momento deseado y a medida de las necesidades de los responsables de la organización. En tercer lugar, se produjeron grandes avances en el desarrollo y la aplicación de técnicas de **inteligencia artificial** en los SI empresarial. Estos sistemas incluyen aplicaciones de realidad virtual, robótica avanzada, procesamiento del lenguaje natural y una variedad de aplicaciones donde la inteligencia artificial puede sustituir la intervención humana, de modo que se reserve el conocimiento de los empleados hacia tareas más complejas. En este período, los sistemas expertos (ES) y otros sistemas basados en el conocimiento (KMS) empezaron a crear un nuevo papel para los SI. Entre los años 80 y finales de los 90 apareció el concepto estratégico aplicado a los SI, denominado **Sistema de Información Estratégica** **(SIS).** Junto a este concepto, se produjo el surgimiento de los sistemas de colaboración empresarial (ERP). Estos elementos garantizan la flexibilidad en la toma de decisiones estratégicas.
 
-A partir de la década de los 90 apareció el concepto de **Inteligencia Competitiva** (IC) que ha tenido un papel fundamental en los SI. La IC hace referencia a todas las aplicaciones y tecnologías de la organización que están orientadas a la recopilación y análisis de los datos para la toma de decisiones estratégica. Además, el rápido crecimiento de Internet y otras redes interconectadas ha cambiado las capacidades de los SI en las organizaciones. Las empresas basadas en Internet y los sistemas basados en comercio electrónico están incrementando su presencia, empleando los SI como un recurso estratégico dentro de estas organizaciones.
+A partir de la década de los 90 apareció el concepto de **Inteligencia Competitiva** (IC) que ha tenido un papel fundamental en los SI. La IC hace referencia a todas las aplicaciones y tecnologías de la organización que están orientadas a la recopilación y análisis de los datos para la toma de decisiones estratégicas. Además, el rápido crecimiento de Internet y otras redes interconectadas ha cambiado las capacidades de los SI en las organizaciones. Las empresas basadas en Internet y los sistemas basados en comercio electrónico están incrementando su presencia, empleando los SI como un recurso estratégico dentro de estas organizaciones.
 
 ::: {custom-style="Cuadro enlace"}
 **Sabías que…**
@@ -285,7 +285,7 @@ Desde una perspectiva organizacional, un SI es un instrumento importante para la
 :::
 
 ::: {custom-style="Ejemplos"}
-La incorporación de estos elementos organizativos junto con el empleo de sistemas y tecnologías de la información adecuadas para el procesamiento y transmisión de los datos, permitirán una adecuada toma de decisiones empresarial que beneficiará a la rentabilidad y competitividad de las organizaciones.
+La incorporación de estos elementos organizativos junto con el empleo de sistemas y tecnologías de la información adecuadas para el procesamiento y transmisión de los datos, permitirá una adecuada toma de decisiones empresarial que beneficiará a la rentabilidad y competitividad de las organizaciones.
 :::
 
 ::: {custom-style="Ejemplos"}
@@ -300,7 +300,7 @@ Puedes consultar en la sección **A fondo** para ampliar tus conocimientos sobre
 Usos estratégicos de los sistemas de información
 :::
 
-Las organizaciones pueden implementar ciertas estrategias en las organizaciones, como la maximización de las ventas o la disminución de los costes, a través de un uso innovador de los sistemas de información (SI). Una organización puede conseguir una ventaja estratégica a partir del uso de una estrategia para maximizar sus fortalezas, ofreciendo como resultado una ventaja competitiva. Además, muchos de estos sistemas implican el uso de Tecnologías de la Información (TI), basadas en Internet, para desarrollar productos, servicios y capacidades diferenciadoras que le otorguen a la organización ventajas competitivas. En la Figura 5, se presentan algunas de las aplicaciones estratégicas de los SI en las organizaciones (Laudon y Laudon, 2018; O’Brien y Marakas, 2011).
+Las organizaciones pueden implementar ciertas estrategias en las organizaciones, como la maximización de las ventas o la disminución de los costos, a través de un uso innovador de los sistemas de información (SI). Una organización puede conseguir una ventaja estratégica a partir del uso de una estrategia para maximizar sus fortalezas, ofreciendo como resultado una ventaja competitiva. Además, muchos de estos sistemas implican el uso de Tecnologías de la Información (TI), basadas en Internet, para desarrollar productos, servicios y capacidades diferenciadoras que le otorguen a la organización ventajas competitivas. En la Figura 5, se presentan algunas de las aplicaciones estratégicas de los SI en las organizaciones (Laudon y Laudon, 2018; O’Brien y Marakas, 2011).
 
 ![](tema1_media/image5.emf){height="3.7755905511811023in" width="3.795275590551181in"}
 
@@ -320,7 +320,7 @@ Otra forma de utilizar los SI para obtener ventajas competitivas es a través de
 Un sistema de información estratégica puede ser cualquier tipo de sistema de información (por ejemplo, TPS, MIS y DSS) que utilice tecnología de la información para ayudar a una organización a obtener una ventaja competitiva u otros objetivos empresariales estratégicos.
 :::
 
-Una aplicación estratégica destacable es la **reingeniería de los procesos de negocio** (BPR) o reingeniería. Este concepto consiste en un replanteamiento y rediseño radical de los procesos de negocio para lograr una mejora en costes, calidad, rapidez y servicio por parte de una organización. Los SI juegan un papel importante en la reingeniería de la mayoría de los procesos de negocio. En este sentido, la velocidad, la capacidad de procesamiento de la información y la conectividad de los ordenadores y tecnologías de Internet pueden incrementar sustancialmente la eficiencia de los procesos empresariales, así como la comunicación y colaboración entre las personas responsables de su gestión.
+Una aplicación estratégica destacable es la **reingeniería de los procesos de negocio** (BPR) o reingeniería. Este concepto consiste en un replanteamiento y rediseño radical de los procesos de negocio para lograr una mejora en costes, calidad, rapidez y servicio por parte de una organización. Los SI juegan un papel importante en la reingeniería de la mayoría de los procesos empresariales. En este sentido, la velocidad, la capacidad de procesamiento de la información y la conectividad de los ordenadores y tecnologías de Internet pueden incrementar sustancialmente la eficiencia de los procesos empresariales, así como la comunicación y colaboración entre las personas responsables de su gestión.
 
 Otro uso estratégico importante de los SI para alcanzar una ventaja competitiva duradera en las organizaciones es la **creación de conocimiento** que, posteriormente, aplican a sus productos y servicios. Las empresas creadoras de conocimiento explotan un **conocimiento explícito** compuesto por datos, documentos y elementos almacenados en ordenadores y, un **conocimiento tácito** que se encuentra en los empleados de la organización. Una gestión exitosa del conocimiento a través de diversos SI que permitan compartir la información dentro de la organización podría impactar en la ventaja competitiva.
 
@@ -455,7 +455,7 @@ Los productos de información incluyen principalmente mensajes, informes, formul
 > D. Sistemas de control de procesos de negocio.
 
 ::: {custom-style="Feedback"}
-Los sistemas de apoyo a la toma de decisiones se encuentran dentro de los sistemas a soporte a la gestión y no en la tipología de sistemas de soporte a las operaciones.
+Los sistemas de apoyo a la toma de decisiones se encuentran dentro de los sistemas de soporte a la gestión y no en la tipología de sistemas de soporte a las operaciones.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
