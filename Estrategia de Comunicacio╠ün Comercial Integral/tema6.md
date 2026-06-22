@@ -82,7 +82,7 @@ Estrategia de Comunicación Comercial Integral
 []{#_Toc597180 .anchor}6.1. Introducción y objetivos
 :::
 
-Aunque la publicidad y las promociones de ventas pueden contribuir positivamente a las organizaciones en sus estrategias de comunicación, actualmente las empresas buscan una relación más directa y cercana que es difícil de conseguir solo con el uso de publicidad en medios masivos. Además, la transformación tecnológica ha sacado la versión más proactiva del consumidor, que busca empresas o productos sin esperar que lleguen él. Así, a través de Internet y los diferentes dispositivos móviles disponibles, las organizaciones pueden utilizar técnicas de marketing directo que permiten conseguir una respuesta directa de los consumidores, así como fortalecer las relaciones a largo plazo con ellos.
+Aunque la publicidad y las promociones de ventas pueden contribuir positivamente a las organizaciones en sus estrategias de comunicación, actualmente las empresas buscan una relación más directa y cercana, que es difícil de conseguir solo con el uso de publicidad en medios masivos. Además, la transformación tecnológica ha sacado la versión más proactiva del consumidor, que busca empresas o productos sin esperar que lleguen él. Así, a través de Internet y los diferentes dispositivos móviles disponibles, las organizaciones pueden utilizar técnicas de marketing directo que permiten conseguir una respuesta directa de los consumidores, así como fortalecer las relaciones a largo plazo con ellos.
 
 Sin embargo, el marketing directo es una herramienta de comunicación que lleva utilizándose muchos años a través de medios tradicionales como el correo, la televisión o el teléfono. Muchas de estas formas siguen teniendo una gran importancia para la comunicación directa de las organizaciones con los consumidores. Por este motivo, este tema tiene la finalidad de exponer la importancia del marketing directo para las organizaciones, principalmente atribuida por su respuesta directa y capacidad para generar ventas directas, describiendo las herramientas más utilizadas para ello.
 
@@ -127,7 +127,7 @@ Sabías que…
 :::
 
 ::: {custom-style="Cuadro enlace"}
-American Expresss utiliza su base de datos para encontrar formas de atender las necesidades de sus clientes a largo plazo, con el objetivo de crear una cartera de clientes leales.
+American Express utiliza su base de datos para encontrar formas de atender las necesidades de sus clientes a largo plazo, con el objetivo de crear una cartera de clientes leales.
 :::
 
 ::: {custom-style="Cuadro enlace"}
@@ -379,7 +379,7 @@ Para evaluar la eficacia del marketing directo también se puede utilizar el mé
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-Otra medida comúnmente empleada para medir la efectividad es el **valor del tiempo de vida del cliente (CLV)** (Belch y Belch, 2018). Esta medida se utiliza para ayudar a las organizaciones a determinar el valor monetario asociado a una relación a largo plazo con un consumidor. Las organizaciones utilizan el método de CLV con el objetivo de centrarse más en la satisfacción y retención de sus clientes más rentables (Venkatesan, Farris y Wilcox, 2021).
+Otra medida comúnmente empleada para medir la efectividad es el **valor del tiempo de vida del cliente (CLV)** (Belch y Belch, 2018). Esta medida se utiliza para ayudar a las organizaciones a determinar el valor monetario asociado a una relación a largo plazo con un consumidor. Las organizaciones utilizan el método de CLV con el objetivo de centrarse más en la satisfacción y la retención de sus clientes más rentables (Venkatesan, Farris y Wilcox, 2021).
 :::
 
 ::: {custom-style="Título Apartado 2"}
@@ -393,15 +393,15 @@ Alcance selectivo. El marketing directo permite a la organización llegar a un g
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-Capacidad de segmentación. Las organizaciones, mediante sus bases de datos, pueden segmentar a los consumidores en función a diversos aspectos como la zona geográfica, la ocupación o características demográficas y dirigirse a ellos de una forma más específica.
+Capacidad de segmentación. Las organizaciones, mediante sus bases de datos, pueden segmentar a los consumidores en función de diversos aspectos como la zona geográfica, la ocupación o características demográficas y dirigirse a ellos de una forma más específica.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-Posibilidad de construir determinados niveles de frecuencia de emisión. Dependiendo del medio utilizado para la utilización del marketing directo, puede ser posible construir determinados niveles de frecuencia. Por ejemplo, en televisión, la organización puede repetir en varias ocasiones el infomercial o anuncio que ha realizado. Sin embargo, a través del correo, si se realiza un constante envío de correos, el consumidor puede sentirse molesto y tener negativas hacia las propuestas.
+Posibilidad de construir determinados niveles de frecuencia de emisión. Dependiendo del medio utilizado para utilizar el marketing directo, puede ser posible construir determinados niveles de frecuencia. Por ejemplo, en televisión, la organización puede repetir en varias ocasiones el infomercial o anuncio que ha realizado. Sin embargo, a través del correo, si se realiza un constante envío de correos, el consumidor puede sentirse molesto y tener negativas hacia las propuestas.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-Efectividad. El marketing directo permite una fuerte capacidad para probar la efectividad del programa de comunicación, ya que es posible obtener una respuesta directa por parte del consumidor.
+Efectividad. El marketing directo permite una fuerte capacidad para probar la efectividad del programa de comunicación, ya que es posible obtener una respuesta directa del consumidor.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -490,7 +490,7 @@ Dodda, R. (2021). *How to implement an effective email marketing strategy* \[ent
 
 El *email marketing* ha sido durante años uno de los mejores métodos de marketing directo para las organizaciones que intentan adquirir nuevos consumidores y fidelizarlos. Sin embargo, muchas empresas han dejado de utilizarlo en sus campañas por el aumento del uso del marketing móvil y de las redes sociales.
 
-Este artículo más divulgativo destaca las ventajas del uso de *e-mailing* para las organizaciones y aporta una serie de recomendaciones para aumentar su eficacia. En este sentido, el autor expone que el *email marketing* sigue siendo relevante en la actualizadas y puede alcanzar más potencial combinándolo con otras herramientas tecnológicas. Asimismo, destaca la importancia de un email marketing más personalizado ya que el consumidor será más receptivo ante este tipo de correos y mensajes.
+Este artículo más divulgativo destaca las ventajas del uso de *e-mailing* para las organizaciones y aporta una serie de recomendaciones para aumentar su eficacia. En este sentido, el autor expone que el *email marketing* sigue siendo relevante en la actualidad y puede alcanzar más potencial combinándolo con otras herramientas tecnológicas. Asimismo, destaca la importancia de un email marketing más personalizado ya que el consumidor será más receptivo ante este tipo de correos y mensajes.
 
 ::: {custom-style="Título A fondo"}
 This is what happens when you reply to spam email
@@ -500,7 +500,7 @@ This is what happens when you reply to spam email
 TED (1 de febrero de 2016). This is what happens when you reply to spam email \[Vídeo\]. YouTube. [[https://youtu.be/4o5hSxvN\_-s]{.hyperlink custom-style="Hyperlink"}](https://youtu.be/4o5hSxvN_-s)
 :::
 
-Se ha expuesto la importancia de valorar los correos basura o *spam* al realizar una campaña de *e-mailing*, ya que muchos de estos correos son borrados directamente o almacenados en la bandeja de no deseados. Con este vídeo viral que cuenta con más 34 millones de visitas, se intenta poner en contexto a los estudiantes a través de James Veitch, ampliamente conocido por sus exposiciones humorísticas relativas al correo electrónico basura o *spam.* En este caso, James Veitch expone qué ocurre cuando los consumidores reciben un *spam* y todas las características sobre este tipo de correo.
+Se ha expuesto la importancia de valorar los correos basura o *spam* al realizar una campaña de *e-mailing*, ya que muchos de estos correos son borrados directamente o almacenados en la bandeja de no deseados. Con este vídeo viral que cuenta con más de 34 millones de visitas, se intenta poner en contexto a los estudiantes a través de James Veitch, ampliamente conocido por sus exposiciones humorísticas relativas al correo electrónico basura o *spam.* En este caso, James Veitch expone qué ocurre cuando los consumidores reciben un *spam* y todas las características sobre este tipo de correo.
 
 ```{=openxml}
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
@@ -520,7 +520,7 @@ Se ha expuesto la importancia de valorar los correos basura o *spam* al realizar
 >
 > C. El marketing directo tiene como objetivo obtener una respuesta inmediata de los consumidores.
 >
-> \_ D. El marketing directo supone una comunicación unidireccional e impersonal.
+> \_ D. El marketing directo supone una comunicación bidireccional y personal.
 
 ::: {custom-style="Feedback"}
 El marketing directo supone una comunicación bidireccional y personal, ya que espera una respuesta directa del consumidor. La utilización de técnicas de marketing directo incorpora la posibilidad de la personalización de las ofertas y la elaboración de contenido en función de las necesidades e intereses de los consumidores.
@@ -539,12 +539,12 @@ La afirmación es verdadera porque en este caso solo se utiliza un paso para gen
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-El principal motor del marketing directo es una base de datos puede definirse como (…)
+El principal motor del marketing directo es una base de datos que se puede definir como (…)
 :::
 
 > A. Un conjunto de datos detallados de las organizaciones que incluyen información de ventas anteriores.
 >
-> \_ B. Un conjunto de datos detallados de consumidores que incluyen datos geográficos, demográficos, psicográficos y de comportamiento.
+> \_ B. Un conjunto de datos detallados sobre consumidores que incluye datos geográficos, demográficos, psicográficos y de comportamiento.
 >
 > C. Un conjunto de datos detallados de las organizaciones que incluyen información de sus consumidores actuales.
 >
@@ -603,7 +603,7 @@ Los consumidores tienen la posibilidad de comprar directamente a través de nume
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Internet permite llegar directamente al público objetivo y ofrecer a las organizaciones importantes posibilidades de comunicación y venta. Sin embargo, no es considerado un buen medio de marketing directo a utilizar por parte de las organizaciones.
+Internet permite llegar directamente al público objetivo y ofrece a las organizaciones importantes posibilidades de comunicación y venta. Sin embargo, no es considerado un buen medio de marketing directo que las organizaciones deben utilizar.
 :::
 
 > A. Verdadero.
