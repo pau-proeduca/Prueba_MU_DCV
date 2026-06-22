@@ -202,11 +202,11 @@ Las organizaciones tienen que tomar decisiones sobre el **contenido** de los men
 Canal
 :::
 
-El canal es el método por el cual la comunicación viaja desde el emisor o la fuente al receptor. En el nivel más amplio, los canales de comunicación pueden distinguirse entre no personales y personales (Belch et al., 2019).
+El canal es el método por el cual la comunicación viaja desde el emisor o la fuente al receptor. En el nivel más amplio, los canales de comunicación pueden distinguirse entre no personales y personales (Belch y cols., 2019).
 
 **Canales de comunicación impersonales**
 
-Los canales de comunicación impersonales son aquellos que llevan un mensaje sin contacto interpersonal entre el emisor y el receptor. Los canales impersonales se denominan generalmente medios de comunicación masivos o comunicación de masas, ya que el mensaje que contienen está dirigido a más de una persona y a menudo se envía a muchas personas a la vez. Estos canales de comunicación impersonales pueden distinguirse en **medios impresos** que incluyen periódicos, revistas, correo directo y vallas publicitarias y **medios de difusión** que incluyen televisión y radio.
+Los canales de comunicación impersonales son aquellos que llevan un mensaje sin contacto interpersonal entre el emisor y el receptor. Los canales impersonales se denominan generalmente medios de comunicación masivos o comunicación de masas, ya que el mensaje que contienen está dirigido a más de una persona y a menudo se envían a muchas personas a la vez. Estos canales de comunicación impersonales pueden distinguirse en **medios impresos** que incluyen periódicos, revistas, correo directo y vallas publicitarias y **medios de difusión** que incluyen televisión y radio.
 
 **Internet tiene formas de comunicación tanto personal como impersonal**. Internet se ha convertido en un vehículo de medios masivos de comunicación, considerándose una importante fuente de información para la mayoría de los consumidores. Muchos mensajes publicitarios se entregan a través de diversas formas de publicidad *online*, incluyendo anuncios en *banners*, SEM (búsqueda pagada) y anuncios en medios sociales. En muchos sentidos, Internet no es de naturaleza personal, ya que los consumidores a menudo solo consumen la información o el contenido proporcionado *online*. En este caso, no hay contacto personal entre los consumidores y la empresa difunde esta información en su sitio web o a través de la publicidad *online*. Sin embargo, Internet se está convirtiendo cada vez más en una forma de comunicación personal, ya que los consumidores pueden interactuar con las organizaciones de forma *online*, así como comunicarse y compartir información entre sí a través del uso de diversas formas de medios sociales.
 
@@ -324,7 +324,7 @@ Forbes (2022). Brand Loyalty: How to get it and Keep It, even when times are tou
 [[https://www.forbes.com/councils/forbesbusinessdevelopmentcouncil/2022/12/14/brand-loyalty-how-to-get-it-and-keep-it-even-when-times-are-tough/]{.hyperlink custom-style="Hyperlink"}](https://www.forbes.com/councils/forbesbusinessdevelopmentcouncil/2022/12/14/brand-loyalty-how-to-get-it-and-keep-it-even-when-times-are-tough/)
 :::
 
-El ruido también puede producirse porque los campos de experiencia del emisor y del receptor no se superponen. La **falta de ese campo de experiencia común entre emisor y receptor puede resultar en una codificación inadecuada del mensaje usado** (véase la Figura 1). Así un signo, símbolo o palabras que no son familiares o tienen un significado diferente para el receptor pueden repercutir en una descodificación incorrecta del mensaje. De este modo, cuanta más tierra común tengan el emisor y el receptor, menos probable es que ocurra este tipo de ruido.
+El ruido también puede producirse porque los campos de experiencia del emisor y del receptor no se superponen. La **falta de ese campo de experiencia común entre emisor y receptor puede resultar en una codificación inadecuada del mensaje usado** (véase la Figura 1). Así un signo, símbolo o palabras que no son familiares o tienen un significado diferente para el receptor pueden repercutir en una descodificación incorrecta del mensaje. De este modo, cuanto más terreno común tengan el emisor y el receptor, menos probable es que ocurra este tipo de ruido.
 
 ::: {custom-style="Ejemplos"}
 **La comunicación *word-of-mouth* (WOM)**
@@ -506,7 +506,7 @@ The importance of Word-Of-Mouth Marketing through social media
 Malone, S. (2020). *The importance of Word-Of-Mouth Marketing through social media*. Forbes. [[https://www.forbes.com/sites/forbesbusinesscouncil/2020/12/07/the-importance-of-word-of-mouth-marketing-through-social-media/?sh=1973d73330a3]{.hyperlink custom-style="Hyperlink"}](https://www.forbes.com/sites/forbesbusinesscouncil/2020/12/07/the-importance-of-word-of-mouth-marketing-through-social-media/?sh=1973d73330a3)
 :::
 
-En este artículo de carácter divulgativo se detalla la importancia y potencial actual del «boca-oreja» a través de los medios sociales. De acuerdo con Kantar Media (2020) el 93% de los consumidores de todo el mundo afirma que confían más en las recomendaciones de amigos y familiares que en cualquier otra forma de publicidad y el 83% de los consumidores está dispuesto a recomendar un producto tras una experiencia positiva, pero solo el 29% lo hace.
+En este artículo de carácter divulgativo se detalla la importancia y potencial actual del «boca a oreja» a través de los medios sociales. De acuerdo con Kantar Media (2020) el 93% de los consumidores de todo el mundo afirma que confían más en las recomendaciones de amigos y familiares que en cualquier otra forma de publicidad y el 83% de los consumidores está dispuesto a recomendar un producto tras una experiencia positiva, pero solo el 29% lo hace.
 
 Asimismo, con la pandemia ha incrementado el número de usuario en redes sociales en todo el mundo. Por ese motivo, este artículo destaca la necesidad de fomentar la colaboración entre las marcas y los consumidores a través de las redes sociales.
 
@@ -518,7 +518,7 @@ How word of mouth really works
 TEDx Talks (31 de mayo de 2016). *How word of mouth really works. TEDx London Business School.* \[Vídeo\]. YouTube. [[https://www.youtube.com/watch?v=Z_EERL2hSrg]{.hyperlink custom-style="Hyperlink"}](https://www.youtube.com/watch?v=Z_EERL2hSrg)
 :::
 
-Chris Cowan es un exitoso empresario que después de haber trabajado en empresas como Unilever, Duracell Batteries y Disney, decidió crear Clusters, una agencia de investigación de mercado. En este vídeo se muestra una presentación de Chris Cowan donde expone la mejor forma para transmitir ideas a través de la comunicación boca-oreja y cómo funciona realmente. En este caso, se promueve la segmentación y la evidencia como ideas que tienen que ser entregadas con simplicidad para poder impactar positivamente la forma en que un negocio llega al mercado.
+Chris Cowan es un exitoso empresario que, después de haber trabajado en empresas como Unilever, Duracell Batteries y Disney, decidió crear Clusters, una agencia de investigación de mercado. En este vídeo se muestra una presentación de Chris Cowan donde expone la mejor forma para transmitir ideas a través de la comunicación boca-oreja y cómo funciona realmente. En este caso, se promueve la segmentación y la evidencia como ideas que tienen que ser entregadas con simplicidad para poder impactar positivamente la forma en que un negocio llega al mercado.
 
 ```{=openxml}
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
@@ -529,7 +529,7 @@ Chris Cowan es un exitoso empresario que después de haber trabajado en empresas
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-El proceso de comunicación es a menudo muy simple y depende de factores tales como la naturaleza del mensaje, la interpretación de la audiencia y el entorno en el que es recibido.
+El proceso de comunicación es a menudo muy simple y depende de factores como la naturaleza del mensaje, la interpretación de la audiencia y el entorno en el que es recibido.
 :::
 
 > A. Verdadero.
@@ -537,7 +537,7 @@ El proceso de comunicación es a menudo muy simple y depende de factores tales c
 > \_ B. Falso.
 
 ::: {custom-style="Feedback"}
-La afirmación es falsa porque el proceso de comunicación es a menudo muy simple, y depende de factores tales como la naturaleza del mensaje, la interpretación de la audiencia y el entorno en el que es recibido. 
+La afirmación es falsa porque el proceso de comunicación es a menudo muy simple y depende de factores como la naturaleza del mensaje, la interpretación de la audiencia y el entorno en el que es recibido. 
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -617,7 +617,7 @@ En este sentido, se destacan tres factores principales que afectan al éxito de 
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Dentro del proceso de comunicación, la persona de la organización que tiene información para compartir con otras personas o grupos de personas se denomina receptor.
+Dentro del proceso de comunicación, la persona de la organización que tiene información para compartir con otras personas o grupos de personas se denomina emisor o fuente.
 :::
 
 > A. Verdadero.
@@ -636,7 +636,7 @@ Identifique si las siguientes afirmaciones relacionadas con el ruido en el proce
 
 2\. Un símbolo o palabra que no son familiares para el receptor pueden repercutir en una descodificación incorrecta del mensaje.
 
-3\. Cuanta más tierra común compartan el emisor y el receptor, más posibilidades de que ocurra ruido.
+3\. Cuanto más tierra común compartan el emisor y el receptor, menos posibilidades de que ocurra ruido.
 
 4\. Los errores o problemas que se producen en la codificación del mensaje son ejemplos de ruido.
 
@@ -671,7 +671,7 @@ El (…) fue desarrollado para representar las etapas por las que un consumidor 
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Tradicionalmente, el mix de la comunicación ha incluido cuatro elementos principales de comunicación. Esos elementos son:
+Tradicionalmente, el mix de la comunicación ha incluido cuatro elementos principales de comunicación; esos elementos son:
 :::
 
 > A. Publicidad, promoción de ventas, marketing directo y venta personal.
