@@ -86,9 +86,9 @@ Estrategia de Comunicación Comercial Integral
 []{#_Toc628564 .anchor}9.1. Introducción y objetivos
 :::
 
-Una vez estudiado el concepto de CCI, el proceso de comunicación de la organización y cada una de las herramientas que forman el mix de la comunicación es necesario analizar y estudiar exhaustivamente las pautas y características que implica la realización de un plan de CCI para la organización.
+Una vez estudiado el concepto de Comunicación Comercial Integral (CCI), el proceso de comunicación de la organización y cada una de las herramientas que forman el mix de la comunicación es necesario analizar y estudiar exhaustivamente las pautas y características que implica la realización de un plan de CCI para la organización.
 
-Un plan de CCI implica, principalmente, la necesidad de implantar las herramientas de comunicación que la organización utilizará para conseguir sus objetivos específicos de comunicación, de manera conjunta y coherente para aumentar su efectividad. Es decir, la CCI implica que la organización transmita la misma idea y el mismo mensaje, independientemente de la herramienta de comunicación que utilice para ello. Aunque cada instrumento de comunicación tiene sus propios objetivos, es necesario que trabajen de manera coordinada para establecer una imagen positiva y fuerte de la organización en la mente del consumidor. Para ello, es preciso utilizar una estrategia creativa que sea coherente con los objetivos de comunicación propuestos, así como realizar una adecuada ejecución del mensaje de comunicación para cumplir dichos objetivos.
+Un plan de CCI implica, principalmente, la necesidad de implantar las herramientas de comunicación que la organización utilizará para conseguir sus objetivos específicos de comunicación, de manera conjunta y coherente para aumentar su efectividad. Es decir, la Comunicación Comercial Integral (CCI) implica que la organización transmita la misma idea y el mismo mensaje, independientemente de la herramienta de comunicación que utilice para ello. Aunque cada instrumento de comunicación tiene sus propios objetivos, es necesario que trabajen de manera coordinada para establecer una imagen positiva y fuerte de la organización en la mente del consumidor. Para ello, es preciso utilizar una estrategia creativa que sea coherente con los objetivos de comunicación propuestos, así como realizar una adecuada ejecución del mensaje de comunicación para cumplir dichos objetivos.
 
 Los objetivos de aprendizaje de este tema son los siguientes:
 
@@ -164,7 +164,7 @@ Presupuesto.
 Control y evaluación.
 :::
 
-Además, para conseguir la efectividad del plan de CCI es necesario que también estén coordinados todos los participantes en él. Es preciso que exista una coordinación desde dentro de la organización, dentro de la agencia encargada de las campañas de comunicación y entre ambas. Cualquier otra parte involucrada en la realización del plan de CCI, como organizaciones de relaciones públicas o promoción de ventas, especialistas en investigación u otras organizaciones, también tiene que ser informada de los objetivos que espera conseguir la organización a través de su plan de CCI. De este modo, puede establecerse una base común entre todos los implicados en el plan, evitar conflictos entre las partes y compartir sinergias entre los distintos grupos.
+Además, para conseguir la efectividad del plan de CCI, es necesario que también estén coordinados todos los participantes en él. Es preciso que exista una coordinación desde dentro de la organización, dentro de la agencia encargada de las campañas de comunicación y entre ambas. Cualquier otra parte involucrada en la realización del plan de CCI, como organizaciones de relaciones públicas o promoción de ventas, especialistas en investigación u otras organizaciones, también tiene que ser informada de los objetivos que espera conseguir la organización a través de su plan de CCI. De este modo, puede establecerse una base común entre todos los implicados en el plan, evitar conflictos entre las partes y compartir sinergias entre los distintos grupos.
 
 Al elaborar un plan de CCI, es necesario que la organización realice una planificación del programa. En este sentido, los objetivos específicos de comunicación guían el desarrollo del plan de CCI. Para establecer un plan de CCI eficaz y eficiente, **todas las fases de la estrategia de comunicación de una organización tienen que basarse en los objetivos establecidos**, incluyendo el presupuesto, la estrategia de creatividad, las decisiones de los medios de comunicación, así como los programas de apoyo de las diferentes herramientas de comunicación.
 
@@ -241,11 +241,11 @@ Al establecer el plan de CCI, es necesario que los objetivos específicos de com
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Punto de referencia y grado de cambio buscado.** Para establecer los objetivos, es necesario que la organización conozca el estado actual del público objetivo en relación con las variables de la jerarquía de respuesta, como la conciencia, el conocimiento, la imagen, las actitudes y las intenciones. Con ese punto de referencia, la organización puede determinar el grado de cambio que desea que tenga la realización de la campaña de comunicación en los consumidores. Para establecer la posición actual del mercado objetivo con respecto a las distintas etapas de respuesta, las organizaciones necesitan medidas de referencia de comportamiento anteriores de los consumidores. Para ello, habitualmente se realizan diversos estudios de mercado, obteniendo así información de cómo los consumidores han respondido con anterioridad a ese producto o servicio. En el caso de un nuevo producto o servicio, las condiciones iniciales están generalmente cerca de cero para todas las variables, por lo que no es necesario realizar una investigación inicial.
+**Punto de referencia y grado de cambio buscado.** Para establecer los objetivos, es necesario que la organización conozca el estado actual del público objetivo en relación con las variables de la jerarquía de respuesta, como la conciencia, el conocimiento, la imagen, las actitudes y las intenciones de los consumidores. Con ese punto de referencia, la organización puede determinar el grado de cambio que desea que tenga la realización de la campaña de comunicación en los consumidores. Para establecer la posición actual del mercado objetivo con respecto a las distintas etapas de respuesta, las organizaciones necesitan medidas de referencia de comportamiento anteriores de los consumidores. Para ello, habitualmente se realizan diversos estudios de mercado, obteniendo así información de cómo los consumidores han respondido con anterioridad a ese producto o servicio. En el caso de un nuevo producto o servicio, las condiciones iniciales están generalmente cerca de cero para todas las variables, por lo que no es necesario realizar una investigación inicial.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Período de tiempo especificado**. Para establecer los objetivos de comunicación adecuadamente es recomendable especificar el período de tiempo que se necesita para que se cumplan. Este período de tiempo puede variar dependiendo de la situación a la que se enfrenta la organización y el tipo de respuesta que busca. Por ejemplo, si la organización persigue aumentar el conocimiento de su marca o productos, este objetivo puede ubicarse en un período corto de tiempo mediante un programa intensivo de publicidad generalizada y repetitiva. Sin embargo, si la organización quiere realizar un reposicionamiento de un producto o de su marca, este objetivo requiere un mayor período de tiempo ya que implica cambios a largo plazo en las percepciones de los consumidores.
+**Período de tiempo especificado**. Para establecer los objetivos de comunicación adecuadamente, es recomendable especificar el período de tiempo que se necesita para que se cumplan. Este período de tiempo puede variar dependiendo de la situación a la que se enfrenta la organización y el tipo de respuesta que busca. Por ejemplo, si la organización persigue aumentar el conocimiento de su marca o productos, este objetivo puede ubicarse en un período corto de tiempo mediante un programa intensivo de publicidad generalizada y repetitiva. Sin embargo, si la organización quiere realizar un reposicionamiento de un producto o de su marca, este objetivo requiere un mayor período de tiempo ya que implica cambios a largo plazo en las percepciones de los consumidores.
 :::
 
 ::: {custom-style="List Paragraph"}
@@ -281,7 +281,7 @@ La creatividad en comunicación puede ser interpretada como un proceso donde su 
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Asimilación**: una vez que se ha recopilado la información necesaria para desarrollar el mensaje de comunicación que la organización quiere transmitir, es conveniente trabajar en la idea en la mente.
+**Asimilación**: una vez que se ha recopilado la información necesaria para desarrollar el mensaje de comunicación que la organización quiere transmitir, es conveniente trabajar la idea en la mente.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -296,7 +296,7 @@ La creatividad en comunicación puede ser interpretada como un proceso donde su 
 **Realidad o verificación**. Una vez que ya se tiene elegida la idea, estudiarla de forma exhaustiva para comprobar que realmente es adecuada para solucionar el problema de comunicación que se ha propuesto.
 :::
 
-Los modelos del proceso creativo tienen una gran importancia para la organización, ya que ofrecen una forma organizada de afrontar un problema de comunicación. En muchas ocasiones, las organizaciones utilizan estrategias de **cocreación** en las que participa el público objetivo en el proceso creativo. Así, los propios consumidores ayudan a las organizaciones a aumentar su creatividad ofreciéndoles diversas ideas para la comunicación de un producto o un servicio.
+Los modelos del proceso creativo tienen una gran importancia para las organizaciones, ya que ofrecen una forma organizada de afrontar un problema de comunicación. En muchas ocasiones, las organizaciones utilizan estrategias de **cocreación** en las que participa el público objetivo en el proceso creativo. Así, los propios consumidores ayudan a las organizaciones a aumentar su creatividad ofreciéndoles diversas ideas para la comunicación de un producto o un servicio.
 
 ::: {custom-style="Cuadro enlace"}
 Sabías que…
@@ -307,7 +307,7 @@ Doritos participa anualmente en la emisión de comerciales para la Super Bowl, d
 :::
 
 ::: {custom-style="Cuadro enlace"}
-Accede al comercial de Doritos para la Super Bowl de 2024 través del aula virtual o desde la siguiente dirección web: [[https://www.youtube.com/watch?v=V3Y6tW7MoR8]{.hyperlink custom-style="Hyperlink"}](https://www.youtube.com/watch?v=V3Y6tW7MoR8)
+Accede al comercial de Doritos para la Super Bowl de 2024 a través del aula virtual o desde la siguiente dirección web: [[https://www.youtube.com/watch?v=V3Y6tW7MoR8]{.hyperlink custom-style="Hyperlink"}](https://www.youtube.com/watch?v=V3Y6tW7MoR8)
 :::
 
 ::: {custom-style="Título Apartado 2"}
@@ -321,7 +321,7 @@ Sabías que…
 :::
 
 ::: {custom-style="Cuadro enlace"}
-La pieza publicitaria «Robbery» de la campaña “The Power of Fragance» de AXE, creada por la agencia de publicidad Lola Mullenlowe Madrid y rodada por Lionel Goldstein, ganó el León de Cannes en 2024. Esta campaña recurre al humor para representar la atracción que genera la fragancia Lynx de AXE. Para más información puedes ver la noticia en el siguiente enlace:
+La pieza publicitaria «Robbery» de la campaña “The Power of Fragance» de AXE, creada por la agencia de publicidad Lola MullenLowe Madrid y rodada por Lionel Goldstein, ganó el León de Cannes en 2024. Esta campaña recurre al humor para representar la atracción que genera la fragancia Lynx de AXE. Para más información puedes ver la noticia en el siguiente enlace:
 :::
 
 ::: {custom-style="Cuadro enlace"}
@@ -334,7 +334,7 @@ Como se ha comentado, implantar un plan de CCI conlleva **unificar el mensaje** 
 []{#_Toc628568 .anchor}9.5. Ejecución y evaluación del plan de comunicación comercial integral
 :::
 
-Una vez establecidos los objetivos de comunicación y expuesta la planificación y el desarrollo del programa de CCI, es necesario proceder a la ejecución y evaluación del plan de CCI.
+Una vez establecidos los objetivos de comunicación y expuesta la planificación y el desarrollo del programa de CCI, es necesario proceder a la ejecución y evaluación del plan de CCI..
 
 Así, en primer lugar, se describe cómo las organizaciones pueden proceder a la ejecución del plan de CCI. **La ejecución creativa es la forma en que se presenta un mensaje publicitario**. Del mismo modo que es importante que un mensaje tenga un atractivo o significatividad, la forma en que se ejecuta el mensaje que la organización quiere transmitir también es importante. Al ejecutar un mensaje, la organización puede optar por numerosas vías (Belch y Belch, 2024) (véase la Figura 2):
 
@@ -557,7 +557,7 @@ Entre los principales objetivos que tiene la organización al desarrollar el pla
 > D. Acción.
 
 ::: {custom-style="Feedback"}
-El objetivo de convicción trata de desarrollar una disposición mental en el consumidor para realice la compra del producto y/o servicio de la organización.
+El objetivo de convicción trata de desarrollar una disposición mental en el consumidor para que realice la compra del producto y/o servicio de la organización.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -570,7 +570,7 @@ El objetivo de convicción trata de desarrollar una disposición mental en el co
 >
 > C. Para establecer los objetivos de comunicación, es necesario que la organización conozca el estado actual del público objetivo en relación con las variables de la jerarquía de respuesta.
 >
-> \_ D. Los objetivos de comunicación no necesitan una especificación del tiempo que se necesitan para que se cumplan, ya que no afecta a su implantación en el plan de CCI.
+> \_ D. Los objetivos de comunicación no necesitan una especificación del tiempo que se necesitan para que se cumplan, porque no afecta a su implantación en el plan de CCI.
 
 ::: {custom-style="Feedback"}
 Para establecer los objetivos de comunicación adecuadamente, es recomendable especificar el período de tiempo que se necesita para que se cumplan. Este período de tiempo puede variar dependiendo de la situación a la que se enfrenta la organización y el tipo de respuesta que busca. 
@@ -605,7 +605,7 @@ La afirmación es verdadera porque así aparece recogido por distintos estudios.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-(…) es una forma de ejecución del mensaje de comunicación que consiste en mostrar las ventajas del producto o servicio en una situación real.
+La demostración es una forma de ejecución del mensaje de comunicación que consiste en mostrar las ventajas del producto o servicio en una situación real.
 :::
 
 > \_ A. La demostración.
