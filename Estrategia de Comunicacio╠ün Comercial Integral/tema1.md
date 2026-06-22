@@ -120,7 +120,7 @@ Sin embargo, a pesar de la conceptualización clásica del marketing como interc
 
 Actualmente, la mayoría de las organizaciones buscan algo más que un intercambio o una transacción única con el consumidor. **El objetivo de las organizaciones orientadas al marketing es desarrollar y mantener relaciones con los consumidores**. Las organizaciones exitosas reconocen que la creación, la comunicación y la entrega de valor a los consumidores es extremadamente importante.
 
-El marketing facilita el proceso de intercambio y el desarrollo de relaciones examinando cuidadosamente las necesidades y los deseos de los consumidores. Para ello es necesario el desarrollo de un producto o servicio que satisfaga estas necesidades, ofreciéndolo a un precio determinado y poniéndolo a disposición a través de un determinado lugar o canal de distribución. Asimismo, **es esencial el desarrollo de un programa de comunicación para crear conciencia e interés**. Estos cuatro elementos –producto, precio, distribución y comunicación– forman el denominado **marketing mix**.
+El marketing facilita el proceso de intercambio y el desarrollo de relaciones examinando cuidadosamente las necesidades y los deseos de los consumidores. Para ello es necesario el desarrollo de un producto o servicio que satisfaga estas necesidades, ofreciéndolo a un precio determinado y poniéndolo a disposición a través de un determinado lugar o canal de distribución. Asimismo, **es esencial el desarrollo de un programa de comunicación para crear conciencia y interés**. Estos cuatro elementos –producto, precio, distribución y comunicación– forman el denominado **marketing mix**.
 
 El enfoque principal de esta asignatura se centra en un elemento concreto del marketing mix: la **comunicación comercial.** En este sentido, es necesario que la comunicación comercial sea una **parte de una estrategia de marketing viable** y esté **coordinada con otras actividades de marketing**. Así, las organizaciones pueden gastar grandes sumas en publicidad o promoción de ventas, pero tienen pocas posibilidades de éxito si el producto es de mala calidad y tiene un precio o una distribución inadecuados. Los profesionales del marketing han reconocido, desde hace tiempo, la importancia de combinar los elementos del marketing mix en una estrategia de marketing cohesiva. Muchas organizaciones también reconocen **la necesidad de integrar sus diversos esfuerzos de comunicación**, como la publicidad, el marketing directo, la promoción de ventas y las relaciones públicas, **para lograr una comunicación de marketing más eficaz**.
 
@@ -146,7 +146,7 @@ Durante años, **la función de comunicación en la mayoría de las organizacion
 
 Sin embargo, la mayor parte de las organizaciones solicitaban herramientas adicionales de promoción y comunicación. Por este motivo, las agencias de promoción de ventas y de marketing directo se consideraban servicios auxiliares utilizados de forma individual o para un proyecto concreto. Del mismo modo, las agencias de relaciones públicas se utilizaban para gestionar la publicidad, la imagen y los asuntos de la organización con los públicos oportunos de forma continua, pero no se consideraron participantes integrales en el proceso de comunicaciones de marketing.
 
-Las organizaciones construyeron fuertes barreras en torno a las diversas funciones del marketing y la comunicación, siendo gestionadas como prácticas separadas, con diferentes presupuestos, diferentes metas, objetivos y puntos de vista del mercado. Estas organizaciones no reconocían que **las herramientas de marketing y de comunicación debían coordinarse para comunicar de una manera efectiva y presentar una imagen consistente en** los mercados objetivos.
+Las organizaciones construyeron fuertes barreras en torno a las diversas funciones del marketing y la comunicación, las cuales eran gestionadas como prácticas separadas, con diferentes presupuestos, metas, objetivos y puntos de vista del mercado. Estas organizaciones no reconocían que **las herramientas de marketing y de comunicación debían coordinarse para comunicar de una manera efectiva y presentar una imagen consistente en** los mercados objetivos.
 
 ::: {custom-style="Título Apartado 2"}
 Evolución de la comunicación comercial integral
@@ -258,7 +258,7 @@ Sabías que…
 :::
 
 ::: {custom-style="Cuadro enlace"}
-El consumo en televisión medio para Europa occidental fue de 218 minutos al día para el año 2018, siendo inferior a los años anteriores. Para el año 2021, esta cifra bajo a 212 minutos al día para Europa occidental y 205 para Europa central y del este (Statista, 2021a.)
+El consumo en televisión medio para Europa occidental fue de 218 minutos al día para el año 2018, siendo inferior a los de años anteriores. Para el año 2021, esta cifra bajo a 212 minutos al día para Europa occidental y 205 para Europa central y del este (Statista, 2021a.)
 :::
 
 ::: {custom-style="Cuadro enlace"}
@@ -274,34 +274,34 @@ Sabías que…
 :::
 
 ::: {custom-style="Cuadro enlace"}
-Más del 74 % de los europeos mayores de 15 años declararon haber utilizado Internet todos o casi todos los días para en el período 2011-2023. La tecnología implica una nueva comunicación (Statista,2024b).
+Más del 74 % de los europeos mayores de 15 años declararon haber utilizado Internet todos o casi todos los días para en el período de 2011 a 2023. La tecnología implica una nueva comunicación (Statista,2024b).
 :::
 
 ::: {custom-style="Cuadro enlace"}
 [[https://es.statista.com/estadisticas/599910/usuarios-diarios-de-medios-de-comunicacion-en-europa-por-medio/]{.hyperlink custom-style="Hyperlink"}](https://es.statista.com/estadisticas/599910/usuarios-diarios-de-medios-de-comunicacion-en-europa-por-medio/)
 :::
 
-**Las organizaciones pueden utilizar Internet de una manera más específica que los medios tradicionales**. Así, pueden publicar sus anuncios en sitios web que están estrechamente orientados al interés del consumidor o hacer que sus anuncios aparezcan en motores de búsqueda como Google o Yahoo! Por ejemplo, Google domina el mercado de publicidad en motores de búsqueda *online* con su programa de publicidad por palabras clave, llamado Adwords. Los sitios de redes sociales como Facebook, Google+, Twitter, LinkedIn y YouTube se han convertido en imprescindibles en Internet y hacen posible que la gente comparta contenido, opiniones, puntos de vista y experiencias, así como informar al consumidor sobre otras marcas de la organización y diversos temas (Belch y Belch, 2024).
+**Las organizaciones pueden utilizar Internet de una manera más específica que los medios tradicionales**. Así, pueden publicar sus anuncios en sitios web que están estrechamente orientados al interés del consumidor o hacer que sus anuncios aparezcan en motores de búsqueda como Google o Yahoo Por ejemplo, Google domina el mercado de publicidad en motores de búsqueda *online* con su programa de publicidad por palabras clave, llamado Adwords. Los sitios de redes sociales como Facebook, Google+, Twitter, LinkedIn y YouTube se han convertido en imprescindibles en Internet y hacen posible que la gente comparta contenido, opiniones, puntos de vista y experiencias, así como informar al consumidor sobre otras marcas de la organización y diversos temas (Belch y Belch, 2024).
 
 ::: {custom-style="Título Apartado 2"}
 Cambios en la comercialización de productos y servicios
 :::
 
-El movimiento integrado de comunicaciones de marketing también está siendo impulsado por **cambios fundamentales en la forma en que las organizaciones comercializan sus productos y servicios**. Estos cambios y desarrollos están afectando a todos los involucrados en el proceso de marketing y comunicación. Las organizaciones reconocen que tienen que cambiar las formas en que comercializan y comunican sus productos y servicios. Ya no pueden estar vinculados a una herramienta de comunicación específica, como la publicidad convencional en los medios de comunicación, sino que es necesario que utilicen todos los métodos de contacto que ofrezcan la mejor manera de transmitir el mensaje a su público objetivo.
+El movimiento integrado de comunicaciones de marketing también está siendo impulsado por **cambios fundamentales en la forma en que las organizaciones comercializan sus productos y servicios**. Estos cambios y desarrollos están afectando a todos los involucrados en el proceso de marketing y la comunicación. Las organizaciones reconocen que tienen que cambiar las formas en que comercializan y comunican sus productos y servicios. Ya no pueden estar vinculados a una herramienta de comunicación específica, como la publicidad convencional en los medios de comunicación, sino que es necesario que utilicen todos los métodos de contacto que ofrezcan la mejor manera de transmitir el mensaje a su público objetivo.
 
 ::: {custom-style="Cuadro enlace"}
 Sabías que…
 :::
 
 ::: {custom-style="Cuadro enlace"}
-En el año 2017 en España la inversión en medios no convencionales superó notablemente por primera vez a los medios convencionales en un 12,8 %. En el año 2020, la inversión en medios convencionales y no convencionales disminuyó en un -18,1% y -17,8 %, respectivamente, respecto a 2019 debido a la crisis sanitaria de la COVID-19. No obstante, la inversión en medios no convencionales siguió siendo superior a los medios convencionales. Y en 2023, la tasa de crecimiento de medios convencionales fue de 3,7% respecto a 2022 (InfoAdex, 2024).
+En el año 2017, en España, la inversión en medios no convencionales superó notablemente, por primera vez, a los medios convencionales en un 12,8%. En el año 2020, la inversión en medios convencionales y no convencionales disminuyó en un -18,1% y -17,8 %, respectivamente, respecto a 2019 debido a la crisis sanitaria de la COVID-19. No obstante, la inversión en medios no convencionales siguió siendo superior a los medios convencionales. Y en 2023, la tasa de crecimiento de medios convencionales fue de 3,7% respecto a 2022 (InfoAdex, 2024).
 :::
 
 ::: {custom-style="Cuadro enlace"}
 [[https://www.infoadex.es/wp-content/uploads/2024/02/Estudio-InfoAdex-2024-Resumen.pdf]{.hyperlink custom-style="Hyperlink"}](https://www.infoadex.es/wp-content/uploads/2024/02/Estudio-InfoAdex-2024-Resumen.pdf)
 :::
 
-Las agencias de publicidad continúan reposicionándose, ofreciendo más que solo una experiencia publicitaria. En este sentido, se esfuerzan por convencer a los consumidores de que pueden manejar todas o parte de las necesidades de la CCI. La mayoría de las agencias reconocen que su éxito futuro depende de su capacidad para comprender todas las áreas de comunicación y ayudar a las organizaciones a desarrollar e implementar programas de CCI eficaces.
+Las agencias de publicidad continúan reposicionándose, ofreciendo más que solo una experiencia publicitaria En este sentido, se esfuerzan por convencer a los consumidores de que pueden manejar todas o parte de las necesidades de la CCI. La mayoría de las agencias reconocen que su éxito futuro depende de su capacidad para comprender todas las áreas de comunicación y ayudar a las organizaciones a desarrollar e implementar programas de CCI eficaces.
 
 ::: {custom-style="Titulo Apartado 1"}
 []{#_Toc99622322 .anchor}1.5. El papel de la comunicación comercial integral en la organización
@@ -430,7 +430,7 @@ Finne, Å. y Grönroos, C. (2017). Communication-in-use: customer-integrated mar
 [[https://www.researchgate.net/publication/316028858_Communication-in-use_customer-integrated_marketing_communication]{.hyperlink custom-style="Hyperlink"}](https://www.researchgate.net/publication/316028858_Communication-in-use_customer-integrated_marketing_communication)
 :::
 
-Este artículo tiene como objetivo desarrollar un enfoque de comunicación comercial centrado en el consumidor y que tome como punto de partida el ecosistema del propio consumidor. Así, se desarrolla e introduce conceptualmente un enfoque de comunicación comercial integral con el cliente (CIMC) centrado en un concepto de comunicación en uso. El análisis ofrece como resultado un modelo CIMC, donde un cliente en su ecosistema individual, basado en la integración de un conjunto de mensajes procedentes de diferentes fuentes, da sentido a los muchos de los mensajes a los que está expuesto el público objetivo.
+Este artículo tiene como objetivo desarrollar un enfoque de comunicación comercial centrado en el consumidor y que tome como punto de partida el ecosistema del propio consumidor. Así, se desarrolla e introduce conceptualmente un enfoque de comunicación comercial integral con el cliente (CIMC), centrado en un concepto de comunicación en uso. El análisis ofrece como resultado un modelo CIMC, donde un cliente en su ecosistema individual, basado en la integración de un conjunto de mensajes procedentes de diferentes fuentes, da sentido a muchos de los mensajes a los que está expuesto el público objetivo.
 
 Los resultados de este estudio indican la necesidad de un cambio de mentalidad de las organizaciones. Por tanto, el modelo CIMC requiere un cambio de mentalidad que guíe la forma en que las organizaciones y sus profesionales de marketing se comunican con los consumidores. La propuesta de este modelo CIMC proporciona pautas para la planificación de la comunicación de comercial.
 
@@ -448,7 +448,7 @@ Martucci, D. (2021). *How to begin the digital transformation process in marketi
 
 En esta aportación, más divulgativa, se destaca el cambio que han experimentado los medios de comunicación, principalmente debido a la crisis sanitaria de la COVID-19. El artículo expone que, aunque la pandemia hizo que muchas grandes corporaciones innovasen en su forma de operar y encontraban nuevas formas de ofrecer experiencias con poco o ningún contacto humano, no todas las marcas han sido capaces de adaptarse y, específicamente, en la forma de comunicarse con su público.
 
-El autor destaca que las empresas y las marcas deberían elaborar estrategias para crear nuevos modelos de cultura corporativa. En este sentido, es necesario una estrategia de CCI eficaz, una comunicación clara y que todos los empleados y partes interesadas tenga clara la evolución de la empresa, y estén de acuerdo con ella. En consecuencia, con esta lectura se tendrá una perspectiva más amplia y actual sobre el tema.
+El autor destaca que las empresas y las marcas deberían elaborar estrategias para crear nuevos modelos de cultura corporativa. En este sentido, es necesaria una estrategia de CCI eficaz, una comunicación clara y que todos los empleados y partes interesadas tengan clara la evolución de la empresa, y estén de acuerdo con ella. En consecuencia, con esta lectura se tendrá una perspectiva más amplia y actual sobre el tema.
 
 ::: {custom-style="Título A fondo"}
 La importancia de la comunicación integrada de marketing: el caso de Coca-Cola
@@ -490,7 +490,7 @@ De las siguientes afirmaciones relacionadas con el marketing mix, ¿cuál no se 
 
 > A. El marketing facilita el proceso de intercambio y el desarrollo de relaciones examinando las necesidades y deseos de los consumidores.
 >
-> \_ B. La función básica del marketing es combinar los cuatro elementos del marketing mix (precio, lugar, distribución y comunicación) con el objetivo de reducir os costes en la organización.
+> \_ B. La función básica del marketing es combinar los cuatro elementos del marketing mix (precio, lugar, distribución y comunicación) con el objetivo de reducir los costes en la organización.
 >
 > C. Realizar un marketing mix adecuado no ocurre por sí solo.
 >
@@ -504,11 +504,11 @@ La función básica del marketing es combinar los cuatro elementos del marketing
 Las siguientes afirmaciones hacen referencia al concepto y características de la comunicación. Señala cuál de las siguientes afirmaciones relacionadas con la comunicación es incorrecta.
 :::
 
-> A. La comunicación en medios convencionales crece a un ritmo mayor que la comunicación en medios no convencionales.
+> A. La comunicación en medios convencionales crece a un ritmo mayor que la de los medios no convencionales.
 >
-> B. La comunicación se coordina de manera independiente al resto de actividades de marketing.
+> B. La comunicación se coordina de manera independiente con el resto de actividades de marketing.
 >
-> C. La comunicación no es un elemento necesario para conseguir los objetivos comerciales de la organización.
+> C. La comunicación es un elemento necesario para conseguir los objetivos comerciales de la organización.
 >
 > \_ D. Todas las afirmaciones relacionadas con la comunicación son incorrectas.
 
@@ -546,7 +546,7 @@ Ordene cronológicamente las siguientes afirmaciones relacionadas con la evoluci
 >
 > \_ C. 3, 2, 5, 4, 1.
 >
-> D. 3, 2, 1, 4, 5.
+> No se encuentra un error claro en esta línea, pero podría ser un error en el contexto de la secuencia cronológica.
 
 ::: {custom-style="Lista numerada (TEST)"}
 De las siguientes afirmaciones relacionadas con el concepto de CCI, ¿cuál no se corresponde con su definición actual?
@@ -568,7 +568,7 @@ El enfoque de la CCI busca que todas las actividades de marketing y comunicació
 Entre las razones que tienen las organizaciones para adoptar el enfoque de la CCI, ¿cuál no se considera una razón de las organizaciones para adoptar este enfoque?
 :::
 
-> \_ A. Adaptación de las organizaciones a un entorno estable, especialmente en lo que respecta a los consumidores y a la tecnología.
+> \_ A. Adaptación de las organizaciones a un entorno cambiante, especialmente en lo que respecta a los consumidores y a la tecnología.
 >
 > B. Cambios en el comportamiento de comportamiento de consumo de los medios de comunicación.
 >
@@ -584,7 +584,7 @@ La CCI refleja una adaptación de los profesionales del marketing a un entorno c
 La identidad de marca es (…)
 :::
 
-> A. Una combinación de factores físicos como el nombre, el logotipo y el símbolo.
+> A. Una combinación de factores físicos, como el nombre, el logotipo y el símbolo.
 >
 > \_ B. La suma de todos los puntos de contacto que los consumidores tienen con la marca más allá de la experiencia o el resultado de su uso.
 >
@@ -593,7 +593,7 @@ La identidad de marca es (…)
 > D. El resultado de la CCI que incluye la utilización de medios de comunicación masivos con el objetivo de obtener una gran repercusión de la marca.
 
 ::: {custom-style="Feedback"}
-La identidad de marca es la suma de todos los puntos de contacto que los consumidores tienen con la marca y se extiende más allá de la experiencia o el resultado de su uso. Estos contactos también pueden ser el resultado de varias actividades de CCI utilizadas por la organización, incluyendo publicidad en los medios de comunicación masivos, ofertas de promoción de ventas, sitios web en Internet, entre otros. 
+La identidad de marca es la suma de todos los puntos de contacto que los consumidores tienen con la marca y se extiende más allá de la experiencia o los resultados de su uso. Estos contactos también pueden ser el resultado de varias actividades de CCI utilizadas por la organización, incluyendo publicidad en los medios de comunicación masivos, ofertas de promoción de ventas, sitios web en Internet, entre otros. 
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -605,11 +605,11 @@ Para conseguir un exitoso programa de CCI es necesario que las organizaciones te
 > B. Falso.
 
 ::: {custom-style="Feedback"}
-Un programa de CCI exitoso requiere una combinación correcta de las herramientas y técnicas de comunicación. Además, es preciso definir su papel y la medida en que pueden utilizarse, y coordinar su uso. Para lograr esto, es necesario que la organización tenga conocimiento de las herramientas de CCI que están disponibles y de las formas correctas en que pueden ser utilizadas. 
+Un programa de CCI exitoso requiere una combinación adecuada de las herramientas y técnicas de comunicación. Además, es preciso definir su papel y la medida en que pueden utilizarse, y coordinar su uso. Para lograr esto, es necesario que la organización tenga conocimiento de las herramientas de CCI que están disponibles y de las formas correctas en que pueden ser utilizadas. 
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Los (…) representan una gran parte de un programa de CCI y tienen la ventaja de estar bajo el control de la organización.
+Los puntos de contacto creados por la organización representan una gran parte de un programa de CCI y tienen la ventaja de estar bajo el control de la organización.
 :::
 
 > A. Puntos de contacto intrínsecos.
@@ -621,7 +621,7 @@ Los (…) representan una gran parte de un programa de CCI y tienen la ventaja d
 > D. Puntos de contacto inesperados.
 
 ::: {custom-style="Feedback"}
-Los demás puntos de contacto, generalmente, carecen de un control por parte de la organización, principalmente los puntos de contacto iniciados por el consumidor y los puntos de contacto inesperados. 
+Los demás puntos de contacto, generalmente, carecen de control por parte de la organización, principalmente los puntos de contacto iniciados por el consumidor y los puntos de contacto inesperados. 
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -637,5 +637,5 @@ Un mensaje de boca-oreja que consiste en una comunicación personal que proviene
 > D. Punto de contacto creado por la organización.
 
 ::: {custom-style="Feedback"}
-El tipo más influyente de contacto inesperado es un mensaje de boca-oído. 
+El tipo más influyente de contacto inesperado es un mensaje de boca a oreja. 
 :::
