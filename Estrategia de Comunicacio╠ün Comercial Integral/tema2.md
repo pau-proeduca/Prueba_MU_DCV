@@ -126,14 +126,14 @@ La rivalidad entre Burger King y McDonald’s se trasladó a sus campañas publi
 
 **La ventaja competitiva también puede lograrse a través de una comunicación que establezca y mantenga la diferenciación del producto y el valor de la marca.** En este sentido, es necesario que las organizaciones realicen inversiones en comunicación para permitir que las marcas mantengan su ventaja competitiva y proteger el valor de su marca.
 
-Las organizaciones deben preocuparse por el **entorno competitivo en constante cambio**. Los programas de marketing de la competencia tienen un gran impacto en la estrategia de marketing de una organización, por lo que deben ser analizados. **La reacción de los competidores a la estrategia de comunicación es también muy importante.** Los competidores podrán reducir el precio, aumentar el gasto en comunicación, desarrollar nuevas marcas o atacarse entre sí a través de comparativas de comunicación. Un ejemplo de las rivalidades competitivas más intensas es la batalla entre Coca-Cola y Pepsi, especialmente en aquellos países que la legislación lo permite.
+Las organizaciones deben preocuparse por el **entorno competitivo en constante cambio**. Los programas de marketing de la competencia tienen un gran impacto en la estrategia de marketing de una organización, por lo que deben ser analizados. **La reacción de los competidores a la estrategia de comunicación es también muy importante.** Los competidores podrán reducir el precio, aumentar el gasto en comunicación, desarrollar nuevas marcas o atacarse entre sí a través de comparativas de comunicación. Un ejemplo de las rivalidades competitivas más intensas es la batalla entre Coca-Cola y Pepsi, especialmente en aquellos países en los que la legislación lo permite.
 
 ::: {custom-style="Cuadro enlace"}
 Sabías que…
 :::
 
 ::: {custom-style="Cuadro enlace"}
-La rivalidad entre Burger King y McDonald’s se trasladó a sus campañas publicitarias en el año 2016 cuando McDonald’s hizo un anuncio publicitario retando a Burger King, que contratacó aprovechando el mismo anuncio publicitario. En el año 2020, con motivo de la pandemia mundial, Burger King hizo una campaña de concienciación para el consumidor incluyendo a McDonald’s con un fin solidario.
+La rivalidad entre Burger King y McDonald’s se trasladó a sus campañas publicitarias en el año 2016, cuando McDonald’s hizo un anuncio publicitario retando a Burger King, que contratacó aprovechando el mismo anuncio publicitario. En el año 2020, con motivo de la pandemia mundial, Burger King hizo una campaña de concienciación para el consumidor, incluyendo a McDonald’s con un fin solidario.
 :::
 
 ::: {custom-style="Cuadro enlace"}
@@ -156,11 +156,11 @@ en el siguiente enlace:
 Selección del mercado objetivo
 :::
 
-Después de evaluar las oportunidades que se presentan en el mercado, entre los que se incluye un análisis competitivo detallado, la organización puede seleccionar uno o más mercados objetivo. Este mercado objetivo se convierte en el centro del esfuerzo de marketing de la organización, así como de sus metas y objetivos, que se establecen de acuerdo con el lugar donde la empresa quiere estar y lo que espera lograr en este mercado. La selección del mercado objetivo, o mercados, en el que la organización competirá es una parte importante de su negocio y **tiene implicaciones directas para sus esfuerzos de comunicación**.
+Después de evaluar las oportunidades que se presentan en el mercado, entre las que se incluye un análisis competitivo detallado, la organización puede seleccionar uno o más mercados objetivo. Este mercado objetivo se convierte en el centro del esfuerzo de marketing de la organización, así como de sus metas y objetivos, que se establecen de acuerdo con el lugar donde la empresa quiere estar y lo que espera lograr en este mercado. La selección del mercado objetivo, o mercados, en el que la organización competirá es una parte importante de su negocio y **tiene implicaciones directas para sus esfuerzos de comunicación**.
 
 Cuando se desarrolla un programa de CCI, es necesario **realizar un análisis de la situación al inicio del proceso del plan de comunicación**. Los objetivos específicos, tanto de marketing como de comunicación, son derivados del análisis de la situación y se desarrollan las estrategias del mix de la comunicación para alcanzar estos objetivos. Las organizaciones raramente penetran en el mercado entero con un solo producto, marca u oferta de servicios. Normalmente, las organizaciones persiguen una serie de estrategias diferentes **dividiendo el mercado en segmentos y dirigiéndose a uno de estos segmentos con esfuerzos concretos de marketing y comunicación**. Esto significa que se pueden establecer diferentes objetivos, pueden utilizarse presupuestos diferentes y las estrategias del mix de la comunicación pueden variar, dependiendo del enfoque de mercado utilizado.
 
-Debido a que pocos productos pueden satisfacer las necesidades de todos los consumidores, las empresas a menudo desarrollan diferentes estrategias de marketing para satisfacer las diferentes necesidades de los consumidores. El proceso por el cual las organizaciones hacen esto se define como **mercado objetivo** e involucra **cuatro pasos básicos:** identificar mercados con necesidades insatisfechas, segmentar el mercado, enfocarse a segmentos específicos y posicionar el producto o servicio a través de estrategias de marketing (Belch et al., 2019).
+Debido a que pocos productos pueden satisfacer las necesidades de todos los consumidores, las empresas a menudo desarrollan diferentes estrategias de marketing para satisfacer las necesidades diferentes de los consumidores. El proceso por el cual las organizaciones hacen esto se define como **mercado objetivo** e involucra **cuatro pasos básicos:** identificar mercados con necesidades insatisfechas, segmentar el mercado, enfocarse a segmentos específicos y posicionar el producto o servicio a través de estrategias de marketing (Belch et al., 2019).
 
 **Identificar mercados con necesidades insatisfechas**
 
@@ -178,7 +178,7 @@ Un mayor uso de la segmentación por parte de los competidores.
 Las organizaciones cada vez están más capacitadas en segmentación y se dan cuenta de las ventajas asociadas con esta estrategia.
 :::
 
-La identificación del mercado objetivo agrupa a los consumidores en función de sus estilos de vida, necesidades y similares. Por tanto, es necesario aumentar el conocimiento por parte de las organizaciones de las necesidades específicas de los consumidores para poder atenderlas. Cuanto más puedan las organizaciones establecer esta base común con los consumidores, **más eficaces serán al desarrollar sus programas de comunicación** y de informar o persuadir a los consumidores potenciales de que el producto o servicio que ofrecen satisfará sus necesidades.
+La identificación del mercado objetivo agrupa a los consumidores en función de sus estilos de vida, necesidades y características similares. Por tanto, es necesario aumentar el conocimiento por parte de las organizaciones de las necesidades específicas de los consumidores para poder atenderlas. Cuanto más puedan las organizaciones establecer esta base común con los consumidores, **más eficaces serán al desarrollar sus programas de comunicación** y de informar o persuadir a los consumidores potenciales de que el producto o servicio que ofrecen satisfará sus necesidades.
 
 **Estrategias de segmentación y posicionamiento en comunicación**
 
@@ -206,7 +206,7 @@ En otras ocasiones, la organización puede identificar un número de segmentos, 
 Otro factor desfavorable es que a veces la organización puede no tener suficientes fondos para desarrollar la campaña de comunicación requerida, un personal de ventas inadecuado para cubrir todas las áreas u otras deficiencias promocionales.
 :::
 
-Además de las estrategias de segmentación, es necesario que la organización establezca su estrategia de comunicación coherentemente con el posicionamiento en la mente del consumidor que quiere obtener. El posicionamiento consiste en adaptar el producto o servicio a uno o más segmentos del amplio mercado, de tal manera que lo diferencie significativamente de la competencia (Kotler y Armstrong, 2023). En este sentido, la posición del producto, servicio o establecimiento son atributos percibidos por el consumidor y la imagen que tiene en su mente del producto, servicio o establecimiento.
+Además de las estrategias de segmentación, es necesario que la organización establezca su estrategia de comunicación coherentemente con el posicionamiento en la mente del consumidor que quiere obtener. El posicionamiento consiste en adaptar el producto o servicio a uno o más segmentos del amplio mercado, de tal manera que lo diferencie significativamente de la competencia (Kotler y Armstrong, 2023). En este sentido, la posición del producto, servicio o establecimiento es un atributo percibido por el consumidor y la imagen que tiene en su mente del producto, servicio o establecimiento.
 
 ::: {custom-style="Cuadro enlace"}
 Te puede interesar…
@@ -222,17 +222,17 @@ Trefis Team (2018). Can Tesla Maintain Its Positioning As VW Doubles Down On The
 
 Esta comunicación se produce a través del propio mensaje, que explica los beneficios, así como la estrategia mediática empleada para llegar al grupo objetivo. Muchas organizaciones consideran que el posicionamiento en el mercado es el factor más importante para establecer una marca en el mercado. De este modo, **las organizaciones pueden emplear diversas estrategias de posicionamiento para desarrollar un programa de comunicación**.
 
-Pueden encontrarse más detalles teóricos sobre las estrategias de segmentación y posicionamiento en la asignatura Gestión Comercial y Marketing, dónde se realiza una revisión más exhaustiva de estas estrategias.
+Pueden encontrarse más detalles teóricos sobre las estrategias de segmentación y posicionamiento en la asignatura Gestión Comercial y Marketing, donde se realiza una revisión más exhaustiva de estas estrategias.
 
 > **Estrategia de posicionamiento de una marca**
 >
-> El posicionamiento de la marca es una actividad esencial para desarrollar un programa exitoso de comunicación. Al tener un claro posicionamiento, el equipo de gestión de la marca se compromete a transmitir un mensaje coherente en todas las formas de mensajes que utiliza.
+> El posicionamiento de la marca es una actividad esencial para desarrollar un programa exitoso de comunicación. Al tener un claro posicionamiento, el equipo de gestión de la marca se compromete a transmitir un mensaje coherente en todas las formas de mensaje que utiliza.
 >
-> Conceptualmente, el término posicionamiento sugiere dos ideas interrelacionadas. En primer lugar, el posicionamiento de la marca representa la característica clave, el beneficio o la imagen que una marca representa en la mente del público objetivo. En segundo lugar, el significado de la marca en la memoria de los consumidores en comparación con lo que ellos conocen y piensan acerca de las marcas de la competencia.
+> Conceptualmente, el término posicionamiento sugiere dos ideas interrelacionadas. En primer lugar, el posicionamiento de la marca representa la característica clave, el beneficio o la imagen que una marca represente en la mente del público objetivo. En segundo lugar, el significado de la marca en la memoria de los consumidores en comparación con lo que ellos conocen y piensan acerca de las marcas de la competencia.
 >
 > Estratégica y tácticamente, el posicionamiento representa el mensaje que se desea que el consumidor tenga en su mente, estableciendo cómo la marca de la organización difiere y es superior a las marcas de la competencia. El posicionamiento establece una razón por la que los consumidores deberían comprar su marca.
 >
-> Por ejemplo, grandes marcas tienen asociaciones en los consumidores muy identificadas y conocidas: Volvo (seguridad), Disney (entretenimiento familiar), McDonald's (conveniencia y comida rápida) y Starbucks (café de calidad).
+> Por ejemplo, grandes marcas tienen asociaciones en los consumidores muy identificadas y conocidas: Volvo (seguridad), Disney (entretenimiento familiar), McDonald's (conveniencia y comida rápida) y Starbucks (café de alta calidad).
 >
 > En términos generales, una buena estrategia de posicionamiento debe cumplir dos requisitos: debe reflejar la ventaja competitiva de una marca (frente a ofertas competitivas en la misma categoría de productos o servicios) y debe motivar a los consumidores a actuar.
 >
@@ -282,9 +282,9 @@ Figura 2. Proceso de condicionamiento operante. Fuente: adaptado de Belch y Belc
 Teoría del aprendizaje cognitivo
 :::
 
-Las teorías de aprendizaje conductual anteriores han sido criticadas por asumir una visión mecanicista del consumidor que se centra en factores de estímulo externos, ignorando los procesos psicológicos internos como la motivación, el pensamiento y la percepción.
+Las teorías de aprendizaje conductual anteriores han sido criticadas por asumir una visión mecanicista del consumidor que se centra en factores de estímulo externos, ignorando los procesos psicológicos internos, como la motivación, el pensamiento y la percepción.
 
-El enfoque cognitivo, para estudiar el aprendizaje y la toma de decisiones del consumidor, ha dominado el campo del comportamiento del consumidor en los últimos años. Este enfoque se centra en los **procesos mentales que subyacen en la toma de decisiones de los consumidores** (véase la Figura 3).
+El enfoque cognitivo, para estudiar el aprendizaje y la toma de decisiones de los consumidores, ha dominado el campo del comportamiento del consumidor en los últimos años. Este enfoque se centra en los **procesos mentales que subyacen en la toma de decisiones de los consumidores** (véase la Figura 3).
 
 ![](tema2_media/image3.jpeg){height="2.283333333333333in" width="5.15in"}
 
@@ -319,7 +319,7 @@ Sabías que…
 :::
 
 ::: {custom-style="Cuadro enlace"}
-En el año 2015, McDonald’s desencadenó una gran polémica en las redes sociales con su campaña de comunicación «Los tamales son cosa del pasado. McBurrito a la mexicana, también viene envuelto». La campaña fue rápidamente retirada, ya que los consumidores mexicanos sentían que este anuncio criticaba a su cultura.
+En el año 2015, McDonald’s desencadenó una gran polémica en las redes sociales con su campaña de comunicación ««Los tamales son cosa del pasado. McBurrito a la mexicana, también viene envuelto»». La campaña fue rápidamente retirada, ya que los consumidores mexicanos sentían que este anuncio criticaba a su cultura.
 :::
 
 ::: {custom-style="Título Apartado 2"}
@@ -350,7 +350,7 @@ El grupo de referencia es un grupo cuyas perspectivas o valores están siendo ut
 Elementos determinantes de la situación
 :::
 
-La situación específica en la que se encuentra el consumidor al recibir un mensaje publicitario afecta directamente a su aceptación, percepción y respuesta sobre el mismo.
+La situación específica en la que se encuentra el consumidor al recibir un mensaje publicitario afecta directamente su aceptación, percepción y respuesta.
 
 La **situación de la comunicación** es la condición en el que se produce una exposición publicitaria. Esto puede ser muy relevante para el desarrollo de estrategias de comunicación, ya que el impacto en el consumidor variará según la situación particular. Algunos momentos y estados de ánimo tienen como consecuencia que los consumidores sean más receptivos a los mensajes de las organizaciones y/o marcas que otros. Por ejemplo, un consumidor puede prestar más atención a un anuncio que se escucha solo en casa, a un anuncio que escucha en presencia de amigos o en el trabajo. Del mismo modo, un buen estado de humor hace que el mensaje se reciba mejor y que el consumidor sea más proclive al responderlo.
 
@@ -366,7 +366,7 @@ Bakhtiari, K. (2021). *Cultural trends that will shape consumer behavior in 2021
 [[https://www.forbes.com/sites/kianbakhtiari/2021/02/26/cultural-trends-that-will-shape-consumer-behavior-in-2021-and-beyond/?sh=73510a876d9c]{.hyperlink custom-style="Hyperlink"}](https://www.forbes.com/sites/kianbakhtiari/2021/02/26/cultural-trends-that-will-shape-consumer-behavior-in-2021-and-beyond/?sh=73510a876d9c)
 :::
 
-::: {custom-style="Titulo Apartado 1"}
+::: {custom-style="Título Apartado 1"}
 []{#_Toc122339514 .anchor}2.5. Referencias bibliográficas
 :::
 
@@ -527,7 +527,7 @@ La teoría del (…) se centra en los procesos mentales que subyacen en la toma 
 > D. Aprendizaje conductual.
 
 ::: {custom-style="Feedback"}
-La teoría del aprendizaje cognitivo se centra en los procesos mentales que subyacen en la toma de decisiones de los consumidores. Sin embargo, la teoría del aprendizaje conductual se centra en factores de estímulo externos, ignorando los procesos psicológicos internos.
+La teoría del aprendizaje cognitivo se centra en los procesos mentales que subyacen a la toma de decisiones de los consumidores. Sin embargo, la teoría del aprendizaje conductual se centra en factores de estímulo externos, ignorando los procesos psicológicos internos.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -552,7 +552,7 @@ Elija la secuencia correcta en función de si las afirmaciones presentadas a con
 
 > 1\. La cultura como factor influyente en el comportamiento del consumidor tiene implicaciones directas para la comunicación.
 >
-> 2\. Las organizaciones al desarrollar programas específicos de comunicación no es necesario que se centren en las diferencias existentes dentro de los diversos grupos que se encuentran en una cultura.
+> 2\. Las organizaciones, al desarrollar programas específicos de comunicación, no es necesario que se centren en las diferencias existentes dentro de los diversos grupos que se encuentran en una cultura.
 >
 > 3\. Son escasas las organizaciones que utilizan los medios de comunicación para llegar a las diferentes clases sociales, ya que no son las herramientas más adecuadas para ello.
 >
@@ -581,5 +581,5 @@ Dentro de los elementos determinantes de la situación, como factores externos q
 > \_ B. Falso.
 
 ::: {custom-style="Feedback"}
-La afirmación es falsa porque, la situación de las comunicaciones es la condición en el que se produce una exposición publicitaria. Esto puede ser muy relevante para el desarrollo de estrategias de comunicación, ya que el impacto en el consumidor variará según la situación particular. 
+La afirmación es falsa porque, la situación de las comunicaciones es la condición en la que se produce una exposición publicitaria. Esto puede ser muy relevante para el desarrollo de estrategias de comunicación, ya que el impacto en el consumidor variará según la situación particular. 
 :::
