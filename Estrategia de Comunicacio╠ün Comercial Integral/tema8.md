@@ -10,7 +10,7 @@ Tema 8
 Relaciones públicas
 :::
 
-::: {custom-style="TtuloAsignatura"}
+::: {custom-style="TítuloAsignatura"}
 Estrategia de Comunicación Comercial Integral
 :::
 
@@ -22,11 +22,11 @@ Estrategia de Comunicación Comercial Integral
 Tema 8
 :::
 
-::: {custom-style="Título Tema"}
+::: {custom-style="TítuloTema"}
 Relaciones públicas
 :::
 
-::: {custom-style="Título Asignatura"}
+::: {custom-style="TítuloAsignatura"}
 Estrategia de Comunicación Comercial Integral
 :::
 
@@ -97,7 +97,7 @@ Entender el concepto de relaciones públicas, así como sus diferentes objetivos
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-Diferenciar entre los diferentes grupos al que se dirigen las relaciones públicas.
+Diferenciar entre los diferentes grupos a los que se dirigen las relaciones públicas.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -193,7 +193,7 @@ Avista, (2023). PR and Marketing: the differences and overlap
 Las relaciones públicas presentan unas **características** específicas que añaden valor al programa de comunicación comercial integral (CCI) de la organización (véase la Figura 1). Entre ellas se encuentran las siguientes (Belch y Belch, 2024):
 
 ::: {custom-style="Viñeta primer nivel"}
-Las relaciones públicas ayudan a **crear emoción de manera previa a la publicidad en los medios de comunicación.** En el lanzamiento de un nuevo producto, por ejemplo, es una buena oportunidad la realización de acciones de relaciones públicas previas a la campaña publicitara para crear expectación en el consumidor, aumentando la efectividad de los anuncios posteriores. Así, un ejemplo podría ser las campañas de relaciones públicas realizadas por Apple antes del lanzamiento de sus nuevos productos o las campañas relativas a la Super Bowl.
+Las relaciones públicas ayudan a **crear emoción de manera previa a la publicidad en los medios de comunicación.** En el lanzamiento de un nuevo producto, por ejemplo, es una buena oportunidad la realización de acciones de relaciones públicas previas a la campaña publicitaria para crear expectación en el consumidor, aumentando la efectividad de los anuncios posteriores. Así, un ejemplo podría ser las campañas de relaciones públicas realizadas por Apple antes del lanzamiento de sus nuevos productos o las campañas relativas a la Super Bowl.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -274,14 +274,14 @@ Accede a un ejemplo de relaciones públicas internas de la compañía Google a t
 Relaciones públicas externas
 :::
 
-Los consumidores potenciales, los medios de comunicación y la sociedad en general, son los principales receptores de acciones como comunicados de prensa, ruedas de prensa, *newsletters*, fiestas y eventos, actos de patrocinio y mecenazgo, actividades en Internet y medios sociales, entre otros (Esteban y Lorenzo, 2013; Belch y Belch, 2024):
+Los consumidores potenciales, los medios de comunicación y la sociedad en general, son los principales receptores de acciones tales como comunicados de prensa, ruedas de prensa, *newsletters*, fiestas y eventos, actos de patrocinio y mecenazgo, actividades en Internet y medios sociales, entre otros (Esteban y Lorenzo, 2013; Belch y Belch, 2024):
 
 ::: {custom-style="Viñeta primer nivel"}
 Las organizaciones utilizan los **comunicados de prensa** para emitir información objetiva, verídica y de interés tanto para el medio de comunicación como para su público objetivo. En este sentido, la utilización de la prensa aumenta el impacto y el prestigio del mensaje además de facilitar su difusión.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**La rueda de prensa** puede ser también una herramienta de relaciones públicas externa muy efectiva. Una característica importante de la rueda de prensa es que es necesario que el mensaje que se comunica sea interesante para un grupo específico antes de que se obtenga la información mediante otro medio de comunicación. Las empresas suelen convocar conferencias de prensa cuando tienen noticias importantes que anunciar, como la introducción de un nuevo producto o servicio. Por ejemplo, los equipos deportivos utilizan esta herramienta para atraer la atención y el interés de los aficionados. Así, cuando se retira un entrenador de fútbol o llega al equipo un nuevo jugador, la rueda de prensa suele ser el primer medio mediante el cual se hace pública la noticia.
+**La rueda de prensa** puede ser también una herramienta de relaciones públicas externa muy efectiva. Una característica importante de la rueda de prensa es que es necesario que el mensaje que se comunica sea interesante para un grupo específico antes de que se obtenga la información por medio de otro medio de comunicación. Las empresas suelen convocar conferencias de prensa cuando tienen noticias importantes que anunciar, como la introducción de un nuevo producto o servicio. Por ejemplo, los equipos deportivos utilizan esta herramienta para atraer la atención y el interés de los aficionados. Así, cuando se retira un entrenador de fútbol o llega al equipo un nuevo jugador, la rueda de prensa suele ser el primer medio mediante el cual se hace pública la noticia.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -365,7 +365,7 @@ Gadhavi, J. (2024). Defined combination of cigital marketing and public relation
 []{#_Toc619376 .anchor}8.5. Evaluación de la eficacia de las relaciones públicas
 :::
 
-Cuando la organización decide elaborar un plan de comunicación, es necesario que tenga conocimiento de las ventajas e inconvenientes que presentan los distintos elementos de comunicación antes de incorporarlos en sus estrategias. Dependiendo del objetivo que se persiga, será más eficaz utilizar una herramienta u otra de comunicación. Así, al igual que el resto de los elementos del mix de la comunicación explicados en los capítulos anteriores, las relaciones públicas presentan una serie de ventajas y desventajas que se comentan a continuación (Belch y Belch, 2024).
+Cuando la organización decide elaborar un plan de comunicación, es necesario que tenga conocimiento de las ventajas e inconvenientes que presentan los distintos elementos de comunicación antes de incorporarlos en sus estrategias. Dependiendo del objetivo que se persiga, será más eficaz utilizar una herramienta de comunicación u otra. Así, al igual que el resto de los elementos del mix de la comunicación explicados en los capítulos anteriores, las relaciones públicas presentan una serie de ventajas y desventajas que se comentan a continuación (Belch y Belch, 2024).
 
 ::: {custom-style="Cuadro enlace"}
 Te puede interesar…
@@ -444,7 +444,7 @@ Te puede interesar…
 :::
 
 ::: {custom-style="Cuadro enlace"}
-Michaelson, D. y Stacks, D. W. (2011). Standardization in public relations measurement and evaluation. *Public Relations Journal, 5*(2), 1-22.
+Michaelson, D. y Stacks, D. W. (2011). Standardisation in public relations measurement and evaluation. *Public Relations Journal, 5*(2), 1-22.
 :::
 
 ::: {custom-style="Cuadro enlace"}
@@ -481,7 +481,7 @@ DeVries, H. (2018). How to measure the value of publicity \[entrada en línea\].
 []{#_Toc619377 .anchor}8.6. Referencias bibliográficas
 :::
 
-Aced, C. (2019). *Relaciones públicas 2.0. (nueva edición revisada y ampliada): Cómo gestionar la comunicación corporativa en el entorno digital.* Barcelona: Editorial Uoc.
+Aced, C. (2019). *Relaciones públicas 2.0. (nueva edición revisada y ampliada): Cómo gestionar la comunicación corporativa en el entorno digital.* Barcelona: Editorial UOC.
 
 Andrews, J. C. y Shimp, T.A. (2017). *Advertising, Promotion, and Other Aspects of Integrated Marketing Communications*. South-Western: Cengage.
 
@@ -523,7 +523,7 @@ Accede al documento a través del aula virtual en virtud del artículo 32.4 de l
 **
 
 ::: {custom-style="Título A fondo"}
-Why is publicity so powerful
+Why is publicity so powerful?
 :::
 
 ::: {custom-style="Cuadro «Cómo estudiar» y Referencias"}
@@ -542,7 +542,7 @@ La Sexta (2017). *Blablacar*: el competidor de *Renfe*, bus o avión que gana di
 La Sexta (2017). *Blablacar:* *el competidor de Renfe, bus o avión que gana dinero con cientos de coches que no son suyos.* [[https://www.lasexta.com/programas/sexta-columna/noticias/blablacar-el-competidor-de-renfe-bus-o-avion-que-gana-dinero-con-cientos-de-coches-que-no-son-suyos_2017091559bc30380cf292df4134b651.html]{.hyperlink custom-style="Hyperlink"}](https://www.lasexta.com/programas/sexta-columna/noticias/blablacar-el-competidor-de-renfe-bus-o-avion-que-gana-dinero-con-cientos-de-coches-que-no-son-suyos_2017091559bc30380cf292df4134b651.html)
 :::
 
-En este vídeo se muestra un ejemplo de *publicity* realizado por medio de un canal privado de la televisión, La Sexta. En este ejemplo se muestra como a través de una noticia, de manera indirecta, se está promocionando la organización Blablacar. Así, en este vídeo vemos cómo la aparición de nuevas empresas como Blablacar ha disminuido el consumo y uso de otros medios de transporte como el tren o el autobús, perjudicando a compañías como Renfe. Cada vez más consumidores en España, preferentemente jóvenes, optan por esta opción.
+En este vídeo se muestra un ejemplo de *publicity* realizado por medio de un canal privado de la televisión, La Sexta. En este ejemplo se muestra cómo a través de una noticia, de manera indirecta, se está promocionando la organización Blablacar. Así, en este vídeo vemos cómo la aparición de nuevas empresas como Blablacar ha disminuido el consumo y uso de otros medios de transporte como el tren o el autobús, perjudicando a compañías como Renfe. Cada vez más consumidores en España, preferentemente jóvenes, optan por esta opción.
 
 ```{=openxml}
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
@@ -558,7 +558,7 @@ En este vídeo se muestra un ejemplo de *publicity* realizado por medio de un ca
 
 > A. Es un conjunto de acciones que tienen como objetivo promocionar productos, personas, lugares, ideas, actividades u organizaciones.
 >
-> \_ B. Es un conjunto de acciones dirigidas al público externo que tienen como objetivo crear relaciones a corto plazo.
+> \_ B. Es un conjunto de acciones dirigidas al público externo que tienen como objetivo crear relaciones a largo plazo.
 >
 > C. Es un conjunto de actividades cuyo objetivo es crear, mantener o rectificar la imagen de una organización.
 >
@@ -569,7 +569,7 @@ Es un conjunto de acciones para crear buenas relaciones dirigidas a todos los p�
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Es necesario para las organizaciones realizar acciones de relaciones públicas dirigidas a los grupos externos ya que puede ser los mejores prescriptores de la marca o producto y tienen una mayor credibilidad que la información ofrecida por los grupos internos de la organización.
+Es necesario para las organizaciones realizar acciones de relaciones públicas dirigidas a los grupos externos ya que pueden ser los mejores prescriptores de la marca o producto y tienen una mayor credibilidad que la información ofrecida por los grupos internos de la organización.
 :::
 
 > A. Verdadero.
@@ -637,7 +637,7 @@ Las acciones de relaciones públicas ayudan a introducir un producto con poca o 
 > \_ D. Ruedas de prensa.
 
 ::: {custom-style="Feedback"}
-Las ruedas de prensa es una acción de relaciones públicas dirigidas, en general, al público externo.
+Las ruedas de prensa son una acción de relaciones públicas dirigida, en general, al público externo.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -669,7 +669,7 @@ Atendiendo a la veracidad de las afirmaciones relacionadas con las acciones de r
 :::
 
 ::: {custom-style="List Paragraph"}
-3\. Las grandes organizaciones realizan importantes acciones mecenazgo mediante sus fundaciones contribuyendo positivamente a su imagen.
+3\. Las grandes organizaciones realizan importantes acciones de mecenazgo mediante sus fundaciones, contribuyendo positivamente a su imagen.
 :::
 
 ::: {custom-style="List Paragraph"}
