@@ -86,7 +86,7 @@ Sistemas de Información para la Toma de Decisiones Comerciales
 []{#_Toc122080910 .anchor}3.1. Introducción y objetivos
 :::
 
-El mundo de los negocios requiere la toma de decisiones estratégicas de forma correcta y oportuna para garantizar el éxito empresarial, especialmente cuanto más competitivos y dinámicos sean los mercados en los que opera la empresa. Para poder llevar a cabo esta actividad es esencial contar con **información adecuada** y **en el momento preciso** que fundamente la toma de decisiones de forma ágil y rápida.
+El mundo de los negocios requiere la toma de decisiones estratégicas de forma correcta y oportuna para garantizar el éxito empresarial, especialmente cuanto más competitivos y dinámicos sean los mercados en que opera la empresa. Para poder llevar a cabo esta actividad es esencial contar con **información adecuada** y **en el momento preciso** que fundamente la toma de decisiones de forma ágil y rápida.
 
 Las **tecnologías de información** juegan un papel muy relevante en este punto dado que permiten la **recolección, almacenamiento y procesamiento de datos** generados por la actividad de la empresa. No obstante, aunque la información en sí misma es muy importante, lo es igualmente saber manejarla e interpretarla. Para esto existen herramientas muy útiles como la inteligencia de negocios, también llamada ***business intelligence.*** Desarrollar correctamente la capacidad de obtener inteligencia de negocio es un factor estratégico que otorga un **mayor poder sobre los datos** y una **mayor confianza** a la hora de la toma de decisiones. Por lo tanto, la inteligencia de negocios supone una importante ventaja competitiva siempre y cuando la empresa logre gestionar el acopio del *big data* —o datos masivos— que genera su actividad, garantizar su calidad y aplicar las técnicas debidas de análisis de datos.
 
@@ -106,7 +106,7 @@ Comprender las características del *big data* y la diferentes formas de tratar 
 Comprender en qué consiste la gestión de la calidad de los datos.
 :::
 
-::: {custom-style="Viñeta primer nivel"}
+::: {custom-style="Viñeta de primer nivel"}
 Comprender la necesidad de integrar los sistemas de procesamiento de la información disponibles en la empresa.
 :::
 
@@ -127,7 +127,7 @@ El *data mining* es el conjunto de técnicas y tecnología que permite explorar 
 :::
 
 ::: {custom-style="Ejemplos"}
-Un estudio detectó que los viernes había una cantidad inusualmente elevada de clientes que adquirían a la vez pañales y cerveza. Se detectó que se debía a que dicho día solían acudir al supermercado padres jóvenes cuya perspectiva para el fin de semana consistía en quedarse en casa cuidando de su hijo y viendo la televisión con una cerveza en la mano. El supermercado pudo incrementar sus ventas de cerveza colocándolas próximas a los pañales para fomentar las ventas compulsivas.
+Un estudio detectó que los viernes había una cantidad inusualmente alta de clientes que adquirían a la vez pañales y cerveza. Se detectó que se debía a que dicho día solían acudir al supermercado padres jóvenes cuya perspectiva para el fin de semana consistía en quedarse en casa cuidando de su hijo y viendo la televisión con una cerveza en la mano. El supermercado pudo incrementar sus ventas de cerveza colocándolas próximas a los pañales para fomentar las ventas compulsivas.
 :::
 
 ::: {custom-style="Título Apartado 2"}
@@ -225,7 +225,7 @@ Ante la avalancha de datos de distinta naturaleza, es fácil comprender que las 
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Velocidad:** los datos se están formando a una velocidad sin precedentes y deben de ser tratados de manera oportuna. La velocidad de análisis requerida por la sociedad actual es una de las características fundamentales de los datos a gran escala. Se trata de datos en constante movimiento, que deben ser procesados a gran velocidad o en tiempo real, ejecutando algoritmos cada vez más complejos en menos tiempo.
+**Velocidad:** los datos se están formando a una velocidad sin precedentes y deben de ser tratados de manera oportuna. La velocidad de análisis requerida por la sociedad actual es una de las características fundamentales de los datos a gran escala.. Se trata de datos en constante movimiento, que deben ser procesados a gran velocidad o en tiempo real, ejecutando algoritmos cada vez más complejos en menos tiempo.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -279,7 +279,7 @@ Adaptación a estándares o regulaciones internacionales sobre el manejo de info
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-Mejorar la confianza, buenas relaciones e imagen de la empresa ante sus clientes frente a la competencia.
+Mejorar la confianza, las buenas relaciones y la imagen de la empresa ante sus clientes frente a la competencia.
 :::
 
 ![](tema3_media/image2.png){width="5.700694444444444in" height="9.080555555555556in"}![](tema3_media/image3.png){width="5.700694444444444in" height="1.4465277777777779in"}
@@ -292,7 +292,7 @@ Tabla 1. Criterios de calidad de los datos. Fuente: adaptado de Ingram et al., 2
 []{#_Toc122080913 .anchor}3.4. Almacenamiento y tratamiento de datos: *datawharehouse* y *data lake*
 :::
 
-La forma de almacenar y tratar el dato es clave en las organizaciones, mucho más en aquellas que desean crear una ventaja competitiva con base en los datos.
+La forma de almacenar y tratar el dato es clave en las organizaciones, aún más en aquellas que desean crear una ventaja competitiva con base en los datos.
 
 Se pueden identificar dos formas principales de almacenamiento y tratamiento de datos:
 
@@ -348,7 +348,7 @@ CRM como estrategia de negocio
 
 Aunque el CRM se estudia en profundidad en la asignatura dedicada a este, en este punto es importante repasar la importancia que el CRM tienen dentro de la estrategia de negocio y las implicaciones que tiene el hecho de implantar este sistema en la empresa.
 
-La decisión de implantar o no este tipo de estrategia es un proceso delicado y que puede marcar el futuro de la empresa. Por ello, antes de iniciar su implantación deberemos llevar a cabo un **análisis profundo del propio proyecto,** partiendo de la idea de que no todas las empresas lo necesitan y, dentro de las que sería adecuado implantarlo, no todas lo necesitan con la misma amplitud.
+La decisión de implantar o no este tipo de estrategia es un proceso delicado que puede marcar el futuro de la empresa. Por ello, antes de iniciar su implantación deberemos llevar a cabo un **análisis profundo del propio proyecto,** partiendo de la idea de que no todas las empresas lo necesitan y, dentro de las que sería adecuado implantarlo, no todas lo necesitan con la misma amplitud.
 
 Este análisis no es más que un paso previo y necesario que no debemos obviar y que constituye realizar un análisis de **viabilidad** del propio proyecto, cuya conclusión deberá ser considerada y tenida muy presente a la hora de tomar la decisión final.
 
@@ -367,7 +367,7 @@ Los **costes** en los que vamos a incurrir, ya sean directos, indirectos o recur
 > Desde el punto de vista organizativo, implantar este tipo de estrategia acarrea cambios de gran calado que no finalizan a corto plazo, sino que, en el caso de grandes empresas multinacionales, se pueden dilatar durante años. Estos cambios son relativos tanto al **factor humano** (selección de nuevos perfiles de empleados o consultoría externa que desarrolle el propio proceso de implantación) como a la **reestructuración** de las distintas áreas (lo que conlleva la redefinición de las funciones y una readecuación de las personas a sus nuevas funciones) o a los **procesos internos** (no solo operativos, sino también relacionados con la formación recibida por los empleados relativa a sus nuevas funciones, nuevas herramientas informáticas, etc.).
 
 ::: {custom-style="Viñeta primer nivel"}
-Los **posibles errores o peligros** que debemos evitar a la hora de llevar a cabo el proceso de implantación. La posibilidad de evitarlos parte de la premisa de su conocimiento desde el inicio, pudiendo así tomar previamente las acciones correctoras necesarias para evitarlos. Es evidente que conocer estos riesgos o errores nos podrá en una situación ideal a la hora de implantar con éxito esta estrategia. Con respecto a los errores que usualmente se cometen en este tipo de proyectos, se pueden clasificar en cuatro grandes dimensiones:
+Los **posibles errores o peligros** que debemos evitar a la hora de llevar a cabo el proceso de implantación. La posibilidad de evitarlos parte de la premisa de su conocimiento desde el inicio, lo que nos permite tomar previamente las acciones correctoras necesarias para evitarlos. Es evidente que conocer estos riesgos o errores nos podrá en una situación ideal a la hora de implantar con éxito esta estrategia. Con respecto a los errores que usualmente se cometen en este tipo de proyectos, se pueden clasificar en cuatro grandes dimensiones:
 :::
 
 ::: {custom-style="Viñeta segundo nivel"}
@@ -379,11 +379,11 @@ Los **posibles errores o peligros** que debemos evitar a la hora de llevar a cab
 :::
 
 ::: {custom-style="Viñeta segundo nivel"}
-**Errores con la tecnología:** en algunas ocasiones se implantan soluciones tecnológicas que no aportan nada a la nueva proposición de valor. En otras ocasiones la componente tecnológica es de la única de la que se nutre la estrategia CRM, haciendo prevalecer así los procesos tecnológicos sobre los procesos de negocio.
+**Errores con la tecnología:** en algunas ocasiones, se implantan soluciones tecnológicas que no aportan nada a la nueva proposición de valor. En otras ocasiones la componente tecnológica es de la única de la que se nutre la estrategia CRM, haciendo prevalecer así los procesos tecnológicos sobre los procesos de negocio.
 :::
 
 ::: {custom-style="Viñeta segundo nivel"}
-**Errores en la estrategia de *marketing* y comercial:** la empresa no tiene en consideración los distintos procesos de comunicación que hay que implantar para evitar la saturación de los clientes, haciendo desaparecer la relevancia de nuestros mensajes entre un sinfín de mensajes enviados sin ningún tipo de planificación.
+**Errores en la estrategia de *marketing* y comercial:** la empresa no tiene en consideración los distintos procesos de comunicación que hay que implantar para evitar la saturación de los clientes, lo que hace desaparecer la relevancia de nuestros mensajes entre un sinfín de mensajes enviados sin ningún tipo de planificación.
 :::
 
 De manera esquemática, los **aspectos adicionales a estos errores** se muestran en la Figura 3:
@@ -401,34 +401,34 @@ Por último, desde el punto de vista del propio análisis de viabilidad de este 
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Informar y atraer:** si la empresa, así como sus productos o servicios, tiene una posición relevante en el mercado, el CRM será beneficios. En otro caso, será un obstáculo difícilmente salvable.
+**Informar y atraer:** si la empresa, así como sus productos o servicios, tiene una posición relevante en el mercado, el CRM será beneficioso. En otro caso, será un obstáculo difícilmente salvable.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Generar ventas:** si existen importantes dificultades internas que constituyan una dificultad insalvable, será motivo suficiente para desechar esta opción.
+**Generar ventas:** si existen importantes dificultades internas que constituyan dificultades insalvables, será motivo suficiente para desechar esta opción.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Satisfacer las necesidades de los clientes:** si la empresa está orientada al producto y no al cliente, la posibilidad de cambio o no en esta orientación será un aspecto que tener presente a la hora de tomar una decisión.
+**Satisfacer las necesidades de los clientes:** si la empresa está orientada al producto y no al cliente, la posibilidad de cambio o no en esta orientación será un aspecto a tener presente a la hora de tomar una decisión.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Fidelizar a los clientes:** si por razones de negocio existen o no razones por las que los clientes puedan o no repetir la compra realizada, deberemos plantearnos la necesidad real de este tipo de estrategias.
+**Fidelizar a los clientes:** si por razones de negocio existen razones por las que los clientes puedan repetir la compra realizada, deberemos plantearnos la necesidad real de este tipo de estrategias.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Desarrollar a los clientes:** una estrategia CRM es más útil cuanto más probable sea la posibilidad de desarrollar a los clientes en el entorno de nuestro negocio. Si esta posibilidad no existe, no tendrá sentido emprender este camino.
+**Desarrollar a los clientes:** una estrategia CRM es más útil cuanto más probable sea la posibilidad de desarrollar a los clientes dentro de nuestro negocio. Si esta posibilidad no existe, no tendrá sentido emprender este camino.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Crear vínculos con los clientes:** la posibilidad de crear apóstoles, una comunidad de clientes, convencidos de la utilidad que nuestra marca tiene en la consecución de sus objetivos será un elemento importante a la hora de tomar una decisión positiva.
+**Crear vínculos con los clientes:** la posibilidad de crear una comunidad de clientes convencidos de la utilidad de nuestra marca en la consecución de sus objetivos será un elemento importante a la hora de tomar una decisión positiva.
 :::
 
 ::: {custom-style="Título Apartado 2"}
 Los principales sistemas de CRM del mercado
 :::
 
-La Figura 4 muestra los CRM que tuvieron mayor presencia en el mercado en 2021. Como se puede apreciar, los CRM que lideran el mercado son Salesforce, Oracle, Dynamics 365 de Microsoft y SugarCRM.
+La Figura 4 muestra los CRM que tuvieron mayor presencia en el mercado en 2021. Como se puede apreciar, los CRM que lideran el mercado son Salesforce, Oracle, Dynamics 365 de Microsoft y SugarCRM..
 
 En un plano distinto encontramos a HubSpot, que trabaja mucho por tener una buena usabilidad y facilitar la experiencia de usuarios con menos técnica.
 
@@ -438,13 +438,13 @@ En un plano distinto encontramos a HubSpot, que trabaja mucho por tener una buen
 Figura 4. Los mejores CRM del mercado en 2021. Fuente: Hint Inbound Marketing, 2021.
 :::
 
-Aunque la tecnología avanza muy rápidamente, a continuación, vamos a repasar las principales características de los más relevantes.
+Aunque la tecnología avanza muy rápidamente, a continuación vamos a repasar las principales características de los más relevantes.
 
 ::: {custom-style="Título Apartado 2"}
 HubSpot
 :::
 
-Aunque HubSpot es un CRM relativamente nuevo en el mercado, se ha hecho un hueco gracias a su facilidad de uso. Es una herramienta muy intuitiva en la que destaca la automatización y la personalización del uso de la herramienta.
+Aunque HubSpot es un CRM relativamente nuevo en el mercado, se ha hecho un hueco gracias a su facilidad de uso. Es una herramienta muy intuitiva en la que destacan la automatización y la personalización del uso de la herramienta.
 
 Cuenta con una plataforma de soporte técnico, centro de conocimiento y certificaciones.
 
@@ -701,11 +701,11 @@ Las plataformas modernas de datos *(moderm data platform)* basan todo su funcion
 > D. flexibilidad.
 
 ::: {custom-style="Feedback"}
-Cualquier plataforma de datos ya dispone de diferentes mecanismos para facilitar el acceso y consumo de los datos que gestiona mediante la sincronización y automatización de las fuentes de datos. Algunos ejemplos de aplicaciones son: StitchData, Blendo o Alooma.
+Cualquier plataforma de datos ya dispone de diferentes mecanismos para facilitar el acceso y el consumo de los datos que gestiona mediante la sincronización y la automatización de las fuentes de datos. Algunos ejemplos de aplicaciones son: StitchData, Blendo o Alooma.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Una buena implantación de una cultura de datos permite a las organizaciones disponer de información que les ayuda en la toma de decisiones y en una mejora constante de la actividad del modelo de negocio.
+Una buena implantación de una cultura de datos permite a las organizaciones disponer de información que les ayuda en la toma de decisiones y en una mejora constante de la actividad del modelo del negocio.
 :::
 
 > \_ A. Verdadero.
