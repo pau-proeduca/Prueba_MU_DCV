@@ -2,7 +2,7 @@
 pandoc-filter: styles.lua
 ---
 
-::: {custom-style="Ntema"}
+::: {custom-style="NTema"}
 Tema 5
 :::
 
@@ -255,7 +255,7 @@ A través del *blockchain* podemos almacenar los datos de nuestros consumidores 
 
 Esta transparencia en el manejo de los datos de los usuarios se traduce en la creación de mayor confianza con la empresa.
 
-Como ejemplo de esta práctica, **Microsoft** lanzó en mayo de 2021 la primera red descentralizada que sustituye los *usernames* de los usuarios por ID, los cuales se almacenan en el *blockchain* de Bitcoin. De esta forma, los usuarios de Internet pueden *logearse* en distintos servicios y verificar su identidad a través del ID en lugar de rellenar formularios con datos personales.
+Como ejemplo de esta práctica, **Microsoft** lanzó en mayo de 2021 la primera red descentralizada que sustituye los *usernames* de los usuarios por ID, los cuales se almacenan en el *blockchain* de Bitcoin. De esta forma, los usuarios de Internet pueden *loguearse* en distintos servicios y verificar su identidad a través del ID en lugar de rellenar formularios con datos personales.
 
 **BitClave** es otra empresa que utiliza el *blockchain* para recompensar a los consumidores por compartir sus datos personales. A través de un sistema transparente, la empresa permite a los usuarios el control total de sus identidades y ellos deciden qué empresas pueden tener acceso a sus datos. A cambio, los usuarios reciben recompensas y las empresas seleccionadas por los usuarios les ofrecen promociones personalizadas.
 
@@ -275,7 +275,7 @@ La siguiente imagen muestra cómo una empresa de cervezas utiliza *tokens* en su
 Figura 5. Ejemplo de programa de fidelización con *tokens.* Fuente: PerfectDraft, 2022.
 :::
 
-**Transparencia en el proceso de compraventa de publicidad**
+**Transparencia en el proceso de compra-venta de publicidad**
 
 El *blockchain* permite al anunciante hacer seguimiento de **cómo se está gestionando su presupuesto,** en qué *sites* y con qué formatos está impactando a los usuarios, así como los resultados que está obteniendo.
 
@@ -310,7 +310,7 @@ Spotify utiliza el *blockchain* para atribuir correctamente las canciones y los 
 []{#_Toc122504555 .anchor}5.3. ¿Qué es el metaverso?
 :::
 
-Según Álvarez y Carrasco (2022), «un metaverso es en esencia un mundo virtual 3D, una infraestructura canalizada a través de una red inteligente que mediante un sistema de inteligencia artificial (IA) recapta y genera datos a tiempo real de cada usuario conectado» (p. 1).
+Según Álvarez y Carrasco (2022), «un metaverso es en esencia un mundo virtual 3D, una infraestructura canalizada a través de una red inteligente que, mediante un sistema de inteligencia artificial (IA), recopila y genera datos en tiempo real de cada usuario conectado» (p. 1).
 
 En resumen, se trata de un **mundo virtual basado en IA** (inteligencia artificial) en el que podemos actuar con otros avatares y al que tenemos acceso a través de realidad virtual, un ordenador o un *smartphone.*
 
@@ -367,7 +367,7 @@ Figura 8. Preferencias de pago en el metaverso. Fuente: Clement, 2022.
 Tipos de metaversos
 :::
 
-Existen dos tipos de metaversos:
+Existen dos tipos de metaversos.
 
 ::: {custom-style="Viñeta primer nivel"}
 Metaversos **centralizados:** aquellos que pertenecen a una empresa. Esta centraliza todo y es propietaria de todos los datos generados. Un ejemplo de metaverso centralizado es Minecraft o Fortnite.
@@ -381,7 +381,7 @@ Los NFT y las criptomonedas permiten la compraventa de bienes y servicios en el 
 
 La gobernanza en el metaverso está basada en *blockchain,* lo que implica que es una organización descentralizada y autónoma. En esta organización los usuarios son los que crean y actualizan las políticas y reglas del metaverso.
 
-Actualmente los tres metaversos más importantes son:
+Actualmente, los tres metaversos más importantes son:
 
 ::: {custom-style="Viñeta primer nivel"}
 **Sandbox:** es un mundo virtual abierto y basado en la red de *blockchain* Ethereum. Esta plataforma permite a los usuarios crear, jugar y monetizar sus experiencias. [[https://www.sandbox.game/en/]{.hyperlink custom-style="Hyperlink"}](https://www.sandbox.game/en/)
@@ -418,7 +418,7 @@ Aunque el avatar puede interactuar en el mundo virtual a través del ratón y el
 
 Los metaversos suelen disponer de opciones para que el avatar pueda **personalizar su apariencia,** diseñando así su imagen en el mundo virtual. Actualmente, ya existen marcas que venden en el mundo virtual su moda, con la que puedes personalizar tu avatar.
 
-Como veremos más adelante, marcas como Gucci, Balenciaga e incluso Zara ya están presentes en el metaverso.
+Como veremos más adelante, marcas como Gucci, Balenciaga y sogar Zara ya están presentes en el metaverso.
 
 ![Imagen que contiene persona, joven, parado, niño
 Descripción generada automáticamente](tema5_media/image10.jpeg){width="3.763779527559055in" height="2.1181102362204722in"}
@@ -443,7 +443,7 @@ Ejemplos de empresas que venden terrenos son Metaestate y Voxel Architects. Algu
 
 En resumen, el mundo virtual persigue emular el mundo real y las personas persiguen diferenciarse en el metaverso igual que lo hacen en el mundo físico.
 
-Ignacio Echeverría, uno de los expertos e inversor en el metaverso, opina: «en unos años me imagino un entorno virtual lleno de marcas comprando terreno para poner tiendas virtuales con las que podrán acceder a quienes ya no se sienten atraídos por las webs convencionales» (Vázquez, 2021).
+Ignacio Echeverría, uno de los expertos e inversores en el metaverso, opina: «en unos años me imagino un entorno virtual lleno de marcas comprando terreno para poner tiendas virtuales con las que podrán acceder a quienes ya no se sienten atraídos por las webs convencionales» (Vázquez, 2021).
 
 Desde el punto de vista del *marketing,* podemos definir el metaverso como un espacio virtual, persistente y en 3D donde los usuarios pasan tiempo y pueden ser impactados con **publicidad, experiencias y contenido generado por las marcas.**
 
@@ -569,7 +569,7 @@ Entre las prácticas más comunes están las de crear ediciones limitadas para l
 
 **Potenciar la omnicanalidad**
 
-Algunas marcas como Nike venden productos digitales, pero en ocasiones la moneda de cambio para acceder a las ventas o ediciones limitadas son créditos que se consiguen con la compra en el mundo real.
+Algunas marcas, como Nike, venden productos digitales, pero en ocasiones la moneda de cambio para acceder a las ventas o ediciones limitadas son créditos que se consiguen con la compra en el mundo real.
 
 De esta forma, Nike genera fidelización y conecta el comercio del mundo virtual con el mundo real.
 
@@ -589,7 +589,7 @@ Como cualquier tecnología emergente, el metaverso también tiene sus riesgos. H
 
 **La ciberseguridad será clave en el metaverso**
 
-Los problemas que se puedan dar en el mundo virtual pueden estar relacionados con el robo o suplantación de la identidad, robo de monedas digitales o de NFT.
+Los problemas que se pueden dar en el mundo virtual pueden estar relacionados con el robo o la suplantación de la identidad, robo de monedas digitales o de NFT.
 
 Como el avatar es una identidad digital y no la real, existe la posibilidad de crear **avatares falsos** para realizar actividades maliciosas.
 
@@ -597,7 +597,7 @@ Una de las condiciones imprescindibles para que esta tecnología alcance grandes
 
 **Consentimiento de datos de los avatares**
 
-Tal y como acabamos de apuntar, en el metaverso las marcas pueden identificar al avatar, pero no a la persona real, por tanto, ¿debe el avatar dar el consentimiento para la utilización de sus datos?
+Tal y como acabamos de apuntar, en el metaverso las marcas pueden identificar al avatar, pero no a la persona real; por tanto, ¿debe el avatar dar el consentimiento para la utilización de sus datos?
 
 **Las marcas deberán proteger su imagen**
 
@@ -626,7 +626,7 @@ Figura 22. Sensores. Fuente: Harwood, s. f.
 El crecimiento del Internet de las cosas
 :::
 
-El crecimiento de los dispositivos conectados a Internet será exponencial. Según Business Insider (ver Figura 23), se calcula que en 2027 habrá más de 40 billones de dispositivos conectados.
+El crecimiento de los dispositivos conectados a Internet será exponencial. Según Business Insider (ver Figura 23), se calcula que en 2027 habrá más de 40 mil millones de dispositivos conectados.
 
 ![Gráfico
 Descripción generada automáticamente](tema5_media/image23.png){width="3.3976377952755907in" height="2.5118110236220472in"}
@@ -797,7 +797,7 @@ SERMAN. (2022). ¿Cuáles son las ventajas y desventajas de la tecnología block
 
 TwiistedPandora. (19 de mayo de 2021). *The Roblox Gucci Garden EVENT is… actually GOOD?! \*FREE ITEMS!\** \[Vídeo\]. YouTube. [[https://www.youtube.com/watch?v=0WS1kUwb5LQ&t]{.hyperlink custom-style="Hyperlink"}](https://www.youtube.com/watch?v=0WS1kUwb5LQ&t)
 
-Vázquez, D. (5 de diciembre de 2021). ¿Pagarías 2 millones de euros por un terreno para construir que no existe? Expertos en inversiones en realidad virtual aseguran que el futuro de los negocios pasa por estos entornos alternativos. *Business Insider.* [[https://www.businessinsider.es/futuro-negocios-pasa-metaverso-expertos-975109]{.hyperlink custom-style="Hyperlink"}](https://www.businessinsider.es/futuro-negocios-pasa-metaverso-expertos-975109)
+Vázquez, D. (5 de diciembre de 2021). ¿Pagarías 2 millones de euros por un terreno para construir que no existe?  Expertos en inversiones en realidad virtual aseguran que el futuro de los negocios pasa por estos entornos alternativos. *Business Insider.* [[https://www.businessinsider.es/futuro-negocios-pasa-metaverso-expertos-975109]{.hyperlink custom-style="Hyperlink"}](https://www.businessinsider.es/futuro-negocios-pasa-metaverso-expertos-975109)
 
 Zed Run. (s. f.). [[https://zed.run/]{.hyperlink custom-style="Hyperlink"}](https://zed.run/)
 
@@ -968,7 +968,7 @@ Cuando hablamos de omnicanalidad, ¿es posible incluir al metaverso?
 > D. Dependerá del metaverso elegido y sus características.
 
 ::: {custom-style="Feedback"}
-Marcas como Benetton y Nike están potenciando su omnicanalidad uniendo con acciones específicas el mundo virtual y el real.
+Marcas como Benetton y Nike están potenciando su omnicanalidad uniendo, con acciones específicas, el mundo virtual y el real.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -984,7 +984,7 @@ Marcas como Benetton y Nike están potenciando su omnicanalidad uniendo con acci
 > \_ D. Las respuestas A y C son correctas.
 
 ::: {custom-style="Feedback"}
-El metaverso ha generado una economía digital en la que tanto empresas como usuarios se están lucrando. Un ejemplo de ello es la venta de NFT.
+El metaverso ha generado una economía digital en la que tanto empresas como usuarios se están lucrando; un ejemplo de ello es la venta de NFT.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -1016,5 +1016,5 @@ Las tecnologías que han acelerado el IoT son la inteligencia artificial junto c
 > D. A la domótica en el hogar.
 
 ::: {custom-style="Feedback"}
-El IoT se puede aplicar a cualquier sector, ya que su virtud está en la capacidad de captar el dato a través de los sensores y devolver respuestas en función de la programación recibida.
+El IoT se puede aplicar a cualquier sector, ya que su virtud está en la capacidad de captar el dato a través de los sensores y devolver respuestas en función de la programación que recibe.
 :::
