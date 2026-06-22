@@ -222,7 +222,7 @@ La inteligencia artificial (IA) proporciona una serie de **técnicas inteligente
 Figura 2. Principales áreas de aplicación de la inteligencia artificial. Fuente: adaptado de Laudon y Laudon, 2018.
 :::
 
-::: {custom-style="Título Apartado 2"}
+::: {custom-style="Título del apartado 2"}
 Sistema experto
 :::
 
@@ -345,7 +345,7 @@ En este vídeo divulgativo Andrew Ng comparte su visión para democratizar el ac
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Son aquellas donde la persona que toma la decisión debe proporcionar juicio y evaluación para resolver el problema:
+Son aquellas en las que la persona que toma la decisión debe proporcionar juicio y evaluación para resolver el problema:
 :::
 
 > A. Las decisiones estructuradas.
@@ -354,17 +354,17 @@ Son aquellas donde la persona que toma la decisión debe proporcionar juicio y e
 >
 > C. Las decisiones definidas.
 >
-> \_ D. Las decisiones no estructuradas.
+> D. Las decisiones no estructuradas.
 
 ::: {custom-style="Feedback"}
 Las decisiones no estructuradas son aquellas donde la persona que toma la decisión debe proporcionar juicio y evaluación para resolver el problema.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-La toma de decisiones implica un proceso compuesto por cuatro etapas definidas como:
+La toma de decisiones implica un proceso compuesto por cuatro etapas bien definidas como:
 :::
 
-> A. Competitividad, personalización, determinación e implementación.
+> A. Inteligencia, diseño, elección e implementación.
 >
 > \_ B. Inteligencia, diseño, elección e implementación.
 >
@@ -377,10 +377,10 @@ Existen principalmente cuatro etapas diferentes en la toma de decisiones: inteli
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Tienen como propósito ayudar a los gerentes ejecutivos a centrarse en la información de rendimiento realmente importante que afecta a la rentabilidad y al éxito general de la organización.
+Tienen como propósito ayudar a los gerentes ejecutivos a centrarse en la información de rendimiento realmente importante que afecta la rentabilidad y el éxito general de la organización.
 :::
 
-> \_ A. Los sistemas ESS.
+> A. Los sistemas ESS.
 >
 > B. Los sistemas DSS.
 >
@@ -393,14 +393,14 @@ El propósito de los sistemas de apoyo ejecutivo (ESS o *Executive Support Syste
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-El método del cuadro de mando integral o BPM se define como:
+El método del cuadro de mando integral, o BPM, se define como:
 :::
 
 > A. Un sistema de apoyo a la toma de decisiones empleado por los operarios.
 >
 > B. Un sistema de apoyo a la toma de decisiones utilizado por los responsables intermedios.
 >
-> \_ C. Una metodología para comprender la información realmente importante que necesitan los ejecutivos de una empresa.
+> C. Una metodología para comprender la información realmente importante que necesitan los ejecutivos de una empresa.
 >
 > D. Una metodología para que los operarios de la organización conozcan las acciones que realizar en cada momento.
 
@@ -409,7 +409,7 @@ La metodología líder para comprender la información realmente importante que 
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Involucra cambios repetidos en una sola variable en un momento determinado.
+Involucra cambios repetidos en una sola variable en un momento dado.
 :::
 
 > A. El análisis de optimización.
@@ -418,17 +418,17 @@ Involucra cambios repetidos en una sola variable en un momento determinado.
 >
 > C. El análisis de suposición *what-if.*
 >
-> \_ D. El análisis de sensibilidad.
+> D. El análisis de sensibilidad.
 
 ::: {custom-style="Feedback"}
 El análisis de sensibilidad es realmente un caso de análisis hipotético *what-if* que involucra cambios repetidos en una sola variable en un momento determinado.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Normalmente, los responsables de toma de decisiones utilizan el análisis de sensibilidad cuando están seguros de los resultados obtenidos al estimar el valor de ciertas variables clave.
+Normalmente, los responsables de toma de decisiones utilizan el análisis de sensibilidad cuando no están seguros de los resultados obtenidos al estimar el valor de ciertas variables clave.
 :::
 
-> A. Verdadero.
+> B. Falso.
 >
 > \_ B. Falso.
 
