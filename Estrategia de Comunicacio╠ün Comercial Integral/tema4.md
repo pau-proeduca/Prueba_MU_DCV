@@ -86,7 +86,7 @@ Estrategia de Comunicación Comercial Integral
 []{#_Toc99719436 .anchor}4.1. Introducción y objetivos
 :::
 
-La publicidad es probablemente la herramienta de comunicación que más ha evolucionado en los últimos años. El avance tecnológico, así como la incorporación de nuevas tecnologías de la información y de la comunicación, ha dado lugar a la aparición de nuevos medios y soportes en la herramienta publicidad. Tradicionalmente, la publicidad estaba representada principalmente por los medios de publicidad convencionales y masivos como la televisión, la radio, la prensa o la publicidad exterior. Sin embargo, actualmente, los medios no convencionales, como la publicidad a través de aplicaciones móviles, redes sociales, blogs y la utilización de herramientas SEO y SEM, están superando a las formas tradicionales de publicidad. Uno de los principales motivos de este cambio viene dado por la existencia de un gran número de dispositivos móviles que permiten el acceso directo a Internet, como *smartphones*, *tablets*, relojes inteligentes o portátiles, que han modificado el comportamiento de un consumidor pasivo a un consumidor proactivo. Es decir, el consumidor ahora busca información sin esperar a que le llegue a través de los medios de publicidad masivos.
+La publicidad es probablemente la herramienta de comunicación que más ha evolucionado en los últimos años. El avance tecnológico, así como la incorporación de nuevas tecnologías de la información y de la comunicación, ha dado lugar a la aparición de nuevos medios y soportes en la herramienta de publicidad. Tradicionalmente, la publicidad estaba representada principalmente por los medios de publicidad convencionales y masivos como la televisión, la radio, la prensa o la publicidad exterior. Sin embargo, actualmente, los medios no convencionales, como la publicidad a través de aplicaciones móviles, redes sociales, blogs y la utilización de herramientas SEO y SEM, están superando a las formas tradicionales de publicidad. Uno de los principales motivos de este cambio viene dado por la existencia de un gran número de dispositivos móviles que permiten el acceso directo a Internet, como *smartphones*, *tablets*, relojes inteligentes o portátiles, que han modificado el comportamiento de un consumidor pasivo a un consumidor proactivo. Es decir, el consumidor ahora busca información sin esperar a que le llegue a través de los medios de publicidad masivos.
 
 Así, en este tema se explica la importancia del **análisis de los medios publicitarios convencionales y no convencionales,** profundizando en los medios disponibles en cada caso.
 
@@ -113,22 +113,22 @@ La publicidad es una forma pagada de comunicación impersonal y unidireccional t
 En términos generales, la publicidad se utiliza para promocionar bienes, servicios, ideas, imágenes, temas, personas y cualquier otra cosa que las organizaciones quieran publicitar o fomentar. Principalmente, la publicidad puede clasificarse en función del objetivo que persigue la organización, dando lugar a diferentes tipos de publicidad (Belch et al., 2019):
 
 ::: {custom-style="Viñeta primer nivel"}
-La **publicidad institucional** promueve imágenes e ideas que pueden utilizarse para crear o mantener una imagen organizativa. Principalmente, la publicidad institucional tiene por objetivo crear una visión más favorable de una organización a las partes interesadas, como los accionistas o el público en general.
+La **publicidad institucional** promueve imágenes e ideas que pueden utilizarse para crear o mantener una imagen organizativa. Principalmente, la publicidad institucional tiene por objetivo crear una visión más favorable de una organización para las partes interesadas, como los accionistas o el público en general.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-La **publicidad de producto** promueve los usos, características y beneficios de los productos. Dentro de este tipo de publicidad pueden diferenciarse dos variantes: la publicidad pionera y la competitiva. **La publicidad pionera** se centra en estimular la demanda de un producto, en lugar de una marca específica, informando a los consumidores potenciales sobre las características, usos y beneficios del producto. Normalmente, este tipo de publicidad se utiliza cuando el producto se encuentra en la fase de introducción de su ciclo de vida.
+La **publicidad de producto** promueve los usos, características y beneficios de los productos. Dentro de este tipo de publicidad pueden diferenciarse dos variantes: la publicidad pionera y la competitiva. **La publicidad pionera** se centra en estimular la demanda de un producto en lugar de una marca específica, informando a los consumidores potenciales sobre las características, usos y beneficios del producto. Normalmente, este tipo de publicidad se utiliza cuando el producto se encuentra en la fase de introducción de su ciclo de vida.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-Sin embargo, la **publicidad competitiva** intenta estimular la demanda de una marca específica mediante la promoción de las características, usos y ventajas de la marca, a veces, a través de comparaciones directas o indirectas con marcas de la competencia. Dentro de la publicidad competitiva se puede diferenciar entre una **publicidad de recuerdo,** donde el objetivo principal es recordar a los consumidores que la marca sigue existiendo, y una **publicidad de refuerzo** que asegura a los usuarios actuales que han hecho una correcta elección al elegir su marca.
+Sin embargo, la **publicidad competitiva** intenta estimular la demanda de una marca específica mediante la promoción de las características, usos y ventajas de la marca, a veces a través de comparaciones directas o indirectas con las marcas de la competencia. Dentro de la publicidad competitiva se puede diferenciar entre una **publicidad de recuerdo,** donde el objetivo principal es recordar a los consumidores que la marca sigue existiendo, y una **publicidad de refuerzo** que asegura a los usuarios actuales que han hecho una correcta elección al elegir su marca.
 :::
 
 ::: {custom-style="Titulo Apartado 1"}
 []{#_Toc99719438 .anchor}4.3. Publicidad convencional
 :::
 
-En la actualidad, los medios publicitarios convencionales están siendo superados, cada vez en mayor medida, por los medios no convencionales. Los cambios en el entorno y el avance de las tecnologías de la información y la comunicación (TIC) han provocado una disminución de la inversión por parte de las organizaciones en publicidad convencional. La publicidad convencional sobresale por utilizar medios de comunicación masiva, unidireccionales e impersonales, usados tradicionalmente, como la televisión, la radio, la prensa y la publicidad exterior.
+En la actualidad, los medios publicitarios convencionales están siendo superados, cada vez en mayor medida, por los medios no convencionales. Los cambios en el entorno y el avance de las tecnologías de la información y la comunicación (TIC) han provocado una disminución en la inversión por parte de las organizaciones en publicidad convencional. La publicidad convencional sobresale por utilizar medios de comunicación masiva, unidireccionales e impersonales, usados tradicionalmente, como la televisión, la radio, la prensa y la publicidad exterior.
 
 ::: {custom-style="Título Apartado 2"}
 Televisión
@@ -203,14 +203,14 @@ Te puede interesar…
 :::
 
 ::: {custom-style="Cuadro enlace"}
-Fiztgerald, T. (2018). Wow: Millennials watch more online vídeo than traditional television \[entrada en línea\]. Recuperado de [[https://www.forbes.com/sites/tonifitzgerald/2018/11/28/wow-millennials-watch-more-online-video-than-traditional-television/]{.hyperlink custom-style="Hyperlink"}](https://www.forbes.com/sites/tonifitzgerald/2018/11/28/wow-millennials-watch-more-online-video-than-traditional-television/)
+Fitzgerald, T. (2018). Wow: Millennials watch more online vídeo than traditional television \[entrada en línea\]. Recuperado de [[https://www.forbes.com/sites/tonifitzgerald/2018/11/28/wow-millennials-watch-more-online-video-than-traditional-television/]{.hyperlink custom-style="Hyperlink"}](https://www.forbes.com/sites/tonifitzgerald/2018/11/28/wow-millennials-watch-more-online-video-than-traditional-television/)
 :::
 
 ::: {custom-style="Título Apartado 2"}
 Radio
 :::
 
-La radio es el único medio de comunicación masiva tradicional que no utiliza elementos visuales para transmitir el mensaje. Para la distribución de mensajes publicitarios en radio, existen un gran número de emisoras que se pueden diferenciar en función de si ofrecen una programación generalista, como las emisoras Onda Cero o SER, específica de una temática, como Cadena 100 o Radio Intereconomía, o mixtas, habitualmente, radios locales. Las formas publicitarias más habituales en radio son las cuñas, el patrocinio y las ráfagas. Además, la radio tiene muchas **ventajas** sobre otros medios publicitarios, entre las que destacan las siguientes (Andrews y Shimp, 2017):
+La radio es el único medio de comunicación masiva tradicional que no utiliza elementos visuales para transmitir el mensaje. Para la distribución de mensajes publicitarios en radio, existen un gran número de emisoras que se pueden diferenciar en función de si ofrecen una programación generalista, como las emisoras Onda Cero o SER, específica de una temática, como Cadena 100 o Radio Intereconomía, o mixtas; habitualmente, radios locales. Las formas publicitarias más habituales en radio son las cuñas, el patrocinio y las ráfagas. Además, la radio tiene muchas **ventajas** sobre otros medios publicitarios, entre las que destacan las siguientes (Andrews y Shimp, 2017):
 
 ::: {custom-style="Viñeta primer nivel"}
 **Coste y eficiencia**. Una de las principales fortalezas de la radio como medio publicitario es su bajo coste.
@@ -406,7 +406,7 @@ Sin embargo, la publicidad exterior también presenta una serie de **inconvenien
 **Problemas de medición**. Uno de los problemas más difíciles de la publicidad exterior viene dado por la dificultad en definir el alcance de medición y de la frecuencia de visualización, entre otros factores.
 :::
 
-**Problemas de imagen**. En ocasiones, la publicidad exterior puede perjudicar o dañar la imagen de un lugar y causar negativas entre los consumidores.
+**Problemas de imagen**. En ocasiones, la publicidad exterior puede perjudicar o dañar la imagen de un lugar y causar negatividad entre los consumidores.
 
 ::: {custom-style="Titulo Apartado 1"}
 []{#_Toc99719439 .anchor}4.4. Publicidad no convencional
@@ -416,7 +416,7 @@ La aparición de Internet ha cambiado la forma en que los individuos se comunica
 
 Además, Internet permite la obtención de *feedback* por los aportes de los consumidores que pueden ser utilizados directamente por las organizaciones. En términos generales, Internet es un medio híbrido que permite a las organizaciones crear conciencia e interés, informar, persuadir y recordar. Los anuncios de *banner*, *display* y *comercials*, instrumentos más convencionales, son comúnmente usados por las organizaciones para cumplir estos propósitos.
 
-Internet es también un medio de respuesta que permite al usuario comprar y vender productos a través del comercio electrónico, como Amazon. Con los medios de comunicación social, las organizaciones cada vez han perseguido otros objetivos adicionales como construir la imagen de marca y desarrollar una relación más directa e implicada con los consumidores.
+Internet es también un medio de respuesta que permite al usuario comprar y vender productos a través del comercio electrónico, como la Amazon. Con los medios de comunicación social, las organizaciones cada vez han perseguido otros objetivos adicionales como construir la imagen de marca y desarrollar una relación más directa e implicada con los consumidores.
 
 En la Figura 1 se muestran los principales objetivos de las organizaciones asociados a la comunicación en Internet (Belch et al., 2019):
 
@@ -444,7 +444,7 @@ Descripción generada automáticamente con confianza media](tema4_media/image2.j
 Figura 2. Ventajas y desventajas de Internet. Fuente: adaptado de Belch et al. (2019).
 :::
 
-El desarrollo de Internet y el mundo virtual han facilitado la aparición de otra serie de aplicaciones, herramientas o tipos de publicidad que las empresas están utilizando también para usos publicitarios. Algunos ejemplos son las redes sociales o *social media*, el SEO y el SEM, o el teléfono móvil, entre otros.
+El desarrollo de Internet y el mundo virtual han facilitado la aparición de otra serie de aplicaciones, herramientas y tipos de publicidad que las empresas están utilizando también para usos publicitarios. Algunos ejemplos son las redes sociales o *social media*, el SEO y el SEM, o el teléfono móvil, entre otros.
 
 ::: {custom-style="Título Apartado 2"}
 *Social media*
