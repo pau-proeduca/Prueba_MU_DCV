@@ -6,11 +6,11 @@ pandoc-filter: styles.lua
 Tema 9
 :::
 
-::: {custom-style="TtuloTema"}
+::: {custom-style="Título Tema"}
 Gestión de proyectos e informes
 :::
 
-::: {custom-style="TtuloAsignatura"}
+::: {custom-style="Título Asignatura"}
 Sistemas de Información para la Toma de Decisiones Comerciales
 :::
 
@@ -22,11 +22,11 @@ Sistemas de Información para la Toma de Decisiones Comerciales
 Tema 9
 :::
 
-::: {custom-style="Título Tema"}
+::: {custom-style="Título del Tema"}
 Gestión de proyectos e informes
 :::
 
-::: {custom-style="Título Asignatura"}
+::: {custom-style="Título de la Asignatura"}
 Sistemas de Información para la Toma de Decisiones Comerciales
 :::
 
@@ -141,7 +141,7 @@ Figura 1. Fases de gestión de un proyecto. Fuente: adaptado de Laudon y Laudon,
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Iniciación y definición.** La primera fase del proceso de gestión de proyectos sirve de base para las siguientes. El objetivo más importante que alcanzar durante esta fase es la **definición clara del problema** que el proyecto debe resolver **o las metas** que el proyecto debe alcanzar. Cualquier ambigüedad en este punto a menudo significa el final incluso para los proyectos mejor ejecutados. También durante esta fase es necesario identificar y asegurar los recursos necesarios para ejecutar el proyecto, explorar los costes y beneficios e identificar cualquier riesgo.
+**Iniciación y definición.** La primera fase del proceso de gestión de proyectos sirve de base para las subsiguientes. El objetivo más importante que alcanzar durante esta fase es la **definición clara del problema** que el proyecto debe resolver **o las metas** que el proyecto debe alcanzar. Cualquier ambigüedad en este punto a menudo significa el final incluso para los proyectos mejor ejecutados. También durante esta fase es necesario identificar y asegurar los recursos necesarios para ejecutar el proyecto, explorar los costes y beneficios e identificar cualquier riesgo.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -149,7 +149,7 @@ Figura 1. Fases de gestión de un proyecto. Fuente: adaptado de Laudon y Laudon,
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Ejecución.** Una vez que se han completado todas las actividades de la fase de planificación, puede comenzar la fase de ejecución del proyecto. En esta etapa **se reúnen los recursos, las tareas y los procedimientos, se crean los equipos de trabajo y se establecen sus rutas.** Las fases de diseño y análisis de sistemas son las fases prioritarias asociadas con la ejecución del proyecto.
+**Ejecución.** Una vez que se han completado todas las actividades de la fase de planificación, puede comenzar la fase de ejecución del proyecto.. En esta etapa **se reúnen los recursos, las tareas y los procedimientos, se crean los equipos de trabajo y se establecen sus rutas.** Las fases de diseño y análisis de sistemas son las fases prioritarias asociadas con la ejecución del proyecto.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -170,7 +170,7 @@ Para gestionar el cambio organizacional que rodea la introducción de un nuevo S
 
 El **analista** es el catalizador de todo el proceso de cambio y es responsable de asegurar que todas las partes involucradas acepten los cambios creados por un nuevo sistema. El responsable del cambio se comunica con los usuarios, actúa como mediador entre grupos de interés que compiten entre sí y asegura de que el ajuste organizativo a estos cambios sea completo.
 
-Debido a que el propósito de un nuevo sistema es mejorar el desempeño de la organización, los proyectos de sistemas de información deben abordar explícitamente las formas en que la organización cambiará cuando se instale el nuevo sistema, incluyendo la instalación de intranet, extranet y aplicaciones web. Además, deben de planificarse los cambios de procedimiento, las transformaciones en las funciones del puesto de trabajo, la estructura organizativa, las relaciones de poder y el entorno de trabajo. En la Figura 2 se presentan las principales fases llevadas en la implementación de un SI dentro de una organización.
+Debido a que el propósito de un nuevo sistema es mejorar el desempeño de la organización, los proyectos de sistemas de información deben abordar explícitamente las formas en que la organización cambiará cuando se instale el nuevo sistema, incluyendo la instalación de intranet, extranet y aplicaciones web. Además, deben planificarse los cambios de procedimiento, las transformaciones en las funciones del puesto de trabajo, la estructura organizativa, las relaciones de poder y el entorno de trabajo. En la Figura 2 se presentan las principales fases llevadas en la implementación de un SI dentro de una organización.
 
 ![](tema9_media/image2.png){width="3.9402777777777778in" height="2.3069444444444445in"}
 
@@ -200,7 +200,7 @@ Figura 3. Principales factores de evaluación de *hardware* y *software.* Fuente
 []{#_Toc122598451 .anchor}9.4. Otras actividades de implementación
 :::
 
-Como se ha presentado previamente, la implementación se refiere a todo el proceso de cambio organizacional que rodea la introducción de un nuevo SI. Los principales elementos considerados en la implementación exitosa de un nuevo sistema empresarial se centran en las pruebas, la conversión de datos, la documentación y la formación.
+Como se ha presentado previamente, la implementación se refiere a todo el proceso de cambio organizacional que rodea la introducción de un nuevo Sistema de Información. Los principales elementos considerados en la implementación exitosa de un nuevo sistema empresarial se centran en las pruebas, la conversión de datos, la documentación y la formación.
 
 Las **pruebas del sistema** pueden incluir pruebas y depuración de *software,* pruebas de rendimiento del sitio web y pruebas de nuevo *hardware.* Una parte importante de las pruebas es la revisión de prototipos de pantallas, informes y otros resultados. Además, los usuarios finales de los sistemas propuestos deben revisar los prototipos para detectar posibles errores. Estas pruebas no deben realizarse solo durante la etapa de implementación del sistema, sino a lo largo de todo el proceso de desarrollo del sistema.
 
@@ -222,11 +222,11 @@ Estrategias de conversión de un sistema
 
 **Conversión directa**
 
-La estrategia de conversión más simple, y probablemente la más complicada para una organización, es el enfoque de corte directo. Este método es también conocido como estrategia de *slam dunk* o abandono repentino. Usando este enfoque, **el sistema antiguo deja de emplearse y se implementa el nuevo sistema en su lugar.** Este método es el menos costoso y puede ser la única solución viable en situaciones donde la activación del nuevo sistema es una emergencia o cuando los dos sistemas no pueden coexistir. Sin embargo, es la opción que presenta un mayor riesgo de fallo. Una vez que el nuevo sistema entra en funcionamiento, los usuarios finales deben hacer frente a cualquier error o disfunción y, dependiendo de la gravedad del problema, este enfoque puede tener un efecto significativo en la calidad del trabajo realizado. La conversión directa solo debe considerarse en circunstancias extremas en las que no sea viable ninguna otra estrategia de conversión.
+La estrategia de conversión más simple, y probablemente la más complicada para una organización, es el enfoque de corte directo. Este método es también conocido como estrategia de *slam dunk* o abandono repentino. Usando este enfoque, **el sistema antiguo deja de emplearse y se implementa el nuevo sistema en su lugar.** Este método es el menos costoso y puede ser la única solución viable en situaciones donde la activación del nuevo sistema es una emergencia o cuando los dos sistemas no pueden coexistir.. Sin embargo, es la opción que presenta un mayor riesgo de fallo. Una vez que el nuevo sistema entra en funcionamiento, los usuarios finales deben hacer frente a cualquier error o disfunción y, dependiendo de la gravedad del problema, este enfoque puede tener un efecto significativo en la calidad del trabajo realizado. La conversión directa solo debe considerarse en circunstancias extremas en las que no sea viable ninguna otra estrategia de conversión.
 
 **Conversión paralela**
 
-Dentro de esta estrategia, **el sistema antiguo y el nuevo se ejecutan simultáneamente** hasta que los usuarios finales y los coordinadores del proyecto estén plenamente satisfechos con el funcionamiento del nuevo sistema. Aunque este sistema tiene un menor riesgo, el enfoque paralelo incurre en unos mayores costes para la organización. Para ejecutar un enfoque paralelo correctamente, los usuarios finales deben unirse para realizar todas las funciones diarias con ambos sistemas, creando así redundancia en las actividades y duplicando el trabajo. Durante una conversión paralela, se comparan todos los resultados de ambos sistemas para determinar la concurrencia y la precisión hasta que se determina que el nuevo sistema funciona al menos tan bien como el que está reemplazando. La conversión paralela puede ser la mejor opción en situaciones en las que un sistema automatizado sustituye a uno manual. En determinadas circunstancias donde los usuarios finales no pueden hacer frente a la redundancia de dos sistemas, la estrategia de conversión paralela puede no ser viable. Otra situación donde la conversión paralela no podría ser posible se presenta cuando la organización no tiene los recursos informáticos disponibles para operar dos sistemas al mismo tiempo.
+Dentro de esta estrategia, **el sistema antiguo y el nuevo se ejecutan simultáneamente** hasta que los usuarios finales y los coordinadores del proyecto estén plenamente satisfechos. con el funcionamiento del nuevo sistema. Aunque este sistema tiene un menor riesgo, el enfoque paralelo incurre en unos mayores costes para la organización. Para ejecutar un enfoque paralelo correctamente, los usuarios finales deben unirse para realizar todas las funciones diarias con ambos sistemas, creando así redundancia en las actividades y duplicando el trabajo. Durante una conversión paralela, se comparan todos los resultados de ambos sistemas para determinar la concurrencia y la precisión hasta que se determina que el nuevo sistema funciona al menos tan bien como el que está reemplazando. La conversión paralela puede ser la mejor opción en situaciones en las que un sistema automatizado sustituye a uno manual. En determinadas circunstancias donde los usuarios finales no pueden hacer frente a la redundancia de dos sistemas, la estrategia de conversión paralela puede no ser viable. Otra situación donde la conversión paralela no podría ser posible se presenta cuando la organización no tiene los recursos informáticos disponibles para operar dos sistemas al mismo tiempo.
 
 **Conversión piloto**
 
@@ -245,11 +245,11 @@ La actividad más costosa se produce una vez finalizada la implementación del s
 Los proyectos de desarrollo de sistemas presentan diferencias en cuanto a la asunción de riesgo que conllevan. Según Laudon y Laudon (2016), en líneas generales, el nivel de riesgo del proyecto está influido por el tamaño del proyecto, la estructura del proyecto y el nivel de experiencia técnica del personal de sistemas de información y del equipo del proyecto:
 
 ::: {custom-style="Viñeta primer nivel"}
-**Tamaño del proyecto.** Cuanto mayor sea el proyecto, el tamaño del personal de ejecución, el tiempo asignado para la ejecución y el número de unidades organizacionales afectadas, mayor será el riesgo que conlleva el proyecto. Los proyectos de sistemas a gran escala tienen una tasa de fracaso entre un 50 y un 75 % más alta que la de otros proyectos debido a su complejidad y dificultad. La complejidad organizativa del sistema, es decir, cuántas unidades y grupos lo utilizan y en qué medida influye en los procesos empresariales, contribuye tanto a la complejidad de los proyectos de sistemas a gran escala como a las características técnicas (número de líneas de código de programa, duración del proyecto y presupuesto).
+**Tamaño del proyecto.** Cuanto mayor sea el proyecto, mayor será el tamaño del personal de ejecución, el tiempo asignado para la ejecución y el número de unidades organizacionales afectadas, y mayor será el riesgo que conlleva el proyecto. Los proyectos de sistemas a gran escala tienen una tasa de fracaso entre un 50 y un 75 % más alta que la de otros proyectos debido a su complejidad y dificultad. La complejidad organizativa del sistema, es decir, cuántas unidades y grupos lo utilizan y en qué medida influye en los procesos empresariales, contribuye tanto a la complejidad de los proyectos de sistemas a gran escala como a las características técnicas (número de líneas de código de programa, duración del proyecto y presupuesto).
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Estructura del proyecto.** Algunos proyectos están más estructurados que otros, incluyendo los requisitos de forma clara y directa, por lo que los productos y procesos pueden definirse fácilmente. Estos proyectos corren un riesgo mucho menor que aquellos con requerimientos relativamente indefinidos, fluidos y en constante cambio, con productos que no pueden ser fijados fácilmente porque están sujetos a las ideas cambiantes de los usuarios o con usuarios con falta de acuerdo entre ellos.
+**Estructura del proyecto.** Algunos proyectos están más estructurados que otros, ya que incluyen requisitos de forma clara y directa, por lo que los productos y procesos pueden definirse fácilmente. Estos proyectos corren un riesgo mucho menor que aquellos con requerimientos relativamente indefinidos, fluidos y en constante cambio, con productos que no pueden ser fijados fácilmente porque están sujetos a las ideas cambiantes de los usuarios o con usuarios con falta de acuerdo entre ellos.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -262,7 +262,7 @@ Control de los factores de riesgo
 
 Se han desarrollado varias metodologías de gestión de proyectos, recopilación de requisitos y planificación para categorías específicas de problemas de implementación. También se han diseñado estrategias para asegurar que los usuarios desempeñen un rol apropiado durante todo el período de implementación y para gestionar el proceso de cambio organizacional. No todos los aspectos del proceso de implementación pueden ser fácilmente controlados o planificados. Sin embargo, la anticipación de problemas potenciales de implementación y la aplicación de estrategias correctivas apropiadas pueden aumentar las posibilidades de éxito del sistema.
 
-Un paso importante en la gestión del riesgo del proyecto consiste en identificar **la naturaleza y el nivel de riesgo** al que se enfrenta el proyecto. Los ejecutores pueden controlar cada proyecto con las herramientas y los enfoques de gestión de riesgos adaptados a su nivel de riesgo. Los proyectos con tecnología compleja para que los usuarios la dominen deberían de beneficiarse de las herramientas de integración interna. El éxito de estos proyectos depende de la capacidad de gestión de su complejidad técnica. Así, los responsables del proyecto deberían ser capaces de anticiparse a los problemas y desarrollar relaciones de trabajo fluidas entre un equipo predominantemente técnico.
+Un paso importante en la gestión del riesgo del proyecto consiste en identificar **la naturaleza y el nivel de riesgo** al que se enfrenta el proyecto. Los ejecutores pueden controlar cada proyecto con las herramientas y los enfoques de gestión de riesgos adaptados a su nivel de riesgo. Los proyectos con tecnología compleja para que los usuarios la dominen deberían beneficiarse de las herramientas de integración interna. El éxito de estos proyectos depende de la capacidad de gestión de su complejidad técnica. Así, los responsables del proyecto deberían ser capaces de anticiparse a los problemas y desarrollar relaciones de trabajo fluidas entre un equipo predominantemente técnico.
 
 ::: {custom-style="Titulo Apartado 1"}
 []{#_Toc122598453 .anchor}9.6. Referencias bibliográficas
@@ -300,7 +300,7 @@ Este artículo señala la importancia de utilizar sistemas colaborativos para la
 Lascola, M. (20 de febrero de 2018). Three strategies for implementing a successful technology shift. *Forbes*. [[https://www.forbes.com/sites/forbeshumanresourcescouncil/2018/02/20/three-strategies-for-implementing-a-successful-technology-shift/#7d01975a3e62]{.hyperlink custom-style="Hyperlink"}](https://www.forbes.com/sites/forbeshumanresourcescouncil/2018/02/20/three-strategies-for-implementing-a-successful-technology-shift/#7d01975a3e62)
 :::
 
-Este artículo analiza una serie de enfoques que las organizaciones tienen que considerar cuando introducen una nueva tecnología o realizan una transformación de las tecnologías de la información. El objetivo final de la implementación de una estrategia sostenible es la adopción sin ningún tipo de problema de la nueva tecnología por parte de todos los equipos involucrados.
+Este artículo analiza una serie de enfoques que las organizaciones tienen que considerar cuando introducen una nueva tecnología o realizan una transformación de las tecnologías de la información. El objetivo final de la implementación de una estrategia sostenible es la adopción sin ningún tipo de problemas de la nueva tecnología por parte de todos los equipos involucrados.
 
 ::: {custom-style="Título A fondo"}
 *Three ways to create a work culture that brings out the best in employees*
@@ -332,7 +332,7 @@ La gestión de proyectos de sistemas de información debe abordar las siguientes
 >
 > B. Alcance.
 >
-> \_ C. Envergadura.
+> \_ C. Envergadura
 >
 > D. Tiempo.
 
@@ -348,7 +348,7 @@ La asignación de recursos a tareas específicas se realiza dentro de la siguien
 >
 > B. Planificación.
 >
-> \_ C. Ejecución.
+> C. Ejecución
 >
 > D. Control.
 
@@ -362,7 +362,7 @@ Se refiere a todas las actividades de la organización que trabajan hacia la ado
 
 > A. Conversión.
 >
-> \_ B. Implementación.
+> B. Implementación
 >
 > C. Definición.
 >
@@ -382,7 +382,7 @@ Las organizaciones formalizan los requisitos de *hardware* y *software* en un do
 >
 > C. Solicitud de baremo.
 >
-> \_ D. Las respuestas A y B son correctas.
+> D. Las respuestas A y B son correctas
 
 ::: {custom-style="Feedback"}
 Las organizaciones formalizan los requisitos de *hardware* y *software* en un documento denominado solicitud de propuesta o solicitud de cotización.
@@ -449,11 +449,11 @@ La fase más costosa de implementación de un nuevo sistema de información se p
 > D. La fase de iniciación.
 
 ::: {custom-style="Feedback"}
-La actividad más costosa se produce una vez finalizada la implementación del sistema: la fase de mantenimiento posterior a la implementación.
+La actividad más costosa se produce una vez que se ha finalizado la implementación del sistema: la fase de mantenimiento posterior a la implementación.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Cuanto menor sea el proyecto, el tamaño del personal de ejecución, el tiempo asignado para la ejecución y el número de unidades organizacionales afectadas, mayor será el riesgo que conlleva el proyecto.
+Cuanto menor sea el proyecto, el tamaño del personal de ejecución, el tiempo asignado para la ejecución y el número de unidades organizacionales afectadas, menor será el riesgo que conlleva el proyecto.
 :::
 
 > A. Verdadero.
@@ -477,5 +477,5 @@ Cuanto mayor sea el proyecto, el tamaño del personal de ejecución, el tiempo a
 > D. Tamaño del proyecto.
 
 ::: {custom-style="Feedback"}
-En términos generales, la ubicación geográfica del proyecto no influye en su nivel de riesgo.
+En términos generales, la ubicación geográfica del proyecto no influye en el nivel de riesgo del proyecto.
 :::
