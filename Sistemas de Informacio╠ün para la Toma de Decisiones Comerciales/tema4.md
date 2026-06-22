@@ -6,11 +6,11 @@ pandoc-filter: styles.lua
 Tema 4
 :::
 
-::: {custom-style="TtuloTema"}
+::: {custom-style="TítuloTema"}
 Estrategias comerciales digitales basadas en el dato
 :::
 
-::: {custom-style="TtuloAsignatura"}
+::: {custom-style="TítuloAsignatura"}
 Sistemas de Información para la Toma de Decisiones Comerciales
 :::
 
@@ -22,11 +22,11 @@ Sistemas de Información para la Toma de Decisiones Comerciales
 Tema 4
 :::
 
-::: {custom-style="Título Tema"}
+::: {custom-style="Título del Tema"}
 Estrategias comerciales digitales basadas en el dato
 :::
 
-::: {custom-style="Título Asignatura"}
+::: {custom-style="Título de la Asignatura"}
 Sistemas de Información para la Toma de Decisiones Comerciales
 :::
 
@@ -78,7 +78,7 @@ Sistemas de Información para la Toma de Decisiones Comerciales
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
 ```
 
-::: {custom-style="Secciones Nivel"}
+::: {custom-style="Secciones del Nivel"}
 []{#_Toc122344679 .anchor}Ideas clave
 :::
 
@@ -108,7 +108,7 @@ Comprender qué es una estrategia de *remarketing.*
 Comprender cómo la automatización del *marketing* nos ayuda a organizar estas estrategias.
 :::
 
-::: {custom-style="Titulo Apartado 1"}
+::: {custom-style="Título del Apartado 1"}
 []{#_Toc122344681 .anchor}4.2. Estrategia comportamental: estrategias de *prospecting* y *retargeting*
 :::
 
@@ -116,7 +116,7 @@ Cuando hablamos de estrategia comportamental hacemos referencia a aquellas accio
 
 Una estrategia comportamental pasa por segmentar de forma detallada el **perfil del usuario o receptor** de los mensajes, es decir, el perfil del **consumidor,** con el fin de ofrecerle productos y servicios que sean de su interés.
 
-La publicidad comportamental aprovecha la información que los **recursos tecnológicos** han puesto al servicio del anunciante y permite que la eficacia y la notoriedad de los anuncios sea mucho más específica, puesto que se dirige a un público que, de base, tiene un **interés específico en los productos** o servicios del anunciante.
+La publicidad comportamental aprovecha la información que los **recursos tecnológicos** han puesto al servicio del anunciante y permite que la eficacia y la notoriedad de los anuncios sean mucho más específicas, puesto que se dirige a un público que, de base, tiene un **interés específico en los productos** o servicios del anunciante.
 
 La publicidad comportamental se desarrolla debido a la propia **evolución de la publicidad digital.** En un principio, las páginas web se colapsaron de publicidad intrusiva para los usuarios que, muchas veces, llegaba a ser molesta. La sobresaturación publicitaria despertó la necesidad de llamar la atención de los usuarios de una forma menos molesta y masiva, en un intento de crear un **entorno publicitario más eficiente.** Esta necesidad, unida al auge de los medios sociales, que disponían de mucha información concreta del usuario, permitió el desarrollo de lo que denominamos publicidad comportamental y abrió la puerta a una **nueva forma de planificar las estrategias publicitarias.**
 
@@ -153,7 +153,7 @@ La **cuestión de la privacidad:** como veremos más adelante, existen ciertas l
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-La **problemática de las *cookies:*** en línea con los problemas de la privacidad, destacamos cómo las *cookies* afectan en una campaña de publicidad comportamental si tenemos en cuenta que necesitamos de la autorización del usuario para recoger información sobre sus hábitos de consumo, lo que impide que sea una campaña totalmente extensible al público objetivo. Además, hay que tener en cuenta que muchos equipos son de uso compartido, por lo que la información sobre hábitos de consumo y navegación puede no corresponderse con la realidad.
+La **problemática de las *cookies:*** en línea con los problemas de la privacidad, destacamos cómo las *cookies* afectan en una campaña de publicidad comportamental si tenemos en cuenta que necesitamos la autorización del usuario para recoger información sobre sus hábitos de consumo, lo que impide que sea una campaña totalmente extensible al público objetivo. Además, hay que tener en cuenta que muchos equipos son de uso compartido, por lo que la información sobre hábitos de consumo y navegación puede no corresponderse con la realidad.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -177,7 +177,7 @@ Las estrategias de ***prospecting,*** dentro de la publicidad comportamental, se
 Para poder desarrollar una estrategia de este tipo, es necesario cruzar **dos fuentes de información** distintas:
 
 ::: {custom-style="Viñeta primer nivel"}
-La **información sobre el tráfico web:** viene dado por el medio o soporte y nos da información concreta sobre el tipo de visitante que suele recibir, sus frecuencias de usos y hábitos. En este sentido, sería un concepto similar al de audiencia televisiva o de cualquier otro medio.
+La **información sobre el tráfico web:** viene dada por el medio o soporte y nos da información concreta sobre el tipo de visitante que suele recibir, sus frecuencias de usos y hábitos. En este sentido, sería un concepto similar al de audiencia televisiva o de cualquier otro medio.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -208,7 +208,7 @@ Todos estos beneficios están relacionados con la dirección de nuevos visitante
 Las fases de una estrategia de *prospecting*
 :::
 
-A la hora de desarrollar una estrategia de ***prospecting*** debemos tener en cuenta una serie de pasos organizados que permitirán la aplicación adecuada de la misma. Estos pasos son:
+A la hora de desarrollar una estrategia de ***prospecting*** debemos tener en cuenta una serie de pasos organizados que permitirán su aplicación adecuada. Estos pasos son:
 
 ::: {custom-style="Viñeta primer nivel"}
 **Paso 1.** **Investigar la industria:** es necesario conocer el entorno en el que nos vamos a anunciar, es decir, la disponibilidad de medios y soportes existentes, su adecuación a nuestros objetivos y públicos y, sobre todo, conocer dónde se está anunciando nuestra competencia y bajo qué premisas. Toda esta información nos permitirá hacer una radiografía del ecosistema publicitario en el que nos vamos a desenvolver.
@@ -230,7 +230,7 @@ A la hora de desarrollar una estrategia de ***prospecting*** debemos tener en cu
 **Paso 5. *Upsell:*** consiste en mejorar la compra inicial del cliente. Es como si crearas una oportunidad para que la persona adquiriera un ítem más completo que aquel que ya había elegido.
 :::
 
-Una vez se han aplicado las distintas fases de una campaña de *prospecting,* es el momento de medir los resultados. Probablemente sea una de las fases más importantes si tenemos en cuenta que de esta medición derivará el éxito o fracaso de nuestra acción. Los ítems que debemos tener en cuenta en la medición del *prospecting* son los siguientes:
+Una vez que se han aplicado las distintas fases de una campaña de *prospecting,* es el momento de medir los resultados. Probablemente sea una de las fases más importantes si tenemos en cuenta que de esta medición derivará el éxito o fracaso de nuestra acción. Los ítems que debemos tener en cuenta en la medición del *prospecting* son los siguientes:
 
 ![E:\\4_img\\tema6\\t6img1.jpg](tema4_media/image1.jpeg){height="3.059055118110236in" width="3.732283464566929in"}
 
@@ -256,7 +256,7 @@ La **calidad del tráfico:** es necesario conocer las conversiones reales que se
 *Contextual data*
 :::
 
-La capacidad de entender al usuario en el ámbito digital se obtiene gracias a la analítica y a la captación de datos personales del usuario, lo que se denomina ***first party data*** o data de primer nivel. Esta es la que tiene cualquier empresa como data propia.
+La capacidad de entender al usuario en el ámbito digital se obtiene gracias a la analítica y a la captación de datos personales del usuario, lo que se denomina ***first party data*** o data de primer nivel. Esta es la que tiene cualquier empresa como datos propios.
 
 Para la estrategia *prospecting* hay que saber o entender **por dónde y cómo navega el usuario.** Toda la información que incluimos en una página web para identificarle también nos sirve, vía *cookies,* para conocer al usuario.
 
@@ -307,7 +307,7 @@ El funcionamiento del *retargeting* resulta un poco más complejo que el del *pr
 **Fase 4:** esta *cookie* deja un rastro de datos sobre la navegación del usuario, por lo que el anunciante puede enviarle sus anuncios incluso cuando haya abandonado su página web.
 :::
 
-Esta publicidad, a pesar de su complejidad a nivel informático, ofrece unas posibilidades de conversión muy interesantes para aquellos anunciantes interesados en aumentar las ventas, el tráfico o mejorar su notoriedad de marca. No obstante, también presenta una serie de limitaciones para tener en cuenta:
+Esta publicidad, a pesar de su complejidad a nivel informático, ofrece unas posibilidades de conversión muy interesantes para aquellos anunciantes interesados en aumentar las ventas, el tráfico o mejorar su notoriedad de marca. No obstante, también presenta una serie de limitaciones que se deben tener en cuenta:
 
 ![](tema4_media/image4.png){height="3.5805555555555557in" width="3.673611111111111in"}
 
@@ -347,7 +347,7 @@ Como hemos podido observar, tanto el *retargeting* como el *prospecting* son **e
 Figura 5. Diferencias entre *retargeting* y *prospecting.* Fuente: elaboración propia.
 :::
 
-::: {custom-style="Titulo Apartado 1"}
+::: {custom-style="Título Apartado 1"}
 []{#_Toc122344684 .anchor}4.5. Automatización del *marketing*
 :::
 
@@ -444,7 +444,7 @@ Llega hasta tu *website* desde una búsqueda en Google.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-Pulsa sobre un anuncio en redes sociales.
+Pulsa en un anuncio en redes sociales.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -468,7 +468,7 @@ No visita ninguna página de producto.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-Se descarga un documento, para lo que da una serie de datos personales.
+Se descarga un documento, para lo cual da una serie de datos personales.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -564,9 +564,9 @@ Cyberclick. (s. f.). Lead nurturing: ¿qué es y cómo aplicarlo? *Cyberclick.* 
 
 HubSpot. (2022). [[https://www.hubspot.es/]{.hyperlink custom-style="Hyperlink"}](https://www.hubspot.es/)
 
-Newstyle digital. (15 de julio de 2019). What is retargeting & why your business should be using it. *Newstyle digital.* [[https://newstyledigital.com/what-is-retargeting-why-your-business-should-be-using-it/]{.hyperlink custom-style="Hyperlink"}](https://newstyledigital.com/what-is-retargeting-why-your-business-should-be-using-it/)
+Newstyle Digital. (15 de julio de 2019). What is retargeting & why your business should be using it. *Newstyle digital.* [[https://newstyledigital.com/what-is-retargeting-why-your-business-should-be-using-it/]{.hyperlink custom-style="Hyperlink"}](https://newstyledigital.com/what-is-retargeting-why-your-business-should-be-using-it/)
 
-Sincro Marketing Online. (s. f.). Leads cualificados MQL qué son y cómo convertirlos en SQL. *Sincro.* [[https://www.sincro-online.es/leads-cualificados-mql-que-son-y-como-convertirlos-en-sql/]{.hyperlink custom-style="Hyperlink"}](https://www.sincro-online.es/leads-cualificados-mql-que-son-y-como-convertirlos-en-sql/)
+Sincro Marketing Online. (s. f.). Leads cualificados MQL: qué son y cómo convertirlos en SQL. *Sincro.* [[https://www.sincro-online.es/leads-cualificados-mql-que-son-y-como-convertirlos-en-sql/]{.hyperlink custom-style="Hyperlink"}](https://www.sincro-online.es/leads-cualificados-mql-que-son-y-como-convertirlos-en-sql/)
 
 Zalando. (s. f.). [[https://www.zalando.es/]{.hyperlink custom-style="Hyperlink"}](https://www.zalando.es/)
 
@@ -589,7 +589,7 @@ Ahuja, K., Bauer, T., Meder, C. y Gediehn, O. (6 de abril de 2022). As the cooki
 Este recurso de McKinsey explica lo que el mundo *cookieless* significa para los anunciantes y en qué áreas pueden trabajar para impactar de forma relevante a sus consumidores.
 
 ::: {custom-style="Título A fondo"}
-Cómo Coco Village logró mayor retorno utilizando en sus campañas el UID 2.0
+Cómo Coco Village logró un mayor retorno utilizando en sus campañas el UID 2.0
 :::
 
 ::: {custom-style="Cuadro «Cómo estudiar» y Referencias"}
@@ -696,7 +696,7 @@ El *retargeting* hace referencia a:
 
 > \_ A. Llegar a aquellos usuarios que previamente han interactuado con una determinada marca o producto.
 >
-> B. El número de personas que están expuestos a tu contenido de manera regular.
+> B. El número de personas que están expuestas a tu contenido de manera regular.
 >
 > C. Las veces que tu contenido es compartido por otros en una página web.
 >
@@ -742,7 +742,7 @@ Antes de incluir un ID en un segmento, la tecnología comprueba muchos puntos de
 ¿Cuáles son las ventajas de ser propietario de los datos?
 :::
 
-> A. Centralizar todo el dato en una única plataforma permite organizar mejor el dato y trabajarlo de forma más efectiva.
+> A. Centralizar todos los datos en una única plataforma permite organizar mejor los datos y trabajarlo de forma más efectiva.
 >
 > B. Crear tu propia estrategia de data sin depender de agencias ni terceros.
 >
