@@ -82,7 +82,7 @@ Sistemas de Información para la Toma de Decisiones Comerciales
 []{#_Toc122589626 .anchor}8.1. Introducción y objetivos
 :::
 
-La toma de decisiones desempeña un papel clave en la gestión organizacional. Sin embargo, para poder llegar a tomar decisiones que beneficien a la organización, los responsables tienen que analizar con frecuencia grandes cantidades de datos, extraer y sintetizar solo la información relevante. En este sentido, a medida que aumenta la cantidad de datos disponibles también se incrementa la necesidad de emplear determinados modelos analíticos y herramientas informáticas que ayuden a los responsables de las organizaciones en su proceso de toma de decisiones.
+La toma de decisiones desempeña un papel clave en la gestión organizacional. Sin embargo, para poder llegar a tomar decisiones que beneficien a la organización, los responsables tienen que analizar con frecuencia grandes cantidades de datos, extraer y sintetizar solo la información relevante. En este sentido, a medida que aumenta la cantidad de datos disponibles, también se incrementa la necesidad de emplear determinados modelos analíticos y herramientas informáticas que ayuden a los responsables de las organizaciones en su proceso de toma de decisiones.
 
 En concreto, las tecnologías de inteligencia artificial se están utilizando en muchas aplicaciones comerciales con el propósito de apoyar a la toma de decisiones y mejorar la ventaja competitiva de la organización. Los principales dominios de aplicación de la inteligencia artificial incluyen la ciencia cognitiva, la robótica e inclusión de interfaces naturales. Así, dentro de este tema se presentan aspectos clave como el proceso de toma de decisiones en las organizaciones, se describen algunos modelos analíticos en la toma de decisiones y se examinan las principales tecnologías de inteligencia artificial aplicadas en las organizaciones.
 
@@ -208,7 +208,7 @@ Análisis de optimización
 
 El análisis de optimización es una extensión más compleja del análisis de búsqueda de objetivos. En lugar de establecer un valor objetivo específico para una variable, el objetivo es **encontrar el valor óptimo para una o más variables objetivo, dadas ciertas limitaciones.** Seguidamente, una o más variables se modifican de forma repetida, sujetas a las restricciones especificadas, hasta que se descubren los mejores valores para las variables objetivo.
 
-Por ejemplo, se podría intentar determinar el nivel más alto posible de beneficios que se podría conseguir modificando los valores para las fuentes de ingresos y las categorías de gastos. Los cambios en esas variables podrían estar sujetos a limitaciones, como la capacidad limitada de un proceso de producción o los límites de la financiación disponible. La optimización se realiza normalmente utilizando diferentes programas de *software* como la herramienta Solver de Microsoft Excel y otros paquetes de *software* para técnicas de optimización, como la programación lineal.
+Por ejemplo, se podría intentar determinar el nivel más alto posible de los beneficios que se podría conseguir modificando los valores para las fuentes de ingresos y las categorías de gastos. Los cambios en esas variables podrían estar sujetos a limitaciones, como la capacidad limitada de un proceso de producción o los límites de la financiación disponible. La optimización se realiza normalmente utilizando diferentes programas de *software* como la herramienta Solver de Microsoft Excel y otros paquetes de *software* para técnicas de optimización, como la programación lineal.
 
 ::: {custom-style="Titulo Apartado 1"}
 []{#_Toc122589629 .anchor}8.4. Aplicación de tecnologías de inteligencia artificial en las organizaciones
@@ -230,11 +230,11 @@ El sistema experto es una técnica inteligente enfocada en captar conocimiento t
 
 El paquete de *software* de un sistema experto contiene un motor de inferencia y otros programas para refinar el conocimiento y comunicarse con los usuarios. El motor de inferencia procesa el conocimiento (como reglas y hechos) relacionado con un problema específico. A continuación, realiza asociaciones e inferencias que resultan en acciones recomendadas para un usuario. Normalmente, el sistema experto realiza tareas muy limitadas que pueden ser realizadas de forma rutinaria por los empleados especializados en una determinada área.
 
-El sistema experto proporciona a las organizaciones una serie de beneficios, entre los que se incluyen la **mejora de las decisiones, la reducción de errores, la disminución de costes y el aumento de los niveles de calidad y servicio.**
+El sistema experto proporciona a las organizaciones una serie de beneficios, entre los que se incluyen la **mejora de las decisiones, la reducción de errores, la disminución de los costes y el aumento de los niveles de calidad y de servicio.**
 
 Este sistema captura principalmente el conocimiento tácito de los expertos individuales, pero las organizaciones también tienen conocimiento y experiencia colectiva que han acumulado a lo largo de los años. Este conocimiento organizacional puede ser obtenido y almacenado usando **razonamiento basado en casos** (CBR por sus siglas en inglés: *Case-Based Reasoning*). En este sistema específico, las descripciones de experiencias pasadas, representadas como casos, se documentan y almacenan en una base de datos para su posterior recuperación cuando el usuario encuentra un nuevo caso con parámetros similares.
 
-El sistema busca casos almacenados con características de problemas similares a las del nuevo, encuentra la solución más adecuada y aplica las soluciones del caso antiguo al nuevo. Las soluciones más exitosas se etiquetan en el nuevo caso y se almacenan junto con los otros casos en la base de conocimiento de la organización. Las soluciones que no han tenido éxito también se incorporan en la base de datos de casos junto con la explicación de por qué esas soluciones no funcionaron. Un ejemplo de aplicación de razonamiento basado en casos se encuentra en el servicio de atención al cliente.
+El sistema busca casos almacenados con características de problemas similares a las del nuevo, encuentra la solución más adecuada y aplica las soluciones del caso antiguo a el nuevo. Las soluciones más exitosas se etiquetan en el nuevo caso y se almacenan junto con los otros casos en la base de conocimiento de la organización. Las soluciones que no han tenido éxito también se incorporan en la base de datos de casos junto con la explicación de por qué esas soluciones no funcionaron. Un ejemplo de aplicación de razonamiento basado en casos se encuentra en el servicio de atención al cliente.
 
 ::: {custom-style="Título Apartado 2"}
 Redes neuronales
@@ -248,7 +248,7 @@ Una red neuronal tiene un gran número de nodos de detección y procesamiento qu
 Sistemas de lógica difusa
 :::
 
-La lógica difusa es un método de razonamiento que se asemeja al razonamiento humano, ya que permite valores aproximados e inferencias (lógica difusa) y datos completos o ambiguos (datos difusos) en lugar de confiar solo en datos precisos, como las opciones binarias (sí/no). La lógica difusa es una **tecnología basada en reglas que puede representar una imprecisión al crear reglas que utilizan valores aproximados o subjetivos.** Puede describir un fenómeno o proceso particular lingüísticamente y luego representar esa descripción en un pequeño número de reglas flexibles.
+La lógica difusa es un método de razonamiento que se asemeja al razonamiento humano, ya que permite valores aproximados e inferencias (lógica difusa) y datos completos o ambiguos (datos difusos), en lugar de confiar solo en datos precisos, como las opciones binarias (sí/no). La lógica difusa es una **tecnología basada en reglas que puede representar una imprecisión al crear reglas que utilizan valores aproximados o subjetivos.** Puede describir un fenómeno o proceso particular lingüísticamente y luego representar esa descripción en un pequeño número de reglas flexibles.
 
 Las organizaciones pueden utilizar lógica difusa para crear sistemas de *software* que capturen el conocimiento tácito cuando existe ambigüedad lingüística. La lógica difusa se adapta mejor al mundo real, incluso puede comprender y funcionar con las expresiones utilizadas como «hace mucho frío» o «no es muy alto». La clave de esta adaptación al lenguaje se basa en comprender los cuantificadores de cualidad para las inferencias que se realizan (por ejemplo: mucho, muy, un poco).
 
@@ -345,7 +345,7 @@ En este vídeo divulgativo Andrew Ng comparte su visión para democratizar el ac
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Son aquellas donde la persona que toma la decisión debe proporcionar juicio y evaluación para resolver el problema:
+Son aquellas en las que la persona que toma la decisión debe proporcionar juicio y evaluación para resolver el problema:
 :::
 
 > A. Las decisiones estructuradas.
@@ -354,7 +354,7 @@ Son aquellas donde la persona que toma la decisión debe proporcionar juicio y e
 >
 > C. Las decisiones definidas.
 >
-> \_ D. Las decisiones no estructuradas.
+> D. Las decisiones no estructuradas
 
 ::: {custom-style="Feedback"}
 Las decisiones no estructuradas son aquellas donde la persona que toma la decisión debe proporcionar juicio y evaluación para resolver el problema.
@@ -366,7 +366,7 @@ La toma de decisiones implica un proceso compuesto por cuatro etapas definidas c
 
 > A. Competitividad, personalización, determinación e implementación.
 >
-> \_ B. Inteligencia, diseño, elección e implementación.
+> B. Inteligencia, diseño, elección e implementación
 >
 > C. Razonamiento, diseño, elección e implementación.
 >
@@ -425,7 +425,7 @@ El análisis de sensibilidad es realmente un caso de análisis hipotético *what
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Normalmente, los responsables de toma de decisiones utilizan el análisis de sensibilidad cuando están seguros de los resultados obtenidos al estimar el valor de ciertas variables clave.
+Normalmente, los responsables de toma de decisiones utilizan el análisis de sensibilidad cuando no están seguros de los resultados obtenidos al estimar el valor de ciertas variables clave.
 :::
 
 > A. Verdadero.
@@ -469,7 +469,7 @@ Las organizaciones pueden utilizar lógica difusa para crear sistemas de *softwa
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Son especialmente útiles para situaciones en las que son posibles miles de soluciones, problemas muy dinámicos y complejos que involucran muchas variables y fórmulas y que deben ser evaluados para producir una solución óptima.
+Son especialmente útiles para situaciones en las que son posibles miles de soluciones; problemas muy dinámicos y complejos que involucran muchas variables y fórmulas, y que deben ser evaluados para producir una solución óptima.
 :::
 
 > A. Los agentes inteligentes.
