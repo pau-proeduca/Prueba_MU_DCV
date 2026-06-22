@@ -208,7 +208,7 @@ Debemos conocer quiénes son las personas claves que van a influir directa o ind
 Competidores de cliente
 :::
 
-Es importante analizar a los competidores de los clientes. Este conocimiento nos ofrece armas en la discusión con el cliente y el cliente confiará más en nosotros porque le demostramos que conocemos lo que está ocurriendo en el sector.
+Es importante analizar a los competidores del cliente. Este conocimiento nos ofrece armas en la discusión con el cliente y el cliente confiará más en nosotros porque le demostramos que conocemos lo que está ocurriendo en el sector.
 
 Es recomendable hacer una lista de la principal competencia de mis clientes y seguir el tipo de estrategias y movimientos que llevan a cabo.
 
@@ -216,7 +216,7 @@ Es recomendable hacer una lista de la principal competencia de mis clientes y se
 Comprender sus necesidades y motivaciones
 :::
 
-Debemos escuchar al cliente de forma muy activa (esta es la regla número 1 de un buen comercial). Solo si entendemos sus necesidades y lo que le motiva o no a una determinada acción, podremos ofrecerle soluciones que realmente encajen con sus necesidades.
+Debemos escuchar al cliente de forma muy activa (esta es la regla número uno de un buen comercial). Solo si entendemos sus necesidades y lo que le motiva o no a una determinada acción, podremos ofrecerle soluciones que realmente encajen con sus necesidades.
 
 Por ejemplo, si lo que le preocupa es el precio, podemos negociar un precio más bajo a cambio de mayor volumen o de una forma de pago más favorable para nosotros.
 
@@ -278,7 +278,7 @@ Los pasos restantes en el proceso de desarrollo de sistemas traducen las especif
 **Pruebas.** Se deben realizar pruebas exhaustivas para determinar si el sistema produce los resultados correctos. Las pruebas de un SI pueden dividirse en tres tipos de actividades: **pruebas unitarias, pruebas de sistemas y pruebas de aceptación.**
 :::
 
-La prueba de unidad, o prueba de programa, consiste en probar cada programa por separado en el sistema. El propósito de estas pruebas es garantizar que los programas están libres de errores. Las pruebas del sistema prueban el funcionamiento del SI en su conjunto. Intenta determinar si los módulos funcionarán juntos según lo planeado y si existen discrepancias entre la forma en que funciona realmente el sistema y la forma en que fue concebido. Entre las áreas examinadas se encuentran el tiempo de rendimiento, la capacidad de almacenamiento de archivos y el manejo de picos de carga, las capacidades de recuperación y reinicio y los procedimientos manuales. Las pruebas de aceptación proporcionan la certificación final de que el sistema está listo para ser utilizado en un entorno de producción.
+La prueba de unidad, o prueba de programa, consiste en probar cada programa por separado en el sistema de información. El propósito de estas pruebas es garantizar que los programas están libres de errores. Las pruebas del sistema prueban el funcionamiento del SI en su conjunto. Intenta determinar si los módulos funcionarán juntos según lo planeado y si existen discrepancias entre la forma en que funciona realmente el sistema y la forma en que fue concebido. Entre las áreas examinadas se encuentran el tiempo de rendimiento, la capacidad de almacenamiento de archivos, el manejo de picos de carga, las capacidades de recuperación y reinicio, y los procedimientos manuales. Las pruebas de aceptación proporcionan la certificación final de que el sistema está listo para ser utilizado en un entorno de producción.
 
 ::: {custom-style="Viñeta primer nivel"}
 **Producción y mantenimiento.** Durante esta etapa, el sistema será revisado tanto por los usuarios como por especialistas técnicos para determinar si se han cumplido los objetivos originales y si es necesario realizar alguna modificación.
@@ -288,7 +288,7 @@ La prueba de unidad, o prueba de programa, consiste en probar cada programa por 
 []{#_Toc121995345 .anchor}2.5. Principales retos de los sistemas de información
 :::
 
-En el entorno actual, las organizaciones deben ser capaces de añadir, cambiar y retirar sus capacidades tecnológicas muy rápidamente para responder a las nuevas oportunidades, incluida la necesidad de proporcionar aplicaciones para plataformas móviles. A continuación, se presentan algunos de los principales retos de los SI:
+En el entorno actual, las organizaciones deben ser capaces de añadir, cambiar y retirar sus capacidades tecnológicas muy rápidamente para responder a las nuevas oportunidades; incluida la necesidad de proporcionar aplicaciones para plataformas móviles. A continuación, se presentan algunos de los principales retos de los SI:
 
 ::: {custom-style="Viñeta primer nivel"}
 **Desarrollo rápido de aplicaciones** (RAD en sus siglas en inglés: *Rapid Application Development*). Este término se utiliza para describir un proceso de creación de sistemas viables en un período de tiempo muy corto. RAD puede incluir el uso de programación visual y otras herramientas para construir interfaces gráficas de usuario, prototipos iterativos de elementos clave del sistema, la automatización de la generación de código de programa y el trabajo en equipo entre usuarios finales y especialistas en SI. A veces se utiliza una técnica denominada diseño de aplicación conjunta (JAD) para acelerar la generación de requisitos de información y desarrollar el diseño inicial de los sistemas. JAD reúne a usuarios finales y especialistas en SI en una sesión interactiva para discutir el diseño del sistema. Las sesiones de la JAD pueden acelerar significativamente la fase de diseño e involucrar a los usuarios en un nivel intenso.
@@ -405,7 +405,7 @@ El intercambio electrónico de datos (EDI) se caracteriza por los siguientes ele
 > D. Implica el intercambio electrónico de documentos entre socios comerciales de la cadena de valor (organizaciones, clientes y proveedores).
 
 ::: {custom-style="Feedback"}
-Todas las opciones son características de los sistemas EDI con excepción de la respuesta marcada, debido a que el sistema EDI implica el intercambio electrónico de documentos de transacciones comerciales a través de Internet y otras redes entre socios comerciales de la cadena de valor (organizaciones, clientes y proveedores).
+Todas las opciones son características de los sistemas EDI, con excepción de la respuesta marcada, debido a que el sistema EDI implica el intercambio electrónico de documentos de transacciones comerciales a través de Internet y otras redes entre socios comerciales de la cadena de valor (organizaciones, clientes y proveedores).
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
