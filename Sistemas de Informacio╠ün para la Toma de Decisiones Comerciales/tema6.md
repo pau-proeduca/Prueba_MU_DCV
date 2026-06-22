@@ -290,7 +290,7 @@ De acuerdo con la clasificación anterior, utilizamos los métodos ingenuos como
 Figura 7. Serie temporal de ventas sin tendencia ni estacionalidad.
 :::
 
-Los métodos ingenuos o *naive* de previsión de ventas son **métodos no paramétricos** muy sencillos que nos permiten realizar **previsiones de ventas a corto plazo:** un período más, ${\widehat{Y}}_{t + 1}$. La principal ventaja de estos métodos, aparte de su simplicidad, es que **no requieren de amplias series históricas** de datos para su utilización.
+Los métodos ingenuos o *naive* de previsión de ventas son **métodos no paramétricos** muy sencillos que nos permiten realizar **previsiones de ventas a corto plazo** un período más, ${\widehat{Y}}_{t + 1}$. La principal ventaja de estos métodos, aparte de su simplicidad, es que **no requieren de amplias series históricas** de datos para su utilización.
 
 Los principales métodos ingenuos son el método de la última observación, la media histórica y la media móvil de orden 3. La previsión de ventas para un período más, ${\widehat{Y}}_{t + 1}$, con cada uno de estos métodos se realiza del siguiente modo:
 
@@ -619,7 +619,7 @@ Un modelo autorregresivo puede considerarse un tipo de modelo:
 > D. Cuadrático.
 
 ::: {custom-style="Feedback"}
-Se trata de un modelo lineal que predice en función a la observación del período anterior.
+Se trata de un modelo lineal que predice en función de la observación del período anterior.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -635,7 +635,7 @@ El alisado de series por medias móviles centradas necesita en su proceso de cá
 > \_ D. La estacionalidad.
 
 ::: {custom-style="Feedback"}
-Necesita aislar la tendencia y la estacionalidad para poder predecir.
+Necesita aislar la tendencia y la estacionalidad para poder realizar predicciones.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -651,7 +651,7 @@ La utilización de un método u otro de previsión de ventas depende de:
 > D. El número de patrones ortogonales que presente la serie.
 
 ::: {custom-style="Feedback"}
-Teniendo en cuenta que algunos métodos solo son aplicables cuando, por ejemplo, la serie no presenta estacionalidad ni tendencia, es importante decantarse por un método u otro en función a los componentes que se identifiquen.
+Teniendo en cuenta que algunos métodos solo son aplicables cuando, por ejemplo, la serie no presenta estacionalidad ni tendencia, es importante decantarse por un método u otro en función de los componentes que se identifiquen.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -683,5 +683,5 @@ Consiste en tener en cuenta las ventas de los dos períodos anteriores.
 > D. Poder comparar el grado de precisión de cada modelo.
 
 ::: {custom-style="Feedback"}
-Los errores permiten comparar modelos para conocer cuál es capaz de explicar mejor el fenómeno.
+Los errores permiten comparar modelos para conocer cuál de ellos es capaz de explicar mejor el fenómeno.
 :::
