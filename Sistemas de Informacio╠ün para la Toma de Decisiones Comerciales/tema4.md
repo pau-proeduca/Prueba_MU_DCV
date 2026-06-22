@@ -116,7 +116,7 @@ Cuando hablamos de estrategia comportamental hacemos referencia a aquellas accio
 
 Una estrategia comportamental pasa por segmentar de forma detallada el **perfil del usuario o receptor** de los mensajes, es decir, el perfil del **consumidor,** con el fin de ofrecerle productos y servicios que sean de su interés.
 
-La publicidad comportamental aprovecha la información que los **recursos tecnológicos** han puesto al servicio del anunciante y permite que la eficacia y la notoriedad de los anuncios sea mucho más específica, puesto que se dirige a un público que, de base, tiene un **interés específico en los productos** o servicios del anunciante.
+La publicidad comportamental aprovecha la información que los **recursos tecnológicos** han puesto al servicio del anunciante y permite que la eficacia y la notoriedad de los anuncios sean mucho más específica, puesto que se dirige a un público que, de base, tiene un **interés específico en los productos** o servicios del anunciante.
 
 La publicidad comportamental se desarrolla debido a la propia **evolución de la publicidad digital.** En un principio, las páginas web se colapsaron de publicidad intrusiva para los usuarios que, muchas veces, llegaba a ser molesta. La sobresaturación publicitaria despertó la necesidad de llamar la atención de los usuarios de una forma menos molesta y masiva, en un intento de crear un **entorno publicitario más eficiente.** Esta necesidad, unida al auge de los medios sociales, que disponían de mucha información concreta del usuario, permitió el desarrollo de lo que denominamos publicidad comportamental y abrió la puerta a una **nueva forma de planificar las estrategias publicitarias.**
 
@@ -142,7 +142,7 @@ Permite **acelerar la conversión:** al igual que se incrementa el número de cl
 Permite un **mejor ROI:** puesto que se trabaja sobre un panel de usuarios afines a nuestros productos o servicios, es común que los resultados de conversión sean mayores y, por tanto, el retorno de la inversión también lo sea.
 :::
 
-Sin embargo, no todo son ventajas si hablamos de publicidad comportamental. Es necesario que nos familiaricemos con sus **limitaciones** para poder tenerlas en cuenta a la hora de plantear una estrategia de este tipo y poder hacerles frente. Estas limitaciones son:
+Sin embargo, no todo son ventajas si hablamos sobre publicidad comportamental. Es necesario que nos familiaricemos con sus **limitaciones** para poder tenerlas en cuenta a la hora de plantear una estrategia de este tipo y poder hacerles frente. Estas limitaciones son:
 
 ::: {custom-style="Viñeta primer nivel"}
 El **precio:** la publicidad comportamental es cara y requiere de inversión previa en conocimiento del consumidor, por lo que no está al alcance de todos los anunciantes. La publicidad comportamental es entre un 20 % y un 30 % más cara que otras estrategias publicitarias tradicionales *online.*
@@ -184,7 +184,7 @@ La **información sobre el tráfico web:** viene dado por el medio o soporte y n
 La **definición de nuestro *buyer persona:*** podemos definirlos como representaciones de nuestros potenciales consumidores que recogen datos demográficos, de empleo, necesidades, puntos débiles, puntos de acceso, tipo de información consumida, etc.
 :::
 
-Con esta información, ya tenemos los datos contrastables que debemos cruzar para hacer una selección de aquellas webs en las que la inserción de publicidad resultará más eficaz con base en nuestros objetivos de conversión. Debemos tener en cuenta que una **estrategia de *prospecting* es beneficiosa** para:
+Con esta información, ya tenemos los datos contrastables que debemos cruzar para hacer una selección de aquellas webs en las que la inserción de publicidad resultará más eficaz en base a nuestros objetivos de conversión. Debemos tener en cuenta que una **estrategia de *prospecting* es beneficiosa** para:
 
 ::: {custom-style="Viñeta primer nivel"}
 Incrementar las ventas de la empresa: porque aumenta los clics, las visitas y, por tanto, la posibilidad de conversión.
@@ -202,7 +202,7 @@ Captar *leads* y potenciales clientes.
 Conseguir notoriedad, fidelización y conocimiento de marca.
 :::
 
-Todos estos beneficios están relacionados con la dirección de nuevos visitantes hacia nuestra página web: más usuarios implican la posibilidad de vender productos, promocionarlos entre un público amplio, conseguir más conversiones y también extender el conocimiento y la notoriedad de marca entre una masa mayor de internautas.
+Todos estos beneficios están relacionados con la dirección de nuevos visitantes hacia nuestra página web: más usuarios implican la posibilidad de vender productos, promocionarlos entre un público amplio, conseguir más conversiones y también extender el conocimiento y la notoriedad de la marca entre una masa mayor de internautas.
 
 ::: {custom-style="Título Apartado 2"}
 Las fases de una estrategia de *prospecting*
@@ -211,11 +211,11 @@ Las fases de una estrategia de *prospecting*
 A la hora de desarrollar una estrategia de ***prospecting*** debemos tener en cuenta una serie de pasos organizados que permitirán la aplicación adecuada de la misma. Estos pasos son:
 
 ::: {custom-style="Viñeta primer nivel"}
-**Paso 1.** **Investigar la industria:** es necesario conocer el entorno en el que nos vamos a anunciar, es decir, la disponibilidad de medios y soportes existentes, su adecuación a nuestros objetivos y públicos y, sobre todo, conocer dónde se está anunciando nuestra competencia y bajo qué premisas. Toda esta información nos permitirá hacer una radiografía del ecosistema publicitario en el que nos vamos a desenvolver.
+**Paso 1.** **Investigar la industria:** es necesario conocer el entorno en el que nos vamos a anunciar; es decir, la disponibilidad de medios y soportes existentes, su adecuación a nuestros objetivos y públicos, y sobre todo, conocer dónde se está anunciando nuestra competencia y bajo qué premisas. Toda esta información nos permitirá hacer una radiografía del ecosistema publicitario en el que nos vamos a desenvolver.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Paso 2. Filtrar y cualificar los prospectos:** con los datos obtenidos ya podemos hacer un filtro y cualificar los distintos perfiles que nos ofrece cada recurso web. Así, unido a la definición de nuestros clientes potenciales *(buyer personas)* tendremos los datos necesarios para pasar a la acción.
+**Paso 2. Filtrar y cualificar los prospectos:** con los datos obtenidos, ya podemos hacer un filtro y cualificar los distintos perfiles que nos ofrece cada recurso web. Así, unido a la definición de nuestros clientes potenciales *(buyer personas)* tendremos los datos necesarios para pasar a la acción.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -249,7 +249,7 @@ El **volumen del tráfico:** las búsquedas que hemos recibido y las visitas a l
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-La **calidad del tráfico:** es necesario conocer las conversiones reales que se han realizado, es decir, cuántos usuarios han comprado finalmente, y la tasa de rebote o número de visitantes que han llegado desde el anuncio a nuestra web pero que, sin embargo, no han realizado ninguna acción.
+La **calidad del tráfico:** es necesario conocer las conversiones reales que se han realizado; es decir, cuántos usuarios han comprado finalmente, y la tasa de rebote o el número de visitantes que han llegado desde el anuncio a nuestra web pero que, sin embargo, no han realizado ninguna acción.
 :::
 
 ::: {custom-style="Título Apartado 2"}
@@ -307,7 +307,7 @@ El funcionamiento del *retargeting* resulta un poco más complejo que el del *pr
 **Fase 4:** esta *cookie* deja un rastro de datos sobre la navegación del usuario, por lo que el anunciante puede enviarle sus anuncios incluso cuando haya abandonado su página web.
 :::
 
-Esta publicidad, a pesar de su complejidad a nivel informático, ofrece unas posibilidades de conversión muy interesantes para aquellos anunciantes interesados en aumentar las ventas, el tráfico o mejorar su notoriedad de marca. No obstante, también presenta una serie de limitaciones para tener en cuenta:
+Esta publicidad, a pesar de su complejidad a nivel informático, ofrece unas posibilidades de conversión muy interesantes para aquellos anunciantes interesados en aumentar las ventas, el tráfico o mejorar su notoriedad de marca. No obstante, también presenta una serie de limitaciones que tener en cuenta.
 
 ![](tema4_media/image4.png){height="3.5805555555555557in" width="3.673611111111111in"}
 
@@ -395,7 +395,7 @@ La mayoría de los *leads* al acceder por primera vez a nuestra web se encontrar
 Algunas **técnicas de segmentación y cualificación de *leads,*** que tratan de agilizar los departamentos de *marketing* y ventas (fusionándolos y evitando cuellos de botella que hagan inviable sus esfuerzos) son el *lead scoring* (que consiste en valorar o puntuar el comportamiento de un usuario particular) y el *lead nurturing* (que consiste en hacer uso de técnicas de *e-mail marketing* de precisión y comunicación ágil de clientes, para tratar de guiar al *lead* a través de las distintas etapas del embudo de conversión. Además, **se genera una historia** sobre el seguimiento del usuario (a través de las diferentes etapas del *funnel*) y los datos son **integrados en un CRM de forma automática** para que sean compartidos por los diferentes departamentos de la empresa y sean fácilmente identificables por los equipos de *marketing* o ventas y cada uno trabaje con los *leads* que le correspondan.
 :::
 
-La principal razón por la que debes segmentar y cualificar los datos obtenidos a través de formularios (o del seguimiento de *leads*) es **mejorar la productividad y rentabilidad de las acciones.**
+La principal razón por la que debes segmentar y cualificar los datos obtenidos a través de formularios (o del seguimiento de *leads*) es **mejorar la productividad y la rentabilidad de las acciones.**
 
 ::: {custom-style="Título Apartado 2"}
 Puntuación de clientes potenciales *(lead scoring)*
@@ -468,7 +468,7 @@ No visita ninguna página de producto.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-Se descarga un documento, para lo que da una serie de datos personales.
+Se descarga un documento, para lo cual da una serie de datos personales.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -530,7 +530,7 @@ Ahora debemos tener en cuenta que tenemos más información, puesto que ya conta
 
 Tendremos que establecer cuáles son los **objetivos** que queremos conseguir **para cada segmento.** Por ejemplo, acceder a una demo de producto, descargar un *e-book* o asistir a un seminario web *(webinar).* Es muy importante **definir la secuencia en la que lanzaremos las comunicaciones,** el número de *e-mails* a lo largo del tiempo, para no dar pasos atrás y **no volverse demasiado insistentes.**
 
-También es muy importante empezar con las mediciones de contenidos que logran dar pasos adelante, medios por los que acceden y por los que dan los siguientes pasos, en definitiva, las analíticas de todos los pasos.
+También es muy importante empezar con las mediciones de contenidos que logran dar pasos adelante, los medios por los que acceden y por los que dan los siguientes pasos, en definitiva, las analíticas de todos los pasos.
 
 El *lead nurturing* es la herramienta que **mueve los *leads* de un cuadrante a otro** y tiene **muchos beneficios** como, por ejemplo:
 
@@ -703,7 +703,7 @@ El *retargeting* hace referencia a:
 > D. Todas son correctas.
 
 ::: {custom-style="Feedback"}
-Se refiere a reimpactar a aquellos usuarios que previamente han estado en contacto con tu marca a través de la web, publicidad, redes sociales, etc.
+Se refiere a reimpactar a aquellos usuarios que previamente han estado en contacto con tu marca a través de la web, la publicidad, las redes sociales, etc.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
