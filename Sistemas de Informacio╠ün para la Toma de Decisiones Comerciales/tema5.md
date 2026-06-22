@@ -88,7 +88,7 @@ El ***blockchain*** ofrece transparencia en los procesos, recogiendo cada uno de
 
 El **metaverso** es una tecnología emergente que está en boca de todos, especialmente desde que en 2021 Zuckerberg presentara un metaverso para Oculus. El metaverso permite a las personas trabajar conjuntamente de forma virtual: sentarse en una sala de reuniones o *conference room* o interactuar con el resto de los avatares en una oficina virtual. Esta tecnología facilitará la toma de decisiones, ya que, en tiempo real, personas en diferentes lugares podrán compartir información con formatos más avanzados y tomar decisiones en ese preciso momento.
 
-El **IoT** es una de las tecnologías más importantes de lo que se llama la cuarta revolución industrial (Industria 4.0). Esta disciplina está siendo capaz de transformar el modo en que las organizaciones diseñan, producen y venden sus productos; así como la experiencia del consumidor en multitud de facetas. En especial, hay que destacar el dato y la información de los consumidores o clientes que el IoT ofrecerá a las empresas y cómo estas lo utilizarán para ofrecer mejores productos y servicios y generar una ventaja competitiva.
+El **IoT** es una de las tecnologías más importantes de lo que se llama la cuarta revolución industrial (Industria 4.0). Esta disciplina está siendo capaz de transformar el modo en que las organizaciones diseñan, producen y venden sus productos, así como la experiencia del consumidor en multitud de facetas. En especial, hay que destacar el dato y la información de los consumidores o clientes que el IoT ofrecerá a las empresas y cómo estas lo utilizarán para ofrecer mejores productos y servicios y generar una ventaja competitiva.
 
 Los **objetivos** de este tema son:
 
@@ -310,7 +310,7 @@ Spotify utiliza el *blockchain* para atribuir correctamente las canciones y los 
 []{#_Toc122504555 .anchor}5.3. ¿Qué es el metaverso?
 :::
 
-Según Álvarez y Carrasco (2022), «un metaverso es en esencia un mundo virtual 3D, una infraestructura canalizada a través de una red inteligente que mediante un sistema de inteligencia artificial (IA) recapta y genera datos a tiempo real de cada usuario conectado» (p. 1).
+Según Álvarez y Carrasco (2022), «un metaverso es, en esencia, un mundo virtual 3D, una infraestructura canalizada a través de una red inteligente que, mediante un sistema de inteligencia artificial (IA), recopila y genera datos en tiempo real de cada usuario conectado» (p. 1).
 
 En resumen, se trata de un **mundo virtual basado en IA** (inteligencia artificial) en el que podemos actuar con otros avatares y al que tenemos acceso a través de realidad virtual, un ordenador o un *smartphone.*
 
@@ -443,7 +443,7 @@ Ejemplos de empresas que venden terrenos son Metaestate y Voxel Architects. Algu
 
 En resumen, el mundo virtual persigue emular el mundo real y las personas persiguen diferenciarse en el metaverso igual que lo hacen en el mundo físico.
 
-Ignacio Echeverría, uno de los expertos e inversor en el metaverso, opina: «en unos años me imagino un entorno virtual lleno de marcas comprando terreno para poner tiendas virtuales con las que podrán acceder a quienes ya no se sienten atraídos por las webs convencionales» (Vázquez, 2021).
+Ignacio Echeverría, uno de los expertos e inversor en el metaverso, opina: «en unos años me imagino un entorno virtual lleno de marcas comprando terrenos para poner tiendas virtuales con las que podrán acceder a quienes ya no se sienten atraídos por las webs convencionales» (Vázquez, 2021).
 
 Desde el punto de vista del *marketing,* podemos definir el metaverso como un espacio virtual, persistente y en 3D donde los usuarios pasan tiempo y pueden ser impactados con **publicidad, experiencias y contenido generado por las marcas.**
 
@@ -503,7 +503,7 @@ Figura 15. Zed Run. Fuente: Zed Run, s. f.
 
 Las marcas podrán crear sus propios *influencers* virtuales o asociarse con aquellos avatares que sean muy relevantes en el mundo virtual.
 
-Tanto es la influencia de estos personajes virtuales que la Organización Mundial de la Salud difundió mensajes informativos sobre la COVID a través de Knox Frost, un personaje ficticio seguido por 700 000 personas en Instagram.
+Tanto es la influencia de estos personajes virtuales que la Organización Mundial de la Salud difundió mensajes informativos sobre la COVID-19 a través de Knox Frost, un personaje ficticio seguido por 700 000 personas en Instagram.
 
 ![](tema5_media/image16.png){width="4.362204724409449in" height="3.0196850393700787in"}
 
@@ -569,7 +569,7 @@ Entre las prácticas más comunes están las de crear ediciones limitadas para l
 
 **Potenciar la omnicanalidad**
 
-Algunas marcas como Nike venden productos digitales, pero en ocasiones la moneda de cambio para acceder a las ventas o ediciones limitadas son créditos que se consiguen con la compra en el mundo real.
+Algunas marcas, como Nike, venden productos digitales, pero en ocasiones la moneda de cambio para acceder a las ventas o ediciones limitadas son créditos que se consiguen con la compra en el mundo real.
 
 De esta forma, Nike genera fidelización y conecta el comercio del mundo virtual con el mundo real.
 
@@ -589,7 +589,7 @@ Como cualquier tecnología emergente, el metaverso también tiene sus riesgos. H
 
 **La ciberseguridad será clave en el metaverso**
 
-Los problemas que se puedan dar en el mundo virtual pueden estar relacionados con el robo o suplantación de la identidad, robo de monedas digitales o de NFT.
+Los problemas que se puedan dar en el mundo virtual pueden estar relacionados con el robo o suplantación de la identidad, robo de monedas digitales o de NFT, robo de monedas digitales o de NFT.
 
 Como el avatar es una identidad digital y no la real, existe la posibilidad de crear **avatares falsos** para realizar actividades maliciosas.
 
@@ -601,7 +601,7 @@ Tal y como acabamos de apuntar, en el metaverso las marcas pueden identificar al
 
 **Las marcas deberán proteger su imagen**
 
-Al igual que las redes sociales, el metaverso es un espacio abierto en el que el usuario puede hacer malas críticas de las marcas o hacer un mal uso del contenido de la marca. Las marcas deben trabajar en proteger su imagen en el universo virtual.
+Al igual que las redes sociales, el metaverso es un espacio abierto en el que el usuario puede hacer críticas negativas a las marcas o hacer un mal uso del contenido de la marca. Las marcas deben trabajar en proteger su imagen en el universo virtual.
 
 ::: {custom-style="Titulo Apartado 1"}
 []{#_Toc122504556 .anchor}5.4. ¿Qué es el Internet de las cosas (IoT)?
@@ -626,7 +626,7 @@ Figura 22. Sensores. Fuente: Harwood, s. f.
 El crecimiento del Internet de las cosas
 :::
 
-El crecimiento de los dispositivos conectados a Internet será exponencial. Según Business Insider (ver Figura 23), se calcula que en 2027 habrá más de 40 billones de dispositivos conectados.
+El crecimiento de los dispositivos conectados a Internet será exponencial. Según Business Insider (ver Figura 23), se calcula que para 2027 habrá más de 40 billones de dispositivos conectados.
 
 ![Gráfico
 Descripción generada automáticamente](tema5_media/image23.png){width="3.3976377952755907in" height="2.5118110236220472in"}
@@ -649,7 +649,7 @@ Los avances en **inteligencia artificial,** que nos permiten conectar los distin
 El **5G,** el cual aumentará el nivel de computación, permitiendo tener multitud de dispositivos conectados al mismo tiempo. También aumentará la rapidez y prácticamente no existirá ningún tipo de latencia.
 :::
 
-Una de las grandes consecuencias del desarrollo del IOT será un **volumen masivo de datos** generados *(big data)* que, una vez procesados, facilitarán el *machine learning.*
+Una de las grandes consecuencias del desarrollo del IoT será un **volumen masivo de datos** generados *(big data)* que, una vez procesados, facilitarán el *machine learning.*
 
 La unión de datos y *machine learning* es un caldo de cultivo extraordinario para la creación de nuevos modelos de negocio.
 
@@ -657,7 +657,7 @@ La unión de datos y *machine learning* es un caldo de cultivo extraordinario pa
 Aplicación del Internet de las cosas a los negocios
 :::
 
-Realmente el IOT se puede aplicar a cualquier tipo de negocio o de industria: salud, transporte, hogar, comercio, *wearables,* analítica de datos, etc.
+Realmente el IoT se puede aplicar a cualquier tipo de negocio o de industria: salud, transporte, hogar, comercio, *wearables,* analítica de datos, etc.
 
 Dicho esto, actualmente las áreas de la empresa donde está teniendo mayor impacto son:
 
@@ -690,7 +690,7 @@ Mejores *insights* sobre los que tomar decisiones.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-Innovación en productos y servicios. Por ejemplo, Caterpillar está incorporando sensores y conectividad a su equipamiento, de forma que sus vehículos puedan captar y transmitir datos a sus propietarios.
+Innovación en productos y servicios. Por ejemplo, Caterpillar está incorporando sensores y conectividad a su equipamiento, de forma que sus vehículos puedan captar y transmitir datos a sus propietarios..
 :::
 
 Veamos también algunos ejemplos de aplicaciones a las diferentes industrias.
@@ -706,7 +706,7 @@ El mHealth es la práctica de la medicina y la salud pública a través de dispo
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-El termómetro inteligente envía información de la temperatura y localización de los usuarios a un centro de datos, permitiendo a epidemiólogos detectar y predecir pandemias.
+El termómetro inteligente envía información de la temperatura y localización de los usuarios a un centro de datos, lo que permite a epidemiólogos detectar y predecir pandemias.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -714,7 +714,7 @@ Sleepace: esta empresa se ha enfocado en desarrollar el IoT en el dormitorio y f
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-Awair: comercializa un dispositivo cuyos sensores son capaces de detectar las sustancias químicas en el aire, el polvo, la temperatura, la humedad y el CO~2~. También ofrece consejos para mejorar la calidad del aire de la estancia.
+Awair: comercializa un dispositivo cuyos sensores son capaces de detectar las sustancias químicas en el aire, el polvo, la temperatura, la humedad y el CO2. También ofrece consejos para mejorar la calidad del aire de la estancia.
 :::
 
 ![Awair Element 2](tema5_media/image24.jpeg){width="4.688976377952756in" height="2.7559055118110236in"}
