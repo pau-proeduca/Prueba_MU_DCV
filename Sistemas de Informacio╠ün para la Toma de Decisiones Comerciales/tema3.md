@@ -86,7 +86,7 @@ Sistemas de Información para la Toma de Decisiones Comerciales
 []{#_Toc122080910 .anchor}3.1. Introducción y objetivos
 :::
 
-El mundo de los negocios requiere la toma de decisiones estratégicas de forma correcta y oportuna para garantizar el éxito empresarial, especialmente cuanto más competitivos y dinámicos sean los mercados en los que opera la empresa. Para poder llevar a cabo esta actividad es esencial contar con **información adecuada** y **en el momento preciso** que fundamente la toma de decisiones de forma ágil y rápida.
+El mundo de los negocios requiere la toma de decisiones estratégicas de forma correcta y oportuna para garantizar el éxito empresarial, especialmente cuando más competitivos y dinámicos sean los mercados en los que opera la empresa. Para poder llevar a cabo esta actividad es esencial contar con **información adecuada** y **en el momento preciso** que fundamente la toma de decisiones de forma ágil y rápida.
 
 Las **tecnologías de información** juegan un papel muy relevante en este punto dado que permiten la **recolección, almacenamiento y procesamiento de datos** generados por la actividad de la empresa. No obstante, aunque la información en sí misma es muy importante, lo es igualmente saber manejarla e interpretarla. Para esto existen herramientas muy útiles como la inteligencia de negocios, también llamada ***business intelligence.*** Desarrollar correctamente la capacidad de obtener inteligencia de negocio es un factor estratégico que otorga un **mayor poder sobre los datos** y una **mayor confianza** a la hora de la toma de decisiones. Por lo tanto, la inteligencia de negocios supone una importante ventaja competitiva siempre y cuando la empresa logre gestionar el acopio del *big data* —o datos masivos— que genera su actividad, garantizar su calidad y aplicar las técnicas debidas de análisis de datos.
 
@@ -206,7 +206,7 @@ El uso adecuado de las herramientas de la inteligencia de negocios puede **marca
 []{#_Toc122080912 .anchor}3.3. *Big data*
 :::
 
-***Big data,* macrodatos** o **datos masivos** es un concepto que hace referencia a conjuntos de datos tan grandes que las aplicaciones informáticas tradicionales de procesamiento de datos no son suficientes para tratar con ellos, pues no disponen de los procedimientos para encontrar patrones repetitivos dentro de esos datos. Por este motivo, se han desarrollado tecnologías y herramientas especializadas capaces de capturar, almacenar y procesar grandes cantidades de datos en tiempo y coste asumibles para una organización. La inteligencia de negocio no se centra en capturar y almacenar estos datos o en someterlos a un procesamiento básico, sino en los procesos de análisis de dichos datos para convertirlos en conocimiento y tomar las decisiones de negocio oportunas (Casas et al., 2019).
+***Big data,* macrodatos** o **datos masivos** es un concepto que hace referencia a conjuntos de datos tan grandes que las aplicaciones informáticas tradicionales de procesamiento de datos no son suficientes para tratar con ellos, pues no disponen de los procedimientos para encontrar patrones repetitivos dentro de esos datos. Por este motivo, se han desarrollado tecnologías y herramientas especializadas capaces de capturar, almacenar y procesar grandes cantidades de datos en tiempo y costo asumibles para una organización. La inteligencia de negocio no se centra en capturar y almacenar estos datos o en someterlos a un procesamiento básico, sino en los procesos de análisis de dichos datos para convertirlos en conocimiento y tomar las decisiones de negocio oportunas (Casas et al., 2019).
 
 La importancia del *big data* adquiere toda su relevancia si se reflexiona sobre el crecimiento exponencial que ha experimentado la información disponible en el ámbito mundial en los últimos tiempos. Para comprender un poco mejor este fenómeno es preciso tener en cuenta que existen múltiples fuentes en las que se originan los datos. Dichas fuentes, o la **procedencia de los datos,** se puede clasificar en dos grandes categorías:
 
@@ -225,7 +225,7 @@ Ante la avalancha de datos de distinta naturaleza, es fácil comprender que las 
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Velocidad:** los datos se están formando a una velocidad sin precedentes y deben de ser tratados de manera oportuna. La velocidad de análisis requerida por la sociedad actual es una de las características fundamentales de los datos a gran escala. Se trata de datos en constante movimiento, que deben ser procesados a gran velocidad o en tiempo real, ejecutando algoritmos cada vez más complejos en menos tiempo.
+**Velocidad:** los datos se están formando a una velocidad sin precedentes y deben ser tratados de manera oportuna. La velocidad de análisis requerida por la sociedad actual es una de las características fundamentales de los datos a gran escala. Se trata de datos en constante movimiento, que deben ser procesados a gran velocidad o en tiempo real, ejecutando algoritmos cada vez más complejos en menos tiempo.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -260,7 +260,7 @@ Para poder desarrollar una buena gestión de la calidad de los datos en un entor
 
 La calidad de los datos depende no solo de sus propias características, sino también del **entorno empresarial** que utiliza los datos, incluidos los procesos y los usuarios. Algunas organizaciones como la **Data Administration Management Association** (DAMA) o el **Data Warehousing Institute** (TDWI) han aportado sus propias clasificaciones y definiciones de la calidad de los datos. A partir de las aportaciones de diversos autores, en la Tabla 1 se recogen los principales **estándares jerárquicos de calidad para *big data:*** cada dimensión se puede dividir en varios elementos típicos asociados a ella y cada elemento tiene sus propios indicadores de calidad correspondientes.
 
-La mala calidad de los datos puede conducir a una baja eficiencia de utilización de los datos e incluso dar lugar a serios errores en la toma de decisiones. El uso y análisis de *big data* debe basarse en **datos exactos,** ya que se trata de una condición necesaria para la generación de valor. Así, las empresas que le dan importancia a la calidad de sus datos pueden **obtener beneficios claves** para mejorar sus resultados y diferenciarse del resto de sus competidores como, por ejemplo:
+La mala calidad de los datos puede conducir a una baja eficiencia en la utilización de los datos e incluso dar lugar a serios errores en la toma de decisiones. El uso y análisis de *big data* debe basarse en **datos exactos,** ya que se trata de una condición necesaria para la generación de valor. Así, las empresas que le dan importancia a la calidad de sus datos pueden **obtener beneficios claves** para mejorar sus resultados y diferenciarse del resto de sus competidores como, por ejemplo:
 
 ::: {custom-style="Viñeta primer nivel"}
 Minimizar los riesgos en sus proyectos, especialmente en los relacionados con tecnologías de la información.
@@ -292,7 +292,7 @@ Tabla 1. Criterios de calidad de los datos. Fuente: adaptado de Ingram et al., 2
 []{#_Toc122080913 .anchor}3.4. Almacenamiento y tratamiento de datos: *datawharehouse* y *data lake*
 :::
 
-La forma de almacenar y tratar el dato es clave en las organizaciones, mucho más en aquellas que desean crear una ventaja competitiva con base en los datos.
+La forma de almacenar y tratar los datos es clave en las organizaciones, mucho más en aquellas que desean crear una ventaja competitiva con base en los datos.
 
 Se pueden identificar dos formas principales de almacenamiento y tratamiento de datos:
 
@@ -383,7 +383,7 @@ Los **posibles errores o peligros** que debemos evitar a la hora de llevar a cab
 :::
 
 ::: {custom-style="Viñeta segundo nivel"}
-**Errores en la estrategia de *marketing* y comercial:** la empresa no tiene en consideración los distintos procesos de comunicación que hay que implantar para evitar la saturación de los clientes, haciendo desaparecer la relevancia de nuestros mensajes entre un sinfín de mensajes enviados sin ningún tipo de planificación.
+**Errores en la estrategia de *marketing* y comercial:** la empresa no tiene en consideración los distintos procesos de comunicación que hay que implantar para evitar la saturación de los clientes, haciendo desaparecer la relevancia de nuestros mensajes entre un sinfín de mensajes enviados sin ningún tipo de planificación
 :::
 
 De manera esquemática, los **aspectos adicionales a estos errores** se muestran en la Figura 3:
@@ -394,41 +394,41 @@ De manera esquemática, los **aspectos adicionales a estos errores** se muestran
 Figura 3. Errores comunes al implantar CRM. Fuente: elaboración propia.
 :::
 
-Por último, desde el punto de vista del propio análisis de viabilidad de este tipo de estrategias, esta viabilidad será posible en función de las respuestas a determinadas cuestiones, relativas cada una de ellas a un **objetivo de negocio.** Estos objetivos y las respuestas asociadas son:
+Por último, desde el punto de vista del propio análisis de viabilidad de este tipo de estrategias, esta viabilidad será posible en función de las respuestas a determinadas cuestiones, relativas cada una de ellas a un **objetivo de negocio.** Estos objetivos y las respuestas asociadas son
 
 ::: {custom-style="Viñeta primer nivel"}
 **Identificar:** si disponemos de los datos de contacto de los clientes o si existe la posibilidad de obtenerlos de una manera coste/eficiente, tendrá sentido implantar una estrategia CRM. En caso contrario, se hará necesario pensar en otro tipo de estrategias.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Informar y atraer:** si la empresa, así como sus productos o servicios, tiene una posición relevante en el mercado, el CRM será beneficios. En otro caso, será un obstáculo difícilmente salvable.
+**Informar y atraer:** si la empresa, así como sus productos o servicios, tiene una posición relevante en el mercado, el CRM será beneficioso. En otro caso, será un obstáculo difícil de salvar.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Generar ventas:** si existen importantes dificultades internas que constituyan una dificultad insalvable, será motivo suficiente para desechar esta opción.
+**Generar ventas:** si existen importantes dificultades internas que constituyan un obstáculo insalvable, será motivo suficiente para desechar esta opción.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Satisfacer las necesidades de los clientes:** si la empresa está orientada al producto y no al cliente, la posibilidad de cambio o no en esta orientación será un aspecto que tener presente a la hora de tomar una decisión.
+**Satisfacer las necesidades de los clientes:** si la empresa está orientada al producto en lugar de al cliente, la posibilidad de cambio o no en esta orientación será un aspecto que tener presente a la hora de tomar una decisión.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Fidelizar a los clientes:** si por razones de negocio existen o no razones por las que los clientes puedan o no repetir la compra realizada, deberemos plantearnos la necesidad real de este tipo de estrategias.
+**Fidelizar a los clientes:** si por razones de negocio existen razones por las que los clientes puedan repetir la compra realizada, deberemos plantearnos la necesidad real de este tipo de estrategias.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Desarrollar a los clientes:** una estrategia CRM es más útil cuanto más probable sea la posibilidad de desarrollar a los clientes en el entorno de nuestro negocio. Si esta posibilidad no existe, no tendrá sentido emprender este camino.
+**Desarrollar a los clientes:** una estrategia CRM es más útil cuanto más probable sea que se pueda desarrollar a los clientes en el entorno de nuestro negocio. Si esta posibilidad no existe, no tendrá sentido emprender este camino.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Crear vínculos con los clientes:** la posibilidad de crear apóstoles, una comunidad de clientes, convencidos de la utilidad que nuestra marca tiene en la consecución de sus objetivos será un elemento importante a la hora de tomar una decisión positiva.
+**Crear vínculos con los clientes:** la posibilidad de crear una comunidad de apóstoles, de clientes, convencidos de la utilidad que nuestra marca tiene en la consecución de sus objetivos será un elemento importante a la hora de tomar una decisión positiva.
 :::
 
 ::: {custom-style="Título Apartado 2"}
 Los principales sistemas de CRM del mercado
 :::
 
-La Figura 4 muestra los CRM que tuvieron mayor presencia en el mercado en 2021. Como se puede apreciar, los CRM que lideran el mercado son Salesforce, Oracle, Dynamics 365 de Microsoft y SugarCRM.
+La Figura 4 muestra los CRM que tuvieron mayor presencia en el mercado en 2021. Como se puede apreciar, los CRM que lideran el mercado son Salesforce, Oracle, Dynamics 365 de Microsoft y SugarCRM..
 
 En un plano distinto encontramos a HubSpot, que trabaja mucho por tener una buena usabilidad y facilitar la experiencia de usuarios con menos técnica.
 
@@ -444,7 +444,7 @@ Aunque la tecnología avanza muy rápidamente, a continuación, vamos a repasar 
 HubSpot
 :::
 
-Aunque HubSpot es un CRM relativamente nuevo en el mercado, se ha hecho un hueco gracias a su facilidad de uso. Es una herramienta muy intuitiva en la que destaca la automatización y la personalización del uso de la herramienta.
+Aunque HubSpot es un CRM relativamente nuevo en el mercado, se ha hecho un hueco gracias a su facilidad de uso. Es una herramienta muy intuitiva en la que destaca la automatización y la personalización de su uso.
 
 Cuenta con una plataforma de soporte técnico, centro de conocimiento y certificaciones.
 
@@ -454,7 +454,7 @@ Está más enfocado a negocios pequeños y medianos. Esta herramienta es gratuit
 Salesforce
 :::
 
-Es una herramienta muy completa que permite la gestión integral del departamento de ventas.
+Es una herramienta muy completa que permite la gestión integral de los departamentos de ventas.
 
 Se distingue especialmente por su herramienta de analítica enfocada a fidelización. Esto se logra mediante su sistema flexible, que permite configurar la plataforma utilizando diferentes integraciones de tipo API.
 
@@ -464,7 +464,7 @@ Esta fortaleza, al mismo tiempo, hace que la plataforma sea más compleja de pro
 Zoho
 :::
 
-Es un CRM que está en la nube y está dirigido a pequeñas empresas que no pueden permitirse uno de pago. Es gratuito para tres usuarios, a partir de ahí sí tiene coste.
+Es un CRM que está en la nube y está dirigido a pequeñas empresas que no pueden permitirse uno de pago,. Es gratuito para tres usuarios, a partir de ahí sí tiene coste.
 
 Algunas desventajas son que no todo está en español y la atención al cliente tiene áreas de mejora.
 
@@ -494,7 +494,7 @@ Este CRM funciona en la nube y está especialmente enfocado en mejorar la produc
 
 Además de las funciones básicas de almacenamiento de datos, ofrece la posibilidad de personalizar el *dashboard* de cada uno de los usuarios y sistematizar las diferentes fases que deben seguir para conseguir la venta.
 
-Comparado con otros CRM más modernos, su interfaz se ha quedado obsoleta.
+Comparado con otros CRM más modernos, su interfaz se ha quedado obsoleta..
 
 ::: {custom-style="Titulo Apartado 1"}
 []{#_Toc122080915 .anchor}3.6. Referencias bibliográficas
@@ -504,7 +504,7 @@ Casas, J., Nin, J. y Julbe, F. (2019). *Big data. Análisis de datos en entornos
 
 Fragmadata. (8 de diciembre de 2020). Are data lakes the future of the data warehouse. *Fragmadata.* [[https://fragmadata.com/are-data-lakes-the-future-of-the-data-warehouse/]{.hyperlink custom-style="Hyperlink"}](https://fragmadata.com/are-data-lakes-the-future-of-the-data-warehouse/)
 
-Hint Inbound Marketing. (15 de junio de 2021). Mejores CRM en 2022: todo lo que necesitas saber. *Hint.* [[https://www.hint.mx/blog/mejores-crm-en-2021-todo-lo-que-necesitas-saber]{.hyperlink custom-style="Hyperlink"}](https://www.hint.mx/blog/mejores-crm-en-2021-todo-lo-que-necesitas-saber)
+Hint Inbound Marketing. (15 de junio de 2021). Mejores CRM en 2021: todo lo que necesitas saber. *Hint.* [[https://www.hint.mx/blog/mejores-crm-en-2021-todo-lo-que-necesitas-saber]{.hyperlink custom-style="Hyperlink"}](https://www.hint.mx/blog/mejores-crm-en-2021-todo-lo-que-necesitas-saber)
 
 Ingram, T. N., LaForge, R. W., Avila, R. A., Schwepker Jr., C. H. y Williams, M. R. (2015). *Sales management. Analysis and decision making.* Routledge.
 
@@ -621,7 +621,7 @@ Las 6V son: volumen, velocidad, variedad, veracidad, valor y volatilidad.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Las normas de calidad de los datos son las ISO:
+Las normas de calidad de los datos son las ISO
 :::
 
 > A. 9000.
@@ -661,7 +661,7 @@ El proceso ELT requiere mayor capacidad de computación, ya que necesita ser cap
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Selecciona la afirmación más correcta:
+Selecciona la afirmación más correcta.
 :::
 
 > A. La función del CRM es acumular los datos de los clientes.
