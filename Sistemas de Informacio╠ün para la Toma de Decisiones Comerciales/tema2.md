@@ -166,7 +166,7 @@ Un *account plan* debe incluir los puntos que se describen a continuación.
 La descripción del cliente
 :::
 
-¿En qué mercado y en qué categorías está jugando? ¿Cuál es su porfolio de productos o servicios? ¿Cuáles son sus principales marcas? ¿Cuánto representa su negocio, en total y por categorías? ¿Cuál está siendo la evolución de su negocio y las causas del crecimiento o decrecimiento? ¿Cuál es su situación financiera? ¿Qué prioridades tiene en términos de marcas, productos o mercados geográficos, etc.?
+¿En qué mercado y en qué categorías está participando? ¿Cuál es su portafolio de productos o servicios? ¿Cuáles son sus principales marcas? ¿Cuánto representa su negocio, en total y por categorías? ¿Cuál está siendo la evolución de su negocio y las causas del crecimiento o decrecimiento? ¿Cuál es su situación financiera? ¿Qué prioridades tiene en términos de marcas, productos o mercados geográficos, etc.?
 
 A continuación, se muestra un ejemplo de las categorías en las que está presente la empresa Henkel.
 
@@ -208,7 +208,7 @@ Debemos conocer quiénes son las personas claves que van a influir directa o ind
 Competidores de cliente
 :::
 
-Es importante analizar a los competidores de los clientes. Este conocimiento nos ofrece armas en la discusión con el cliente y el cliente confiará más en nosotros porque le demostramos que conocemos lo que está ocurriendo en el sector.
+Es importante analizar a los competidores de nuestros clientes. Este conocimiento nos ofrece armas en la discusión con el cliente y el cliente confiará más en nosotros porque le demostramos que conocemos lo que está ocurriendo en el sector.
 
 Es recomendable hacer una lista de la principal competencia de mis clientes y seguir el tipo de estrategias y movimientos que llevan a cabo.
 
@@ -216,7 +216,7 @@ Es recomendable hacer una lista de la principal competencia de mis clientes y se
 Comprender sus necesidades y motivaciones
 :::
 
-Debemos escuchar al cliente de forma muy activa (esta es la regla número 1 de un buen comercial). Solo si entendemos sus necesidades y lo que le motiva o no a una determinada acción, podremos ofrecerle soluciones que realmente encajen con sus necesidades.
+Debemos escuchar al cliente de forma muy activa; esta es la regla número 1 de un buen comercial. Solo si entendemos sus necesidades y lo que le motiva o no a una determinada acción, podremos ofrecerle soluciones que realmente encajen con sus necesidades.
 
 Por ejemplo, si lo que le preocupa es el precio, podemos negociar un precio más bajo a cambio de mayor volumen o de una forma de pago más favorable para nosotros.
 
@@ -246,7 +246,7 @@ Al trabajar internamente en la oferta al cliente, es importante considerar cuál
 
 En resumen, un *account plan* es un documento que recopila toda la información del cliente, nuestra y de nuestros competidores. Con base en eso, se establece un contexto real sobre el que podemos crear una estrategia mucho más dirigida al cliente.
 
-::: {custom-style="Titulo Apartado 1"}
+::: {custom-style="Título Apartado 1"}
 []{#_Toc121995344 .anchor}2.4. Construcción y desarrollo de los sistemas de información
 :::
 
@@ -258,7 +258,7 @@ Análisis de sistemas
 
 Consiste en el análisis de un problema que una empresa intenta resolver con un SI. El analista de sistemas crea una hoja de ruta de la organización y los sistemas existentes, identificando a los principales propietarios y usuarios de los datos junto con el *hardware* y el *software* existentes. A menudo, la solución requiere la construcción de un nuevo SI o la mejora de uno ya existente. El análisis de sistemas también incluye un estudio de factibilidad desde un punto de vista financiero, técnico y organizativo. Una tarea muy importante dentro de esta fase es definir los requisitos de información específicos que debe cumplir la solución de sistema elegida. El análisis de requisitos define los objetivos del sistema nuevo o modificado y desarrolla una descripción detallada de las funciones que el nuevo sistema debe realizar.
 
-::: {custom-style="Título Apartado 2"}
+ ::: {custom-style="Título Apartado 2"}
 Diseño de sistemas
 :::
 
@@ -288,10 +288,10 @@ La prueba de unidad, o prueba de programa, consiste en probar cada programa por 
 []{#_Toc121995345 .anchor}2.5. Principales retos de los sistemas de información
 :::
 
-En el entorno actual, las organizaciones deben ser capaces de añadir, cambiar y retirar sus capacidades tecnológicas muy rápidamente para responder a las nuevas oportunidades, incluida la necesidad de proporcionar aplicaciones para plataformas móviles. A continuación, se presentan algunos de los principales retos de los SI:
+En el entorno actual, las organizaciones deben ser capaces de añadir, cambiar y retirar sus capacidades tecnológicas muy rápidamente para responder a las nuevas oportunidades; incluida la necesidad de proporcionar aplicaciones para plataformas móviles. A continuación, se presentan algunos de los principales retos de los SI:
 
 ::: {custom-style="Viñeta primer nivel"}
-**Desarrollo rápido de aplicaciones** (RAD en sus siglas en inglés: *Rapid Application Development*). Este término se utiliza para describir un proceso de creación de sistemas viables en un período de tiempo muy corto. RAD puede incluir el uso de programación visual y otras herramientas para construir interfaces gráficas de usuario, prototipos iterativos de elementos clave del sistema, la automatización de la generación de código de programa y el trabajo en equipo entre usuarios finales y especialistas en SI. A veces se utiliza una técnica denominada diseño de aplicación conjunta (JAD) para acelerar la generación de requisitos de información y desarrollar el diseño inicial de los sistemas. JAD reúne a usuarios finales y especialistas en SI en una sesión interactiva para discutir el diseño del sistema. Las sesiones de la JAD pueden acelerar significativamente la fase de diseño e involucrar a los usuarios en un nivel intenso.
+**Desarrollo rápido de aplicaciones** (RAD en sus siglas en inglés: *Rapid Application Development*). Este término se utiliza para describir un proceso de creación de sistemas viables en un período de tiempo muy corto. RAD puede incluir el uso de programación visual y otras herramientas para construir interfaces gráficas de usuario, prototipos iterativos de elementos clave del sistema, la automatización de la generación de código de programa y el trabajo en equipo entre usuarios finales y especialistas en Sistemas de Información. A veces se utiliza una técnica denominada diseño de aplicación conjunta (JAD) para acelerar la generación de requisitos de información y desarrollar el diseño inicial de los sistemas. JAD reúne a usuarios finales y especialistas en Sistemas de Información en una sesión interactiva para discutir el diseño del sistema. Las sesiones de la JAD pueden acelerar significativamente la fase de diseño e involucrar a los usuarios en un nivel intenso.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -405,16 +405,16 @@ El intercambio electrónico de datos (EDI) se caracteriza por los siguientes ele
 > D. Implica el intercambio electrónico de documentos entre socios comerciales de la cadena de valor (organizaciones, clientes y proveedores).
 
 ::: {custom-style="Feedback"}
-Todas las opciones son características de los sistemas EDI con excepción de la respuesta marcada, debido a que el sistema EDI implica el intercambio electrónico de documentos de transacciones comerciales a través de Internet y otras redes entre socios comerciales de la cadena de valor (organizaciones, clientes y proveedores).
+Todas las opciones son características de los sistemas EDI, con excepción de la respuesta marcada, debido a que el sistema EDI implica el intercambio electrónico de documentos de transacciones comerciales a través de Internet y otras redes entre socios comerciales de la cadena de valor (organizaciones, clientes y proveedores).
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
 ¿Cuál de las siguientes afirmaciones no se corresponde con los sistemas de ejecución de la cadena de valor?
 :::
 
-> A. Realizan un seguimiento de la información financiera que involucra a todas las partes.
+> A. Realizan un seguimiento de la información financiera que involucra a todas las partes
 >
-> \_ B. Planifican la demanda, que determina la cantidad de producto que una organización necesita fabricar para satisfacer las demandas de sus clientes.
+> B. Planifican la demanda, que determina la cantidad de producto que una organización necesita fabricar para satisfacer las demandas de sus clientes
 >
 > C. Gestionan el flujo de productos a través de centros de distribución y almacenes para garantizar que los productos se entregan en las ubicaciones adecuadas de la manera más eficiente posible.
 >
@@ -450,7 +450,7 @@ El *account plan* debe incluir:
 >
 > C. Las personas claves de contacto y las que pueden influir de forma indirecta en la decisión de compra.
 >
-> \_ D. Todas las respuestas anteriores son correctas.
+> D. Todas las respuestas anteriores son correctas
 
 ::: {custom-style="Feedback"}
 El *account plan* es un documento que nos debe dar una visión general de la situación del negocio de cliente, sus prioridades, competidores y, con base en ellos, establecer nuestra estrategia para poder ofrecerle un proyecto personalizado ajustado a sus necesidades.
@@ -476,7 +476,7 @@ El desarrollo de sistemas es un tipo de problema estructurado que se resuelve co
 El propósito de la prueba unitaria en un sistema de información consiste en:
 :::
 
-> A. Probar el funcionamiento del SI. Intenta determinar si los módulos funcionarán juntos según lo planeado y si existen discrepancias entre la forma en que funciona realmente el sistema y la forma en que fue concebido.
+> A. Probar el funcionamiento del sistema de información. Intenta determinar si los módulos funcionarán juntos según lo planeado y si existen discrepancias entre la forma en que funciona realmente el sistema y la forma en que fue concebido.
 >
 > B. Proporcionar una certificación de que le sistema está listo para ser utilizado en un entorno de producción.
 >
@@ -501,7 +501,7 @@ Este término se utiliza para describir un proceso de creación de sistemas viab
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-El lenguaje de marcado extensible (XML) y otros protocolos y estándares abiertos que permiten que una aplicación se comunique con otra sin necesidad de programación personalizada para compartir datos y servicios se utilizan en:
+El lenguaje de marcado extensible (XML) y otros protocolos y estándares abiertos que permiten que una aplicación se comunique con otra sin necesidad de programación personalizada para compartir datos y servicios, se utilizan en:
 :::
 
 > A. Desarrollo de aplicaciones multipantalla.
