@@ -110,7 +110,7 @@ Invitar a la reflexión sobre cómo este nuevo panorama afecta a los futuros sis
 
 El *blockchain* es una tecnología que permite llevar un **registro** seguro, descentralizado, sincronizado y distribuido **de las operaciones digitales,** sin necesidad de intermediación de terceros.
 
-Podríamos decir que es una especie de libro de contable donde quedan registrados todos los movimientos. Cada movimiento es un bloque y, una vez creado, ya no se puede deshacer, es inmutable.
+Podríamos decir que es una especie de libro contable donde quedan registrados todos los movimientos. Cada movimiento es un bloque y, una vez creado, ya no se puede deshacer, es inmutable.
 
 Se trata de que en ese libro quede constancia de todos los movimientos y todos los usuarios que participan en esa red tengan acceso a la información, lo que asegura la **transparencia.**
 
@@ -126,7 +126,7 @@ Además, es importante señalar que, cuando un usuario realiza una transacción,
 ¿Cómo funciona el *blockchain*?
 :::
 
-Un ejemplo muy común para el explicar el funcionamiento del *blockchain* es el **envío de dinero** de un usuario a otro. Supongamos que Roberto quiere enviar dinero a Marta. Al hacerlo a través de *blockchain,* la transacción queda registrada como un bloque de datos, que se transmite a cada uno de los usuarios que componen la red.
+Un ejemplo muy común para explicar el funcionamiento del *blockchain* es el **envío de dinero** de un usuario a otro. Supongamos que Roberto quiere enviar dinero a Marta. Al hacerlo a través de *blockchain,* la transacción queda registrada como un bloque de datos, que se transmite a cada uno de los usuarios que componen la red.
 
 Estos usuarios deben aprobar la operación y, una vez aprobada, el dinero se envía y el bloque queda añadido a la cadena, generando un registro inmutable y transparente.
 
@@ -188,7 +188,7 @@ Según el nivel de acceso y participación de los usuarios, las redes pueden ser
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Privadas:** una sola organización es la que administra la red. Los organizadores de la red deciden quién puede participar en ella y en qué transiciones.
+**Privadas:** una sola organización es la que administra la red. Los organizadores de la red deciden quién puede participar en ella y en qué transacciones.
 :::
 
 ::: {custom-style="Título Apartado 2"}
@@ -225,7 +225,7 @@ Alto coste de implementación: aunque el coste por parte del usuario es bajo, el
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-La frustración del minero: muchos mineros trabajan para sellar un bloque, pero solo el primero que lo consigue cobra por este trabajo. Esto supone un gasto ineficiente de energía y tecnología, ya que muchos mineros trabajan en el mismo bloque (empleando recursos en lo mismo), pero solo el primero en completar el trabajo cobra por ello.
+La frustración del minero: muchos mineros trabajan para sellar un bloque, pero solo el primero que lo consigue cobra por este trabajo. Esto supone un gasto ineficiente de energía y recursos, ya que muchos mineros trabajan en el mismo bloque (empleando recursos en lo mismo), pero solo el primero en completar el trabajo cobra por ello.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -321,10 +321,10 @@ Figura 7. Potencial del mercado global del metaverso. Fuente: Alsop, 2022.
 :::
 
 ::: {custom-style="Título Apartado 2"}
-Características claves del metaverso
+Características clave del metaverso
 :::
 
-A continuación, se enumeran las características claves que definen el metaverso:
+A continuación, se enumeran las características clave que definen el metaverso:
 
 ::: {custom-style="Viñeta primer nivel"}
 Es un mundo que está siempre activo.
@@ -431,7 +431,7 @@ Figura 10. La moda en el metaverso. Fuente: Godoy, 2021.
 El metaverso y los negocios
 :::
 
-Desde el punto de vista de negocio, ya han aparecido **nuevos negocios** que venden arte digital (NFT), propiedades virtuales e incluso terrenos para construir tus propias propiedades.
+Desde el punto de vista del negocio, ya han aparecido **nuevos negocios** que venden arte digital (NFT), propiedades virtuales e incluso terrenos para construir tus propias propiedades.
 
 ![](tema5_media/image11.png){width="5.6141732283464565in" height="2.6850393700787403in"}
 
@@ -439,7 +439,7 @@ Desde el punto de vista de negocio, ya han aparecido **nuevos negocios** que ven
 Figura 11. Earth 2. Fuente: Earth 2, s. f.
 :::
 
-Ejemplos de empresas que venden terrenos son Metaestate y Voxel Architects. Algunas de las propiedades construidas alquilan parte de sus fachadas para vender espacios publicitarios.
+Ejemplos de empresas que venden terrenos son MetaEstate y Voxel Architects. Algunas de las propiedades construidas alquilan parte de sus fachadas para vender espacios publicitarios.
 
 En resumen, el mundo virtual persigue emular el mundo real y las personas persiguen diferenciarse en el metaverso igual que lo hacen en el mundo físico.
 
@@ -453,7 +453,7 @@ Como en cualquier otro medio, las marcas deben tener en cuenta cuál es el **per
 
 Tal y como muestra la Figura 12, el *target* actual del metaverso, en general, es muy joven, incluso más que el *target gaming.*
 
-Según se vaya democratizando el acceso a la realidad virtual y aparezcan nuevas temáticas de metaverso, el perfil de los usuarios evolucionará, pero hoy en día, lo componen personas muy jóvenes.
+Según se vaya democratizando el acceso a la realidad virtual y aparezcan nuevas temáticas de metaverso, el perfil de los usuarios evolucionará, pero hoy en día lo componen personas muy jóvenes.
 
 ![Gráfico
 Descripción generada automáticamente](tema5_media/image12.png){width="5.708661417322834in" height="3.2086614173228347in"}
@@ -476,7 +476,7 @@ La siguiente imagen muestra publicidad de un perfume de Calvin Klein en sus edif
 
 ![](tema5_media/image13.png){width="5.02755905511811in" height="2.4488188976377954in"}
 
-::: {custom-style="Pie de foto-tabla"}
+::: {custom-style="Pie de foto o tabla"}
 Figura 13. Publicidad en el mundo virtual. Fuente: Lastra, 2021.
 :::
 
@@ -555,7 +555,7 @@ La gran diferencia entre estos eventos y los de la vida real es que en los event
 
 Ya son muchas las marcas que están creando su propio *showroom* y que venden en el metaverso.
 
-Balenciaga ofrece su colección dentro de Fortnite, lo que le da acceso a más de 350 millones de usuarios. También Gucci vende su colección en Roblox. Para comprar los artículos de Gucci los usuarios compran con dinero real robux, la moneda de Roblox, y con ella compran los diferentes artículos.
+Balenciaga ofrece su colección dentro de Fortnite, lo que le da acceso a más de 350 millones de usuarios. También Gucci vende su colección en Roblox. Para comprar los artículos de Gucci, los usuarios utilizan dinero real para comprar robux, la moneda de Roblox, y con ella adquieren los diferentes artículos.
 
 Una anécdota del metaverso es que Gucci vendió el bolso de la Figura 20 por el doble de lo que costaría en la vida real.
 
@@ -662,7 +662,7 @@ Realmente el IOT se puede aplicar a cualquier tipo de negocio o de industria: sa
 Dicho esto, actualmente las áreas de la empresa donde está teniendo mayor impacto son:
 
 ::: {custom-style="Viñeta primer nivel"}
-El área de operaciones y *fullfilment:*
+El área de operaciones y *fulfillment:*
 :::
 
 ::: {custom-style="Viñeta segundo nivel"}
@@ -702,7 +702,7 @@ Cepillos de dientes que se conectan por Bluetooth a nuestros teléfonos y nos di
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-El mHealth es la práctica de la medicina y la salud pública a través de dispositivos móviles como teléfonos, dispositivos de monitorización o asistentes digitales. El mHealth apuesta por la prevención, compartiendo a través de los dispositivos la monitorización de datos de los pacientes con su médico.
+El mHealth es la práctica de la medicina y de la salud pública a través de dispositivos móviles como teléfonos, dispositivos de monitorización o asistentes digitales. El mHealth apuesta por la prevención, compartiendo a través de los dispositivos la monitorización de datos de los pacientes con su médico.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -710,7 +710,7 @@ El termómetro inteligente envía información de la temperatura y localización
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-Sleepace: esta empresa se ha enfocado en desarrollar el IoT en el dormitorio y fabrica camas *(smart bedding)* y almohadas dotadas de sensores que monitorizan el ritmo cardiaco, respiración y ciclos de sueño y proveen de recomendaciones para mejorar la calidad del sueño.
+Sleepace: esta empresa se ha enfocado en desarrollar el IOT en el dormitorio y fabrica camas *(smart bedding)* y almohadas dotadas de sensores que monitorizan el ritmo cardiaco, respiración y ciclos de sueño y proveen de recomendaciones para mejorar la calidad del sueño.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -753,7 +753,7 @@ Alsop, T. (30 de septiembre de 2022). Metaverse potential market opportunity wor
 
 Álvarez, C. y Carrasco, Á. (14 de febrero de 2022). ¿Qué es un metaverso? *Gómez-Acebo & Pombo.* [[https://www.ga-p.com/publicaciones/que-es-el-metaverso/]{.hyperlink custom-style="Hyperlink"}](https://www.ga-p.com/publicaciones/que-es-el-metaverso/)
 
-Bitpanda. (s. f.). What is «Bitcoin mining» and how does mi Ning work? *Bitpanda.* [[https://www.bitpanda.com/academy/en/lessons/what-is-bitcoin-mining-and-how-does-mining-work/]{.hyperlink custom-style="Hyperlink"}](https://www.bitpanda.com/academy/en/lessons/what-is-bitcoin-mining-and-how-does-mining-work/)
+Bitpanda. (s. f.). What is «Bitcoin mining» and how does mining work? *Bitpanda.* [[https://www.bitpanda.com/academy/en/lessons/what-is-bitcoin-mining-and-how-does-mining-work/]{.hyperlink custom-style="Hyperlink"}](https://www.bitpanda.com/academy/en/lessons/what-is-bitcoin-mining-and-how-does-mining-work/)
 
 Boyd, C. (7 de noviembre de 2021). What is the Metaverse? *Medium.* [[https://clarkboyd.medium.com/what-is-the-metaverse-60343a441588]{.hyperlink custom-style="Hyperlink"}](https://clarkboyd.medium.com/what-is-the-metaverse-60343a441588)
 
@@ -785,11 +785,11 @@ Martínez, R. \[Rubén Martínez - CÓDIGO RUVENMB\]. (24 de junio de 2021). *Fo
 
 Melcher, N. (19 de enero de 2022). Deep dive: early metaverse players – data on demographics, socializing, playing, & spending. *Newzoo.* [[https://newzoo.com/insights/articles/deep-dive-metaverse-gamers-data-on-metaverse-demographics-socializing-playing-spending-2]{.hyperlink custom-style="Hyperlink"}](https://newzoo.com/insights/articles/deep-dive-metaverse-gamers-data-on-metaverse-demographics-socializing-playing-spending-2)
 
-Ministerio de asuntos económicos y transformación digital. (11 de enero de 2018). El potencial transformador de blockchain en el uso de los datos. *datos.gob.es.* [[https://datos.gob.es/es/blog/el-potencial-transformador-de-blockchain-en-el-uso-de-los-datos]{.hyperlink custom-style="Hyperlink"}](https://datos.gob.es/es/blog/el-potencial-transformador-de-blockchain-en-el-uso-de-los-datos)
+Ministerio de Asuntos Económicos y Transformación Digital. (11 de enero de 2018). El potencial transformador de blockchain en el uso de los datos. *datos.gob.es.* [[https://datos.gob.es/es/blog/el-potencial-transformador-de-blockchain-en-el-uso-de-los-datos]{.hyperlink custom-style="Hyperlink"}](https://datos.gob.es/es/blog/el-potencial-transformador-de-blockchain-en-el-uso-de-los-datos)
 
 Newman, P. (6 de marzo de 2020). The Internet of things 2020: Here's what over 400 IoT decision-makers say about the future of enterprise connectivity and how IoT companies can use it to grow revenue. *Business Insider.* [[https://www.businessinsider.com/internet-of-things-report]{.hyperlink custom-style="Hyperlink"}](https://www.businessinsider.com/internet-of-things-report)
 
-Pastor, J. (23 de septiembre de 2018). Qué es blockchain: la explicación definitiva para la tecnología más de moda. *Xataca.* [[https://www.xataka.com/especiales/que-es-blockchain-la-explicacion-definitiva-para-la-tecnologia-mas-de-moda]{.hyperlink custom-style="Hyperlink"}](https://www.xataka.com/especiales/que-es-blockchain-la-explicacion-definitiva-para-la-tecnologia-mas-de-moda)
+Pastor, J. (23 de septiembre de 2018). Qué es blockchain: la explicación definitiva para la tecnología más de moda. *Xataka.* [[https://www.xataka.com/especiales/que-es-blockchain-la-explicacion-definitiva-para-la-tecnologia-mas-de-moda]{.hyperlink custom-style="Hyperlink"}](https://www.xataka.com/especiales/que-es-blockchain-la-explicacion-definitiva-para-la-tecnologia-mas-de-moda)
 
 PerfectDraft. (2022). Beer tokens. *Beer Hawk.* [[https://www.beerhawk.co.uk/beer-tokens]{.hyperlink custom-style="Hyperlink"}](https://www.beerhawk.co.uk/beer-tokens)
 
@@ -952,7 +952,7 @@ Un metaverso centralizado es el que pertenece a una empresa y se rige por sus no
 > D. La moneda de cambio o *token* que existe en la plataforma.
 
 ::: {custom-style="Feedback"}
-Una marca debe estar presente allí donde esté su consumidor, por tanto, el primer paso para decidir si una marca debe estar presente o no en el metaverso es averiguar si su consumidor esta allí.
+Una marca debe estar presente allí donde esté su consumidor, por tanto, el primer paso para decidir si una marca debe estar presente o no en el metaverso es averiguar si su consumidor está allí.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
