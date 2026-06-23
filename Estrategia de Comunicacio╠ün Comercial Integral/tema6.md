@@ -82,7 +82,7 @@ Estrategia de Comunicación Comercial Integral
 []{#_Toc597180 .anchor}6.1. Introducción y objetivos
 :::
 
-Aunque la publicidad y las promociones de ventas pueden contribuir positivamente a las organizaciones en sus estrategias de comunicación, actualmente las empresas buscan una relación más directa y cercana que es difícil de conseguir solo con el uso de publicidad en medios masivos. Además, la transformación tecnológica ha sacado la versión más proactiva del consumidor, que busca empresas o productos sin esperar que lleguen él. Así, a través de Internet y los diferentes dispositivos móviles disponibles, las organizaciones pueden utilizar técnicas de marketing directo que permiten conseguir una respuesta directa de los consumidores, así como fortalecer las relaciones a largo plazo con ellos.
+Aunque la publicidad y las promociones de ventas pueden contribuir positivamente a las organizaciones en sus estrategias de comunicación, actualmente las empresas buscan una relación más directa y cercana que es difícil de conseguir solo con el uso de publicidad en medios masivos. Además, la transformación tecnológica ha sacado la versión más proactiva del consumidor, que busca empresas o productos sin esperar que lleguen a él. Así, a través de Internet y los diferentes dispositivos móviles disponibles, las organizaciones pueden utilizar técnicas de marketing directo que permiten conseguir una respuesta directa de los consumidores, así como fortalecer las relaciones a largo plazo con ellos.
 
 Sin embargo, el marketing directo es una herramienta de comunicación que lleva utilizándose muchos años a través de medios tradicionales como el correo, la televisión o el teléfono. Muchas de estas formas siguen teniendo una gran importancia para la comunicación directa de las organizaciones con los consumidores. Por este motivo, este tema tiene la finalidad de exponer la importancia del marketing directo para las organizaciones, principalmente atribuida por su respuesta directa y capacidad para generar ventas directas, describiendo las herramientas más utilizadas para ello.
 
@@ -127,7 +127,7 @@ Sabías que…
 :::
 
 ::: {custom-style="Cuadro enlace"}
-American Expresss utiliza su base de datos para encontrar formas de atender las necesidades de sus clientes a largo plazo, con el objetivo de crear una cartera de clientes leales.
+American Express utiliza su base de datos para encontrar formas de atender las necesidades de sus clientes a largo plazo, con el objetivo de crear una cartera de clientes leales.
 :::
 
 ::: {custom-style="Cuadro enlace"}
@@ -256,7 +256,7 @@ Marketing directo por televisión
 
 **Infomerciales**
 
-Un informercial es un spot de televisión de larga duración donde el objetivo del anunciante es vender e informar, a la misma vez que entretiene al consumidor demostrando y explicando detalladamente las características de un producto. Los infomerciales suelen tener una duración de 30 a 60 minutos que, en muchas ocasiones, están producidos por las propias organizaciones que anuncian sus productos. Los infomerciales están diseñados para ser vistos como programas de televisión, normalmente al cierre de la programación diaria.
+Un infomercial es un spot de televisión de larga duración donde el objetivo del anunciante es vender e informar, a la misma vez que entretiene al consumidor demostrando y explicando detalladamente las características de un producto. Los infomerciales suelen tener una duración de 30 a 60 minutos que, en muchas ocasiones, están producidos por las propias organizaciones que anuncian sus productos. Los infomerciales están diseñados para ser vistos como programas de televisión, normalmente al cierre de la programación diaria.
 
 **Teletienda**
 
@@ -266,7 +266,7 @@ La teletienda es otra forma en la que las organizaciones pueden realizar marketi
 *Vending*
 :::
 
-Actualmente, los consumidores tienen la posibilidad de comprar directamente a través de numerosas máquinas expendedoras que están disponibles en una gran variedad de formatos con un horario interrumpido. Este tipo de marketing directo denominado *vending* es muy común en productos como *snacks* o bebidas. Así, en zonas concurridas y de fácil acceso, como universidades u hospitales, es muy común encontrar este tipo máquinas de *vending* donde, a cambio de la inserción de una cantidad de dinero, se obtiene el producto deseado. El objetivo del *vending* es promocionar las marcas que están disponibles en las máquinas expendedoras, además de conseguir ventas del producto.
+Actualmente, los consumidores tienen la posibilidad de comprar directamente a través de numerosas máquinas expendedoras que están disponibles en una gran variedad de formatos con un horario ininterrumpido. Este tipo de marketing directo denominado *vending* es muy común en productos como *snacks* o bebidas. Así, en zonas concurridas y de fácil acceso, como universidades u hospitales, es muy común encontrar este tipo de máquinas de *vending* donde, a cambio de la inserción de una cantidad de dinero, se obtiene el producto deseado. El objetivo del *vending* es promocionar las marcas que están disponibles en las máquinas expendedoras, además de conseguir ventas del producto.
 
 Aunque los tipos de productos más adecuados para este medio de marketing directo son artículos de bajo precio, como refrescos, *snacks* o café, también se dispensan otros tipos de productos más duraderos como cargadores móviles o productos de parafarmacia.
 
@@ -286,7 +286,7 @@ Samsung, C. (2023). *Marketing móvil: qué es y cómo implementarlo* \[entrada 
 Marketing directo en Internet y dispositivos móviles
 :::
 
-Actualmente, el marketing directo tradicional ha experimentado una gran transformación con el desarrollo de las tecnologías de la información y comunicación (TIC) que ha dado lugar a nuevas formas de marketing directo a través de las redes sociales y los teléfonos móviles. Grandes empresas como Amazon, Duolingo, Google o Netflix han creado todo su enfoque de comercialización alrededor del marketing directo a través de Internet.
+Actualmente, el marketing directo tradicional ha experimentado una gran transformación con el desarrollo de las tecnologías de la información y comunicación (TIC) que han dado lugar a nuevas formas de marketing directo a través de las redes sociales y los teléfonos móviles. Grandes empresas como Amazon, Duolingo, Google o Netflix han creado todo su enfoque de comercialización alrededor del marketing directo a través de Internet.
 
 ::: {custom-style="Cuadro enlace"}
 Te puede interesar…
@@ -341,7 +341,7 @@ Sabías que…
 :::
 
 ::: {custom-style="Cuadro enlace"}
-Live shopping IKEA: IKEA en directo es un servicio de compra que se retransmite en directo y sirve de inspiración para todas aquellas personas que quieran convertirse en expertos en decoración y productos para el hogar desde casa. [[https://www.ikea.com/es/es/live-shopping/]{.hyperlink custom-style="Hyperlink"}](https://www.ikea.com/es/es/live-shopping/)
+Live shopping IKEA: IKEA en directo es un servicio de compra que se retransmite en directo y sirve de inspiración para todas aquellas personas que quieran convertirse en expertas en decoración y productos para el hogar desde casa. [[https://www.ikea.com/es/es/live-shopping/]{.hyperlink custom-style="Hyperlink"}](https://www.ikea.com/es/es/live-shopping/)
 :::
 
 ::: {custom-style="Ejemplos"}
@@ -386,14 +386,14 @@ Otra medida comúnmente empleada para medir la efectividad es el **valor del tie
 Ventajas y desventajas del marketing directo
 :::
 
-Muchos de los aspectos que favorecen el uso del marketing directo ya han sido presentadas anteriormente. A continuación, se presenta un resumen de las **ventajas** más destacables y se añaden algunas adicionales (Belch y Belch, 2024).
+Muchos de los aspectos que favorecen el uso del marketing directo ya han sido presentados anteriormente. A continuación, se presenta un resumen de las **ventajas** más destacables y se añaden algunas adicionales (Belch y Belch, 2024).
 
 ::: {custom-style="Viñeta primer nivel"}
 Alcance selectivo. El marketing directo permite a la organización llegar a un gran número de personas y reduce o elimina aquellos consumidores que no son posibles compradores, ya que solo se dirige a consumidores con mayor potencial de compra.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-Capacidad de segmentación. Las organizaciones, mediante sus bases de datos, pueden segmentar a los consumidores en función a diversos aspectos como la zona geográfica, la ocupación o características demográficas y dirigirse a ellos de una forma más específica.
+Capacidad de segmentación. Las organizaciones, mediante sus bases de datos, pueden segmentar a los consumidores en función de diversos aspectos como la zona geográfica, la ocupación o características demográficas y dirigirse a ellos de una forma más específica.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -490,7 +490,7 @@ Dodda, R. (2021). *How to implement an effective email marketing strategy* \[ent
 
 El *email marketing* ha sido durante años uno de los mejores métodos de marketing directo para las organizaciones que intentan adquirir nuevos consumidores y fidelizarlos. Sin embargo, muchas empresas han dejado de utilizarlo en sus campañas por el aumento del uso del marketing móvil y de las redes sociales.
 
-Este artículo más divulgativo destaca las ventajas del uso de *e-mailing* para las organizaciones y aporta una serie de recomendaciones para aumentar su eficacia. En este sentido, el autor expone que el *email marketing* sigue siendo relevante en la actualizadas y puede alcanzar más potencial combinándolo con otras herramientas tecnológicas. Asimismo, destaca la importancia de un email marketing más personalizado ya que el consumidor será más receptivo ante este tipo de correos y mensajes.
+Este artículo más divulgativo destaca las ventajas del uso de *e-mailing* para las organizaciones y aporta una serie de recomendaciones para aumentar su eficacia. En este sentido, el autor expone que el *email marketing* sigue siendo relevante en la actualidad y puede alcanzar más potencial combinándolo con otras herramientas tecnológicas. Asimismo, destaca la importancia de un email marketing más personalizado ya que el consumidor será más receptivo ante este tipo de correos y mensajes.
 
 ::: {custom-style="Título A fondo"}
 This is what happens when you reply to spam email
@@ -500,7 +500,7 @@ This is what happens when you reply to spam email
 TED (1 de febrero de 2016). This is what happens when you reply to spam email \[Vídeo\]. YouTube. [[https://youtu.be/4o5hSxvN\_-s]{.hyperlink custom-style="Hyperlink"}](https://youtu.be/4o5hSxvN_-s)
 :::
 
-Se ha expuesto la importancia de valorar los correos basura o *spam* al realizar una campaña de *e-mailing*, ya que muchos de estos correos son borrados directamente o almacenados en la bandeja de no deseados. Con este vídeo viral que cuenta con más 34 millones de visitas, se intenta poner en contexto a los estudiantes a través de James Veitch, ampliamente conocido por sus exposiciones humorísticas relativas al correo electrónico basura o *spam.* En este caso, James Veitch expone qué ocurre cuando los consumidores reciben un *spam* y todas las características sobre este tipo de correo.
+Se ha expuesto la importancia de valorar los correos basura o *spam* al realizar una campaña de *e-mailing*, ya que muchos de estos correos son borrados directamente o almacenados en la bandeja de no deseados. Con este vídeo viral que cuenta con más de 34 millones de visitas, se intenta poner en contexto a los estudiantes a través de James Veitch, ampliamente conocido por sus exposiciones humorísticas relativas al correo electrónico basura o *spam.* En este caso, James Veitch expone qué ocurre cuando los consumidores reciben un *spam* y todas las características sobre este tipo de correo.
 
 ```{=openxml}
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
@@ -599,7 +599,7 @@ La respuesta correcta es la opción A porque se corresponde con una forma public
 > D. El *e-mailing.*
 
 ::: {custom-style="Feedback"}
-Los consumidores tienen la posibilidad de comprar directamente a través de numerosas máquinas expendedoras que están disponible en una gran variedad de formatos con un horario interrumpido. Este tipo de marketing directo denominado *vending* es muy común en productos como *snacks* o en bebidas.
+Los consumidores tienen la posibilidad de comprar directamente a través de numerosas máquinas expendedoras que están disponibles en una gran variedad de formatos con un horario interrumpido. Este tipo de marketing directo denominado *vending* es muy común en productos como *snacks* o en bebidas.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -611,7 +611,7 @@ Internet permite llegar directamente al público objetivo y ofrecer a las organi
 > \_ B. Falso.
 
 ::: {custom-style="Feedback"}
-La afirmación es falsa porque las posibilidades de comunicación y venta que ofrece Internet, así como los dispositivos móviles, se ha convertido en un medio de marketing directo que despierta un gran interés por parte de las organizaciones.
+La afirmación es falsa porque las posibilidades de comunicación y venta que ofrece Internet, así como los dispositivos móviles, se han convertido en un medio de marketing directo que despierta un gran interés por parte de las organizaciones.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -636,7 +636,7 @@ La respuesta correcta es la C.
 
 > A. El método del coste por pedido.
 >
-> \_ B. El valor de tiempo de vida del cliente.
+> B. El valor del tiempo de vida del cliente.
 >
 > C. La tasa de respuesta.
 >
