@@ -166,7 +166,7 @@ La diferencia más notoria entre el *software* para la inteligencia de negocio y
 
 La inteligencia de negocio, por tanto, es el puente para que las empresas puedan hacer útil toda su información. Así, la inteligencia de negocio tiene como objetivo fundamental **integrar y transformar toda la información en inteligencia procesable** para nutrir a los sistemas de la organización de este conocimiento y permitir una mejor toma de decisiones tácticas y estratégicas de una organización.
 
-La inteligencia de negocios contribuye a la toma de decisiones y a la mejora de los procesos organizativos a **tres niveles** fundamentales en la organización:
+La inteligencia de negocio contribuye a la toma de decisiones y a la mejora de los procesos organizativos a **tres niveles** fundamentales en la organización:
 
 ::: {custom-style="Viñeta primer nivel"}
 Apoyo a los procesos de negocio a **nivel operativo:** por ejemplo, para registrar las compras de los clientes, tener al día el inventario, la nómina o las compras. Así, la inteligencia de negocio contribuye a la toma de decisiones diarias acerca de las transacciones que se realizan en el funcionamiento ordinario de la actividad de la empresa.
@@ -208,10 +208,10 @@ El uso adecuado de las herramientas de la inteligencia de negocios puede **marca
 
 ***Big data,* macrodatos** o **datos masivos** es un concepto que hace referencia a conjuntos de datos tan grandes que las aplicaciones informáticas tradicionales de procesamiento de datos no son suficientes para tratar con ellos, pues no disponen de los procedimientos para encontrar patrones repetitivos dentro de esos datos. Por este motivo, se han desarrollado tecnologías y herramientas especializadas capaces de capturar, almacenar y procesar grandes cantidades de datos en tiempo y coste asumibles para una organización. La inteligencia de negocio no se centra en capturar y almacenar estos datos o en someterlos a un procesamiento básico, sino en los procesos de análisis de dichos datos para convertirlos en conocimiento y tomar las decisiones de negocio oportunas (Casas et al., 2019).
 
-La importancia del *big data* adquiere toda su relevancia si se reflexiona sobre el crecimiento exponencial que ha experimentado la información disponible en el ámbito mundial en los últimos tiempos. Para comprender un poco mejor este fenómeno es preciso tener en cuenta que existen múltiples fuentes en las que se originan los datos. Dichas fuentes, o la **procedencia de los datos,** se puede clasificar en dos grandes categorías:
+La importancia del *big data* adquiere toda su relevancia si se reflexiona sobre el crecimiento exponencial que ha experimentado la información disponible en el ámbito mundial en los últimos tiempos. Para comprender un poco mejor este fenómeno es preciso tener en cuenta que existen múltiples fuentes en las que se originan los datos. Dichas fuentes, o la **procedencia de los datos,** se pueden clasificar en dos grandes categorías:
 
 ::: {custom-style="Viñeta primer nivel"}
-**Las personas.** Toda la actividad humana genera datos: mandar un *e-mail,* escribir un comentario en Facebook, contestar a una encuesta telefónica, hacer clic en un enlace de Internet, dar los datos de contacto de cliente, la reserva de un billete de avión, el patrón de navegación que se sigue en una página web, añadir un artículo a un carrito de compra virtual o cualquier transacción. Todos los movimientos en Internet están sujetos a mediciones que tienen como objeto el análisis de comportamiento. Por añadidura, existen cada vez más aparatos que llevan a cabo mediciones biométricas (como los sensores de temperatura, de huellas dactilares, escáneres de retina, sensores de reconocimiento facial o reconocimiento de voz) y que se suman a todos los demás datos que genera la actividad cotidiana al margen de Internet.
+**Las personas.** Toda la actividad humana genera datos: mandar un *e-mail,* escribir un comentario en Facebook, contestar a una encuesta telefónica, hacer clic en un enlace de Internet, dar los datos de contacto del cliente, la reserva de un billete de avión, el patrón de navegación que se sigue en una página web, añadir un artículo a un carrito de compra virtual o cualquier transacción. Todos los movimientos en Internet están sujetos a mediciones que tienen como objeto el análisis de comportamiento. Por añadidura, existen cada vez más aparatos que llevan a cabo mediciones biométricas (como los sensores de temperatura, de huellas dactilares, escáneres de retina, sensores de reconocimiento facial o reconocimiento de voz) y que se suman a todos los demás datos que genera la actividad cotidiana al margen de Internet.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -225,7 +225,7 @@ Ante la avalancha de datos de distinta naturaleza, es fácil comprender que las 
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Velocidad:** los datos se están formando a una velocidad sin precedentes y deben de ser tratados de manera oportuna. La velocidad de análisis requerida por la sociedad actual es una de las características fundamentales de los datos a gran escala. Se trata de datos en constante movimiento, que deben ser procesados a gran velocidad o en tiempo real, ejecutando algoritmos cada vez más complejos en menos tiempo.
+**Velocidad:** los datos se están formando a una velocidad sin precedentes y deben ser tratados de manera oportuna. La velocidad de análisis requerida por la sociedad actual es una de las características fundamentales de los datos a gran escala. Se trata de datos en constante movimiento, que deben ser procesados a gran velocidad o en tiempo real, ejecutando algoritmos cada vez más complejos en menos tiempo.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -318,7 +318,7 @@ El **enfoque actual del almacenamiento y tratamiento de datos está basado en la
 []{#_Toc122080914 .anchor}3.5. Integración de la inteligencia de negocio con los sistemas ERP, CRM y SRM
 :::
 
-Los **sistemas de información para la gestión empresarial** se dividen en dos tipos: los procesos transaccionales y los procesos estratégicos. Los primeros son aquellos que se encargan de gestionar la información de forma muy detallada. Por ejemplo: la parte contable de una empresa, que almacena y trata la información financiera. Los procesos estratégicos son los que se encargan de gestionar la información de forma más agregada e integrada, con la finalidad de interpretar y decidir a partir de los resultados obtenidos de las diversas operaciones claves de la empresa. Como se ha señalado al comienzo de este tema, los *software* de gestión empresarial ERP, RCM o SRM desarrollan procesos transaccionales que acopian datos de tipo operacional, por lo cual no son capaces de ofrecer análisis, tendencias o visiones del mercado. Son herramientas que ofrecen conocimientos operativos que permiten incrementar la eficiencia y el ahorro de costes, pero sobre los que se debe desarrollar la inteligencia de negocio para obtener conocimiento.
+Los **sistemas de información para la gestión empresarial** se dividen en dos tipos: los procesos transaccionales y los procesos estratégicos. Los primeros son aquellos que se encargan de gestionar la información de forma muy detallada. Por ejemplo: la parte contable de una empresa, que almacena y trata la información financiera. Los procesos estratégicos son los que se encargan de gestionar la información de forma más agregada e integrada, con la finalidad de interpretar y decidir a partir de los resultados obtenidos de las diversas operaciones claves de la empresa. Como se ha señalado al comienzo de este tema, los *software* de gestión empresarial ERP, CRM o SRM desarrollan procesos transaccionales que acopian datos de tipo operacional, por lo cual no son capaces de ofrecer análisis, tendencias o visiones del mercado. Son herramientas que ofrecen conocimientos operativos que permiten incrementar la eficiencia y el ahorro de costes, pero sobre los que se debe desarrollar la inteligencia de negocio para obtener conocimiento.
 
 Las características principales de los principales *software* de gestión empresarial existentes en el mercado (ERP, CRM y SRM) son las siguientes:
 
@@ -346,7 +346,7 @@ La inteligencia de negocio integrada con el SRM contribuye a desarrollar **caden
 CRM como estrategia de negocio
 :::
 
-Aunque el CRM se estudia en profundidad en la asignatura dedicada a este, en este punto es importante repasar la importancia que el CRM tienen dentro de la estrategia de negocio y las implicaciones que tiene el hecho de implantar este sistema en la empresa.
+Aunque el CRM se estudia en profundidad en la asignatura dedicada a este, en este punto es importante repasar la importancia que el CRM tiene dentro de la estrategia de negocio y las implicaciones que tiene el hecho de implantar este sistema en la empresa.
 
 La decisión de implantar o no este tipo de estrategia es un proceso delicado y que puede marcar el futuro de la empresa. Por ello, antes de iniciar su implantación deberemos llevar a cabo un **análisis profundo del propio proyecto,** partiendo de la idea de que no todas las empresas lo necesitan y, dentro de las que sería adecuado implantarlo, no todas lo necesitan con la misma amplitud.
 
@@ -367,7 +367,7 @@ Los **costes** en los que vamos a incurrir, ya sean directos, indirectos o recur
 > Desde el punto de vista organizativo, implantar este tipo de estrategia acarrea cambios de gran calado que no finalizan a corto plazo, sino que, en el caso de grandes empresas multinacionales, se pueden dilatar durante años. Estos cambios son relativos tanto al **factor humano** (selección de nuevos perfiles de empleados o consultoría externa que desarrolle el propio proceso de implantación) como a la **reestructuración** de las distintas áreas (lo que conlleva la redefinición de las funciones y una readecuación de las personas a sus nuevas funciones) o a los **procesos internos** (no solo operativos, sino también relacionados con la formación recibida por los empleados relativa a sus nuevas funciones, nuevas herramientas informáticas, etc.).
 
 ::: {custom-style="Viñeta primer nivel"}
-Los **posibles errores o peligros** que debemos evitar a la hora de llevar a cabo el proceso de implantación. La posibilidad de evitarlos parte de la premisa de su conocimiento desde el inicio, pudiendo así tomar previamente las acciones correctoras necesarias para evitarlos. Es evidente que conocer estos riesgos o errores nos podrá en una situación ideal a la hora de implantar con éxito esta estrategia. Con respecto a los errores que usualmente se cometen en este tipo de proyectos, se pueden clasificar en cuatro grandes dimensiones:
+Los **posibles errores o peligros** que debemos evitar a la hora de llevar a cabo el proceso de implantación. La posibilidad de evitarlos parte de la premisa de su conocimiento desde el inicio, pudiendo así tomar previamente las acciones correctoras necesarias para evitarlos. Es evidente que conocer estos riesgos o errores nos pondrá en una situación ideal a la hora de implantar con éxito esta estrategia. Con respecto a los errores que usualmente se cometen en este tipo de proyectos, se pueden clasificar en cuatro grandes dimensiones:
 :::
 
 ::: {custom-style="Viñeta segundo nivel"}
@@ -379,7 +379,7 @@ Los **posibles errores o peligros** que debemos evitar a la hora de llevar a cab
 :::
 
 ::: {custom-style="Viñeta segundo nivel"}
-**Errores con la tecnología:** en algunas ocasiones se implantan soluciones tecnológicas que no aportan nada a la nueva proposición de valor. En otras ocasiones la componente tecnológica es de la única de la que se nutre la estrategia CRM, haciendo prevalecer así los procesos tecnológicos sobre los procesos de negocio.
+**Errores con la tecnología:** en algunas ocasiones se implantan soluciones tecnológicas que no aportan nada a la nueva proposición de valor. En otras ocasiones la componente tecnológica es la única de la que se nutre la estrategia CRM, haciendo prevalecer así los procesos tecnológicos sobre los procesos de negocio.
 :::
 
 ::: {custom-style="Viñeta segundo nivel"}
@@ -401,7 +401,7 @@ Por último, desde el punto de vista del propio análisis de viabilidad de este 
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Informar y atraer:** si la empresa, así como sus productos o servicios, tiene una posición relevante en el mercado, el CRM será beneficios. En otro caso, será un obstáculo difícilmente salvable.
+**Informar y atraer:** si la empresa, así como sus productos o servicios, tiene una posición relevante en el mercado, el CRM será beneficioso. En otro caso, será un obstáculo difícilmente salvable.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -409,7 +409,7 @@ Por último, desde el punto de vista del propio análisis de viabilidad de este 
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Satisfacer las necesidades de los clientes:** si la empresa está orientada al producto y no al cliente, la posibilidad de cambio o no en esta orientación será un aspecto que tener presente a la hora de tomar una decisión.
+**Satisfacer las necesidades de los clientes:** si la empresa está orientada al producto y no al cliente, la posibilidad de cambio o no en esta orientación será un aspecto que hay que tener presente a la hora de tomar una decisión.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -430,7 +430,7 @@ Los principales sistemas de CRM del mercado
 
 La Figura 4 muestra los CRM que tuvieron mayor presencia en el mercado en 2021. Como se puede apreciar, los CRM que lideran el mercado son Salesforce, Oracle, Dynamics 365 de Microsoft y SugarCRM.
 
-En un plano distinto encontramos a HubSpot, que trabaja mucho por tener una buena usabilidad y facilitar la experiencia de usuarios con menos técnica.
+En un plano distinto encontramos a HubSpot, que trabaja mucho por tener una buena usabilidad y facilitar la experiencia de usuarios con menos conocimientos técnicos.
 
 ![comparacion mejores crm para empresas 2021](tema3_media/image6.png){width="5.708661417322834in" height="5.224409448818897in"}
 
@@ -464,7 +464,7 @@ Esta fortaleza, al mismo tiempo, hace que la plataforma sea más compleja de pro
 Zoho
 :::
 
-Es un CRM que está en la nube y está dirigido a pequeñas empresas que no pueden permitirse uno de pago. Es gratuito para tres usuarios, a partir de ahí sí tiene coste.
+Es un CRM que está en la nube y está dirigido a pequeñas empresas que no pueden permitirse uno de pago. Es gratuito para tres usuarios, a partir de ahí tiene coste.
 
 Algunas desventajas son que no todo está en español y la atención al cliente tiene áreas de mejora.
 
@@ -474,7 +474,7 @@ Zoho tiene una mayor presencia en Estados Unidos y su principal fortaleza es la 
 Dynamics 365 de Microsoft
 :::
 
-Este CRM está dirigido a empresas más grandes y especialmente al uso por parte de directivos y puestos de gerencias. Destaca por su enfoque en finanzas y operaciones.
+Este CRM está dirigido a empresas más grandes y especialmente al uso por parte de directivos y puestos de gerencia. Destaca por su enfoque en finanzas y operaciones.
 
 La interfaz es completa y poco intuitiva, aunque una de sus grandes ventajas es que está integrada con el resto del *software* de Microsoft.
 
@@ -496,15 +496,15 @@ Además de las funciones básicas de almacenamiento de datos, ofrece la posibili
 
 Comparado con otros CRM más modernos, su interfaz se ha quedado obsoleta.
 
-::: {custom-style="Titulo Apartado 1"}
+::: {custom-style="Título Apartado 1"}
 []{#_Toc122080915 .anchor}3.6. Referencias bibliográficas
 :::
 
 Casas, J., Nin, J. y Julbe, F. (2019). *Big data. Análisis de datos en entornos masivos.* Editorial UOC.
 
-Fragmadata. (8 de diciembre de 2020). Are data lakes the future of the data warehouse. *Fragmadata.* [[https://fragmadata.com/are-data-lakes-the-future-of-the-data-warehouse/]{.hyperlink custom-style="Hyperlink"}](https://fragmadata.com/are-data-lakes-the-future-of-the-data-warehouse/)
+Fragmadata. (8 de diciembre de 2020). Are data lakes the future of the data warehouse? *Fragmadata.* [[https://fragmadata.com/are-data-lakes-the-future-of-the-data-warehouse/]{.hyperlink custom-style="Hyperlink"}](https://fragmadata.com/are-data-lakes-the-future-of-the-data-warehouse/)
 
-Hint Inbound Marketing. (15 de junio de 2021). Mejores CRM en 2022: todo lo que necesitas saber. *Hint.* [[https://www.hint.mx/blog/mejores-crm-en-2021-todo-lo-que-necesitas-saber]{.hyperlink custom-style="Hyperlink"}](https://www.hint.mx/blog/mejores-crm-en-2021-todo-lo-que-necesitas-saber)
+Hint Inbound Marketing. (15 de junio de 2021). Mejores CRM en 2021: todo lo que necesitas saber. *Hint.* [[https://www.hint.mx/blog/mejores-crm-en-2021-todo-lo-que-necesitas-saber]{.hyperlink custom-style="Hyperlink"}](https://www.hint.mx/blog/mejores-crm-en-2021-todo-lo-que-necesitas-saber)
 
 Ingram, T. N., LaForge, R. W., Avila, R. A., Schwepker Jr., C. H. y Williams, M. R. (2015). *Sales management. Analysis and decision making.* Routledge.
 
@@ -529,19 +529,19 @@ Redacción PuroMarketing. (3 de noviembre de 2020). ¿Cómo sobrevivir a la pand
 Salir adelante de la pandemia del coronavirus y sus efectos es un gran reto para cualquier marca o empresa. Por este motivo, las organizaciones deben optimizar sus estrategias para adaptarse a la velocidad de los cambios producidos en la sociedad por esta gran crisis que ha catapultado a los modelos de negocio de *e-commerce.* Para poder conseguirlo, las empresas están recurriendo más que nunca a los datos y a la tecnología asociada a su análisis. El *big data* ya formaba parte de la operativa de la mayoría de las empresas, pero después de la pandemia no quedará duda de su utilidad.
 
 ::: {custom-style="Título A fondo"}
-Acciones claves para construir un ecosistema de datos
+Acciones clave para construir un ecosistema de datos
 :::
 
 ::: {custom-style="Cuadro «Cómo estudiar» y Referencias"}
-Aaser, M., Kanagasabai, K., Roth, M. y Tavakoli, A. (23 de noviembre de 2020). Four ways to accelerate the creation of data ecosystems. *McKinsey & Company.* [[https://www.mckinsey.com/business-functions/mckinsey-analytics/our-insights/four-ways-to-accelerate-the-creation-of-data-ecosystems]{.hyperlink custom-style="Hyperlink"}](https://www.mckinsey.com/business-functions/mckinsey-analytics/our-insights/four-ways-to-accelerate-the-creation-of-data-ecosystems)
+Asser, M., Kanagasabai, K., Roth, M. y Tavakoli, A. (23 de noviembre de 2020). Four ways to accelerate the creation of data ecosystems. *McKinsey & Company.* [[https://www.mckinsey.com/business-functions/mckinsey-analytics/our-insights/four-ways-to-accelerate-the-creation-of-data-ecosystems]{.hyperlink custom-style="Hyperlink"}](https://www.mckinsey.com/business-functions/mckinsey-analytics/our-insights/four-ways-to-accelerate-the-creation-of-data-ecosystems)
 :::
 
-En este artículo, McKinsey pone de manifiesto la importancia del dato dentro de las compañías como palanca para crear ventaja competitiva y cómo la COVID ha acelerado el desarrollo de la estrategia de datos en el tejido empresarial.
+En este artículo, McKinsey pone de manifiesto la importancia del dato dentro de las compañías como palanca para crear ventaja competitiva y cómo el COVID ha acelerado el desarrollo de la estrategia de datos en el tejido empresarial.
 
 Tres áreas en las que el ecosistema del dato ofrece valor a las empresas son:
 
 ::: {custom-style="Viñeta primer nivel"}
-El crecimiento: el análisis de datos puede proveer de mayor visibilidad ante oportunidades en el mercado.
+El crecimiento: el análisis de datos puede proveer mayor visibilidad ante oportunidades en el mercado.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -562,7 +562,7 @@ McKinsey nos muestra los diferentes tipos de ecosistemas de datos que existen en
 Muniswamaiah, M., Agerwala, T. y Tappert, C. (2019). Big data in cloud computing review and opportunities. *International Journal of Computer Science & Information Technology, 11*(4), 43-57. [[https://aircconline.com/ijcsit/V11N4/11419ijcsit04.pdf]{.hyperlink custom-style="Hyperlink"}](https://aircconline.com/ijcsit/V11N4/11419ijcsit04.pdf)
 :::
 
-El gran volumen de los datos que genera la actividad empresarial, que crece exponencialmente, no puede ser almacenado en bases de datos convencionales. En muchos casos estos grandes datos requieren, además, un preprocesamiento para convertir los datos en bruto en un conjunto de datos limpios y factibles para su análisis. La computación en la nube ha mejorado la capacidad de procesamiento, la accesibilidad, la escalabilidad, la seguridad, la virtualización de los recursos y la integración de las bases de datos, junto con la reducción de los costes de la infraestructura. El principal objetivo de este trabajo es proporcionar un análisis detallado de las oportunidades y los desafíos de la computación en la nube y favorecer la comprensión de cómo gestionar este recurso en las empresas.
+El gran volumen de los datos que genera la actividad empresarial, que crece exponencialmente, no puede ser almacenado en bases de datos convencionales. En muchos casos estos grandes datos requieren, además, un preprocesamiento para convertir los datos en bruto en un conjunto de datos limpios y viables para su análisis. La computación en la nube ha mejorado la capacidad de procesamiento, la accesibilidad, la escalabilidad, la seguridad, la virtualización de los recursos y la integración de las bases de datos, junto con la reducción de los costes de la infraestructura. El principal objetivo de este trabajo es proporcionar un análisis detallado de las oportunidades y los desafíos de la computación en la nube y favorecer la comprensión de cómo gestionar este recurso en las empresas.
 
 ```{=openxml}
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
