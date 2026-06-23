@@ -82,7 +82,7 @@ Sistemas de Información para la Toma de Decisiones Comerciales
 []{#_Toc122589626 .anchor}8.1. Introducción y objetivos
 :::
 
-La toma de decisiones desempeña un papel clave en la gestión organizacional. Sin embargo, para poder llegar a tomar decisiones que beneficien a la organización, los responsables tienen que analizar con frecuencia grandes cantidades de datos, extraer y sintetizar solo la información relevante. En este sentido, a medida que aumenta la cantidad de datos disponibles también se incrementa la necesidad de emplear determinados modelos analíticos y herramientas informáticas que ayuden a los responsables de las organizaciones en su proceso de toma de decisiones.
+La toma de decisiones desempeña un papel clave en la gestión organizacional. Sin embargo, para poder llegar a tomar decisiones que beneficien a la organización, los responsables tienen que analizar con frecuencia grandes cantidades de datos, extraer y sintetizar solo la información relevante. En este sentido, a medida que aumenta la cantidad de datos disponibles, también se incrementa la necesidad de emplear determinados modelos analíticos y herramientas informáticas que ayuden a los responsables de las organizaciones en su proceso de toma de decisiones.
 
 En concreto, las tecnologías de inteligencia artificial se están utilizando en muchas aplicaciones comerciales con el propósito de apoyar a la toma de decisiones y mejorar la ventaja competitiva de la organización. Los principales dominios de aplicación de la inteligencia artificial incluyen la ciencia cognitiva, la robótica e inclusión de interfaces naturales. Así, dentro de este tema se presentan aspectos clave como el proceso de toma de decisiones en las organizaciones, se describen algunos modelos analíticos en la toma de decisiones y se examinan las principales tecnologías de inteligencia artificial aplicadas en las organizaciones.
 
@@ -174,7 +174,7 @@ Actualmente, y según Kaplan y Norton (2004), la metodología líder para compre
 
 Los datos corporativos para el ESS son suministrados por las aplicaciones empresariales existentes de la empresa (planificación de recursos empresariales, gestión de la cadena de suministro y gestión de las relaciones con los clientes). El ESS también proporciona acceso a servicios de noticias, bases de datos de mercados financieros, información económica y cualquier otro dato externo que los altos ejecutivos requieran. Un ESS bien diseñado ayuda a monitorizar el desempeño organizacional, rastrear las actividades de la competencia, reconocer las condiciones cambiantes del mercado e identificar problemas y oportunidades. Los diferentes empleados de la organización pueden utilizar estos sistemas para monitorizar y medir el desempeño del negocio en sus áreas de responsabilidad.
 
-::: {custom-style="Titulo Apartado 1"}
+::: {custom-style="Título Apartado 1"}
 []{#_Toc122589628 .anchor}8.3. Modelos analíticos en la toma de decisiones
 :::
 
@@ -186,7 +186,7 @@ Los datos corporativos para el ESS son suministrados por las aplicaciones empres
 Análisis de suposición *what-if*
 :::
 
-En el análisis de suposición *what-if* **un usuario realiza cambios en las variables, o en las relaciones entre variables, y observa los cambios resultantes en los valores de otras variables.** Por ejemplo, si se utiliza una hoja de cálculo, se puede cambiar un importe de ingresos (una variable) o una fórmula de tipo de impuesto (una relación entre variables) en un modelo de hoja de cálculo financiero simple. De este modo, se podría indicar al programa de hoja de cálculo que recalcule todas las variables afectadas en la hoja de cálculo de forma instantánea. Un usuario directivo podría observar y evaluar cualquier cambio que se produjera en los valores de la hoja de cálculo, especialmente en una variable como el beneficio neto después de impuestos. Para muchos responsables de organizaciones, el beneficio neto después de impuestos es un ejemplo del resultado final, es decir, un factor clave en la toma de muchos tipos de decisiones. Este tipo de análisis se repetiría hasta que el responsable estuviera satisfecho con los efectos de varias decisiones posibles.
+En el análisis de suposición, *what-if* **un usuario realiza cambios en las variables, o en las relaciones entre variables, y observa los cambios resultantes en los valores de otras variables.** Por ejemplo, si se utiliza una hoja de cálculo, se puede cambiar un importe de ingresos (una variable) o una fórmula de tipo de impuesto (una relación entre variables) en un modelo de hoja de cálculo financiero simple. De este modo, se podría indicar al programa de hoja de cálculo que recalcule todas las variables afectadas en la hoja de cálculo de forma instantánea. Un usuario directivo podría observar y evaluar cualquier cambio que se produjera en los valores de la hoja de cálculo, especialmente en una variable como el beneficio neto después de impuestos. Para muchos responsables de organizaciones, el beneficio neto después de impuestos es un ejemplo del resultado final, es decir, un factor clave en la toma de muchos tipos de decisiones. Este tipo de análisis se repetiría hasta que el responsable estuviera satisfecho con los efectos de varias decisiones posibles.
 
 ::: {custom-style="Título Apartado 2"}
 Análisis de sensibilidad
@@ -200,7 +200,7 @@ En el ejemplo anterior de hoja de cálculo, el valor de los ingresos podría cam
 Análisis de búsqueda de objetivos
 :::
 
-El análisis de la búsqueda de objetivos invierte la dirección del análisis realizado en los análisis *what-if* y los análisis de sensibilidad. En lugar de observar cómo los cambios en una variable afectan a otras variables, el análisis de búsqueda de objetivos **establece un valor objetivo para una variable y después modifica de forma repetida otras variables hasta que se alcanza el valor objetivo.** Por ejemplo, se podría especificar un valor objetivo de dos millones de euros en beneficios netos después de impuestos para una empresa comercial. A continuación, se podría modificar de forma repetida el valor de los ingresos en una hoja de cálculo hasta alcanzar el valor objetivo. Así, el gestor intentaría determinar la cantidad de ingresos o el nivel de gastos que la empresa necesita para alcanzar el objetivo.
+El análisis de la búsqueda de objetivos invierte la dirección del análisis realizado en los análisis. *what-if* y los análisis de sensibilidad. En lugar de observar cómo los cambios en una variable afectan a otras variables, el análisis de búsqueda de objetivos **establece un valor objetivo para una variable y después modifica de forma repetida otras variables hasta que se alcanza el valor objetivo.** Por ejemplo, se podría especificar un valor objetivo de dos millones de euros en beneficios netos después de impuestos para una empresa comercial. A continuación, se podría modificar de forma repetida el valor de los ingresos en una hoja de cálculo hasta alcanzar el valor objetivo. Así, el gestor intentaría determinar la cantidad de ingresos o el nivel de gastos que la empresa necesita para alcanzar el objetivo.
 
 ::: {custom-style="Título Apartado 2"}
 Análisis de optimización
@@ -230,7 +230,7 @@ El sistema experto es una técnica inteligente enfocada en captar conocimiento t
 
 El paquete de *software* de un sistema experto contiene un motor de inferencia y otros programas para refinar el conocimiento y comunicarse con los usuarios. El motor de inferencia procesa el conocimiento (como reglas y hechos) relacionado con un problema específico. A continuación, realiza asociaciones e inferencias que resultan en acciones recomendadas para un usuario. Normalmente, el sistema experto realiza tareas muy limitadas que pueden ser realizadas de forma rutinaria por los empleados especializados en una determinada área.
 
-El sistema experto proporciona a las organizaciones una serie de beneficios, entre los que se incluyen la **mejora de las decisiones, la reducción de errores, la disminución de costes y el aumento de los niveles de calidad y servicio.**
+El sistema experto proporciona a las organizaciones una serie de beneficios, entre los que se incluyen la **mejora de las decisiones, la reducción de errores, la disminución de costes y el aumento de los niveles de calidad y de servicio.**
 
 Este sistema captura principalmente el conocimiento tácito de los expertos individuales, pero las organizaciones también tienen conocimiento y experiencia colectiva que han acumulado a lo largo de los años. Este conocimiento organizacional puede ser obtenido y almacenado usando **razonamiento basado en casos** (CBR por sus siglas en inglés: *Case-Based Reasoning*). En este sistema específico, las descripciones de experiencias pasadas, representadas como casos, se documentan y almacenan en una base de datos para su posterior recuperación cuando el usuario encuentra un nuevo caso con parámetros similares.
 
