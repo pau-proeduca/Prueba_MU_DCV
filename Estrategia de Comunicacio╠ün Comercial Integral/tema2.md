@@ -6,7 +6,7 @@ pandoc-filter: styles.lua
 Estrategia de Comunicación Comercial Integral
 :::
 
-::: {custom-style="TtuloTema"}
+::: {custom-style="TítuloTema"}
 El papel de la CCI en el proceso de marketing
 :::
 
@@ -100,7 +100,7 @@ Examinar los factores que influyen del entorno en el comportamiento del consumid
 []{#_Toc459888456 .anchor}2.2. La comunicación en el programa de planificación de marketing
 :::
 
-Actualmente, cualquier organización que quiera intercambiar con éxito sus productos o servicios en el mercado debería tener una estrategia de plan de marketing para guiar la asignación de sus recursos. Un plan estratégico de marketing, por lo general, evoluciona a partir de la estrategia corporativa general de una organización y sirve como guía para programas y políticas de marketing específicos. Por ejemplo, Abercrombie & Fitch decidió reposicionar la marca como parte del esfuerzo corporativo global para atraer un público más joven (Belch y Belch, 2024).
+Actualmente, cualquier organización que quiera intercambiar con éxito sus productos o servicios en el mercado debería tener una estrategia de marketing para guiar la asignación de sus recursos. Un plan estratégico de marketing, por lo general, evoluciona a partir de la estrategia corporativa general de una organización y sirve como guía para programas y políticas de marketing específicos. Por ejemplo, Abercrombie & Fitch decidió reposicionar la marca como parte del esfuerzo corporativo global para atraer un público más joven (Belch y Belch, 2024).
 
 La estrategia de marketing se basa en una **evaluación detallada de las condiciones de comercialización** actuales a las que se enfrenta la organización, sus líneas de productos o sus marcas individuales. A partir de este análisis de la situación, las organizaciones identifican las diferentes oportunidades que los mercados ofrecen, la competencia y los diversos segmentos de mercado que la empresa desea alcanzar.
 
@@ -160,7 +160,7 @@ Después de evaluar las oportunidades que se presentan en el mercado, entre los 
 
 Cuando se desarrolla un programa de CCI, es necesario **realizar un análisis de la situación al inicio del proceso del plan de comunicación**. Los objetivos específicos, tanto de marketing como de comunicación, son derivados del análisis de la situación y se desarrollan las estrategias del mix de la comunicación para alcanzar estos objetivos. Las organizaciones raramente penetran en el mercado entero con un solo producto, marca u oferta de servicios. Normalmente, las organizaciones persiguen una serie de estrategias diferentes **dividiendo el mercado en segmentos y dirigiéndose a uno de estos segmentos con esfuerzos concretos de marketing y comunicación**. Esto significa que se pueden establecer diferentes objetivos, pueden utilizarse presupuestos diferentes y las estrategias del mix de la comunicación pueden variar, dependiendo del enfoque de mercado utilizado.
 
-Debido a que pocos productos pueden satisfacer las necesidades de todos los consumidores, las empresas a menudo desarrollan diferentes estrategias de marketing para satisfacer las diferentes necesidades de los consumidores. El proceso por el cual las organizaciones hacen esto se define como **mercado objetivo** e involucra **cuatro pasos básicos:** identificar mercados con necesidades insatisfechas, segmentar el mercado, enfocarse a segmentos específicos y posicionar el producto o servicio a través de estrategias de marketing (Belch et al., 2019).
+Debido a que pocos productos pueden satisfacer las necesidades de todos los consumidores, las empresas a menudo desarrollan diferentes estrategias de marketing para satisfacer las diferentes necesidades de los consumidores. El proceso por el cual las organizaciones hacen esto se define como **mercado objetivo** e involucra **cuatro pasos básicos:** identificar mercados con necesidades insatisfechas, segmentar el mercado, enfocarse en segmentos específicos y posicionar el producto o servicio a través de estrategias de marketing (Belch et al., 2019).
 
 **Identificar mercados con necesidades insatisfechas**
 
@@ -222,7 +222,7 @@ Trefis Team (2018). Can Tesla Maintain Its Positioning As VW Doubles Down On The
 
 Esta comunicación se produce a través del propio mensaje, que explica los beneficios, así como la estrategia mediática empleada para llegar al grupo objetivo. Muchas organizaciones consideran que el posicionamiento en el mercado es el factor más importante para establecer una marca en el mercado. De este modo, **las organizaciones pueden emplear diversas estrategias de posicionamiento para desarrollar un programa de comunicación**.
 
-Pueden encontrarse más detalles teóricos sobre las estrategias de segmentación y posicionamiento en la asignatura Gestión Comercial y Marketing, dónde se realiza una revisión más exhaustiva de estas estrategias.
+Pueden encontrarse más detalles teóricos sobre las estrategias de segmentación y posicionamiento en la asignatura Gestión Comercial y Marketing, donde se realiza una revisión más exhaustiva de estas estrategias.
 
 > **Estrategia de posicionamiento de una marca**
 >
@@ -232,7 +232,7 @@ Pueden encontrarse más detalles teóricos sobre las estrategias de segmentació
 >
 > Estratégica y tácticamente, el posicionamiento representa el mensaje que se desea que el consumidor tenga en su mente, estableciendo cómo la marca de la organización difiere y es superior a las marcas de la competencia. El posicionamiento establece una razón por la que los consumidores deberían comprar su marca.
 >
-> Por ejemplo, grandes marcas tienen asociaciones en los consumidores muy identificadas y conocidas: Volvo (seguridad), Disney (entretenimiento familiar), McDonald's (conveniencia y comida rápida) y Starbucks (café de calidad).
+> Por ejemplo, grandes marcas tienen asociaciones muy identificadas y conocidas en los consumidores: Volvo (seguridad), Disney (entretenimiento familiar), McDonald's (conveniencia y comida rápida) y Starbucks (café de calidad).
 >
 > En términos generales, una buena estrategia de posicionamiento debe cumplir dos requisitos: debe reflejar la ventaja competitiva de una marca (frente a ofertas competitivas en la misma categoría de productos o servicios) y debe motivar a los consumidores a actuar.
 >
@@ -310,7 +310,7 @@ Figura 4. Influencia del entorno en el comportamiento del consumidor. Fuente: ad
 Cultura
 :::
 
-En primer lugar, se destaca el entorno cultural en el que se encuentra el consumidor. **La cultura es un factor muy importante que las organizaciones tienen que considerar al realizar la comunicación de sus productos o servicio.** La cultura ejerce una influencia importante en el comportamiento del consumidor y, sin embargo, en ocasiones, resulta difícil responder a las diferencias culturales presentes en los distintos mercados.
+En primer lugar, se destaca el entorno cultural en el que se encuentra el consumidor. **La cultura es un factor muy importante que las organizaciones tienen que considerar al realizar la comunicación de sus productos o servicios.** La cultura ejerce una influencia importante en el comportamiento del consumidor y, sin embargo, en ocasiones, resulta difícil responder a las diferencias culturales presentes en los distintos mercados.
 
 Las sutilezas de las diversas culturas son a menudo difíciles de entender y apreciar, no obstante, es necesario que las organizaciones **entiendan el contexto cultural en el que se sitúa el consumidor y adapten sus programas de comunicación en consecuencia**. Las diferencias culturales pueden tener como consecuencia que un mensaje publicitario no se descodifique adecuadamente y, por tanto, tenga un efecto negativo en los consumidores. Por ejemplo, algunas compañías multinacionales han tenido que cambiar sus campañas de comunicación al expandirse a otros países por las diferencias culturales existentes, así como realizar una adaptación de sus productos. En este caso, la cultura existente en la India produce un impacto directo en la imagen principal de comunicación de McDonald’s. En este sentido, McDonald’s ha tenido que centrar sus campañas publicitarias en este país en comida vegetariana, cambiando su famoso Big Mac por el menú vegetariano McVeggie.
 
@@ -352,7 +352,7 @@ Elementos determinantes de la situación
 
 La situación específica en la que se encuentra el consumidor al recibir un mensaje publicitario afecta directamente a su aceptación, percepción y respuesta sobre el mismo.
 
-La **situación de la comunicación** es la condición en el que se produce una exposición publicitaria. Esto puede ser muy relevante para el desarrollo de estrategias de comunicación, ya que el impacto en el consumidor variará según la situación particular. Algunos momentos y estados de ánimo tienen como consecuencia que los consumidores sean más receptivos a los mensajes de las organizaciones y/o marcas que otros. Por ejemplo, un consumidor puede prestar más atención a un anuncio que se escucha solo en casa, a un anuncio que escucha en presencia de amigos o en el trabajo. Del mismo modo, un buen estado de humor hace que el mensaje se reciba mejor y que el consumidor sea más proclive al responderlo.
+La **situación de la comunicación** es la condición en la que se produce una exposición publicitaria. Esto puede ser muy relevante para el desarrollo de estrategias de comunicación, ya que el impacto en el consumidor variará según la situación particular. Algunos momentos y estados de ánimo tienen como consecuencia que los consumidores sean más receptivos a los mensajes de las organizaciones y/o marcas que otros. Por ejemplo, un consumidor puede prestar más atención a un anuncio que se escucha solo en casa, que escucha en presencia de amigos o en el trabajo. Del mismo modo, un buen estado de humor hace que el mensaje se reciba mejor y que el consumidor sea más proclive al responderlo.
 
 ::: {custom-style="Cuadro enlace"}
 Te puede interesar…
@@ -424,7 +424,7 @@ How symbols and brands shape our humanity
 Debbie Millman. (diciembre de 2019). *How symbols and brands shape our humanity*. Ted Talks. [[https://www.ted.com/talks/debbie_millman_how_symbols_and_brands_shape_our_humanity/transcript]{.hyperlink custom-style="Hyperlink"}](https://www.ted.com/talks/debbie_millman_how_symbols_and_brands_shape_our_humanity/transcript)
 :::
 
-En este vídeo Debbie Millman, escritora, diseñadora, locutora y encargada de los podcasts *Design Matters* ofrece una visión sobre la relevancia de los símbolos que representan a las marcas para el consumidor. De este modo, Debbie Millman expone la evolución del branding y destaca la adopción de logotipos y marcas comerciales por parte de las empresas para comercializar sus productos. Asimismo, matiza cómo el branding refleja el estado de la humanidad. De este modo, este vídeo ayudará al alumno en su compresión del posicionamiento de una marca y la importancia de la asociación de símbolos y logotipos de las marcas.
+En este vídeo Debbie Millman, escritora, diseñadora, locutora y encargada de los podcasts *Design Matters* ofrece una visión sobre la relevancia de los símbolos que representan a las marcas para el consumidor. De este modo, Debbie Millman expone la evolución del branding y destaca la adopción de logotipos y marcas comerciales por parte de las empresas para comercializar sus productos. Asimismo, matiza cómo el branding refleja el estado de la humanidad. De este modo, este vídeo ayudará al alumno en su comprensión del posicionamiento de una marca y la importancia de la asociación de símbolos y logotipos de las marcas.
 
 ```{=openxml}
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
@@ -499,7 +499,7 @@ La identificación del mercado objetivo agrupa específicamente a los consumidor
 > \_ B. Falso.
 
 ::: {custom-style="Feedback"}
-La afirmación es falsa porque, la identificación del mercado objetivo agrupa a los consumidores en función de sus estilos de vida, necesidades y similares.
+La afirmación es falsa porque la identificación del mercado objetivo agrupa a los consumidores en función de sus estilos de vida, necesidades y similares.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -558,7 +558,7 @@ Elija la secuencia correcta en función de si las afirmaciones presentadas a con
 >
 > 4\. Las organizaciones utilizan las influencias de los grupos de referencia en el desarrollo de estrategias de comunicación con el objetivo de ejercer una mayor influencia en los consumidores.
 >
-> 5\. La situación específica en qué consumidores planean utilizar el producto o la marca, afecta directamente a sus percepciones, preferencias y comportamientos de compra.
+> 5\. La situación específica en que consumidores planean utilizar el producto o la marca, afecta directamente a sus percepciones, preferencias y comportamientos de compra.
 >
 > A. F, V, F, V, F.
 >
@@ -581,5 +581,5 @@ Dentro de los elementos determinantes de la situación, como factores externos q
 > \_ B. Falso.
 
 ::: {custom-style="Feedback"}
-La afirmación es falsa porque, la situación de las comunicaciones es la condición en el que se produce una exposición publicitaria. Esto puede ser muy relevante para el desarrollo de estrategias de comunicación, ya que el impacto en el consumidor variará según la situación particular. 
+La afirmación es falsa porque, la situación de las comunicaciones es la condición en la que se produce una exposición publicitaria. Esto puede ser muy relevante para el desarrollo de estrategias de comunicación, ya que el impacto en el consumidor variará según la situación particular. 
 :::
