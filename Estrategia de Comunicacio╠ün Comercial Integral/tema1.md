@@ -2,7 +2,7 @@
 pandoc-filter: styles.lua
 ---
 
-::: {custom-style="Ntema"}
+::: {custom-style="NTema"}
 Tema 1
 :::
 
@@ -112,7 +112,7 @@ Presentar los diversos elementos del mix de la comunicación y destacar los punt
 []{#_Toc459888456 .anchor}1.2. El papel del marketing
 :::
 
-En los últimos años, **el marketing ha asumido un papel muy destacable dentro de las organizaciones**, tanto en grandes corporaciones multinacionales como en pequeñas organizaciones y negocios locales. El principal motivo es el papel crítico que tiene en la capacidad de la organización para competir en el mercado.
+En los últimos años, **el marketing ha asumido un papel muy destacado dentro de las organizaciones**, tanto en grandes corporaciones multinacionales como en pequeñas organizaciones y negocios locales. El principal motivo es el papel crítico que tiene en la capacidad de la organización para competir en el mercado.
 
 La **American Marketing Association** (AMA) define el marketing como el proceso de planificación y ejecución de la concepción, comunicación y distribución de ideas, bienes y servicios para crear intercambios que satisfagan los objetivos individuales y organizacionales (AMA, 1985). Esta definición de marketing se centra en el **intercambio** como concepto central y en el uso de las actividades básicas de marketing para **crear y mantener relaciones con los consumidores**. Para que el intercambio ocurra, es necesario que una de las partes ofrezca algo de valor para el otro, un deseo y una forma de comunicarse entre sí. En este sentido, **la comunicación desempeña un papel importante** **en el proceso de intercambio** al informar a los consumidores sobre el producto o servicio de una organización y de su capacidad para satisfacer sus necesidades o deseos.
 
