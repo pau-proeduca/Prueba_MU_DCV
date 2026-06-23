@@ -10,7 +10,7 @@ Tema 1
 Los sistemas de información y la estrategia empresarial
 :::
 
-::: {custom-style="TtuloAsignatura"}
+::: {custom-style="TítuloAsignatura"}
 Sistemas de Información para la Toma de Decisiones Comerciales
 :::
 
@@ -22,11 +22,11 @@ Sistemas de Información para la Toma de Decisiones Comerciales
 Tema 1
 :::
 
-::: {custom-style="Título Tema"}
+::: {custom-style="Título del Tema"}
 Los sistemas de información y la estrategia empresarial
 :::
 
-::: {custom-style="Título Asignatura"}
+::: {custom-style="Título de la Asignatura"}
 Sistemas de Información para la Toma de Decisiones Comerciales
 :::
 
@@ -84,7 +84,7 @@ Sistemas de Información para la Toma de Decisiones Comerciales
 
 Los sistemas de información se han integrado en las actividades comerciales diarias de las organizaciones como la contabilidad, las finanzas, la gestión de operaciones, el *marketing,* la gestión de recursos humanos, entre otras funciones. Estos sistemas, incluidos los sistemas de información basados en Internet, están desempeñando roles vitales y en expansión en las organizaciones. La tecnología de la información puede ayudar a todo tipo de empresas a mejorar su eficiencia y eficacia de los procesos, ayudar a los directivos en la toma de decisiones y favorecer la colaboración de grupos de trabajo. De este modo, las tecnologías y los sistemas de información se han convertido en un elemento esencial para fortalecer la capacidad competitiva de las organizaciones y propiciar el éxito empresarial en el dinámico entorno global actual.
 
-En este tema se presenta una visión general de los sistemas de información, incluyendo la conceptualización, recursos y actividades de los sistemas de información. Además, se presenta una clasificación de los principales sistemas. Finalmente, se analiza la evolución de la incorporación de los sistemas de información dentro de las organizaciones y su efecto dentro de las organizaciones.
+En este tema se presenta una visión general de los sistemas de información, incluyendo la conceptualización, recursos y actividades de los sistemas de información. Además, se presenta una clasificación de los principales sistemas. Finalmente, se analiza la evolución de la incorporación de los sistemas de información dentro de las organizaciones y su efecto en las organizaciones.
 
 Los **objetivos de aprendizaje** de este tema son los siguientes:
 
@@ -106,7 +106,7 @@ Valorar los sistemas de información y su impacto sobre la toma de decisiones.
 
 «Un sistema de información (SI) puede ser definido como una combinación organizada de personas, *hardware, software,* datos, redes de comunicación, así como políticas y procedimientos que recopila, almacena, procesa y distribuye información para apoyar la toma de decisiones y control en una organización» (Sousa y Oz, 2015). Los SI pueden ayudar a los responsables y empleados de una organización a analizar problemas, visualizar temas complejos y crear nuevos productos.
 
-Dentro de un SI se incorporan datos, como entradas o *inputs,* y se procesan para obtener información que sale de la organización o *outputs.* Para desarrollar estas funciones, se incluyen una serie de componentes o recursos y actividades interrelacionados. En la Figura 1 se representan los principales componentes o recursos de los SI.
+Dentro de un SI se incorporan datos, como entradas o *inputs,* y se procesan para obtener información que sale de la organización o *outputs.* Para desarrollar estas funciones, se incluyen una serie de componentes o recursos y actividades interrelacionados. En la figura 1 se representan los principales componentes o recursos de los SI.
 
 ![](tema1_media/image1.emf){height="2.12992125984252in" width="4.086614173228346in"}
 
@@ -114,7 +114,7 @@ Dentro de un SI se incorporan datos, como entradas o *inputs,* y se procesan par
 Figura 1. Principales componentes o recursos de un sistema de información. Fuente: adaptado de Laudon y Laudon, 2018.
 :::
 
-A continuación, se definen cada uno de estos recursos (Laudon y Laudon, 2018):
+A continuación, se define cada uno de estos recursos (Laudon y Laudon, 2018):
 
 ::: {custom-style="Viñeta primer nivel"}
 **Personas:** las personas son el elemento esencial para el buen funcionamiento de todos los SI. Estos recursos humanos incluyen a usuarios finales y especialistas en SI. Los **usuarios finales** (también denominados usuarios o clientes) son personas que utilizan un SI o la información distribuida por el sistema. Este recurso puede estar compuesto por clientes, vendedores, personal administrativo o gerentes y se encuentran en todos los niveles de una organización. Los **especialistas en S**I son personas que desarrollan y operan SI, incluyendo a analistas de sistemas, desarrolladores de *software,* operadores de sistemas, personal técnico y administrativo de SI.
@@ -137,7 +137,7 @@ A continuación, se definen cada uno de estos recursos (Laudon y Laudon, 2018):
 :::
 
 ::: {custom-style="Cuadro enlace"}
-Wiesche, M., Jurisch, M. C., Yetton, P. W. y Krcmar, H. (2017). Grounded theory methodology in informations systems research. *MIS Quarterly, 41*(3), 685-701. [[https://misq.umn.edu/skin/frontend/default/misq/pdf/appendices/2017/V41I3Appendices/12382_MA_Wiesche.pdf]{.hyperlink custom-style="Hyperlink"}](https://misq.umn.edu/skin/frontend/default/misq/pdf/appendices/2017/V41I3Appendices/12382_MA_Wiesche.pdf)
+Wiesche, M., Jurisch, M. C., Yetton, P. W. y Krcmar, H. (2017). Grounded theory methodology in information systems research. *MIS Quarterly, 41*(3), 685-701. [[https://misq.umn.edu/skin/frontend/default/misq/pdf/appendices/2017/V41I3Appendices/12382_MA_Wiesche.pdf]{.hyperlink custom-style="Hyperlink"}](https://misq.umn.edu/skin/frontend/default/misq/pdf/appendices/2017/V41I3Appendices/12382_MA_Wiesche.pdf)
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -181,14 +181,14 @@ Los datos describen hechos empíricos, sucesos o eventos dentro de la organizaci
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Fase 5: control del rendimiento del SI.** Un SI requiere de retroalimentación sobre sus actividades. Esta retroalimentación debe ser monitorizada y evaluada para determinar si el SI está cumpliendo con los estándares de rendimiento establecido.
+**Fase 5: control del rendimiento del SI.** Un SI requiere de retroalimentación sobre sus actividades. Esta retroalimentación debe ser monitorizada y evaluada para determinar si el SI está cumpliendo con los estándares de rendimiento establecidos.
 :::
 
 ::: {custom-style="Titulo Apartado 1"}
 []{#_Toc121985690 .anchor}1.3. Tipos de sistemas de información
 :::
 
-Los SI que se implementan en la actualidad en el ámbito empresarial se clasifican dentro de dos categorías: **SI de soporte a las operaciones y SI de soporte a la gestión.** Además, existe un criterio de clasificación mixto donde se incorporan SI que pueden tener un efecto tanto sobre las operaciones y como sobre la gestión de la organización (ver Figura 3). Se considera importante tener en cuenta que las aplicaciones empresariales de los SI son realmente combinaciones integradas de diferentes tipos de sistemas. Además, cada SI puede proporcionar información para diferentes niveles de gestión y funciones dentro de la organización (O’Brien y Marakas, 2011).
+Los SI que se implementan en la actualidad en el ámbito empresarial se clasifican dentro de dos categorías: **SI de soporte a las operaciones y SI de soporte a la gestión.** Además, existe un criterio de clasificación mixto donde se incorporan SI que pueden tener un efecto tanto sobre las operaciones como sobre la gestión de la organización (ver Figura 3). Se considera importante tener en cuenta que las aplicaciones empresariales de los SI son realmente combinaciones integradas de diferentes tipos de sistemas. Además, cada SI puede proporcionar información para diferentes niveles de gestión y funciones dentro de la organización (O’Brien y Marakas, 2011).
 
 ![](tema1_media/image3.png){height="2.4805555555555556in" width="5.667361111111111in"}
 
@@ -248,16 +248,16 @@ En la década de los años 70 se observó que los productos de información obte
 
 En los años 80 aparecieron varias funciones nuevas para los SI. En primer lugar, el rápido desarrollo de procesamiento de los microprocesadores, paquetes de *software* y redes de telecomunicaciones dieron lugar al fenómeno de informática aplicada al **usuario final.** A partir de ese momento, los usuarios finales pudieron utilizar sus propios recursos informáticos para satisfacer sus necesidades en el puesto de trabajo en lugar de esperar el apoyo indirecto de otros departamentos que ofrecían servicios de información. En segundo lugar, se comprobó que la mayoría de responsables de las organizaciones no utilizaban los informes o capacidades analíticas de los SI, de modo que surgió el concepto de **Sistemas de Información Ejecutiva (EIS).**
 
-Estos sistemas fueron creados para ofrecer información de forma sencilla, en el momento deseado y a medida de las necesidades de los responsables de la organización. En tercer lugar, se produjeron grandes avances en el desarrollo y la aplicación de técnicas de **inteligencia artificial** en los SI empresarial. Estos sistemas incluyen aplicaciones de realidad virtual, robótica avanzada, procesamiento del lenguaje natural y una variedad de aplicaciones donde la inteligencia artificial puede sustituir la intervención humana, de modo que se reserve el conocimiento de los empleados hacia tareas más complejas. En este período, los sistemas expertos (ES) y otros sistemas basados en el conocimiento (KMS) empezaron a crear un nuevo papel para los SI. Entre los años 80 y finales de los 90 apareció el concepto estratégico aplicado a los SI, denominado **Sistema de Información Estratégica** **(SIS).** Junto a este concepto, se produjo el surgimiento de los sistemas de colaboración empresarial (ERP). Estos elementos garantizan la flexibilidad en la toma de decisiones estratégicas.
+Estos sistemas fueron creados para ofrecer información de forma sencilla, en el momento deseado y a medida de las necesidades de los responsables de la organización. En tercer lugar, se produjeron grandes avances en el desarrollo y la aplicación de técnicas de **inteligencia artificial** en los SI empresariales. Estos sistemas incluyen aplicaciones de realidad virtual, robótica avanzada, procesamiento del lenguaje natural y una variedad de aplicaciones donde la inteligencia artificial puede sustituir la intervención humana, de modo que se reserve el conocimiento de los empleados hacia tareas más complejas. En este período, los sistemas expertos (ES) y otros sistemas basados en el conocimiento (KMS) empezaron a crear un nuevo papel para los SI. Entre los años 80 y finales de los 90 apareció el concepto estratégico aplicado a los SI, denominado **Sistema de Información Estratégica** **(SIS).** Junto a este concepto, se produjo el surgimiento de los sistemas de colaboración empresarial (ERP). Estos elementos garantizan la flexibilidad en la toma de decisiones estratégicas.
 
-A partir de la década de los 90 apareció el concepto de **Inteligencia Competitiva** (IC) que ha tenido un papel fundamental en los SI. La IC hace referencia a todas las aplicaciones y tecnologías de la organización que están orientadas a la recopilación y análisis de los datos para la toma de decisiones estratégica. Además, el rápido crecimiento de Internet y otras redes interconectadas ha cambiado las capacidades de los SI en las organizaciones. Las empresas basadas en Internet y los sistemas basados en comercio electrónico están incrementando su presencia, empleando los SI como un recurso estratégico dentro de estas organizaciones.
+A partir de la década de los 90 apareció el concepto de **Inteligencia Competitiva** (IC) que ha tenido un papel fundamental en los SI. La IC hace referencia a todas las aplicaciones y tecnologías de la organización que están orientadas a la recopilación y análisis de los datos para la toma de decisiones estratégicas. Además, el rápido crecimiento de Internet y otras redes interconectadas ha cambiado las capacidades de los SI en las organizaciones. Las empresas basadas en Internet y los sistemas basados en comercio electrónico están incrementando su presencia, empleando los SI como un recurso estratégico dentro de estas organizaciones.
 
 ::: {custom-style="Cuadro enlace"}
 **Sabías que…**
 :::
 
 ::: {custom-style="Cuadro enlace"}
-Los perfiles tecnológicos serán los más demandados a nivel mundial, lo que implica una gran cantidad de personal altamente especializado en SI. Más información en: [[http://www3.weforum.org/docs/WEF_Future_of_Jobs.pdf]{.hyperlink custom-style="Hyperlink"}](http://www3.weforum.org/docs/WEF_Future_of_Jobs.pdf)
+Los perfiles tecnológicos serán los más demandados en el nivel mundial, lo que implica una gran cantidad de personal altamente especializado en SI. Más información en: [[http://www3.weforum.org/docs/WEF_Future_of_Jobs.pdf]{.hyperlink custom-style="Hyperlink"}](http://www3.weforum.org/docs/WEF_Future_of_Jobs.pdf)
 :::
 
 En la actualidad, los SI se centran en el desempeño de tres funciones principales dentro de una organización (Laudon y Laudon, 2018):
@@ -285,7 +285,7 @@ Desde una perspectiva organizacional, un SI es un instrumento importante para la
 :::
 
 ::: {custom-style="Ejemplos"}
-La incorporación de estos elementos organizativos junto con el empleo de sistemas y tecnologías de la información adecuadas para el procesamiento y transmisión de los datos, permitirán una adecuada toma de decisiones empresarial que beneficiará a la rentabilidad y competitividad de las organizaciones.
+La incorporación de estos elementos organizativos junto con el empleo de sistemas y tecnologías de la información adecuadas para el procesamiento y transmisión de los datos, permitirán una adecuada toma de decisiones empresariales que beneficiarán a la rentabilidad y competitividad de las organizaciones.
 :::
 
 ::: {custom-style="Ejemplos"}
@@ -300,7 +300,7 @@ Puedes consultar en la sección **A fondo** para ampliar tus conocimientos sobre
 Usos estratégicos de los sistemas de información
 :::
 
-Las organizaciones pueden implementar ciertas estrategias en las organizaciones, como la maximización de las ventas o la disminución de los costes, a través de un uso innovador de los sistemas de información (SI). Una organización puede conseguir una ventaja estratégica a partir del uso de una estrategia para maximizar sus fortalezas, ofreciendo como resultado una ventaja competitiva. Además, muchos de estos sistemas implican el uso de Tecnologías de la Información (TI), basadas en Internet, para desarrollar productos, servicios y capacidades diferenciadoras que le otorguen a la organización ventajas competitivas. En la Figura 5, se presentan algunas de las aplicaciones estratégicas de los SI en las organizaciones (Laudon y Laudon, 2018; O’Brien y Marakas, 2011).
+Las organizaciones pueden implementar ciertas estrategias en las organizaciones, como la maximización de las ventas o la disminución de los costes, a través del uso innovador de los sistemas de información (SI). Una organización puede conseguir una ventaja estratégica a partir del uso de una estrategia para maximizar sus fortalezas, ofreciendo como resultado una ventaja competitiva. Además, muchos de estos sistemas implican el uso de Tecnologías de la Información (TI), basadas en Internet, para desarrollar productos, servicios y capacidades diferenciadoras que le otorguen a la organización ventajas competitivas. En la Figura 5, se presentan algunas de las aplicaciones estratégicas de los SI en las organizaciones (Laudon y Laudon, 2018; O’Brien y Marakas, 2011).
 
 ![](tema1_media/image5.emf){height="3.7755905511811023in" width="3.795275590551181in"}
 
@@ -310,7 +310,7 @@ Figura 5. Usos estratégicos de los SI. Fuente: adaptado de Laudon y Laudon, 201
 
 En ocasiones, las empresas se organizan como un conjunto de **unidades estratégicas de negocio** (UEN) y los retornos hacia la empresa están directamente ligados al rendimiento de estas unidades. Los SI pueden mejorar el rendimiento global de las UEN mediante la **promoción de sinergias y competencias básicas.** Por ejemplo, la adquisición de la entidad financiera EVO Banco y Avantcard permitió a la entidad bancaria española Bankinter ampliar su negocio de préstamos hipotecarios e incrementar el número de nuevos clientes que podrían estar interesados en sus tarjetas de crédito y productos financieros. En este caso, los SI aprovechan las sinergias de las organizaciones fusionadas y les facilitan la consolidación de las operaciones, reducen los costes de las ventas detallista y aumentan la venta cruzada de productos financieros.
 
-Otra forma de utilizar los SI para obtener ventajas competitivas es a través de la mejora de las competencias básicas de una organización. Una **competencia básica** es una actividad para la cual una empresa es líder mundial. Por ejemplo, podría implicar que una organización tenga el mejor servicio de entrega de paquetes. En otro ejemplo, Procter & Gamble, líder mundial en productos de consumo, utiliza una intranet denominada InnovationNet que ayuda a los empleados que trabajan en proyectos o problemas similares a compartir ideas y experiencia.
+Otra forma de utilizar los SI para obtener ventajas competitivas es a través de la mejora de las competencias básicas de una organización. Una **competencia básica** es una actividad para la cual una empresa es líder mundial. Por ejemplo, podría implicar que una organización tenga el mejor servicio de entrega de paquetes. En otro ejemplo, Procter & Gamble, líder mundial en productos de consumo, utiliza una intranet denominada Innovation Net que ayuda a los empleados que trabajan en proyectos o problemas similares a compartir ideas y experiencia.
 
 ::: {custom-style="Cuadro enlace"}
 **Sabías que…**
@@ -384,7 +384,7 @@ Ciencia de datos: ¿la profesión más *sexy* del siglo XXI?
 TEDx Talks. (17 de enero de 2020 ). *Ciencia de Datos: ¿La Profesión Más Sexy del Siglo 21? \| Fredi Vivas \| TEDxComodoroRivadavia* \[Vídeo\]. YouTube. [[https://youtu.be/AaoM5XhdnG0]{.hyperlink custom-style="Hyperlink"}](https://youtu.be/AaoM5XhdnG0)
 :::
 
-La ciencia de datos es la clave para que las organizaciones tomen mejores decisiones basándose en el análisis de la información. Cada tres años se duplica la cantidad de datos que generamos. Para 2025, la ciencia de datos será el centro de todas las megatendencias y la profesión más buscada. Fredi Vivas es ingeniero en sistemas de información, especializado en *big data* y profesor en disciplinas industriales. Es un líder innovador con más de quince años como experto en tecnología para empresas multinacionales, universidades e instituciones públicas. Fue seleccionado para representar Argentina en el Global Solutions Program de Singularity University, la universidad más innovadora del mundo, en Silicon Valley (Google + NASA).
+La ciencia de datos es la clave para que las organizaciones tomen mejores decisiones basándose en el análisis de la información. Cada tres años se duplica la cantidad de datos que generamos. Para 2025, la ciencia de datos será el centro de todas las megatendencias y la profesión más buscada. Freddy Vivas es ingeniero en sistemas de información, especializado en *big data* y profesor en disciplinas industriales. Es un líder innovador con más de quince años como experto en tecnología para empresas multinacionales, universidades e instituciones públicas. Fue seleccionado para representar Argentina en el Global Solutions Program de Singularity University, la universidad más innovadora del mundo, en Silicon Valley (Google + NASA).
 
 ```{=openxml}
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
@@ -455,7 +455,7 @@ Los productos de información incluyen principalmente mensajes, informes, formul
 > D. Sistemas de control de procesos de negocio.
 
 ::: {custom-style="Feedback"}
-Los sistemas de apoyo a la toma de decisiones se encuentran dentro de los sistemas a soporte a la gestión y no en la tipología de sistemas de soporte a las operaciones.
+Los sistemas de apoyo a la toma de decisiones se encuentran dentro de los sistemas de soporte a la gestión y no en la tipología de sistemas de soporte a las operaciones.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -487,7 +487,7 @@ Dentro de la inteligencia artificial, un sistema informático que emula la capac
 > D. Un sistema de gestión del conocimiento.
 
 ::: {custom-style="Feedback"}
-En inteligencia artificial, un sistema experto es un sistema informático que emula la capacidad de toma de decisiones de un experto humano ante problemas complejos. El resto de las respuestas no se corresponden con el objeto de la pregunta.
+En inteligencia artificial, un sistema experto es un sistema informático que emula la capacidad de toma de decisiones de un experto humano ante problemas complejos.. El resto de las respuestas no se corresponden con el objeto de la pregunta.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -503,7 +503,7 @@ El concepto de Sistemas de Información de Gestión (MIS) surgió en la etapa de
 > D. *E-business* e inteligencia competitiva.
 
 ::: {custom-style="Feedback"}
-En la década de los años 60, se incorporó una función adicional a los SI basada en el desarrollo de aplicaciones empresariales que proporcionaban a los usuarios finales informes de gestión predefinidos útiles para la toma de decisiones a partir del procesamiento de los datos (denominados Sistemas de Información de Gestión).
+En la década de los años 60, se incorporó una función adicional a los SI basada en el desarrollo de aplicaciones empresariales que proporcionaban a los usuarios finales, informes de gestión predefinidos útiles para la toma de decisiones a partir del procesamiento de los datos (denominados Sistemas de Información de Gestión).
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -535,7 +535,7 @@ La inteligencia artificial apareció en los años 80 dentro de la etapa caracter
 > D. Ayuda a desarrollar los procesos y operaciones de la organización.
 
 ::: {custom-style="Feedback"}
-Los principales roles actuales de los SI en las organizaciones se centran principalmente en tres elementos: soporte a los procesos y operaciones de la organización, apoyo en la toma de decisiones y apoyo en estrategias para obtener ventajas competitivas.
+Los principales roles actuales de los SI en las organizaciones se centra principalmente en tres elementos: soporte a los procesos y operaciones de la organización, apoyo en la toma de decisiones y apoyo en estrategias para obtener ventajas competitivas.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
