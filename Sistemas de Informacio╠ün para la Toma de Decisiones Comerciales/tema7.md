@@ -108,7 +108,7 @@ Identificar los sistemas de trabajo para la gestión del conocimiento.
 []{#_Toc122525719 .anchor}7.2. Fuentes de información
 :::
 
-Las organizaciones adquieren el conocimiento de varias maneras, dependiendo del tipo de información que buscan. Los primeros sistemas de gestión del conocimiento en las organizaciones buscaron construir el conocimiento a partir de **documentos, informes, presentaciones y buenas prácticas.** Estos esfuerzos se han ampliado para incluir documentos **no estructurados,** como el correo electrónico. En otros casos, las organizaciones adquieren conocimiento mediante el desarrollo de **redes de expertos *online*** para que los empleados puedan ponerse en contacto con el experto que tenga los conocimientos que necesitan para tomar una determinada decisión.
+Las organizaciones adquieren conocimiento de varias maneras, dependiendo del tipo de información que buscan. Los primeros sistemas de gestión del conocimiento en las organizaciones buscaron construir el conocimiento a partir de **documentos, informes, presentaciones y buenas prácticas.** Estos esfuerzos se han ampliado para incluir documentos **no estructurados,** como el correo electrónico. En otros casos, las organizaciones adquieren conocimiento mediante el desarrollo de **redes de expertos *online*** para que los empleados puedan ponerse en contacto con el experto que tenga los conocimientos que necesitan para tomar una determinada decisión.
 
 Una práctica habitual dentro de las organizaciones es la creación de nuevos conocimientos a partir de **patrones** en los datos corporativos o utilizando **estaciones de trabajo de conocimiento.** Un sistema de conocimiento coherente y organizado también requiere datos sistemáticos de los sistemas de procesamiento de transacciones de la organización que rastrean ventas, pagos, inventario, clientes y otros datos vitales, así como datos de fuentes externas tales como noticias, informes del sector, opiniones legales, investigación científica y estadísticas gubernamentales.
 
@@ -172,7 +172,7 @@ Un problema clave en el control del conocimiento es la creación de un esquema d
 
 Algunos de los conocimientos que las organizaciones necesitan no se encuentran en forma de documento digital, sino que residen en la memoria de los expertos de la empresa. Los sistemas actuales de gestión de contenidos empresariales, junto con los sistemas de colaboración y sociales, tienen capacidades para localizar a los expertos y aprovechar sus conocimientos.
 
-Estos elementos incluyen directorios *online* de expertos corporativos y sus perfiles, con detalles sobre su experiencia laboral, proyectos, publicaciones y títulos educativos, así como repositorios de contenido generado por expertos. Las herramientas de búsqueda especializadas facilitan a los empleados la búsqueda del experto adecuado en una organización. Para los recursos de conocimiento fuera de la empresa, las redes y herramientas sociales permiten a los usuarios marcar páginas web de interés, etiquetar con palabras clave y compartir las etiquetas y los enlaces de las páginas web con otras personas. Estos marcadores suelen ser públicos en sitios como Delicious y Reddit.
+Estos elementos incluyen directorios *online* de expertos corporativos y sus perfiles, con detalles sobre su experiencia laboral, proyectos, publicaciones y títulos educativos, así como repositorios de contenido generado por expertos. Las herramientas de búsqueda especializadas facilitan a los empleados la búsqueda del experto adecuado dentro de una organización. Para los recursos de conocimiento fuera de la empresa, las redes y herramientas sociales permiten a los usuarios marcar páginas web de interés, etiquetar con palabras clave y compartir las etiquetas y los enlaces de las páginas web con otras personas. Estos marcadores suelen ser públicos en sitios como Delicious y Reddit.
 
 **Sistemas de gestión del aprendizaje**
 
@@ -204,7 +204,7 @@ La gestión del conocimiento también incluye un grupo diverso de **técnicas in
 []{#_Toc122525722 .anchor}7.5. Sistemas de trabajo para la gestión del conocimiento
 :::
 
-Las organizaciones cuentan con sistemas especializados para los empleados de la gestión del conocimiento que les ayudan a crear nuevo conocimiento y garantizan que este se integre adecuadamente en la empresa. Estos trabajadores incluyen investigadores, diseñadores, arquitectos de sistemas, científicos e ingenieros que principalmente crean conocimiento e información para la organización. Por ejemplo, los trabajadores del conocimiento crean nuevos productos o encuentran formas de mejorar los existentes. Estos empleados desempeñan tres funciones principales para la organización:
+Las organizaciones cuentan con sistemas especializados para los empleados de la gestión del conocimiento que les ayudan a crear nuevo conocimiento y garantizan que este se integre adecuadamente en la empresa. Estos trabajadores incluyen investigadores, diseñadores, arquitectos de sistemas, científicos e ingenieros que principalmente crea conocimiento e información para la organización. Por ejemplo, los trabajadores del conocimiento crean nuevos productos o encuentran formas de mejorar los existentes. Estos empleados desempeñan tres funciones principales para la organización:
 
 ::: {custom-style="Viñeta primer nivel"}
 **Mantener actualizada a la organización** en el conocimiento a medida que se desarrolla en el mundo externo (en tecnología, ciencia, pensamiento social y artes).
@@ -298,7 +298,7 @@ El conocimiento explícito se define como:
 >
 > C. El conocimiento que reside en los empleados y que no ha sido documentado.
 >
-> D. Las respuestas A y C con correctas.
+> D. Las respuestas A y C son correctas.
 
 ::: {custom-style="Feedback"}
 El conocimiento explícito está compuesto por los datos, documentos y elementos escritos o almacenados en los ordenadores. El resto de respuestas no son correctas.
@@ -397,7 +397,7 @@ La taxonomía se describe como la creación de un esquema de clasificación apro
 > \_ D. Sistema experto.
 
 ::: {custom-style="Feedback"}
-Todos los elementos enunciados forman parte de los sistemas de gestión del conocimiento de toda la organización con excepción de sistema experto, que forma parte de técnicas inteligentes.
+Todos los elementos enunciados forman parte de los sistemas de gestión del conocimiento de toda la organización con excepción del sistema experto, que forma parte de técnicas inteligentes.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
