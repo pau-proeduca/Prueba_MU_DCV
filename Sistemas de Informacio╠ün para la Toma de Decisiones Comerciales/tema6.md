@@ -82,7 +82,7 @@ Sistemas de Información para la Toma de Decisiones Comerciales
 []{#_Toc122515952 .anchor}6.1. Introducción y objetivos
 :::
 
-Las series temporales más utilizadas en *marketing* son las series históricas de ventas, aunque también es habitual el análisis temporal de otro tipo de variables, como los precios, el *stock* en almacén o datos procedentes de estudios de mercado continuos (notoriedad, imagen de marca, hábitos de consumo, etc.), entre otros. En este tema nos centramos en el análisis de las ventas, con especial énfasis en el estudio de su comportamiento a lo largo del tiempo.
+Las series temporales más utilizadas en *marketing* son las series históricas de ventas, aunque también es habitual el análisis temporal de otro tipo de variables, como los precios, el *stock* en almacén o datos procedentes de estudios de mercado continuos (notoriedad, imagen de marca, hábitos de consumo, etc.), entre otros. En este tema, nos centramos en el análisis de las ventas, con especial énfasis en el estudio de su comportamiento a lo largo del tiempo.
 
 ::: {custom-style="Destacados"}
 Las series temporales más utilizadas son las series históricas de ventas.
