@@ -6,11 +6,11 @@ pandoc-filter: styles.lua
 Tema 9
 :::
 
-::: {custom-style="TtuloTema"}
+::: {custom-style="TítuloTema"}
 Gestión de proyectos e informes
 :::
 
-::: {custom-style="TtuloAsignatura"}
+::: {custom-style="TítuloAsignatura"}
 Sistemas de Información para la Toma de Decisiones Comerciales
 :::
 
@@ -18,15 +18,15 @@ Sistemas de Información para la Toma de Decisiones Comerciales
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
 ```
 
-::: {custom-style="Nº tema"}
+::: {custom-style="Nº Tema"}
 Tema 9
 :::
 
-::: {custom-style="Título Tema"}
+::: {custom-style="Título del Tema"}
 Gestión de proyectos e informes
 :::
 
-::: {custom-style="Título Asignatura"}
+::: {custom-style="Título de la Asignatura"}
 Sistemas de Información para la Toma de Decisiones Comerciales
 :::
 
@@ -119,7 +119,7 @@ El **tiempo** es la cantidad de tiempo requerido para completar el proyecto. La 
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-El **coste** se basa en el tiempo necesario para completar un proyecto multiplicado por el coste de los recursos humanos necesarios para completarlo. Los costes del proyecto de sistemas de información también incluyen el coste del *hardware,* *software* y espacio de trabajo. Los responsables del proyecto desarrollan un presupuesto para el proyecto y monitoriza los gastos.
+El **coste** se basa en el tiempo necesario para completar un proyecto multiplicado por el coste de los recursos humanos necesarios para completarlo. Los costes del proyecto de sistemas de información también incluyen el coste del *hardware,* *software* y espacio de trabajo. Los responsables del proyecto desarrollan un presupuesto para el proyecto y monitorizan los gastos.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -130,9 +130,9 @@ La **calidad** es un indicador de cómo el resultado final de un proyecto satisf
 El **riesgo** se refiere a problemas potenciales que amenazarían el éxito de un proyecto. Estos posibles problemas pueden impedir que un proyecto alcance sus objetivos aumentando el tiempo y el coste, disminuyendo la calidad de los resultados del proyecto o impidiendo que el proyecto se complete. El apartado Principales factores de riesgo en la gestión de proyectos describe los factores de riesgo más importantes para los sistemas de información.
 :::
 
-Para identificar los proyectos de sistemas de información que proporcionarán el mayor valor comercial, las organizaciones necesitan **desarrollar un plan de sistemas de información que apoye su plan general de negocios** y en el que se incorporen sistemas estratégicos en la planificación. El plan contiene los objetivos, la justificación, los sistemas y la situación actual, los nuevos desarrollos que considerar, la estrategia de utilización, el plan de implementación y el presupuesto. En la Figura 1 se identifican las cinco fases principales en el proceso de gestión de proyectos: iniciación, planificación, ejecución, control y cierre.
+Para identificar los proyectos de sistemas de información que proporcionarán el mayor valor comercial, las organizaciones necesitan **desarrollar un plan de sistemas de información que apoye su plan general de negocios** y en el que se incorporen sistemas estratégicos en la planificación. El plan contiene los objetivos, la justificación, los sistemas y la situación actual, los nuevos desarrollos que considerarás, la estrategia de utilización, el plan de implementación y el presupuesto. En la Figura 1 se identifican las cinco fases principales en el proceso de gestión de proyectos: iniciación, planificación, ejecución, control y cierre.
 
-El proyecto mejor planificado, ejecutado y controlado puede considerarse un fracaso si se ejecuta mal. De este modo, se debe prestar especial atención en la implementación de sistemas.
+El proyecto mejor planificado, ejecutado y controlado podría considerarse un fracaso si se ejecuta mal. De este modo, se debe prestar especial atención a la implementación de sistemas.
 
 ![](tema9_media/image1.png){width="3.940944881889764in" height="3.6850393700787403in"}
 
@@ -141,7 +141,7 @@ Figura 1. Fases de gestión de un proyecto. Fuente: adaptado de Laudon y Laudon,
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Iniciación y definición.** La primera fase del proceso de gestión de proyectos sirve de base para las siguientes. El objetivo más importante que alcanzar durante esta fase es la **definición clara del problema** que el proyecto debe resolver **o las metas** que el proyecto debe alcanzar. Cualquier ambigüedad en este punto a menudo significa el final incluso para los proyectos mejor ejecutados. También durante esta fase es necesario identificar y asegurar los recursos necesarios para ejecutar el proyecto, explorar los costes y beneficios e identificar cualquier riesgo.
+**Iniciación y definición.** La primera fase del proceso de gestión de proyectos sirve de base para las siguientes. El objetivo más importante que alcanzar durante esta fase es la **definición clara del problema** que el proyecto debe resolver **o las metas** que el proyecto debe alcanzar. Cualquier ambigüedad en este punto a menudo significa el final, incluso para los proyectos mejor ejecutados. También durante esta fase es necesario identificar y asegurar los recursos necesarios para ejecutar el proyecto, explorar los costes y beneficios e identificar cualquier riesgo.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -153,7 +153,7 @@ Figura 1. Fases de gestión de un proyecto. Fuente: adaptado de Laudon y Laudon,
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Control.** Se considera importante prestar atención a las actividades de control para asegurar que se cumplan los objetivos y plazos del proyecto. Una de las herramientas más importantes para el control de proyectos es el informe. Se generan **tres tipos de informes para ayudar con el control del proyecto.** El **informe de desviación** contiene información relacionada con la diferencia entre el progreso real y el previsto del proyecto. El segundo y tercer tipo de informes son más útiles para determinar la causa de los retrasos y las correcciones apropiadas. El **informe de estado** es un informe abierto que detalla el proceso que condujo al estado actual del proyecto. Al analizar este informe, el responsable de proyecto puede determinar con precisión dónde comenzó el retraso y puede crear un plan para corregirlo. Aquí es donde el **informe de asignación de recursos** es útil. Este informe identifica los diversos recursos (personas y equipos, entre otros elementos) que se están aplicando a las actividades específicas del proyecto, así como los recursos que actualmente no se utilizan o están disponibles.
+**Control.** Se considera importante prestar atención a las actividades de control para asegurar que se cumplan los objetivos y los plazos del proyecto. Una de las herramientas más importantes para el control de proyectos es el informe. Se generan **tres tipos de informes para ayudar con el control del proyecto.** El **informe de desviación** contiene información relacionada con la diferencia entre el progreso real y el previsto del proyecto. El segundo y tercer tipo de informes son más útiles para determinar la causa de los retrasos y las correcciones apropiadas. El **informe de estado** es un informe abierto que detalla el proceso que condujo al estado actual del proyecto. Al analizar este informe, el responsable de proyecto puede determinar con precisión dónde comenzó el retraso y puede crear un plan para corregirlo. Aquí es donde el **informe de asignación de recursos** es útil. Este informe identifica los diversos recursos (personas y equipos, entre otros elementos) que se están aplicando a las actividades específicas del proyecto, así como los recursos que actualmente no se utilizan o están disponibles.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -168,9 +168,9 @@ La introducción o alteración de un sistema de información tiene un gran impac
 
 Para gestionar el cambio organizacional que rodea la introducción de un nuevo SI de manera efectiva, se debe examinar el **proceso de implementación.** La implementación se refiere a todas las actividades de la organización que trabajan hacia la adopción y gestión de una innovación, como la incorporación de un nuevo SI. En el proceso de implementación, el analista de sistemas desarrolla soluciones técnicas y redefine las configuraciones, interacciones, actividades laborales y relaciones de poder de varios grupos organizacionales.
 
-El **analista** es el catalizador de todo el proceso de cambio y es responsable de asegurar que todas las partes involucradas acepten los cambios creados por un nuevo sistema. El responsable del cambio se comunica con los usuarios, actúa como mediador entre grupos de interés que compiten entre sí y asegura de que el ajuste organizativo a estos cambios sea completo.
+El **analista** es el catalizador de todo el proceso de cambio y es responsable de asegurar que todas las partes involucradas acepten los cambios creados por un nuevo sistema. El responsable del cambio se comunica con los usuarios, actúa como mediador entre grupos de interés que compiten entre sí y asegura que el ajuste organizativo a estos cambios sea completo.
 
-Debido a que el propósito de un nuevo sistema es mejorar el desempeño de la organización, los proyectos de sistemas de información deben abordar explícitamente las formas en que la organización cambiará cuando se instale el nuevo sistema, incluyendo la instalación de intranet, extranet y aplicaciones web. Además, deben de planificarse los cambios de procedimiento, las transformaciones en las funciones del puesto de trabajo, la estructura organizativa, las relaciones de poder y el entorno de trabajo. En la Figura 2 se presentan las principales fases llevadas en la implementación de un SI dentro de una organización.
+Debido a que el propósito de un nuevo sistema es mejorar el desempeño de la organización, los proyectos de sistemas de información deben abordar explícitamente las formas en que la organización cambiará cuando se instale el nuevo sistema, incluyendo la instalación de intranet, extranet y aplicaciones web. Además, deben planificarse los cambios de procedimiento, las transformaciones en las funciones del puesto de trabajo, la estructura organizativa, las relaciones de poder y el entorno de trabajo. En la Figura 2 se presentan las principales fases llevadas en la implementación de un SI dentro de una organización.
 
 ![](tema9_media/image2.png){width="3.9402777777777778in" height="2.3069444444444445in"}
 
@@ -182,7 +182,7 @@ Figura 2. Proceso de implementación. Fuente: adaptado de O’Brien y Marakas, 2
 []{#_Toc122598450 .anchor}9.3. Evaluación de *hardware, software* y servicios
 :::
 
-Una actividad importante durante la fase de implementación del sistema de gestión de proyectos es la adquisición del *hardware, software* y servicios de TI necesarios para implementar el nuevo sistema. Las grandes organizaciones pueden exigir a los proveedores que presenten **ofertas y propuestas basadas en las especificaciones del sistema** desarrolladas durante la fase de diseño del desarrollo de los sistemas. De este modo, se establecen las características físicas y de rendimiento mínimas seleccionables para todos los requisitos de *hardware* y *software.* La mayoría de las organizaciones formalizan estos requisitos en un documento denominado **solicitud de propuesta** (RFP en sus siglas en inglés: *request for proposal*) o **solicitud de cotización** (RFQ en sus siglas en inglés: *request for quotation*). Seguidamente, «las empresas envían la solicitud de oferta o petición de oferta a los proveedores apropiados que la utilizan como base para preparar un acuerdo de compra propuesto» (Laudon y Laudon, 2018).
+Una actividad importante durante la fase de implementación del sistema de gestión de proyectos es la adquisición del *hardware, software* y servicios de TI necesarios para implementar el nuevo sistema. Las grandes organizaciones pueden exigir a los proveedores que presenten **ofertas y propuestas basadas en las especificaciones del sistema** desarrolladas durante la fase de diseño del desarrollo de los sistemas. De este modo, se establecen las características físicas y de rendimiento mínimas seleccionadas para todos los requisitos de *hardware* y *software.* La mayoría de las organizaciones formalizan estos requisitos en un documento denominado **solicitud de propuesta** (RFP en sus siglas en inglés: *request for proposal*) o **solicitud de cotización** (RFQ en sus siglas en inglés: *request for quotation*). Seguidamente, «las empresas envían la solicitud de oferta o petición de oferta a los proveedores apropiados que la utilizan como base para preparar un acuerdo de compra propuesto» (Laudon y Laudon, 2018).
 
 Las organizaciones pueden utilizar un **sistema de puntuación** cuando hay varias propuestas que compiten entre sí para una adquisición de *hardware* o *software,* asignando a cada uno de los factores una serie de puntos en función de su adecuación a las especificaciones del usuario. Por otro lado, se debe demostrar y evaluar su rendimiento. Pueden utilizarse **servicios de información de *hardware* y *software* independientes** (como Datapro y Auerbach) para obtener información y evaluaciones detalladas de las especificaciones. Con frecuencia, la opinión de otros usuarios es la mejor fuente de información necesaria para evaluar a los fabricantes y proveedores.
 
@@ -234,7 +234,7 @@ En algunas situaciones, **el nuevo sistema puede instalarse en múltiples ubicac
 
 **Conversión gradual**
 
-Una estrategia de conversión gradual o por etapas intenta aprovechar las mejores características de los enfoques directos y paralelos, a la vez que minimiza los riesgos involucrados. Este enfoque permite que el nuevo sistema se ponga *online* como una **serie de componentes funcionales** que están **ordenados lógicamente para minimizar las interrupciones** para los usuarios finales y el flujo del negocio. La conversión por fases es análoga a la publicación de múltiples versiones de una aplicación por parte de un desarrollador de *software.* Cada versión del *software* debe corregir cualquier error conocido y debe permitir una compatibilidad total con los datos introducidos o procesados en la versión anterior. Este enfoque por etapas es el que consume mayor tiempo.
+Una estrategia de conversión gradual o por etapas intenta aprovechar las mejores características de los enfoques directos y paralelos, a la vez que minimiza los riesgos involucrados. Este enfoque permite que el nuevo sistema se ponga *online* como una **serie de componentes funcionales** que están **ordenados lógicamente para minimizar las interrupciones** para los usuarios finales y el flujo del negocio. La conversión por fases es análoga a la publicación de múltiples versiones de una aplicación por parte de un desarrollador de *software.* Cada versión del *software* debe corregir cualquier error conocido y debe permitir una compatibilidad total con los datos introducidos o procesados en la versión anterior. Este enfoque por etapas es el que consume más tiempo.
 
 La actividad más costosa se produce una vez finalizada la implementación del sistema: la **fase de mantenimiento posterior a la implementación.** Los objetivos prioritarios asociados con el mantenimiento de los sistemas son corregir errores o fallos en el sistema, proporcionar cambios para mejorar el rendimiento o adaptar el sistema a los cambios en el entorno operativo o empresarial. La actividad de mantenimiento también incluye un proceso de revisión posterior a la implementación para asegurar que los sistemas recientemente implementados cumplan con los objetivos empresariales establecidos para ellos.
 
