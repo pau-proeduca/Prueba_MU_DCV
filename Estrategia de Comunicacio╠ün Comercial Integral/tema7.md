@@ -6,11 +6,11 @@ pandoc-filter: styles.lua
 Tema 7
 :::
 
-::: {custom-style="TtuloTema"}
+::: {custom-style="TítuloTema"}
 Venta personal
 :::
 
-::: {custom-style="TtuloAsignatura"}
+::: {custom-style="TítuloAsignatura"}
 Estrategia de Comunicación Comercial Integral
 :::
 
@@ -22,11 +22,11 @@ Estrategia de Comunicación Comercial Integral
 Tema 7
 :::
 
-::: {custom-style="Título Tema"}
+::: {custom-style="Título del Tema"}
 Venta personal
 :::
 
-::: {custom-style="Título Asignatura"}
+::: {custom-style="Título de la Asignatura"}
 Estrategia de Comunicación Comercial Integral
 :::
 
@@ -78,11 +78,11 @@ Estrategia de Comunicación Comercial Integral
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
 ```
 
-::: {custom-style="Secciones Nivel"}
+::: {custom-style="Secciones de Nivel"}
 []{#_Toc122521238 .anchor}Ideas clave
 :::
 
-::: {custom-style="Titulo Apartado 1"}
+::: {custom-style="Título del Apartado 1"}
 []{#_Toc633678 .anchor}7.1. Introducción y objetivos
 :::
 
@@ -139,7 +139,7 @@ Te puede interesar…
 :::
 
 ::: {custom-style="Cuadro enlace"}
-Rieman, M. (2018). Keeping sales personal in insurance and avoiding commoditization \[entrada en línea\]. Recuperado de [<https://www.forbes.com/sites/forbesbusinessdevelopmentcouncil/2018/07/11/keeping-sales-personal-in-insurance-and-avoiding-commoditization/#407882b27376>]{.hyperlink custom-style="Hyperlink"}
+Reiman, M. (2018). Keeping sales personal in insurance and avoiding commoditization \[entrada en línea\]. Recuperado de [<https://www.forbes.com/sites/forbesbusinessdevelopmentcouncil/2018/07/11/keeping-sales-personal-in-insurance-and-avoiding-commoditization/#407882b27376>]{.hyperlink custom-style="Hyperlink"}
 :::
 
 ::: {custom-style="Cuadro enlace"}
@@ -181,7 +181,7 @@ Ofrecer un **buen servicio posventa al consumidor.** En la perspectiva relaciona
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Atención personalizada** para cada consumidor. Es conveniente que el vendedor analice los problemas de diferentes consumidores e intente ofrecer una solución personalizada para cada uno en la medida posible.
+**Atención personalizada** para cada consumidor. Es conveniente que el vendedor analice los problemas de diferentes consumidores e intente ofrecer una solución personalizada para cada uno en la medida de lo posible.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -245,7 +245,7 @@ El desarrollo de las tecnologías de la información y comunicación ha proporci
 :::
 
 ::: {custom-style="Ejemplos"}
-El incremento de dispositivos móviles y uso de las redes sociales está cambiado el proceso de venta. Cada vez son más los consumidores que buscan información y ayuda a través de los recursos sociales y *online* antes de comprar un producto o servicio. Así, los consumidores tienen mayor control sobre el proceso de compra que repercute en las actuaciones de las organizaciones.
+El incremento de dispositivos móviles y uso de las redes sociales está cambiando el proceso de venta. Cada vez son más los consumidores que buscan información y ayuda a través de los recursos sociales y *online* antes de comprar un producto o servicio. Así, los consumidores tienen mayor control sobre el proceso de compra que repercute en las actuaciones de las organizaciones.
 :::
 
 ::: {custom-style="Ejemplos"}
@@ -273,14 +273,14 @@ Sabías que…
 :::
 
 ::: {custom-style="Cuadro enlace"}
-Solo el 7 % de la información que se recibe son palabras. El resto es comunicación no verbal que se divide en un 38 % en voz y un 55 % que proviene de mensajes emitidos mediante el lenguaje corporal (expresiones faciales, gestos y posturas, entre otros).
+Solo el 7 % de la información que se recibe es palabras. El resto es comunicación no verbal que se divide en un 38 % en voz y un 55 % que proviene de mensajes emitidos mediante el lenguaje corporal (expresiones faciales, gestos y posturas, entre otros).
 :::
 
 ::: {custom-style="Titulo Apartado 1"}
 []{#_Toc633681 .anchor}7.4. Determinantes del rendimiento del personal de ventas
 :::
 
-Para determinar el rendimiento del personal de ventas, existen una serie de elementos que permiten identificar el desempeño de los vendedores en el proceso de venta como, por ejemplo, la adaptabilidad de vendedor o el nivel de habilidad. En la Figura 2, se exponen los principales factores que definen el rendimiento del personal de ventas y que se explican a continuación más detalladamente.
+Para determinar el rendimiento del personal de ventas, existen una serie de elementos que permiten identificar el desempeño de los vendedores en el proceso de venta como, por ejemplo, la adaptabilidad del vendedor o el nivel de habilidad. En la Figura 2, se exponen los principales factores que definen el rendimiento del personal de ventas y que se explican a continuación más detalladamente.
 
 ::: {custom-style="Título Apartado 2"}
 Actitud
@@ -478,7 +478,7 @@ LinkedIn Sales Connect: The science of social selling
 LinkedIn Sales Solutions (6 de noviembre de 2015). LinkedIn Sales Connect: The science of social selling \[Vídeo\]. YouTube [[https://www.youtube.com/@LISalesSolutions/playlists]{.hyperlink custom-style="Hyperlink"}](https://www.youtube.com/@LISalesSolutions/playlists)
 :::
 
-Dada la importancia de los medios sociales virtuales en la venta personal, en este recurso, varios profesionales exponen ejemplos reales de cómo las organizaciones están adoptando los medios sociales en sus estrategias de venta. El objetivo este vídeo es aprender cómo las organizaciones están cuantificando y probando el impacto de la venta social en sus resultados.
+Dada la importancia de los medios sociales virtuales en la venta personal, en este recurso, varios profesionales exponen ejemplos reales de cómo las organizaciones están adoptando los medios sociales en sus estrategias de venta. El objetivo de este vídeo es aprender cómo las organizaciones están cuantificando y probando el impacto de la venta social en sus resultados.
 
 ```{=openxml}
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
@@ -568,7 +568,7 @@ La opción A hace referencia a información obtenida dentro de la organización,
 En la etapa de cierre de una negociación de venta, ¿cuál de las siguientes acciones no es recomendable que realice el vendedor?
 :::
 
-> A. Reconocer los indicios no verbales como gestos o expresiones fáciles de que existe posibilidad de cierre de la venta.
+> A. Reconocer los indicios no verbales como gestos o expresiones faciales de que existe posibilidad de cierre de la venta.
 >
 > B. Detallar ciertas características de la compra como las condiciones de pago.
 >
@@ -605,7 +605,7 @@ De acuerdo con Andrews y Shimp (2017), ¿cuál de los siguientes factores no se 
 > D. La adaptabilidad del vendedor.
 
 ::: {custom-style="Feedback"}
-La experiencia del vendedor puede influir en la mejora sus habilidades como vendedor o para adaptarse a las situaciones de compra. Sin embargo, de acuerdo con Andrews y Shimp (2017), no se considera un determinante directo de rendimiento del vendedor.
+La experiencia del vendedor puede influir en la mejora sus habilidades como vendedor o para adaptarse a las situaciones de compra. Sin embargo, de acuerdo con Andrews y Shimp (2017), no se considera un determinante directo del rendimiento del vendedor.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
