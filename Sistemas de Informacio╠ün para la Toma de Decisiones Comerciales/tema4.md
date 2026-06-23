@@ -6,11 +6,11 @@ pandoc-filter: styles.lua
 Tema 4
 :::
 
-::: {custom-style="TtuloTema"}
+::: {custom-style="TítuloTema"}
 Estrategias comerciales digitales basadas en el dato
 :::
 
-::: {custom-style="TtuloAsignatura"}
+::: {custom-style="TítuloAsignatura"}
 Sistemas de Información para la Toma de Decisiones Comerciales
 :::
 
@@ -22,11 +22,11 @@ Sistemas de Información para la Toma de Decisiones Comerciales
 Tema 4
 :::
 
-::: {custom-style="Título Tema"}
+::: {custom-style="Título del Tema"}
 Estrategias comerciales digitales basadas en el dato
 :::
 
-::: {custom-style="Título Asignatura"}
+::: {custom-style="Título de la Asignatura"}
 Sistemas de Información para la Toma de Decisiones Comerciales
 :::
 
@@ -82,7 +82,7 @@ Sistemas de Información para la Toma de Decisiones Comerciales
 []{#_Toc122344679 .anchor}Ideas clave
 :::
 
-::: {custom-style="Titulo Apartado 1"}
+::: {custom-style="Título Apartado 1"}
 []{#_Toc122344680 .anchor}4.1. Introducción y objetivos
 :::
 
@@ -108,7 +108,7 @@ Comprender qué es una estrategia de *remarketing.*
 Comprender cómo la automatización del *marketing* nos ayuda a organizar estas estrategias.
 :::
 
-::: {custom-style="Titulo Apartado 1"}
+::: {custom-style="Título Apartado 1"}
 []{#_Toc122344681 .anchor}4.2. Estrategia comportamental: estrategias de *prospecting* y *retargeting*
 :::
 
@@ -177,7 +177,7 @@ Las estrategias de ***prospecting,*** dentro de la publicidad comportamental, se
 Para poder desarrollar una estrategia de este tipo, es necesario cruzar **dos fuentes de información** distintas:
 
 ::: {custom-style="Viñeta primer nivel"}
-La **información sobre el tráfico web:** viene dado por el medio o soporte y nos da información concreta sobre el tipo de visitante que suele recibir, sus frecuencias de usos y hábitos. En este sentido, sería un concepto similar al de audiencia televisiva o de cualquier otro medio.
+La **información sobre el tráfico web:** viene dada por el medio o soporte y nos da información concreta sobre el tipo de visitante que suele recibir, sus frecuencias de uso y hábitos. En este sentido, sería un concepto similar al de audiencia televisiva o de cualquier otro medio.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -468,7 +468,7 @@ No visita ninguna página de producto.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-Se descarga un documento, para lo que da una serie de datos personales.
+Se descarga un documento, para lo cual da una serie de datos personales.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -530,7 +530,7 @@ Ahora debemos tener en cuenta que tenemos más información, puesto que ya conta
 
 Tendremos que establecer cuáles son los **objetivos** que queremos conseguir **para cada segmento.** Por ejemplo, acceder a una demo de producto, descargar un *e-book* o asistir a un seminario web *(webinar).* Es muy importante **definir la secuencia en la que lanzaremos las comunicaciones,** el número de *e-mails* a lo largo del tiempo, para no dar pasos atrás y **no volverse demasiado insistentes.**
 
-También es muy importante empezar con las mediciones de contenidos que logran dar pasos adelante, medios por los que acceden y por los que dan los siguientes pasos, en definitiva, las analíticas de todos los pasos.
+También es muy importante empezar con las mediciones de los contenidos que logran dar pasos adelante, los medios por los que acceden y por los que dan los siguientes pasos; en definitiva, las analíticas de todos los pasos.
 
 El *lead nurturing* es la herramienta que **mueve los *leads* de un cuadrante a otro** y tiene **muchos beneficios** como, por ejemplo:
 
@@ -564,9 +564,9 @@ Cyberclick. (s. f.). Lead nurturing: ¿qué es y cómo aplicarlo? *Cyberclick.* 
 
 HubSpot. (2022). [[https://www.hubspot.es/]{.hyperlink custom-style="Hyperlink"}](https://www.hubspot.es/)
 
-Newstyle digital. (15 de julio de 2019). What is retargeting & why your business should be using it. *Newstyle digital.* [[https://newstyledigital.com/what-is-retargeting-why-your-business-should-be-using-it/]{.hyperlink custom-style="Hyperlink"}](https://newstyledigital.com/what-is-retargeting-why-your-business-should-be-using-it/)
+Newstyle Digital. (15 de julio de 2019). What is retargeting & why your business should be using it. *Newstyle digital.* [[https://newstyledigital.com/what-is-retargeting-why-your-business-should-be-using-it/]{.hyperlink custom-style="Hyperlink"}](https://newstyledigital.com/what-is-retargeting-why-your-business-should-be-using-it/)
 
-Sincro Marketing Online. (s. f.). Leads cualificados MQL qué son y cómo convertirlos en SQL. *Sincro.* [[https://www.sincro-online.es/leads-cualificados-mql-que-son-y-como-convertirlos-en-sql/]{.hyperlink custom-style="Hyperlink"}](https://www.sincro-online.es/leads-cualificados-mql-que-son-y-como-convertirlos-en-sql/)
+Sincro Marketing Online. (s. f.). Leads cualificados MQL: qué son y cómo convertirlos en SQL. *Sincro.* [[https://www.sincro-online.es/leads-cualificados-mql-que-son-y-como-convertirlos-en-sql/]{.hyperlink custom-style="Hyperlink"}](https://www.sincro-online.es/leads-cualificados-mql-que-son-y-como-convertirlos-en-sql/)
 
 Zalando. (s. f.). [[https://www.zalando.es/]{.hyperlink custom-style="Hyperlink"}](https://www.zalando.es/)
 
@@ -696,7 +696,7 @@ El *retargeting* hace referencia a:
 
 > \_ A. Llegar a aquellos usuarios que previamente han interactuado con una determinada marca o producto.
 >
-> B. El número de personas que están expuestos a tu contenido de manera regular.
+> B. El número de personas que están expuestas a tu contenido de manera regular.
 >
 > C. Las veces que tu contenido es compartido por otros en una página web.
 >
