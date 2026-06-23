@@ -193,7 +193,7 @@ Avista, (2023). PR and Marketing: the differences and overlap
 Las relaciones públicas presentan unas **características** específicas que añaden valor al programa de comunicación comercial integral (CCI) de la organización (véase la Figura 1). Entre ellas se encuentran las siguientes (Belch y Belch, 2024):
 
 ::: {custom-style="Viñeta primer nivel"}
-Las relaciones públicas ayudan a **crear emoción de manera previa a la publicidad en los medios de comunicación.** En el lanzamiento de un nuevo producto, por ejemplo, es una buena oportunidad la realización de acciones de relaciones públicas previas a la campaña publicitara para crear expectación en el consumidor, aumentando la efectividad de los anuncios posteriores. Así, un ejemplo podría ser las campañas de relaciones públicas realizadas por Apple antes del lanzamiento de sus nuevos productos o las campañas relativas a la Super Bowl.
+Las relaciones públicas ayudan a **crear emoción de manera previa a la publicidad en los medios de comunicación.** En el lanzamiento de un nuevo producto, por ejemplo, es una buena oportunidad la realización de acciones de relaciones públicas previas a la campaña publicitaria para crear expectación en el consumidor, aumentando la efectividad de los anuncios posteriores. Así, un ejemplo podría ser las campañas de relaciones públicas realizadas por Apple antes del lanzamiento de sus nuevos productos o las campañas relativas a la Super Bowl.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -205,7 +205,7 @@ Las actividades de relaciones públicas realizadas por una organización pueden 
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Proporcionar un servicio de valor añadido al consumidor**. Muchas organizaciones, mediante Internet, proporcionan un valor añadido al consumidor creando contenido adicional al producto principal. Por ejemplo, Gallo, en su página web ofrece recetas sobre cómo preparar diferentes platos con pasta.
+**Proporcionar un servicio de valor añadido al consumidor**. Muchas organizaciones, mediante Internet, proporcionan un valor añadido al consumidor creando contenido adicional al producto principal. Por ejemplo, Gallo, en en su página web ofrece recetas sobre cómo preparar diferentes platos con pasta.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -669,7 +669,7 @@ Atendiendo a la veracidad de las afirmaciones relacionadas con las acciones de r
 :::
 
 ::: {custom-style="List Paragraph"}
-3\. Las grandes organizaciones realizan importantes acciones mecenazgo mediante sus fundaciones contribuyendo positivamente a su imagen.
+3\. Las grandes organizaciones realizan importantes acciones de mecenazgo mediante sus fundaciones contribuyendo positivamente a su imagen.
 :::
 
 ::: {custom-style="List Paragraph"}
