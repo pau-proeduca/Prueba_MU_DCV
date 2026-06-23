@@ -6,11 +6,11 @@ pandoc-filter: styles.lua
 Tema 3
 :::
 
-::: {custom-style="TtuloTema"}
+::: {custom-style="TítuloTema"}
 El proceso de comunicación
 :::
 
-::: {custom-style="TtuloAsignatura"}
+::: {custom-style="TítuloAsignatura"}
 Estrategia de Comunicación Comercial Integral
 :::
 
@@ -82,7 +82,7 @@ Estrategia de Comunicación Comercial Integral
 []{#_Toc126569628 .anchor}Ideas clave
 :::
 
-::: {custom-style="Titulo Apartado 1"}
+::: {custom-style="Título Apartado 1"}
 []{#_Toc84334053 .anchor}3.1. Introducción y objetivos
 :::
 
@@ -112,7 +112,7 @@ Definir los objetivos principales de la comunicación y los elementos que forman
 []{#_Toc84334054 .anchor}3.2. El modelo básico de comunicación
 :::
 
-**La comunicación es definida** como la transmisión de información, el intercambio de ideas o el proceso de establecer una unidad de pensamiento entre un emisor y un receptor. Estas definiciones sugieren que para que la comunicación suceda, **es necesario que exista un pensamiento común entre dos partes y la información se trasmita de una persona a otra**.
+**La comunicación es definida** como la transmisión de información, el intercambio de ideas o el proceso de establecer una unidad de pensamiento entre un emisor y un receptor. Estas definiciones sugieren que para que la comunicación suceda, **es necesario que exista un pensamiento común entre dos partes y la información se transmita de una persona a otra**.
 
 El proceso de comunicación a menudo puede resultar muy complejo. El éxito del proceso de comunicación **depende de factores tales como la naturaleza del mensaje, la interpretación de la audiencia y el entorno en el que es recibido**. La percepción que tiene el receptor de la fuente y del medio usado para transmitir el mensaje también puede afectar a la capacidad de comunicación, al igual que muchos otros factores. Las palabras, imágenes, sonidos y colores pueden tener diferentes significados para diferentes audiencias y variadas percepciones e interpretaciones de las personas. Es necesario que las organizaciones comprendan el significado de las palabras y los símbolos y cómo influyen en la interpretación que hacen los consumidores de los productos y los mensajes.
 
@@ -169,11 +169,11 @@ En este sentido, **el objetivo del emisor es codificar el mensaje para que sea e
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Atractivo de la fuente**. Una característica de la fuente que las organizaciones utilizan con frecuencia es el atractivo, que comprende la similitud, la familiaridad y la simpatía. La similitud es una supuesta semejanza entre la fuente y el receptor del mensaje, mientras que la familiaridad se refiere al conocimiento de la fuente a través de la exposición. La simpatía o encanto es un afecto por la fuente como resultado de la apariencia física, el comportamiento u otros rasgos personales. Incluso cuando las fuentes no son famosos y conocidos, los consumidores a menudo admiran su apariencia física, talento o personalidad.
+**Atractivo de la fuente**. Una característica de la fuente que las organizaciones utilizan con frecuencia es el atractivo, que comprende la similitud, la familiaridad y la simpatía. La similitud es una supuesta semejanza entre la fuente y el receptor del mensaje, mientras que la familiaridad se refiere al conocimiento de la fuente a través de la exposición. La simpatía o encanto es un afecto por la fuente como resultado de la apariencia física, el comportamiento u otros rasgos personales. Incluso cuando las fuentes no son famosas y conocidas, los consumidores a menudo admiran su apariencia física, talento o personalidad.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Poder de la fuente**. Una fuente tiene poder cuando realmente puede administrar recompensas y penalizaciones al receptor. Como resultado de este poder, la fuente puede inducir a otra u otras personas a responder a la solicitud o posición que está defendiendo.
+**Poder de la fuente**. Una fuente tiene poder cuando realmente puede administrar recompensas y penalizaciones al receptor.. Como resultado de este poder, la fuente puede inducir a otra u otras personas a responder a la solicitud o posición que está defendiendo.
 :::
 
 ![](tema3_media/image2.jpeg){width="5.075in" height="2.9583333333333335in"}
@@ -193,7 +193,7 @@ Sabías que…
 :::
 
 ::: {custom-style="Cuadro enlace"}
-Dove tiene una comunicación muy definida en sus mensajes publicitarios, apostando desde 2004 por «la belleza real» en sus campañas de comunicación. A través de su mensaje directo, sencillo y sincero, ha conseguido un posicionamiento claro. Además, Dove apuesta por eliminar los retoques digitales de sus contenidos para mostrar a las mujeres tal como son.
+Dove tiene una comunicación muy definida en sus mensajes publicitarios, apostando desde 2004 por «la belleza real» en sus campañas de comunicación. A través de su mensaje directo, sencillo y sincero, ha logrado un posicionamiento claro. Además, Dove apuesta por eliminar los retoques digitales de sus contenidos para mostrar a las mujeres tal como son.
 :::
 
 Las organizaciones tienen que tomar decisiones sobre el **contenido** de los mensajes que envían a los consumidores, así como sobre la **estructura** y el **diseño** de los mismos. El contenido se refiere a la información y significado contenido en el mensaje, mientras que la estructura y el diseño se refieren a la forma en que el mensaje se construye con el fin de entregar la información o el significado deseado.
@@ -212,9 +212,9 @@ Los canales de comunicación impersonales son aquellos que llevan un mensaje sin
 
 **Canales de comunicación personales**
 
-Los canales de comunicación personales tienen un carácter directo, requieren un contacto interpersonal (cara a cara) con los individuos o grupos objetivos. En este sentido, los vendedores sirven como canales personales de comunicación cuando entregan su mensaje a un comprador o a un cliente potencial. Igualmente, los canales sociales de comunicación tales como amigos, vecinos, compañeros de trabajo o familiares también son considerados canales personales. A menudo, representa la **comunicación boca-oreja** (WOM por sus siglas en inglés, *word-of-mouth*) una importante fuente de información para los consumidores (véase más en la sección «A fondo»).
+Los canales de comunicación personales tienen un carácter directo, requieren un contacto interpersonal (cara a cara) con los individuos o grupos objetivos. En este sentido, los vendedores sirven como canales personales de comunicación cuando entregan su mensaje a un comprador o a un cliente potencial. Igualmente, los canales sociales de comunicación, tales como amigos, vecinos, compañeros de trabajo o familiares, también son considerados canales personales. A menudo, representa la **comunicación boca-oreja** (WOM por sus siglas en inglés, *word-of-mouth*) una importante fuente de información para los consumidores (véase más en la sección «A fondo»).
 
-Muchas organizaciones trabajan duro para generar una discusión positiva de boca-oreja para sus organizaciones o marcas utilizando varias técnicas de *buzz* marketing*.* El ***buzz* marketing** es solo uno de los nombres de lo que antes se conocía como comunicación boca-oreja, mientras términos como marketing viral también son usados para describir el proceso. El uso del marketing boca-oreja no es realmente nuevo, ya que los profesionales de marketing han estado repartiendo muestras de productos y proporcionando productos a personas influyentes y estimulándoles a recomendar la marca a otros.
+Muchas organizaciones trabajan duro para generar una discusión positiva de boca-oreja para sus organizaciones o marcas utilizando varias técnicas de *buzz* marketing*.* El ***buzz* marketing** es solo uno de los nombres de lo que antes se conocía como comunicación boca-oreja, mientras términos como marketing viral también se utilizan para describir el proceso. El uso del marketing boca-oreja no es realmente nuevo, ya que los profesionales de marketing han estado repartiendo muestras de productos y proporcionando productos a personas influyentes y estimulándoles a recomendar la marca a otros.
 
 ::: {custom-style="Cuadro enlace"}
 Te puede interesar…
@@ -339,7 +339,7 @@ La publicidad influenciada por conversaciones de boca-oreja es significativament
 :::
 
 ::: {custom-style="Ejemplos"}
-Desde la perspectiva de CCI, los consumidores hablan favorablemente sobre una organización o marca y hacen referencia a varios elementos de su programa CCI. Sin embargo, con los consumidores siendo bombardeados por tantos mensajes de marketing irrelevantes cada día, es muy difícil conseguir que hablen de ellos. En este sentido, es necesario que las organizaciones desarrollen anuncios creativos y otras formas de comunicación que puedan desencadenar conversaciones para que puedan ser compartidas. También es importante que las organizaciones reconozcan que todos los elementos del CCI funcionan de forma coordinada y correcta para influir en la forma en que los consumidores perciben una marca, así como en el debate de boca-oreja que esta genera. El hecho de que los consumidores parecen ser los más influenciados por sus conversaciones con otras personas muestra que las organizaciones necesitan encontrar formas de influir favorablemente en estas interacciones.
+Desde la perspectiva de CCI, los consumidores hablan favorablemente sobre una organización o marca y hacen referencia a varios elementos de su programa CCI. Sin embargo, ya que los consumidores son bombardeados por tantos mensajes de marketing irrelevantes cada día, es muy difícil conseguir que hablen de ellos. En este sentido, es necesario que las organizaciones desarrollen anuncios creativos y otras formas de comunicación que puedan desencadenar conversaciones para que puedan ser compartidas. También es importante que las organizaciones reconozcan que todos los elementos del CCI funcionan de forma coordinada y correcta para influir en la forma en que los consumidores perciben una marca, así como en el debate de boca-oreja que esta genera. El hecho de que los consumidores parecen ser los más influidos por sus conversaciones con otras personas muestra que las organizaciones necesitan encontrar formas de influir favorablemente en estas interacciones.
 :::
 
 ::: {custom-style="Ejemplos"}
@@ -358,7 +358,7 @@ La **respuesta** en el proceso de comunicación es entendida como el conjunto de
 
 Las organizaciones están muy interesadas en la **retroalimentación o *feedback***, que es la parte de la respuesta del receptor que se le comunica al emisor. El *feedback* puede adoptar diversas formas, cierra el flujo de comunicaciones y permite al emisor supervisar cómo se está descodificando y recibiendo el mensaje que ha enviado. Por ejemplo, en una situación de venta personal, los consumidores pueden plantear preguntas, comentarios, objeciones o indicar sus reacciones a través de **respuestas no verbales,** como gestos. En este caso, el vendedor tiene la ventaja de recibir un *feedback* instantáneo a través de las reacciones del consumidor.
 
-Sin embargo, este no es el caso cuando se utilizan los medios de comunicación masivos. En esta situación, debido a que los anunciantes no están en contacto con los consumidores, es necesario que utilicen otros medios para determinar cómo se han recibido sus mensajes. Así, en este caso, las organizaciones utilizan otras formas de *feedback* como encuestas a consumidores, visitas a establecimientos y número de cupones canjeados, entre otros. Además, las empresas pueden hacer una **investigación** en profundidad dirigida a sus consumidores donde analice el número de receptores y el recuerdo de los anuncios, la comprensión de los mensajes, el cambio de actitud y otras formas de respuesta. Con esta información, **las organizaciones pueden determinar las razones de éxito o fracaso en el proceso de comunicación y realizar ajustes**.
+Sin embargo, este no es el caso cuando se utilizan los medios de comunicación masivos. En esta situación, debido a que los anunciantes no están en contacto con los consumidores, es necesario que utilicen otros medios para determinar cómo se han recibido sus mensajes. Así, en este caso, las organizaciones utilizan otras formas de *feedback* como encuestas a consumidores, visitas a establecimientos y número de cupones canjeados, entre otros. Además, las empresas pueden hacer una **investigación** en profundidad dirigida a sus consumidores donde analicen el número de receptores y el recuerdo de los anuncios, la comprensión de los mensajes, el cambio de actitud y otras formas de respuesta. Con esta información, **las organizaciones pueden determinar las razones de éxito o fracaso en el proceso de comunicación y realizar ajustes**.
 
 Por tanto, una **comunicación exitosa** se consigue cuando la organización selecciona una fuente apropiada, desarrolla un mensaje efectivo y atractivo que se codifica correctamente, seleccionando los canales o medios que mejor lleguen al público objetivo para que el mensaje pueda ser descodificado y entregado de manera efectiva.
 
@@ -366,7 +366,7 @@ Por tanto, una **comunicación exitosa** se consigue cuando la organización sel
 Modelos del proceso de respuesta
 :::
 
-Uno de los aspectos más importante del desarrollo de programas de comunicación efectivos involucra el **entendimiento del proceso de respuesta que el receptor puede experimentar al moverse hacia un comportamiento específico** (como comprar un producto) y cómo los esfuerzos promocionales de la organización influyen en las respuestas del consumidor. En muchos casos, el único objetivo del anunciante puede ser crear conciencia de propia organización o marca, lo que a menudo despierta el interés por el producto. En otras situaciones, el anunciante puede querer transmitir información detallada para cambiar el conocimiento y las actitudes de los consumidores hacia la marca y, en última instancia, cambiar su comportamiento.
+Uno de los aspectos más importantes del desarrollo de programas de comunicación efectivos involucra el **entendimiento del proceso de respuesta que el receptor puede experimentar al moverse hacia un comportamiento específico** (como comprar un producto) y cómo los esfuerzos promocionales de la organización influyen en las respuestas del consumidor. En muchos casos, el único objetivo del anunciante puede ser crear conciencia de la propia organización o marca, lo que a menudo despierta el interés por el producto. En otras situaciones, el anunciante puede querer transmitir información detallada para cambiar el conocimiento y las actitudes de los consumidores hacia la marca y, en última instancia, cambiar su comportamiento.
 
 Se han desarrollado varios modelos para representar las **etapas por las que un consumidor puede experimentar al pasar de un estado de desconocimiento de una compañía, producto o marca a un comportamiento de compra real**. La Figura 4 muestra cuatro de los modelos jerárquicos de respuesta más conocidos. Aunque estos modelos de respuesta pueden parecer similares, fueron desarrollados por diferentes razones.
 
@@ -376,7 +376,7 @@ Figura 4. Modelos del proceso de respuesta. Fuente: adaptado de Belch y Belch (2
 
 Un primer modelo es el **modelo AIDA**. Este modelo fue desarrollado para representar las etapas por las que un consumidor pasa en el **proceso de venta personal**. Este modelo representa las etapas de atención, el interés, el deseo y la acción. Así, en primer lugar, el vendedor primero tiene que obtener la atención del consumidor y luego despertar algún interés en el producto o servicio de la empresa. En este sentido, además del interés, es necesario el deseo de poseer o usar el producto. Finalmente, se establece la etapa de acción en el modelo AIDA que consiste en conseguir que el consumidor se comprometa a realizar la compra y así cerrar la venta. Para el vendedor, esta es la etapa más importante en el proceso de venta, pero también puede ser la más difícil de conseguir.
 
-Otro modelo que se presenta es el **modelo de jerarquía de efectos***.* En este caso se muestra el **proceso por el cual funciona la publicidad** asumiendo el camino del consumidor desde el conocimiento inicial de un producto o servicio hasta la compra real. Una premisa básica de este modelo es que los efectos publicitarios se producen a lo largo de un período de tiempo. **La comunicación publicitaria puede no conducir a una respuesta inmediata de comportamiento** **o compra**. Primero, es necesario que sucedan una serie de efectos con cada paso cumplido antes de que el consumidor pueda pasar a la siguiente etapa en la jerarquía. Este modelo es también el básico para la **metáfora clásica del embudo de compra** que a menudo se utiliza para representar el proceso de decisión por el que pasan los consumidores. El consumidor comienza en la parte superior del embudo con un número de marcas en la mente, reduce metódicamente ese número a medida que se familiariza con ellas, evalúa estas alternativas y elige la marca que desea comprar. El modelo de jerarquía de efectos, así como el embudo de compra, se han convertido en la base para establecer objetivos y medir la efectividad de la publicidad y otras herramientas de CCI en muchas empresas.
+Otro modelo que se presenta es el **modelo de jerarquía de efectos***.* En este caso se muestra el **proceso por el cual funciona la publicidad** asumiendo el camino del consumidor desde el conocimiento inicial de un producto o servicio hasta la compra real. Una premisa básica de este modelo es que los efectos publicitarios se producen a lo largo de un período de tiempo. **La comunicación publicitaria puede no conducir a una respuesta inmediata de comportamiento** **o compra**. Primero, es necesario que suceda una serie de efectos con cada paso cumplido antes de que el consumidor pueda pasar a la siguiente etapa en la jerarquía. Este modelo es también el básico para la **metáfora clásica del embudo de compra** que a menudo se utiliza para representar el proceso de decisión por el que pasan los consumidores. El consumidor comienza en la parte superior del embudo con un número de marcas en la mente, reduce metódicamente ese número a medida que se familiariza con ellas, evalúa estas alternativas y elige la marca que desea comprar. El modelo de jerarquía de efectos, así como el embudo de compra, se han convertido en la base para establecer objetivos y medir la efectividad de la publicidad y otras herramientas de CCI en muchas empresas.
 
 Por otro lado, se expone el **modelo de adopción de la innovación** que evolucionó a partir del trabajo de difusión de las innovaciones. Este modelo representa las etapas por las que pasa un consumidor **al adoptar un nuevo producto o servicio**. Al igual que los otros modelos, dice que los adoptantes potenciales tienen que pasar por una serie de pasos antes de decidir adoptar un nuevo producto. Los pasos previos a la adopción son la toma de conciencia, el interés, la evaluación y el juicio. El reto al que se enfrentan las organizaciones que introducen nuevos productos es crear conciencia e interés entre los consumidores y después conseguir que evalúen un nuevo producto a través de su uso real para que se pueda juzgar su rendimiento.
 
@@ -506,9 +506,9 @@ The importance of Word-Of-Mouth Marketing through social media
 Malone, S. (2020). *The importance of Word-Of-Mouth Marketing through social media*. Forbes. [[https://www.forbes.com/sites/forbesbusinesscouncil/2020/12/07/the-importance-of-word-of-mouth-marketing-through-social-media/?sh=1973d73330a3]{.hyperlink custom-style="Hyperlink"}](https://www.forbes.com/sites/forbesbusinesscouncil/2020/12/07/the-importance-of-word-of-mouth-marketing-through-social-media/?sh=1973d73330a3)
 :::
 
-En este artículo de carácter divulgativo se detalla la importancia y potencial actual del «boca-oreja» a través de los medios sociales. De acuerdo con Kantar Media (2020) el 93% de los consumidores de todo el mundo afirma que confían más en las recomendaciones de amigos y familiares que en cualquier otra forma de publicidad y el 83% de los consumidores está dispuesto a recomendar un producto tras una experiencia positiva, pero solo el 29% lo hace.
+En este artículo de carácter divulgativo se detalla la importancia y el potencial actual del «boca-oreja» a través de los medios sociales. De acuerdo con Kantar Media (2020) el 93% de los consumidores de todo el mundo afirma que confían más en las recomendaciones de amigos y familiares que en cualquier otra forma de publicidad y el 83% de los consumidores está dispuesto a recomendar un producto tras una experiencia positiva, pero solo el 29% lo hace.
 
-Asimismo, con la pandemia ha incrementado el número de usuario en redes sociales en todo el mundo. Por ese motivo, este artículo destaca la necesidad de fomentar la colaboración entre las marcas y los consumidores a través de las redes sociales.
+Asimismo, con la pandemia ha incrementado el número de usuarios en redes sociales en todo el mundo. Por ese motivo, este artículo destaca la necesidad de fomentar la colaboración entre las marcas y los consumidores a través de las redes sociales.
 
 ::: {custom-style="Título A fondo"}
 How word of mouth really works
@@ -613,11 +613,11 @@ Entre los factores principales que afectan al éxito del programa de marketing v
 > \_ D. Todos son factores principales de éxito del marketing viral.
 
 ::: {custom-style="Feedback"}
-En este sentido, se destacan tres factores principales que afectan al éxito de un programa de marketing viral, incluyendo las características del mensaje, las características del emisor o receptor, así como las características de la red social en el que se difunde el mensaje. 
+En este sentido, se destacan tres factores principales que afectan al éxito de un programa de marketing viral, incluyendo las características del mensaje, las características del emisor o receptor, así como las características de la red social en la que se difunde el mensaje. 
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Dentro del proceso de comunicación, la persona de la organización que tiene información para compartir con otras personas o grupos de personas se denomina receptor.
+Dentro del proceso de comunicación, la persona de la organización que tiene información para compartir con otras personas o grupos de personas se denomina emisor.
 :::
 
 > A. Verdadero.
@@ -632,15 +632,15 @@ La afirmación es falsa porque el receptor es la persona con quien el emisor com
 Identifique si las siguientes afirmaciones relacionadas con el ruido en el proceso de comunicación son verdaderas o falsas:
 :::
 
-1\. La falta de tierra común entre emisor y receptor puede resultar en una codificación adecuada del mensaje usado.
+1\. La falta de tierra común entre emisor y receptor puede resultar en una codificación inadecuada del mensaje usado.
 
 2\. Un símbolo o palabra que no son familiares para el receptor pueden repercutir en una descodificación incorrecta del mensaje.
 
-3\. Cuanta más tierra común compartan el emisor y el receptor, más posibilidades de que ocurra ruido.
+3\. Cuanta más tierra común compartan el emisor y el receptor, más posibilidades hay de que ocurra menos ruido.
 
 4\. Los errores o problemas que se producen en la codificación del mensaje son ejemplos de ruido.
 
-5\. El ruido se define como factores extraños que pueden distorsionar o interferir la recepción del mensaje en el proceso de comunicación.
+5\. El ruido se define como factores extraños que pueden distorsionar o interferir en la recepción del mensaje en el proceso de comunicación.
 
 > \_ A. F, V, F, V, V.
 >
