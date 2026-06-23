@@ -6,11 +6,11 @@ pandoc-filter: styles.lua
 Tema 8
 :::
 
-::: {custom-style="TtuloTema"}
+::: {custom-style="TítuloTema"}
 Relaciones públicas
 :::
 
-::: {custom-style="TtuloAsignatura"}
+::: {custom-style="TítuloAsignatura"}
 Estrategia de Comunicación Comercial Integral
 :::
 
@@ -22,11 +22,11 @@ Estrategia de Comunicación Comercial Integral
 Tema 8
 :::
 
-::: {custom-style="Título Tema"}
+::: {custom-style="Título del Tema"}
 Relaciones públicas
 :::
 
-::: {custom-style="Título Asignatura"}
+::: {custom-style="Título de la Asignatura"}
 Estrategia de Comunicación Comercial Integral
 :::
 
@@ -78,7 +78,7 @@ Estrategia de Comunicación Comercial Integral
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
 ```
 
-::: {custom-style="Secciones Nivel"}
+::: {custom-style="Secciones por Nivel"}
 []{#_Toc122523842 .anchor}Ideas clave
 :::
 
@@ -97,7 +97,7 @@ Entender el concepto de relaciones públicas, así como sus diferentes objetivos
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-Diferenciar entre los diferentes grupos al que se dirigen las relaciones públicas.
+Diferenciar entre los diferentes grupos a los que se dirigen las relaciones públicas.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -112,7 +112,7 @@ Establecer las características positivas y negativas de las relaciones pública
 []{#_Toc459888456 .anchor}8.2. Las relaciones públicas: definición y objetivos
 :::
 
-Las relaciones públicas son un conjunto de actividades cuyo objetivo es crear, mantener o rectificar los estímulos que configuran la imagen de una organización, sus productos o servicios, mediante la utilización de programas de comunicación dirigidos a receptores muy diversos que no siempre están relacionados con la empresa o sus productos (Esteban y Lorenzo, 2013). Habitualmente, las relaciones públicas se utilizan para promocionar productos, personas, lugares, ideas, actividades u organizaciones.
+Las relaciones públicas son un conjunto de actividades cuyo objetivo es crear, mantener o rectificar los estímulos que configuran la imagen de una organización, sus productos o servicios mediante la utilización de programas de comunicación dirigidos a receptores muy diversos que no siempre están relacionados con la empresa o sus productos (Esteban y Lorenzo, 2013). Habitualmente, las relaciones públicas se utilizan para promocionar productos, personas, lugares, ideas, actividades u organizaciones.
 
 ::: {custom-style="Cuadro enlace"}
 Te puede interesar…
@@ -193,7 +193,7 @@ Avista, (2023). PR and Marketing: the differences and overlap
 Las relaciones públicas presentan unas **características** específicas que añaden valor al programa de comunicación comercial integral (CCI) de la organización (véase la Figura 1). Entre ellas se encuentran las siguientes (Belch y Belch, 2024):
 
 ::: {custom-style="Viñeta primer nivel"}
-Las relaciones públicas ayudan a **crear emoción de manera previa a la publicidad en los medios de comunicación.** En el lanzamiento de un nuevo producto, por ejemplo, es una buena oportunidad la realización de acciones de relaciones públicas previas a la campaña publicitara para crear expectación en el consumidor, aumentando la efectividad de los anuncios posteriores. Así, un ejemplo podría ser las campañas de relaciones públicas realizadas por Apple antes del lanzamiento de sus nuevos productos o las campañas relativas a la Super Bowl.
+Las relaciones públicas ayudan a **crear emoción de manera previa a la publicidad en los medios de comunicación.** En el lanzamiento de un nuevo producto, por ejemplo, es una buena oportunidad la realización de acciones de relaciones públicas previas a la campaña publicitaria para crear expectación en el consumidor, aumentando la efectividad de los anuncios posteriores. Así, un ejemplo podría ser las campañas de relaciones públicas realizadas por Apple antes del lanzamiento de sus nuevos productos o las campañas relativas a la Super Bowl.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -205,7 +205,7 @@ Las actividades de relaciones públicas realizadas por una organización pueden 
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Proporcionar un servicio de valor añadido al consumidor**. Muchas organizaciones, mediante Internet, proporcionan un valor añadido al consumidor creando contenido adicional al producto principal. Por ejemplo, Gallo, en su página web ofrece recetas sobre cómo preparar diferentes platos con pasta.
+**Proporcionar un servicio de valor añadido al consumidor**. Muchas organizaciones, mediante Internet, proporcionan un valor añadido al consumidor creando contenido adicional al producto principal. Por ejemplo, Gallo, en su página web, ofrece recetas sobre cómo preparar diferentes platos con pasta.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -390,11 +390,11 @@ Entre las principales **ventajas de las relaciones públicas** se incluyen las s
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Evitar el desorden publicitario**. Los mensajes emitidos mediante acciones de relaciones públicas, normalmente, se perciben como noticias. Así, este tipo de comunicación no está sujeto al desorden publicitario como en el caso de otras herramientas como la publicidad realizada en televisión. Por ejemplo, la introducción de un nuevo producto o un gran avance se considera más una noticia que un anuncio, por tanto, es probable que reciba una mayor atención.
+**Evitar el desorden publicitario**. Los mensajes emitidos mediante acciones de relaciones públicas, normalmente, se perciben como noticias. Así, este tipo de comunicación no está sujeto al desorden publicitario como en el caso de otras herramientas como la publicidad realizada en televisión. Por ejemplo, la introducción de un nuevo producto o un gran avance se considera más una noticia que un anuncio, por lo tanto, es probable que reciba una mayor atención.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Atrae a consumidores potenciales**. Las actividades de relaciones públicas que proporcionan información sobre innovaciones tecnológicas, avances médicos y similares, resulta de gran interés para los consumidores que acaban generando un gran número de consultas. Así, como se ha comentado anteriormente, algunos eventos mundiales realizados por las organizaciones tienen un gran impacto en la audiencia.
+**Atrae a consumidores potenciales**. Las actividades de relaciones públicas que proporcionan información sobre innovaciones tecnológicas, avances médicos y similares, resultan de gran interés para los consumidores que acaban generando un gran número de consultas. Así, como se ha comentado anteriormente, algunos eventos mundiales realizados por las organizaciones tienen un gran impacto en la audiencia.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -454,7 +454,7 @@ Disponible en [[https://instituteforpr.org/wp-content/uploads/DonStacks-and-Davi
 Además de determinar la contribución de las relaciones públicas a la consecución de los objetivos de comunicación propuestos, **la evaluación de las relaciones públicas permite a las organizaciones obtener otra información de interés** como (Belch y Belch, 2024):
 
 ::: {custom-style="Viñeta primer nivel"}
-Los resultados o logros conseguidos mediante las acciones de relaciones públicas.
+Los resultados obtenidos o logros conseguidos mediante las acciones de relaciones públicas.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -669,7 +669,7 @@ Atendiendo a la veracidad de las afirmaciones relacionadas con las acciones de r
 :::
 
 ::: {custom-style="List Paragraph"}
-3\. Las grandes organizaciones realizan importantes acciones mecenazgo mediante sus fundaciones contribuyendo positivamente a su imagen.
+3\. Las grandes organizaciones realizan importantes acciones de mecenazgo mediante sus fundaciones, contribuyendo positivamente a su imagen.
 :::
 
 ::: {custom-style="List Paragraph"}
@@ -689,7 +689,7 @@ Atendiendo a la veracidad de las afirmaciones relacionadas con las acciones de r
 > D. F, F, V, F, V.
 
 ::: {custom-style="Feedback"}
-La contribución financiera o material de la organización a un acontecimiento, persona o proyecto con fines sociales, hace referencia a una acción de mecenazgo. El uso de medios sociales virtuales como las redes sociales o blogs puede ayudar a las organizaciones en el lanzamiento de un nuevo producto, solucionar problemas o comunicar eventos o acontecimientos de interés. 
+La contribución financiera o material de la organización a un acontecimiento, persona o proyecto con fines sociales hace referencia a una acción de mecenazgo. El uso de medios sociales virtuales como las redes sociales o blogs puede ayudar a las organizaciones en el lanzamiento de un nuevo producto, solucionar problemas o comunicar eventos o acontecimientos de interés. 
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
