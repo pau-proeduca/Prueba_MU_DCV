@@ -119,7 +119,7 @@ El **tiempo** es la cantidad de tiempo requerido para completar el proyecto. La 
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-El **coste** se basa en el tiempo necesario para completar un proyecto multiplicado por el coste de los recursos humanos necesarios para completarlo. Los costes del proyecto de sistemas de información también incluyen el coste del *hardware,* *software* y espacio de trabajo. Los responsables del proyecto desarrollan un presupuesto para el proyecto y monitoriza los gastos.
+El **coste** se basa en el tiempo necesario para completar un proyecto multiplicado por el coste de los recursos humanos necesarios para completarlo. Los costes del proyecto de sistemas de información también incluyen el coste del *hardware,* *software* y espacio de trabajo. Los responsables del proyecto desarrollan un presupuesto para el proyecto y monitorizan los gastos.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -130,9 +130,9 @@ La **calidad** es un indicador de cómo el resultado final de un proyecto satisf
 El **riesgo** se refiere a problemas potenciales que amenazarían el éxito de un proyecto. Estos posibles problemas pueden impedir que un proyecto alcance sus objetivos aumentando el tiempo y el coste, disminuyendo la calidad de los resultados del proyecto o impidiendo que el proyecto se complete. El apartado Principales factores de riesgo en la gestión de proyectos describe los factores de riesgo más importantes para los sistemas de información.
 :::
 
-Para identificar los proyectos de sistemas de información que proporcionarán el mayor valor comercial, las organizaciones necesitan **desarrollar un plan de sistemas de información que apoye su plan general de negocios** y en el que se incorporen sistemas estratégicos en la planificación. El plan contiene los objetivos, la justificación, los sistemas y la situación actual, los nuevos desarrollos que considerar, la estrategia de utilización, el plan de implementación y el presupuesto. En la Figura 1 se identifican las cinco fases principales en el proceso de gestión de proyectos: iniciación, planificación, ejecución, control y cierre.
+Para identificar los proyectos de sistemas de información que proporcionarán el mayor valor comercial, las organizaciones necesitan **desarrollar un plan de sistemas de información que apoye su plan general de negocios** y en el que se incorporen sistemas estratégicos en la planificación. El plan contiene los objetivos, la justificación, los sistemas y la situación actual, los nuevos desarrollos que se deben considerar, la estrategia de utilización, el plan de implementación y el presupuesto. En la Figura 1 se identifican las cinco fases principales en el proceso de gestión de proyectos: iniciación, planificación, ejecución, control y cierre.
 
-El proyecto mejor planificado, ejecutado y controlado puede considerarse un fracaso si se ejecuta mal. De este modo, se debe prestar especial atención en la implementación de sistemas.
+El proyecto mejor planificado, ejecutado y controlado puede considerarse un fracaso si se ejecuta mal. De este modo, se debe prestar especial atención a la implementación de sistemas.
 
 ![](tema9_media/image1.png){width="3.940944881889764in" height="3.6850393700787403in"}
 
@@ -141,7 +141,7 @@ Figura 1. Fases de gestión de un proyecto. Fuente: adaptado de Laudon y Laudon,
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Iniciación y definición.** La primera fase del proceso de gestión de proyectos sirve de base para las siguientes. El objetivo más importante que alcanzar durante esta fase es la **definición clara del problema** que el proyecto debe resolver **o las metas** que el proyecto debe alcanzar. Cualquier ambigüedad en este punto a menudo significa el final incluso para los proyectos mejor ejecutados. También durante esta fase es necesario identificar y asegurar los recursos necesarios para ejecutar el proyecto, explorar los costes y beneficios e identificar cualquier riesgo.
+**Iniciación y definición.** La primera fase del proceso de gestión de proyectos sirve de base para las siguientes. El objetivo más importante que alcanzar durante esta fase es la **definición clara del problema** que el proyecto debe resolver **o las metas** que el proyecto debe alcanzar. Cualquier ambigüedad en este punto a menudo significa el final incluso para los proyectos mejor ejecutados. También durante esta fase es necesario identificar y asegurar los recursos necesarios para ejecutar el proyecto, explorar los costos y beneficios e identificar cualquier riesgo.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -168,9 +168,9 @@ La introducción o alteración de un sistema de información tiene un gran impac
 
 Para gestionar el cambio organizacional que rodea la introducción de un nuevo SI de manera efectiva, se debe examinar el **proceso de implementación.** La implementación se refiere a todas las actividades de la organización que trabajan hacia la adopción y gestión de una innovación, como la incorporación de un nuevo SI. En el proceso de implementación, el analista de sistemas desarrolla soluciones técnicas y redefine las configuraciones, interacciones, actividades laborales y relaciones de poder de varios grupos organizacionales.
 
-El **analista** es el catalizador de todo el proceso de cambio y es responsable de asegurar que todas las partes involucradas acepten los cambios creados por un nuevo sistema. El responsable del cambio se comunica con los usuarios, actúa como mediador entre grupos de interés que compiten entre sí y asegura de que el ajuste organizativo a estos cambios sea completo.
+El **analista** es el catalizador de todo el proceso de cambio y es responsable de asegurar que todas las partes involucradas acepten los cambios creados por un nuevo sistema. El responsable del cambio se comunica con los usuarios, actúa como mediador entre grupos de interés que compiten entre sí y asegura que el ajuste organizativo a estos cambios sea completo.
 
-Debido a que el propósito de un nuevo sistema es mejorar el desempeño de la organización, los proyectos de sistemas de información deben abordar explícitamente las formas en que la organización cambiará cuando se instale el nuevo sistema, incluyendo la instalación de intranet, extranet y aplicaciones web. Además, deben de planificarse los cambios de procedimiento, las transformaciones en las funciones del puesto de trabajo, la estructura organizativa, las relaciones de poder y el entorno de trabajo. En la Figura 2 se presentan las principales fases llevadas en la implementación de un SI dentro de una organización.
+Debido a que el propósito de un nuevo sistema es mejorar el desempeño de la organización, los proyectos de sistemas de información deben abordar explícitamente las formas en que la organización cambiará cuando se instale el nuevo sistema, incluyendo la instalación de intranet, extranet y aplicaciones web. Además, deben planificarse los cambios de procedimiento, las transformaciones en las funciones del puesto de trabajo, la estructura organizativa, las relaciones de poder y el entorno de trabajo. En la Figura 2 se presentan las principales fases llevadas en la implementación de un SI dentro de una organización.
 
 ![](tema9_media/image2.png){width="3.9402777777777778in" height="2.3069444444444445in"}
 
@@ -210,7 +210,7 @@ Durante la fase de diseño, los analistas crean un diccionario de datos que no s
 
 El desarrollo de una buena **documentación** de usuario es una parte importante del proceso de implementación. Los ejemplos de pantallas de visualización de entrada de datos, formularios e informes son buenos ejemplos de documentación. La documentación sirve como un método de comunicación entre las personas responsables de desarrollar, implementar y mantener un sistema informático. La instalación y operación de un sistema de nuevo diseño o la modificación de una aplicación establecida requiere un registro detallado del diseño de dicho sistema. La documentación es sumamente importante para diagnosticar errores y hacer cambios, especialmente si los usuarios finales o los analistas de sistemas que desarrollaron un sistema ya no están en la organización.
 
-La **formación** es una actividad de implementación vital. El responsable del proyecto de implementación de sistemas de información debe estar seguro de que los usuarios finales están capacitados para operar un nuevo sistema de negocio, ya que de lo contrario su implementación fallará. La formación puede involucrar actividades como el ingreso de datos o aspectos vinculados al uso apropiado de un nuevo sistema. Además, los gerentes y los usuarios finales deben ser formados en la forma en que la nueva tecnología afecta las operaciones comerciales y la gestión de la empresa. Este conocimiento debe ser complementado con programas de formación para cualquier dispositivo de *hardware* nuevo, paquetes de *software* y su uso para actividades laborales específicas.
+La **formación** es una actividad de implementación vital. El responsable del proyecto de implementación de sistemas de información debe estar seguro de que los usuarios finales estén capacitados para operar un nuevo sistema de negocio, ya que de lo contrario su implementación fallará. La formación puede involucrar actividades como el ingreso de datos o aspectos vinculados al uso apropiado de un nuevo sistema. Además, los gerentes y los usuarios finales deben ser formados en la forma en que la nueva tecnología afecta las operaciones comerciales y la gestión de la empresa. Este conocimiento debe ser complementado con programas de formación para cualquier dispositivo de *hardware* nuevo, paquetes de *software* y su uso para actividades laborales específicas.
 
 ::: {custom-style="Título Apartado 2"}
 Estrategias de conversión de un sistema
@@ -234,7 +234,7 @@ En algunas situaciones, **el nuevo sistema puede instalarse en múltiples ubicac
 
 **Conversión gradual**
 
-Una estrategia de conversión gradual o por etapas intenta aprovechar las mejores características de los enfoques directos y paralelos, a la vez que minimiza los riesgos involucrados. Este enfoque permite que el nuevo sistema se ponga *online* como una **serie de componentes funcionales** que están **ordenados lógicamente para minimizar las interrupciones** para los usuarios finales y el flujo del negocio. La conversión por fases es análoga a la publicación de múltiples versiones de una aplicación por parte de un desarrollador de *software.* Cada versión del *software* debe corregir cualquier error conocido y debe permitir una compatibilidad total con los datos introducidos o procesados en la versión anterior. Este enfoque por etapas es el que consume mayor tiempo.
+Una estrategia de conversión gradual o por etapas intenta aprovechar las mejores características de los enfoques directos y paralelos, a la vez que minimiza los riesgos involucrados. Este enfoque permite que el nuevo sistema se ponga *online* como una **serie de componentes funcionales** que están **ordenados lógicamente para minimizar las interrupciones** para los usuarios finales y el flujo del negocio. La conversión por fases es análoga a la publicación de múltiples versiones de una aplicación por parte de un desarrollador de *software.* Cada versión del *software* debe corregir cualquier error conocido y debe permitir una compatibilidad total con los datos introducidos o procesados en la versión anterior. Este enfoque por etapas es el que consume más tiempo.
 
 La actividad más costosa se produce una vez finalizada la implementación del sistema: la **fase de mantenimiento posterior a la implementación.** Los objetivos prioritarios asociados con el mantenimiento de los sistemas son corregir errores o fallos en el sistema, proporcionar cambios para mejorar el rendimiento o adaptar el sistema a los cambios en el entorno operativo o empresarial. La actividad de mantenimiento también incluye un proceso de revisión posterior a la implementación para asegurar que los sistemas recientemente implementados cumplan con los objetivos empresariales establecidos para ellos.
 
@@ -262,7 +262,7 @@ Control de los factores de riesgo
 
 Se han desarrollado varias metodologías de gestión de proyectos, recopilación de requisitos y planificación para categorías específicas de problemas de implementación. También se han diseñado estrategias para asegurar que los usuarios desempeñen un rol apropiado durante todo el período de implementación y para gestionar el proceso de cambio organizacional. No todos los aspectos del proceso de implementación pueden ser fácilmente controlados o planificados. Sin embargo, la anticipación de problemas potenciales de implementación y la aplicación de estrategias correctivas apropiadas pueden aumentar las posibilidades de éxito del sistema.
 
-Un paso importante en la gestión del riesgo del proyecto consiste en identificar **la naturaleza y el nivel de riesgo** al que se enfrenta el proyecto. Los ejecutores pueden controlar cada proyecto con las herramientas y los enfoques de gestión de riesgos adaptados a su nivel de riesgo. Los proyectos con tecnología compleja para que los usuarios la dominen deberían de beneficiarse de las herramientas de integración interna. El éxito de estos proyectos depende de la capacidad de gestión de su complejidad técnica. Así, los responsables del proyecto deberían ser capaces de anticiparse a los problemas y desarrollar relaciones de trabajo fluidas entre un equipo predominantemente técnico.
+Un paso importante en la gestión del riesgo del proyecto consiste en identificar **la naturaleza y el nivel de riesgo** al que se enfrenta el proyecto. Los ejecutores pueden controlar cada proyecto con las herramientas y los enfoques de gestión de riesgos adaptados a su nivel de riesgo. Los proyectos con tecnología compleja para que los usuarios la dominen deberían beneficiarse de las herramientas de integración interna. El éxito de estos proyectos depende de la capacidad de gestión de su complejidad técnica. Así, los responsables del proyecto deberían ser capaces de anticiparse a los problemas y desarrollar relaciones de trabajo fluidas entre un equipo predominantemente técnico.
 
 ::: {custom-style="Titulo Apartado 1"}
 []{#_Toc122598453 .anchor}9.6. Referencias bibliográficas
@@ -300,7 +300,7 @@ Este artículo señala la importancia de utilizar sistemas colaborativos para la
 Lascola, M. (20 de febrero de 2018). Three strategies for implementing a successful technology shift. *Forbes*. [[https://www.forbes.com/sites/forbeshumanresourcescouncil/2018/02/20/three-strategies-for-implementing-a-successful-technology-shift/#7d01975a3e62]{.hyperlink custom-style="Hyperlink"}](https://www.forbes.com/sites/forbeshumanresourcescouncil/2018/02/20/three-strategies-for-implementing-a-successful-technology-shift/#7d01975a3e62)
 :::
 
-Este artículo analiza una serie de enfoques que las organizaciones tienen que considerar cuando introducen una nueva tecnología o realizan una transformación de las tecnologías de la información. El objetivo final de la implementación de una estrategia sostenible es la adopción sin ningún tipo de problema de la nueva tecnología por parte de todos los equipos involucrados.
+Este artículo analiza una serie de enfoques que las organizaciones tienen que considerar cuando introducen una nueva tecnología o realizan una transformación de las tecnologías de la información. El objetivo final de la implementación de una estrategia sostenible es la adopción sin ningún problema de la nueva tecnología por parte de todos los equipos involucrados.
 
 ::: {custom-style="Título A fondo"}
 *Three ways to create a work culture that brings out the best in employees*
@@ -453,7 +453,7 @@ La actividad más costosa se produce una vez finalizada la implementación del s
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Cuanto menor sea el proyecto, el tamaño del personal de ejecución, el tiempo asignado para la ejecución y el número de unidades organizacionales afectadas, mayor será el riesgo que conlleva el proyecto.
+Cuanto menor sea el tamaño del proyecto, el tamaño del personal de ejecución, el tiempo asignado para la ejecución y el número de unidades organizacionales afectadas, mayor será el riesgo que conlleva el proyecto.
 :::
 
 > A. Verdadero.
@@ -461,7 +461,7 @@ Cuanto menor sea el proyecto, el tamaño del personal de ejecución, el tiempo a
 > \_ B. Falso.
 
 ::: {custom-style="Feedback"}
-Cuanto mayor sea el proyecto, el tamaño del personal de ejecución, el tiempo asignado para la ejecución y el número de unidades organizacionales afectadas, mayor será el riesgo que conlleva el proyecto.
+Cuanto mayor sea el tamaño del proyecto, el tamaño del personal de ejecución, el tiempo asignado para la ejecución y el número de unidades organizacionales afectadas, mayor será el riesgo que conlleva el proyecto.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
