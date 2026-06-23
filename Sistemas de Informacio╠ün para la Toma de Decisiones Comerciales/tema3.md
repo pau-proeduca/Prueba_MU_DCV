@@ -10,7 +10,7 @@ Tema 3
 Inteligencia competitiva aplicada a la dirección comercial
 :::
 
-::: {custom-style="TtuloAsignatura"}
+::: {custom-style="TítuloAsignatura"}
 Sistemas de Información para la Toma de Decisiones Comerciales
 :::
 
@@ -22,11 +22,11 @@ Sistemas de Información para la Toma de Decisiones Comerciales
 Tema 3
 :::
 
-::: {custom-style="Título Tema"}
+::: {custom-style="Título del Tema"}
 Inteligencia competitiva aplicada a la dirección comercial
 :::
 
-::: {custom-style="Título Asignatura"}
+::: {custom-style="Título de la Asignatura"}
 Sistemas de Información para la Toma de Decisiones Comerciales
 :::
 
@@ -55,7 +55,7 @@ Sistemas de Información para la Toma de Decisiones Comerciales
 :::
 
 ::: {custom-style="toc 2"}
-[3.4. Almacenamiento y tratamiento de datos: *datawharehouse* y *data lake*](#_Toc122080913)
+[3.4. Almacenamiento y tratamiento de datos: *data warehouse* y *data lake*](#_Toc122080913)
 :::
 
 ::: {custom-style="toc 2"}
@@ -99,7 +99,7 @@ Presentar una visión general de lo que es la inteligencia de negocios y los pri
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-Comprender las características del *big data* y la diferentes formas de tratar y almacenar el dato.
+Comprender las características del *big data* y las diferentes formas de tratar y almacenar el dato.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -127,7 +127,7 @@ El *data mining* es el conjunto de técnicas y tecnología que permite explorar 
 :::
 
 ::: {custom-style="Ejemplos"}
-Un estudio detectó que los viernes había una cantidad inusualmente elevada de clientes que adquirían a la vez pañales y cerveza. Se detectó que se debía a que dicho día solían acudir al supermercado padres jóvenes cuya perspectiva para el fin de semana consistía en quedarse en casa cuidando de su hijo y viendo la televisión con una cerveza en la mano. El supermercado pudo incrementar sus ventas de cerveza colocándolas próximas a los pañales para fomentar las ventas compulsivas.
+Un estudio detectó que los viernes había una cantidad inusualmente elevada de clientes que adquirían a la vez pañales y cerveza. Se detectó que se debía a que dicho día solían acudir al supermercado padres jóvenes cuya perspectiva para el fin de semana consistía en quedarse en casa cuidando a su hijo y viendo la televisión con una cerveza en la mano. El supermercado pudo incrementar sus ventas de cerveza colocándolas próximas a los pañales para fomentar las ventas compulsivas.
 :::
 
 ::: {custom-style="Título Apartado 2"}
@@ -158,7 +158,7 @@ El **conocimiento** es una mezcla de información, experiencia, valores y *know-
 Figura 1. Datos, información y conocimiento. Fuente: adaptado de Ingram et al., 2015.
 :::
 
-En **segundo lugar,** no se debe confundir el concepto de inteligencia de negocio con las bases de datos o el almacenamiento de grandes cantidades de datos de información. Tampoco existe una correspondencia directa entre la inteligencia de negocio y el *software* de recogida y análisis de datos. El ***software* de gestión empresarial** es una herramienta que **nutre el desarrollo** de la inteligencia de negocio. Algunos de los *software* más populares en este ámbito son los dedicados a la planificación de los recursos de la organización (*Enterprise Resource Planning* o ERP), el *software* de gestión de relaciones con los clientes (*Customer Relationship Management* o CRM) o el *software* para la administración de la cadena de suministro (*Supply Relationship Management* o SRM).
+En **segundo lugar,** no se debe confundir el concepto de inteligencia de negocio con las bases de datos o el almacenamiento de grandes cantidades de información. Tampoco existe una correspondencia directa entre la inteligencia de negocio y el *software* de recogida y análisis de datos. El ***software* de gestión empresarial** es una herramienta que **nutre el desarrollo** de la inteligencia de negocio. Algunos de los *software* más populares en este ámbito son los dedicados a la planificación de los recursos de la organización (*Enterprise Resource Planning* o ERP), el *software* de gestión de relaciones con los clientes (*Customer Relationship Management* o CRM) o el *software* para la administración de la cadena de suministro (*Supply Relationship Management* o SRM).
 
 En **tercer lugar,** es posible identificar el propio ***software* para la inteligencia de negocio** (*software* BI) que, aunque basa su funcionamiento en la información que se recoge a través del ***software* de gestión empresarial** (ERP, CRM, SRM), también puede incorporar **datos publicados externamente a la empresa.** Su objetivo es el análisis integrado de toda esta información para ofrecer criterios de decisión; es decir, el *software* BI trata de **estructurar toda la información** de la empresa **y presentarla** en un formato que sea fácil de manejar y de interpretar. Para ello, muchas veces se genera nueva información mediante **algoritmos o predicciones.**
 
@@ -168,30 +168,30 @@ La inteligencia de negocio, por tanto, es el puente para que las empresas puedan
 
 La inteligencia de negocios contribuye a la toma de decisiones y a la mejora de los procesos organizativos a **tres niveles** fundamentales en la organización:
 
-::: {custom-style="Viñeta primer nivel"}
+::: {custom-style="Viñeta de primer nivel"}
 Apoyo a los procesos de negocio a **nivel operativo:** por ejemplo, para registrar las compras de los clientes, tener al día el inventario, la nómina o las compras. Así, la inteligencia de negocio contribuye a la toma de decisiones diarias acerca de las transacciones que se realizan en el funcionamiento ordinario de la actividad de la empresa.
 :::
 
-::: {custom-style="Viñeta primer nivel"}
+::: {custom-style="Viñeta de primer nivel"}
 Apoyo a los procesos de negocio a **nivel táctico:** la inteligencia de negocio aporta **información clave para los mandos medios** que les permite llevar a cabo un análisis más a largo plazo y tomar **decisiones en las políticas funcionales** de la empresa. Por ejemplo, decisiones acerca de qué producto o líneas de productos lanzar o retirar de la cartera o qué tipo de inversión requiere cada una de ellas.
 :::
 
-::: {custom-style="Viñeta primer nivel"}
+::: {custom-style="Viñeta de primer nivel"}
 Apoyo a los procesos de negocio a **nivel estratégico para obtener ventajas competitivas:** a este nivel las decisiones son de mayor impacto en la compañía y la principal usuaria de la inteligencia de negocio es la alta dirección. Por ejemplo, instalar en una cadena de tiendas pantallas digitales para la consulta en tiempo real del *stock* o la compra *online* podría atraer nuevos clientes, creando lealtad entre estos sobre todo si la competencia no ha desarrollado esta iniciativa. Este tipo de decisiones suponen una transformación en los procesos de la empresa a distintos niveles, pueden modificar su posicionamiento y afectar a su estrategia competitiva. En este sentido, la inteligencia de negocio permite ayudar a desarrollar nuevos modelos de negocio, productos y servicios que dan a la empresa una ventaja competitiva sobre sus competidores.
 :::
 
 Algunas de las **ventajas** derivadas de utilizar la inteligencia de negocios son las siguientes:
 
-::: {custom-style="Viñeta primer nivel"}
+::: {custom-style="Viñeta de primer nivel"}
 **Incremento de la eficiencia:** al contar con los datos de manera accesible y ágil, se puede generar información de valor centralizada para aprovecharla en la toma de decisiones.
 :::
 
-::: {custom-style="Viñeta primer nivel"}
+::: {custom-style="Viñeta de primer nivel"}
 **Respuestas rápidas a situaciones de negocio:** para poder tomar decisiones en el momento indicado es importante contar con la información de manera sencilla y no perder tiempo en buscar y consolidar datos. La inteligencia de negocio permite tener las respuestas en minutos de manera clara y concisa por medio de reportes de indicadores y tableros de datos.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Control de las áreas funcionales de la empresa:** en todas las áreas de la empresa se genera información de valor día a día. Tenerla actualizada permite aprovecharla de la mejor manera para conocer tendencias, proyectar datos, analizar escenarios, etc.
+**Control de las áreas funcionales de la empresa:** en todas las áreas de la empresa se genera información de valor día a día. Tenerla actualizada permite aprovecharla de la mejor manera para conocer tendencias, proyectar datos, analizar escenarios, etcétera.
 :::
 
 > En el **comercio electrónico** la inteligencia de negocio permite estudiar con mayor detalle el comportamiento de los clientes con base en sus datos de navegación, historial de los segmentos compras *online* o listas de deseos, e identificar de forma más precisa los distintos segmentos de compradores, lo que es fundamental para realizar una comunicación personalizada y campañas específicas para impactar a cada consumidor según sus preferencias. También permite establecer patrones de compra de los clientes y, mediante modelos predictivos, anticipar la demanda, anticipar oportunidades de negocio y prever el *stock* de un producto en un almacén concreto, para facilitar la entrega del pedido *online.* En compras, permite acceder a datos del mercado, vinculándolos con la información básica necesaria para hallar las relaciones entre coste y beneficio. En producción, proporciona un mecanismo que permite analizar el rendimiento de cualquier tipo de proceso operativo, ya que comprende desde el control de calidad y la administración de inventarios hasta la planificación y el registro histórico de la producción.
@@ -208,17 +208,17 @@ El uso adecuado de las herramientas de la inteligencia de negocios puede **marca
 
 ***Big data,* macrodatos** o **datos masivos** es un concepto que hace referencia a conjuntos de datos tan grandes que las aplicaciones informáticas tradicionales de procesamiento de datos no son suficientes para tratar con ellos, pues no disponen de los procedimientos para encontrar patrones repetitivos dentro de esos datos. Por este motivo, se han desarrollado tecnologías y herramientas especializadas capaces de capturar, almacenar y procesar grandes cantidades de datos en tiempo y coste asumibles para una organización. La inteligencia de negocio no se centra en capturar y almacenar estos datos o en someterlos a un procesamiento básico, sino en los procesos de análisis de dichos datos para convertirlos en conocimiento y tomar las decisiones de negocio oportunas (Casas et al., 2019).
 
-La importancia del *big data* adquiere toda su relevancia si se reflexiona sobre el crecimiento exponencial que ha experimentado la información disponible en el ámbito mundial en los últimos tiempos. Para comprender un poco mejor este fenómeno es preciso tener en cuenta que existen múltiples fuentes en las que se originan los datos. Dichas fuentes, o la **procedencia de los datos,** se puede clasificar en dos grandes categorías:
+La importancia del *big data* adquiere toda su relevancia si se reflexiona sobre el crecimiento exponencial que ha experimentado la información disponible en el ámbito mundial en los últimos tiempos. Para comprender un poco mejor este fenómeno es preciso tener en cuenta que existen múltiples fuentes en las que se originan los datos. Dichas fuentes, o la **procedencia de los datos,** se pueden clasificar en dos grandes categorías:
 
 ::: {custom-style="Viñeta primer nivel"}
-**Las personas.** Toda la actividad humana genera datos: mandar un *e-mail,* escribir un comentario en Facebook, contestar a una encuesta telefónica, hacer clic en un enlace de Internet, dar los datos de contacto de cliente, la reserva de un billete de avión, el patrón de navegación que se sigue en una página web, añadir un artículo a un carrito de compra virtual o cualquier transacción. Todos los movimientos en Internet están sujetos a mediciones que tienen como objeto el análisis de comportamiento. Por añadidura, existen cada vez más aparatos que llevan a cabo mediciones biométricas (como los sensores de temperatura, de huellas dactilares, escáneres de retina, sensores de reconocimiento facial o reconocimiento de voz) y que se suman a todos los demás datos que genera la actividad cotidiana al margen de Internet.
+**Las personas.** Toda la actividad humana genera datos: mandar un *e-mail,* escribir un comentario en Facebook, contestar a una encuesta telefónica, hacer clic en un enlace de Internet, dar los datos de contacto del cliente, la reserva de un billete de avión, el patrón de navegación que se sigue en una página web, añadir un artículo a un carrito de compra virtual o cualquier transacción. Todos los movimientos en Internet están sujetos a mediciones que tienen como objeto el análisis de comportamiento. Por añadidura, existen cada vez más aparatos que llevan a cabo mediciones biométricas (como los sensores de temperatura, de huellas dactilares, escáneres de retina, sensores de reconocimiento facial o reconocimiento de voz) y que se suman a todos los demás datos que genera la actividad cotidiana al margen de Internet.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
 **Las máquinas.** También generan y comparten datos directamente, en lo que se conoce igualmente como lenguaje M2M o *machine to machine.* Así, los termómetros, parquímetros y sistemas de riego automático de las ciudades, los GPS de vehículos y teléfonos móviles, las máquinas expendedoras de bebidas y alimentos en un hospital, los contadores de electricidad de las viviendas o muchísimos tipos de maquinaria industrial, por poner unos pocos ejemplos, se comunican a través de dispositivos con otros aparatos a los que transmiten los datos que van recogiendo.
 :::
 
-Ante la avalancha de datos de distinta naturaleza, es fácil comprender que las organizaciones necesitan una **estrategia de gobierno de los datos** para extraer todo su potencial y que comprende la calidad de los datos, su protección y la gestión del ciclo de vida de la información. Por ello, la gestión del *big data* está íntimamente relacionada con la **gestión de la calidad de los datos.** Para comprender los desafíos de dicha gestión es preciso comprender las **características o propiedades** del *big data.* Estas características suelen denominarse popularmente como las V del *big data.* No hay un consenso sobre cuántas uves han de ser tomadas en consideración, pero se puede afirmar que las 6V del *big data* más extendidas son:
+Ante la avalancha de datos de distinta naturaleza, es fácil comprender que las organizaciones necesitan una **estrategia de gobierno de los datos** para extraer todo su potencial y que comprende la calidad de los datos, su protección y la gestión del ciclo de vida de la información. Por ello, la gestión del *big data* está íntimamente relacionada con la **gestión de la calidad de los datos.** Para comprender los desafíos de dicha gestión es preciso comprender las **características o propiedades** del *big data.* Estas características suelen denominarse popularmente como las V del *big data.* No hay un consenso sobre cuántas uves han de ser tomadas en consideración, pero se puede afirmar que las 6 V del *big data* más extendidas son:
 
 ::: {custom-style="Viñeta primer nivel"}
 **Volumen:** la cantidad de datos generados está también aumentando y para medirlos es necesario usar magnitudes como los *terabytes* o superiores como los *petabytes.* A medida que crecen las bases de datos, también lo han de hacer las aplicaciones y la arquitectura construida para soportar la recogida y almacenamiento de datos cada vez más variados.
@@ -229,11 +229,11 @@ Ante la avalancha de datos de distinta naturaleza, es fácil comprender que las 
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Variedad:** los datos sobre los que trabajan las técnicas de análisis de *big data* son diversos y se encuentran en distintos formatos. Además, continúa en aumento la cuantía de datos no estructurados, lo que requiere nuevos métodos y tecnologías de tratamiento de la información.
+**Variedad:** los datos sobre los que trabajan las técnicas de análisis de *big data* son diversos y se encuentran en distintos formatos. Además, continúa en aumento la cantidad de datos no estructurados, lo que requiere nuevos métodos y tecnologías de tratamiento de la información.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Veracidad:** la fiabilidad de la información recogida es importante para tener unos datos de calidad e, incluso, dependiendo de las aplicaciones que se le vaya a dar a esta, se convierte en fundamental. No es siempre fácil de garantizar, pero sí es un factor que puede influir mucho en conseguir una ventaja competitiva en la explotación del *big data.*
+**Veracidad:** la fiabilidad de la información recogida es importante para tener unos datos de calidad e, incluso, dependiendo de las aplicaciones que se le vayan a dar a esta, se convierte en fundamental. No es siempre fácil de garantizar, pero sí es un factor que puede influir mucho en conseguir una ventaja competitiva en la explotación del *big data.*
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -304,7 +304,7 @@ Se pueden identificar dos formas principales de almacenamiento y tratamiento de 
 **ELT *(Extract-Load-Transform):*** este proceso se diferencia del anterior en que, una vez extraídos los datos de las fuentes correspondientes, en vez de tratarse en función de unos parámetros concretos, se almacenan en bruto *(raw)* y se tratan en tiempo real en función del tipo de solicitudes que el usuario realice en las aplicaciones de visualización de los datos.
 :::
 
-Este tipo de tratamiento es más moderno que el *data wharehouse,* trabaja con datos que no son estructurados y, al trabajar en tiempo real según las peticiones, necesita mucho más poder de computación.
+Este tipo de tratamiento es más moderno que el *data warehouse,* trabaja con datos que no son estructurados y, al trabajar en tiempo real según las peticiones, necesita mucho más poder de computación.
 
 ![](tema3_media/image4.png){width="5.406944444444444in" height="2.9402777777777778in"}
 
@@ -318,7 +318,7 @@ El **enfoque actual del almacenamiento y tratamiento de datos está basado en la
 []{#_Toc122080914 .anchor}3.5. Integración de la inteligencia de negocio con los sistemas ERP, CRM y SRM
 :::
 
-Los **sistemas de información para la gestión empresarial** se dividen en dos tipos: los procesos transaccionales y los procesos estratégicos. Los primeros son aquellos que se encargan de gestionar la información de forma muy detallada. Por ejemplo: la parte contable de una empresa, que almacena y trata la información financiera. Los procesos estratégicos son los que se encargan de gestionar la información de forma más agregada e integrada, con la finalidad de interpretar y decidir a partir de los resultados obtenidos de las diversas operaciones claves de la empresa. Como se ha señalado al comienzo de este tema, los *software* de gestión empresarial ERP, RCM o SRM desarrollan procesos transaccionales que acopian datos de tipo operacional, por lo cual no son capaces de ofrecer análisis, tendencias o visiones del mercado. Son herramientas que ofrecen conocimientos operativos que permiten incrementar la eficiencia y el ahorro de costes, pero sobre los que se debe desarrollar la inteligencia de negocio para obtener conocimiento.
+Los **sistemas de información para la gestión empresarial** se dividen en dos tipos: los procesos transaccionales y los procesos estratégicos. Los primeros son aquellos que se encargan de gestionar la información de forma muy detallada. Por ejemplo: la parte contable de una empresa, que almacena y trata la información financiera. Los procesos estratégicos son los que se encargan de gestionar la información de forma más agregada e integrada, con la finalidad de interpretar y decidir a partir de los resultados obtenidos de las diversas operaciones claves de la empresa. Como se ha señalado al comienzo de este tema, los *software* de gestión empresarial ERP, CRM o SRM desarrollan procesos transaccionales que acopian datos de tipo operacional, por lo cual no son capaces de ofrecer análisis, tendencias o visiones del mercado. Son herramientas que ofrecen conocimientos operativos que permiten incrementar la eficiencia y el ahorro de costes, pero sobre los que se debe desarrollar la inteligencia de negocio para obtener conocimiento.
 
 Las características principales de los principales *software* de gestión empresarial existentes en el mercado (ERP, CRM y SRM) son las siguientes:
 
@@ -346,7 +346,7 @@ La inteligencia de negocio integrada con el SRM contribuye a desarrollar **caden
 CRM como estrategia de negocio
 :::
 
-Aunque el CRM se estudia en profundidad en la asignatura dedicada a este, en este punto es importante repasar la importancia que el CRM tienen dentro de la estrategia de negocio y las implicaciones que tiene el hecho de implantar este sistema en la empresa.
+Aunque el CRM se estudia en profundidad en la asignatura dedicada a este, en este punto es importante repasar la importancia que el CRM tiene dentro de la estrategia de negocio y las implicaciones que tiene el hecho de implantar este sistema en la empresa.
 
 La decisión de implantar o no este tipo de estrategia es un proceso delicado y que puede marcar el futuro de la empresa. Por ello, antes de iniciar su implantación deberemos llevar a cabo un **análisis profundo del propio proyecto,** partiendo de la idea de que no todas las empresas lo necesitan y, dentro de las que sería adecuado implantarlo, no todas lo necesitan con la misma amplitud.
 
@@ -367,7 +367,7 @@ Los **costes** en los que vamos a incurrir, ya sean directos, indirectos o recur
 > Desde el punto de vista organizativo, implantar este tipo de estrategia acarrea cambios de gran calado que no finalizan a corto plazo, sino que, en el caso de grandes empresas multinacionales, se pueden dilatar durante años. Estos cambios son relativos tanto al **factor humano** (selección de nuevos perfiles de empleados o consultoría externa que desarrolle el propio proceso de implantación) como a la **reestructuración** de las distintas áreas (lo que conlleva la redefinición de las funciones y una readecuación de las personas a sus nuevas funciones) o a los **procesos internos** (no solo operativos, sino también relacionados con la formación recibida por los empleados relativa a sus nuevas funciones, nuevas herramientas informáticas, etc.).
 
 ::: {custom-style="Viñeta primer nivel"}
-Los **posibles errores o peligros** que debemos evitar a la hora de llevar a cabo el proceso de implantación. La posibilidad de evitarlos parte de la premisa de su conocimiento desde el inicio, pudiendo así tomar previamente las acciones correctoras necesarias para evitarlos. Es evidente que conocer estos riesgos o errores nos podrá en una situación ideal a la hora de implantar con éxito esta estrategia. Con respecto a los errores que usualmente se cometen en este tipo de proyectos, se pueden clasificar en cuatro grandes dimensiones:
+Los **posibles errores o peligros** que debemos evitar a la hora de llevar a cabo el proceso de implantación. La posibilidad de evitarlos parte de la premisa de su conocimiento desde el inicio, pudiendo así tomar previamente las acciones correctoras necesarias para evitarlos. Es evidente que conocer estos riesgos o errores nos pondrá en una situación ideal a la hora de implantar con éxito esta estrategia. Con respecto a los errores que usualmente se cometen en este tipo de proyectos, se pueden clasificar en cuatro grandes dimensiones:
 :::
 
 ::: {custom-style="Viñeta segundo nivel"}
@@ -379,7 +379,7 @@ Los **posibles errores o peligros** que debemos evitar a la hora de llevar a cab
 :::
 
 ::: {custom-style="Viñeta segundo nivel"}
-**Errores con la tecnología:** en algunas ocasiones se implantan soluciones tecnológicas que no aportan nada a la nueva proposición de valor. En otras ocasiones la componente tecnológica es de la única de la que se nutre la estrategia CRM, haciendo prevalecer así los procesos tecnológicos sobre los procesos de negocio.
+**Errores con la tecnología:** en algunas ocasiones se implantan soluciones tecnológicas que no aportan nada a la nueva proposición de valor. En otras ocasiones el componente tecnológico es el único del que se nutre la estrategia CRM, haciendo prevalecer así los procesos tecnológicos sobre los procesos de negocio.
 :::
 
 ::: {custom-style="Viñeta segundo nivel"}
@@ -401,7 +401,7 @@ Por último, desde el punto de vista del propio análisis de viabilidad de este 
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Informar y atraer:** si la empresa, así como sus productos o servicios, tiene una posición relevante en el mercado, el CRM será beneficios. En otro caso, será un obstáculo difícilmente salvable.
+**Informar y atraer:** si la empresa, así como sus productos o servicios, tiene una posición relevante en el mercado, el CRM será beneficioso. En otro caso, será un obstáculo difícilmente salvable.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -474,7 +474,7 @@ Zoho tiene una mayor presencia en Estados Unidos y su principal fortaleza es la 
 Dynamics 365 de Microsoft
 :::
 
-Este CRM está dirigido a empresas más grandes y especialmente al uso por parte de directivos y puestos de gerencias. Destaca por su enfoque en finanzas y operaciones.
+Este CRM está dirigido a empresas más grandes y especialmente al uso por parte de directivos y puestos de gerencia. Destaca por su enfoque en finanzas y operaciones.
 
 La interfaz es completa y poco intuitiva, aunque una de sus grandes ventajas es que está integrada con el resto del *software* de Microsoft.
 
@@ -496,7 +496,7 @@ Además de las funciones básicas de almacenamiento de datos, ofrece la posibili
 
 Comparado con otros CRM más modernos, su interfaz se ha quedado obsoleta.
 
-::: {custom-style="Titulo Apartado 1"}
+::: {custom-style="Título Apartado 1"}
 []{#_Toc122080915 .anchor}3.6. Referencias bibliográficas
 :::
 
@@ -529,14 +529,14 @@ Redacción PuroMarketing. (3 de noviembre de 2020). ¿Cómo sobrevivir a la pand
 Salir adelante de la pandemia del coronavirus y sus efectos es un gran reto para cualquier marca o empresa. Por este motivo, las organizaciones deben optimizar sus estrategias para adaptarse a la velocidad de los cambios producidos en la sociedad por esta gran crisis que ha catapultado a los modelos de negocio de *e-commerce.* Para poder conseguirlo, las empresas están recurriendo más que nunca a los datos y a la tecnología asociada a su análisis. El *big data* ya formaba parte de la operativa de la mayoría de las empresas, pero después de la pandemia no quedará duda de su utilidad.
 
 ::: {custom-style="Título A fondo"}
-Acciones claves para construir un ecosistema de datos
+Acciones clave para construir un ecosistema de datos
 :::
 
 ::: {custom-style="Cuadro «Cómo estudiar» y Referencias"}
 Aaser, M., Kanagasabai, K., Roth, M. y Tavakoli, A. (23 de noviembre de 2020). Four ways to accelerate the creation of data ecosystems. *McKinsey & Company.* [[https://www.mckinsey.com/business-functions/mckinsey-analytics/our-insights/four-ways-to-accelerate-the-creation-of-data-ecosystems]{.hyperlink custom-style="Hyperlink"}](https://www.mckinsey.com/business-functions/mckinsey-analytics/our-insights/four-ways-to-accelerate-the-creation-of-data-ecosystems)
 :::
 
-En este artículo, McKinsey pone de manifiesto la importancia del dato dentro de las compañías como palanca para crear ventaja competitiva y cómo la COVID ha acelerado el desarrollo de la estrategia de datos en el tejido empresarial.
+En este artículo, McKinsey pone de manifiesto la importancia de los datos dentro de las compañías como palanca para crear ventaja competitiva y cómo la COVID ha acelerado el desarrollo de la estrategia de datos en el tejido empresarial.
 
 Tres áreas en las que el ecosistema del dato ofrece valor a las empresas son:
 
@@ -701,7 +701,7 @@ Las plataformas modernas de datos *(moderm data platform)* basan todo su funcion
 > D. flexibilidad.
 
 ::: {custom-style="Feedback"}
-Cualquier plataforma de datos ya dispone de diferentes mecanismos para facilitar el acceso y consumo de los datos que gestiona mediante la sincronización y automatización de las fuentes de datos. Algunos ejemplos de aplicaciones son: StitchData, Blendo o Alooma.
+Cualquier plataforma de datos ya dispone de diferentes mecanismos para facilitar el acceso y consumo de los datos que gestiona mediante la sincronización y automatización de las fuentes de datos. Algunos ejemplos de aplicaciones son: Stitch Data, Blendo o Alooma.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
