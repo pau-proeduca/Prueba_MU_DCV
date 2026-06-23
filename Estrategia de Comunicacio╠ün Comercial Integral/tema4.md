@@ -6,11 +6,11 @@ pandoc-filter: styles.lua
 Tema 4
 :::
 
-::: {custom-style="TtuloTema"}
+::: {custom-style="TítuloTema"}
 Publicidad
 :::
 
-::: {custom-style="TtuloAsignatura"}
+::: {custom-style="TítuloAsignatura"}
 Estrategia de Comunicación Comercial Integral
 :::
 
@@ -22,11 +22,11 @@ Estrategia de Comunicación Comercial Integral
 Tema 4
 :::
 
-::: {custom-style="Título Tema"}
+::: {custom-style="TítuloTema"}
 Publicidad
 :::
 
-::: {custom-style="Título Asignatura"}
+::: {custom-style="TítuloAsignatura"}
 Estrategia de Comunicación Comercial Integral
 :::
 
@@ -78,11 +78,11 @@ Estrategia de Comunicación Comercial Integral
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
 ```
 
-::: {custom-style="Secciones Nivel"}
+::: {custom-style="Sección Nivel"}
 []{#_Toc122353840 .anchor}Ideas clave
 :::
 
-::: {custom-style="Titulo Apartado 1"}
+::: {custom-style="Título Apartado 1"}
 []{#_Toc99719436 .anchor}4.1. Introducción y objetivos
 :::
 
@@ -104,7 +104,7 @@ Analizar las características de diferentes herramientas de publicidad convencio
 Estudiar los métodos existentes para valorar la eficacia de la publicidad.
 :::
 
-::: {custom-style="Titulo Apartado 1"}
+::: {custom-style="Título Apartado 1"}
 []{#_Toc459888456 .anchor}4.2. La publicidad: definición y objetivos
 :::
 
@@ -144,7 +144,7 @@ Sabías que…
 La televisión es el medio publicitario tradicional más consumido en España, con un uso de aproximadamente 118 minutos al día, seguido por Internet y la radio.
 :::
 
-Dentro de estos soportes, se emplean variadas formas publicitarias para enviar el mensaje, tanto convencionales como no convencionales. La forma publicitaria convencional más utilizada es el **spot publicitario**. Entre las formas de comunicación no convencionales destacan los **patrocinios televisivos** y el ***product placement***, que consiste en la colocación de marcas en programas de televisión. Este método publicitario no convencional, utilizado en televisión, es más eficaz cuando los espectadores se sienten más conectados con el programa de televisión, es decir, se identifican con los personajes o el tema de programa.
+Dentro de estos soportes, se emplean variadas formas publicitarias para enviar el mensaje, tanto convencionales como no convencionales. La forma publicitaria convencional más utilizada es el **spot publicitario**. Entre las formas de comunicación no convencionales destacan los **patrocinios televisivos** y el ***product placement***, que consiste en la colocación de marcas en programas de televisión. Este método publicitario no convencional, utilizado en televisión, es más eficaz cuando los espectadores se sienten más conectados con el programa de televisión, es decir, se identifican con los personajes o el tema del programa.
 
 ::: {custom-style="Cuadro enlace"}
 Te puede interesar…
@@ -203,7 +203,7 @@ Te puede interesar…
 :::
 
 ::: {custom-style="Cuadro enlace"}
-Fiztgerald, T. (2018). Wow: Millennials watch more online vídeo than traditional television \[entrada en línea\]. Recuperado de [[https://www.forbes.com/sites/tonifitzgerald/2018/11/28/wow-millennials-watch-more-online-video-than-traditional-television/]{.hyperlink custom-style="Hyperlink"}](https://www.forbes.com/sites/tonifitzgerald/2018/11/28/wow-millennials-watch-more-online-video-than-traditional-television/)
+Fitzgerald, T. (2018). Wow: Millennials watch more online vídeo than traditional television \[entrada en línea\]. Recuperado de [[https://www.forbes.com/sites/tonifitzgerald/2018/11/28/wow-millennials-watch-more-online-video-than-traditional-television/]{.hyperlink custom-style="Hyperlink"}](https://www.forbes.com/sites/tonifitzgerald/2018/11/28/wow-millennials-watch-more-online-video-than-traditional-television/)
 :::
 
 ::: {custom-style="Título Apartado 2"}
@@ -291,7 +291,7 @@ Aunque las ventajas que ofrecen las revistas son considerables, también es nece
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Alcance y frecuencia limitado**. Las revistas tienen un alcance y frecuencia limitado, generalmente, no son tan efectivas como otros medios.
+**Alcance y frecuencia limitados**. Las revistas tienen un alcance y frecuencia limitado, generalmente, no son tan efectivas como otros medios.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -322,14 +322,14 @@ Los diarios tienen una serie de **importantes características** que los hacen p
 Sabías que…
 :::
 
-::: {custom-style="Cuadro enlace"}
+::: {custom-style="Cuadro de enlace"}
 La publicación deportiva Marca es el diario más leído en España, seguida por el *El País, As* y *El Mundo.*
 :::
 
 Con relación a las **limitaciones**, los diarios, al igual que todos los medios de comunicación, también tienen ciertas desventajas que las organizaciones deben tener en cuenta:
 
 ::: {custom-style="Viñeta primer nivel"}
-**Baja calidad de impresión**. Una de las mayores limitaciones de los diarios como medio publicitario es su baja calidad de impresión. El papel del diario y la ausencia de color limitan la calidad de la mayoría de los anuncios de los diarios.
+**Baja calidad de impresión**. Una de las mayores limitaciones de los diarios como medio publicitario es su baja calidad de impresión. El papel del diario y la ausencia de color limitan la calidad de la mayoría de los anuncios en los diarios.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -350,7 +350,7 @@ Internet ha permitido que la prensa escrita se transforme en prensa digital con 
 Publicidad exterior
 :::
 
-La publicidad exterior es aquella publicidad que se encuentra en espacios abiertos, fuera de establecimientos y edificios, e incluye una gran variedad de formatos alternativos de publicidad que pueda captar la atención del público objetivo. Entre los soportes publicitarios más frecuentes se encuentran las vallas publicitarias, las marquesinas en las paradas de autobuses, las cabinas telefónicas, la publicidad en medios de transporte y los monopostes, entre otros.
+La publicidad exterior es aquella publicidad que se encuentra en espacios abiertos, fuera de establecimientos y edificios, e incluye una gran variedad de formatos alternativos de publicidad que puedan captar la atención del público objetivo. Entre los soportes publicitarios más frecuentes se encuentran las vallas publicitarias, las marquesinas en las paradas de autobuses, las cabinas telefónicas, la publicidad en medios de transporte y los monopostes, entre otros.
 
 Una de las principales razones del éxito de la publicidad exterior es su capacidad de seguir innovando a través de la tecnología. Las vallas publicitarias pueden utilizar extensiones tridimensionales para atraer la atención de los consumidores. Además, la digitalización de los mensajes permite que más organizaciones participen en una misma valla publicitaria, ya que los mensajes se pueden cambiar rápida y frecuentemente. Asimismo, el desarrollo tecnológico permite que la publicidad exterior aparezca en lugares que antes no estaban disponibles.
 
@@ -412,7 +412,7 @@ Sin embargo, la publicidad exterior también presenta una serie de **inconvenien
 []{#_Toc99719439 .anchor}4.4. Publicidad no convencional
 :::
 
-La aparición de Internet ha cambiado la forma en que los individuos se comunican y cómo las organizaciones establecen vínculos con sus consumidores. Cuando las grandes organizaciones comenzaron a utilizar por primera vez Internet, crearon sitios web con fines informativos y se realizaba un flujo de información unidireccional. Sin embargo, actualmente los sitios web están diseñados para logar una serie de objetivos y se han vuelto mucho más creativos. En este sentido, los sitios web permiten la comunicación de la marca, así como la realización de diversas promociones de productos y servicios con el objetivo de aumentar las ventas.
+La aparición de Internet ha cambiado la forma en que los individuos se comunican y cómo las organizaciones establecen vínculos con sus consumidores. Cuando las grandes organizaciones comenzaron a utilizar por primera vez Internet, crearon sitios web con fines informativos y se realizaba un flujo de información unidireccional. Sin embargo, actualmente los sitios web están diseñados para lograr una serie de objetivos y se han vuelto mucho más creativos. En este sentido, los sitios web permiten la comunicación de la marca, así como la realización de diversas promociones de productos y servicios con el objetivo de aumentar las ventas.
 
 Además, Internet permite la obtención de *feedback* por los aportes de los consumidores que pueden ser utilizados directamente por las organizaciones. En términos generales, Internet es un medio híbrido que permite a las organizaciones crear conciencia e interés, informar, persuadir y recordar. Los anuncios de *banner*, *display* y *comercials*, instrumentos más convencionales, son comúnmente usados por las organizaciones para cumplir estos propósitos.
 
@@ -547,7 +547,7 @@ En los últimos años, las redes sociales se han convertido en una gran oportuni
 :::
 
 ::: {custom-style="Ejemplos"}
-A través de las redes sociales, las organizaciones también tienen la posibilidad de realizar comunicación bidireccional y obtener un *feedback* por parte de los consumidores, algo que es difícil de conseguir en medios de publicidad convencional como la televisión o la radio. Gracias a esta comunicación bidireccional, las organizaciones pueden solucionar problemas directamente con los consumidores, ofrecerles información directa y obtener comentarios para posibles mejoras y modificaciones en sus productos o servicios. Esta relación directa entre organización y consumidor pueden tener como resultado un aumento de la lealtad del consumidor hacia la organización.
+A través de las redes sociales, las organizaciones también tienen la posibilidad de realizar comunicación bidireccional y obtener un *feedback* por parte de los consumidores, algo que es difícil de conseguir en medios de publicidad convencional como la televisión o la radio. Gracias a esta comunicación bidireccional, las organizaciones pueden solucionar problemas directamente con los consumidores, ofrecerles información directa y obtener comentarios para posibles mejoras y modificaciones en sus productos o servicios. Esta relación directa entre organización y consumidor puede tener como resultado un aumento de la lealtad del consumidor hacia la organización.
 :::
 
 ::: {custom-style="Ejemplos"}
@@ -575,7 +575,7 @@ Figura 3. Evaluación de la eficacia de la publicidad. Fuente: adaptado de Pride
 
 La evaluación de la eficacia de la publicidad **después** de la campaña se denomina **postest**, que estará condicionada por los objetivos de la publicidad. En este sentido, **si los objetivos se centran en la comunicación**, las organizaciones a veces utilizan encuestas de consumidores o experimentos para evaluar una campaña basada en objetivos de comunicación.
 
-**Para los objetivos de la campaña indicados en términos de ventas**, las organizaciones pueden determinar el cambio en las ventas o en la cuota de mercado atribuible a la campaña. Debido a que es difícil determinar los efectos directos de la publicidad en las ventas, las organizaciones evalúan los anuncios de acuerdo a la memoria del consumidor que incluyen factores como **el reconocimiento y el recuerdo**. En una prueba de reconocimiento, se muestra a los encuestados el anuncio real y se les pregunta si lo reconocen, haciéndole preguntas adicionales si el entrevistado conoce ese anuncio. Sin embargo, cuando se evalúa el recuerdo, no se muestra el anuncio real, sino que se les pregunta sobre lo que han visto u oído recientemente.
+**Para los objetivos de la campaña indicados en términos de ventas**, las organizaciones pueden determinar el cambio en las ventas o en la cuota de mercado atribuible a la campaña. Debido a que es difícil determinar los efectos directos de la publicidad en las ventas, las organizaciones evalúan los anuncios de acuerdo a la memoria del consumidor que incluyen factores como **el reconocimiento y el recuerdo**. En una prueba de reconocimiento, se muestra a los encuestados el anuncio real y se les pregunta si lo reconocen, haciéndoles preguntas adicionales si el entrevistado conoce ese anuncio. Sin embargo, cuando se evalúa el recuerdo, no se muestra el anuncio real, sino que se les pregunta sobre lo que han visto u oído recientemente.
 
 ::: {custom-style="Titulo Apartado 1"}
 []{#_Toc99719441 .anchor}4.6. Referencias bibliográficas
@@ -738,7 +738,7 @@ La afirmación es verdadera. La digitalización de los mensajes permite que más
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-¿Cuál de los siguientes objetivos no se corresponden con Internet como medio de comunicación?
+¿Cuál de los siguientes objetivos no se corresponde con Internet como medio de comunicación?
 :::
 
 > A. Crear imagen de marca.
@@ -786,7 +786,7 @@ La respuesta correcta es la opción B.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-En términos de venta ¿cuál de las siguientes medidas para valorar la eficacia publicitaria pueden utilizarse para medir los efectos de una campaña publicitaria después de realizarla?
+En términos de venta ¿cuál de las siguientes medidas para valorar la eficacia publicitaria puede utilizarse para medir los efectos de una campaña publicitaria después de realizarla?
 :::
 
 > A. Las consultas, las ventas y el reconocimiento.
@@ -798,5 +798,5 @@ En términos de venta ¿cuál de las siguientes medidas para valorar la eficacia
 > \_ D. El recuerdo, el reconocimiento y las ventas.
 
 ::: {custom-style="Feedback"}
-Para los objetivos de la campaña indicados en términos de ventas, las organizaciones pueden determinar el cambio en las ventas o en la cuota de mercado atribuible a la campaña. Además, las organizaciones evalúan los anuncios de acuerdo a la memoria del consumidor que incluyen factores como el reconocimiento y el recuerdo.
+Para los objetivos de la campaña indicados en términos de ventas, las organizaciones pueden determinar el cambio en las ventas o en la cuota de mercado atribuible a la campaña. Además, las organizaciones evalúan los anuncios de acuerdo con la memoria del consumidor que incluyen factores como el reconocimiento y el recuerdo.
 :::
