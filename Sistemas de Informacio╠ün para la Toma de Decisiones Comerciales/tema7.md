@@ -112,7 +112,7 @@ Las organizaciones adquieren el conocimiento de varias maneras, dependiendo del 
 
 Una práctica habitual dentro de las organizaciones es la creación de nuevos conocimientos a partir de **patrones** en los datos corporativos o utilizando **estaciones de trabajo de conocimiento.** Un sistema de conocimiento coherente y organizado también requiere datos sistemáticos de los sistemas de procesamiento de transacciones de la organización que rastrean ventas, pagos, inventario, clientes y otros datos vitales, así como datos de fuentes externas tales como noticias, informes del sector, opiniones legales, investigación científica y estadísticas gubernamentales.
 
-De forma general y según explican Laudon y Laudon (2018), las empresas creadoras de conocimiento explotan dos tipos de conocimiento. Por un lado, el **conocimiento explícito** compuesto por los datos, documentos y elementos escritos o almacenados en los ordenadores. Por otro lado, se encuentra el **conocimiento tácito,** o los *how-tos* del conocimiento, que reside en los empleados. Con frecuencia, el conocimiento tácito representa uno de los tipos de información más importantes dentro de una organización. Los empleados con más experiencia dentro de la organización cuentan con los conocimientos necesarios sobre cómo fabricar un producto, prestar el servicio o tratar con un proveedor. Este conocimiento tácito no se reescribe ni se codifica en ninguna parte porque ha evolucionado en la mente del empleado a través de años de experiencia. Además, gran parte de este conocimiento tácito nunca se comparte con nadie que pueda estar en condiciones de registrarlo de una manera más formal. De esta forma, el conocimiento que reside en la mente de los empleados y que no ha sido documentado se denomina conocimiento tácito, mientras que el conocimiento que ha sido documentado se denomina conocimiento explícito. Con el conocimiento, las empresas se vuelven más eficientes y efectivas en el uso de recursos escasos.
+De forma general y según explican Laudon y Laudon (2018), las empresas creadoras de conocimiento explotan dos tipos de conocimiento. Por un lado, el **conocimiento explícito** compuesto por los datos, documentos y elementos escritos o almacenados en los ordenadores. Por otro lado, se encuentra el **conocimiento tácito,** o los *how-tos* del conocimiento, que reside en los empleados. Con frecuencia, el conocimiento tácito representa uno de los tipos de información más importante dentro de una organización. Los empleados con más experiencia dentro de la organización cuentan con los conocimientos necesarios sobre cómo fabricar un producto, prestar el servicio o tratar con un proveedor. Este conocimiento tácito no se reescribe ni se codifica en ninguna parte porque ha evolucionado en la mente del empleado a través de años de experiencia. Además, gran parte de este conocimiento tácito nunca se comparte con nadie que pueda estar en condiciones de registrarlo de una manera más formal. De esta forma, el conocimiento que reside en la mente de los empleados y que no ha sido documentado se denomina conocimiento tácito, mientras que el conocimiento que ha sido documentado se denomina conocimiento explícito. Con el conocimiento, las empresas se vuelven más eficientes y efectivas en el uso de recursos escasos.
 
 Como consecuencia, las organizaciones crean y reúnen conocimientos utilizando una variedad de mecanismos de aprendizaje organizacional. A través de la recopilación de datos, la medición cuidadosa de las actividades planificadas, el ensayo y error (experimento) y la retroalimentación de los clientes y el entorno en general, las organizaciones adquieren experiencia. Las organizaciones que aprenden ajustan su comportamiento para reflejar ese aprendizaje creando nuevos procesos de negocio y cambiando los patrones de toma de decisiones de gestión. Este proceso de cambio se llama **aprendizaje organizacional.** Las organizaciones que pueden sentir y responder rápidamente a su entorno sobrevivirán más tiempo que las organizaciones que tienen mecanismos de aprendizaje deficientes.
 
@@ -128,7 +128,7 @@ Figura 1. Cadena de valor del conocimiento en la organización. Fuente: adaptado
 []{#_Toc122525720 .anchor}7.3. Sistemas de gestión del conocimiento en las organizaciones
 :::
 
-En la actualidad, muchas organizaciones solo pueden obtener una ventaja competitiva duradera si se convierten en empresas de creación de conocimiento u organizaciones de aprendizaje. Esto significa crear constantemente nuevos conocimientos empresariales, difundirlos ampliamente por toda la organización e incorporar rápidamente los nuevos conocimientos en sus productos y servicios.
+En la actualidad, muchas organizaciones solo pueden obtener una ventaja competitiva duradera si se convierten en empresas de creación de conocimiento o en organizaciones de aprendizaje. Esto significa crear constantemente nuevos conocimientos empresariales, difundirlos ampliamente por toda la organización e incorporar rápidamente los nuevos conocimientos en sus productos y servicios.
 
 «La gestión del conocimiento es la combinación de actividades involucradas en la recopilación, organización, intercambio, análisis y difusión del conocimiento para mejorar el desempeño de una organización» (Sousa y Oz, 2015). En general, poner el conocimiento personal **a disposición de los demás** es la actividad central de la organización creadora de conocimiento. Este proceso se realiza de forma continua y a todos los niveles de la organización. Como se ilustra en la Figura 2, la gestión del conocimiento puede verse como tres niveles de técnicas, tecnologías y sistemas que promueven la recopilación, organización, acceso, intercambio y uso del conocimiento en el lugar de trabajo y en la organización.
 
@@ -138,9 +138,9 @@ En la actualidad, muchas organizaciones solo pueden obtener una ventaja competit
 Figura 2. Niveles de la gestión del conocimiento. Fuente: adaptado de O’Brien y Marakas, 2011.
 :::
 
-La gestión del conocimiento se ha convertido en uno de los principales usos estratégicos de la tecnología de la información. Muchas organizaciones están construyendo **sistemas de gestión del conocimiento** (KMS por sus siglas en inglés: *Knowledge Management Systems*) para gestionar el aprendizaje organizativo y los conocimientos empresariales. El objetivo de estos sistemas es ayudar a los empleados encargados de gestionar el conocimiento a crear, organizar y poner a disposición de otros usuarios y dentro de la organización los conocimientos empresariales importantes. Esta información incluye procesos, procedimientos, patentes, obras de referencia, fórmulas, buenas prácticas, estimaciones y correcciones. Los sitios web de Internet e intranet, el *software* de trabajo en grupo, la minería de datos, las bases de conocimiento y los grupos de discusión *online* son algunas de las tecnologías clave que pueden ser utilizadas por estos sistemas.
+La gestión del conocimiento se ha convertido en uno de los principales usos estratégicos de la tecnología de la información. Muchas organizaciones están construyendo **sistemas de gestión del conocimiento** (KMS por sus siglas en inglés: *Knowledge Management Systems*) para gestionar el aprendizaje organizativo y los conocimientos empresariales. El objetivo de estos sistemas es ayudar a los empleados encargados de gestionar el conocimiento a crear, organizar y poner a disposición de otros usuarios y dentro de la organización, los conocimientos empresariales importantes. Esta información incluye procesos, procedimientos, patentes, obras de referencia, fórmulas, buenas prácticas, estimaciones y correcciones. Los sitios web de Internet e intranet, el *software* de trabajo en grupo, la minería de datos, las bases de conocimiento y los grupos de discusión *online* son algunas de las tecnologías clave que pueden ser utilizadas por estos sistemas.
 
-Los sistemas de gestión del conocimiento también facilitan el aprendizaje organizacional y la creación de conocimiento. Además, están diseñados para proporcionar una rápida **retroalimentación** a los empleados que gestionan el conocimiento, fomentar los cambios de comportamiento de los empleados y mejorar significativamente el rendimiento de la organización. A medida que el proceso de aprendizaje organizacional continúa y su base de conocimiento se expande, la empresa creadora de conocimiento trabaja para integrar su conocimiento en sus procesos, productos y servicios. Esta integración ayuda a la organización a convertirse en un proveedor más **innovador y ágil** de productos y servicios de alta calidad, así como en un **fuerte competidor** en el mercado.
+Los sistemas de gestión del conocimiento también facilitan el aprendizaje organizacional y la creación de conocimiento. Además, están diseñados para proporcionar una rápida **retroalimentación** a los empleados que gestionan el conocimiento, fomentar los cambios de comportamiento de los empleados y mejorar significativamente el rendimiento de la organización. A medida que el proceso de aprendizaje organizacional continúa y su base de conocimiento se expande, la empresa creadora de conocimiento trabaja para integrar este conocimiento en sus procesos, productos y servicios. Esta integración ayuda a la organización a convertirse en un proveedor más **innovador y ágil** de productos y servicios de alta calidad, así como en un **fuerte competidor** en el mercado.
 
 ::: {custom-style="Titulo Apartado 1"}
 []{#_Toc122525721 .anchor}7.4. Tipos de sistemas empleados para la gestión del conocimiento
@@ -158,13 +158,13 @@ Figura 3. Principales tipos de sistemas de la gestión del conocimiento. Fuente:
 Sistemas de gestión del conocimiento de toda la organización
 :::
 
-Los sistemas de gestión del conocimiento de toda la organización son los esfuerzos generales de la empresa para recopilar, almacenar, distribuir y aplicar el contenido y el conocimiento digital. Estos sistemas incluyen capacidades de búsqueda de información, almacenamiento de datos estructurados y no estructurados, así como localización de la experiencia de los empleados dentro de la empresa. También incluyen tecnologías de apoyo como portales, motores de búsqueda, herramientas de colaboración y sociales, junto con sistemas de gestión del aprendizaje. Dentro de este conjunto de sistemas destacan: sistemas de gestión de contenidos empresariales, la localización e intercambio de conocimiento especializado y sistemas de gestión de aprendizaje.
+Los sistemas de gestión del conocimiento de toda la organización son los esfuerzos generales de la empresa para recopilar, almacenar, distribuir y aplicar el contenido y el conocimiento digital. Estos sistemas incluyen capacidades de búsqueda de información, almacenamiento de datos estructurados y no estructurados, así como la localización de la experiencia de los empleados dentro de la empresa. También incluyen tecnologías de apoyo como portales, motores de búsqueda, herramientas de colaboración y sociales, junto con sistemas de gestión del aprendizaje. Dentro de este conjunto de sistemas destacan: sistemas de gestión de contenidos empresariales, la localización e intercambio de conocimiento especializado y sistemas de gestión de aprendizaje.
 
 **Sistemas de gestión de contenidos empresariales**
 
 Las empresas necesitan organizar y gestionar tanto activos de conocimiento estructurados como semiestructurados. El **conocimiento estructurado** es el conocimiento explícito que existe en los documentos formales, así como en las reglas formales que las organizaciones derivan de la observación de los expertos y sus comportamientos en la toma de decisiones. Sin embargo, según los expertos, al menos el 80 % del contenido empresarial de una organización es información semiestructurada o no estructurada en carpetas, mensajes, propuestas, correos electrónicos, gráficos, presentaciones electrónicas de diapositivas e incluso vídeos creados en diferentes formatos y almacenados en diferentes ubicaciones.
 
-Los **sistemas de gestión de contenidos empresariales** ayudan a las organizaciones a gestionar ambos tipos de información. Tienen capacidades de captura, almacenamiento, recuperación, distribución y preservación del conocimiento para ayudar a las empresas a mejorar sus procesos y decisiones de negocio. Estos sistemas incluyen repositorios corporativos de documentos, informes, presentaciones y mejores prácticas, así como capacidades para recopilar y organizar conocimientos semiestructurados como el correo electrónico. Los principales sistemas de gestión de contenidos empresariales también permiten a los usuarios acceder a fuentes externas de información, como fuentes de noticias e investigaciones, y comunicarse por correo electrónico, chat/mensajes instantáneos, grupos de debate y videoconferencias. Las organizaciones están empezando a incorporar blogs, wikis y otras herramientas de redes sociales empresariales. Open Text Corporation, IBM y Oracle Corporation son algunos proveedores líderes de *software* de gestión de contenido empresarial.
+Los **sistemas de gestión de contenidos empresariales** ayudan a las organizaciones a gestionar ambos tipos de información. Tienen capacidades de captura, almacenamiento, recuperación, distribución y preservación del conocimiento para ayudar a las empresas a mejorar sus procesos y las decisiones de negocio. Estos sistemas incluyen repositorios corporativos de documentos, informes, presentaciones y mejores prácticas, así como capacidades para recopilar y organizar conocimientos semiestructurados como el correo electrónico. Los principales sistemas de gestión de contenidos empresariales también permiten a los usuarios acceder a fuentes externas de información, como fuentes de noticias e investigaciones, y comunicarse por correo electrónico, chat/mensajes instantáneos, grupos de debate y videoconferencias. Las organizaciones están empezando a incorporar blogs, wikis y otras herramientas de redes sociales empresariales. Open Text Corporation, IBM y Oracle Corporation son algunos proveedores líderes de *software* de gestión de contenido empresarial.
 
 Un problema clave en el control del conocimiento es la creación de un esquema de clasificación apropiado, o **taxonomía,** para organizar la información en categorías significativas de manera que pueda ser fácilmente accesible. Una vez que se han creado las categorías para clasificar el conocimiento, cada objeto de conocimiento necesita ser etiquetado o clasificado, para que pueda ser fácilmente recuperado. Los sistemas de gestión de contenidos empresariales tienen capacidad para etiquetar, interactuar con bases de datos y repositorios de contenidos corporativos y crear portales de conocimiento empresarial que proporcionan un único punto de acceso a los recursos de información.
 
@@ -220,7 +220,7 @@ Las organizaciones cuentan con sistemas especializados para los empleados de la 
 
 La mayoría de los trabajadores del conocimiento dependen de sistemas administrativos de oficina, tales como procesadores de texto, correo de voz, correo electrónico, videoconferencia y sistemas de programación, diseñados para aumentar la productividad de los trabajadores. Sin embargo, los trabajadores del conocimiento también requieren de sistemas de trabajo de conocimiento altamente especializados con potentes gráficos, herramientas analíticas y capacidades de comunicación y gestión de documentos. Estos sistemas también deben proporcionar al trabajador un acceso rápido y fácil a las bases de datos externas. Por lo general, cuentan con interfaces fáciles de usar que permiten a los usuarios realizar las tareas necesarias sin tener que dedicar demasiado tiempo a aprender a utilizar el sistema.
 
-Las estaciones de trabajo que gestionan el conocimiento a menudo se diseñan y optimizan para las tareas específicas que se van a realizar. Por ejemplo, un ingeniero de diseño requiere una configuración de estación de trabajo diferente a la de un analista financiero. Los ingenieros de diseño necesitan sistemas gráficos con suficiente potencia para utilizar CAD tridimensionales (3D). Sin embargo, los analistas financieros están más interesados en el acceso a bases de datos externas y *big data* para almacenar y acceder de forma eficiente a grandes cantidades de datos financieros.
+Las estaciones de trabajo que gestionan el conocimiento a menudo se diseñan y optimizan para las tareas específicas que se van a realizar. Por ejemplo, un ingeniero de diseño requiere una configuración de estación de trabajo diferente a la de un analista financiero. Los ingenieros de diseño necesitan sistemas gráficos con suficiente potencia para utilizar CAD tridimensionales (3D), Sin embargo, los analistas financieros están más interesados en el acceso a bases de datos externas y *big data* para almacenar y acceder de forma eficiente a grandes cantidades de datos financieros.
 
 Las principales aplicaciones de sistemas de trabajo de conocimiento incluyen sistemas CAD, sistemas de realidad virtual para simulación y modelado, y estaciones de trabajo financieras. El **diseño asistido por ordenador** (CAD) automatiza la creación y revisión de diseños, utilizando ordenadores y programas gráficos muy sofisticados. Utilizando una estación de trabajo CAD, el diseñador solo necesita hacer un prototipo físico hacia el final del proceso de diseño ya que el diseño puede ser fácilmente probado y cambiado en el ordenador. Los sistemas CAD pueden suministrar datos para la impresión en 3D, también conocida como fabricación aditiva, que utiliza máquinas para fabricar objetos sólidos, capa por capa, a partir de las especificaciones de un archivo digital. La impresión en 3D se utiliza actualmente para producir prototipos y trabajos de fabricación personalizados.
 
@@ -298,7 +298,7 @@ El conocimiento explícito se define como:
 >
 > C. El conocimiento que reside en los empleados y que no ha sido documentado.
 >
-> D. Las respuestas A y C con correctas.
+> D. Las respuestas A y C son correctas.
 
 ::: {custom-style="Feedback"}
 El conocimiento explícito está compuesto por los datos, documentos y elementos escritos o almacenados en los ordenadores. El resto de respuestas no son correctas.
@@ -369,7 +369,7 @@ Existen tres tipos principales de sistemas de gestión del conocimiento: sistema
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Se define como la creación de un esquema de clasificación apropiado para organizar la información en categorías significativas de manera que pueda ser fácilmente accesible.
+Se define como la creación de un esquema de clasificación apropiado para organizar la información en categorías significativas, de manera que pueda ser fácilmente accesible.
 :::
 
 > A. Conocimiento estructurado.
@@ -381,7 +381,7 @@ Se define como la creación de un esquema de clasificación apropiado para organ
 > D. Ninguno de los conceptos anteriores se corresponde con la definición aportada.
 
 ::: {custom-style="Feedback"}
-La taxonomía se describe como la creación de un esquema de clasificación apropiado para organizar la información en categorías significativas de manera que pueda ser fácilmente accesible.
+La taxonomía se describe como la creación de un esquema de clasificación apropiado para organizar la información en categorías significativas, de manera que pueda ser fácilmente accesible.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -397,7 +397,7 @@ La taxonomía se describe como la creación de un esquema de clasificación apro
 > \_ D. Sistema experto.
 
 ::: {custom-style="Feedback"}
-Todos los elementos enunciados forman parte de los sistemas de gestión del conocimiento de toda la organización con excepción de sistema experto, que forma parte de técnicas inteligentes.
+Todos los elementos enunciados forman parte de los sistemas de gestión del conocimiento de toda la organización, con excepción de sistema experto, que forma parte de técnicas inteligentes.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -413,11 +413,11 @@ La automatización de la creación y revisión de diseños, utilizando ordenador
 > D. Las estaciones de trabajo de inversión.
 
 ::: {custom-style="Feedback"}
-El diseño asistido por ordenador o CAD automatiza la creación y revisión de diseños, utilizando ordenadores y programas gráficos muy sofisticados. Utilizando una estación de trabajo CAD, el diseñador solo necesita hacer un prototipo físico hacia el final del proceso de diseño, ya que este puede ser fácilmente probado y cambiado en el ordenador.
+El diseño asistido por ordenador o CAD automatiza la creación y revisión de diseños, utilizando ordenadores y programas gráficos muy sofisticados; utilizando una estación de trabajo CAD, el diseñador solo necesita hacer un prototipo físico hacia el final del proceso de diseño, ya que este puede ser fácilmente probado y cambiado en el ordenador.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Los sistemas CAD pueden suministrar datos para la impresión en 3D, también conocida como fabricación aditiva, que utiliza máquinas para fabricar objetos sólidos, capa por capa, a partir de las especificaciones de un archivo digital.
+Los sistemas CAD pueden suministrar datos para la impresión en 3D, también conocida como fabricación aditiva; que utiliza máquinas para fabricar objetos sólidos, capa por capa, a partir de las especificaciones de un archivo digital.
 :::
 
 > \_ A. Verdadero.
@@ -425,11 +425,11 @@ Los sistemas CAD pueden suministrar datos para la impresión en 3D, también con
 > B. Falso.
 
 ::: {custom-style="Feedback"}
-Los sistemas CAD tienen esta capacidad. Además, la impresión en 3D se utiliza actualmente para producir prototipos y trabajos de fabricación personalizados.
+Los sistemas CAD tienen esta capacidad; además, la impresión en 3D se utiliza actualmente para producir prototipos y trabajos de fabricación personalizados.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Es una tecnología que proporciona una vista directa o indirecta en vivo de un entorno físico del mundo real cuyos elementos se ven aumentados por imágenes virtuales generadas por ordenador:
+Es una tecnología que proporciona una vista directa o indirecta en vivo de un entorno físico del mundo real, cuyos elementos se ven aumentados por imágenes virtuales generadas por ordenador:
 :::
 
 > A. La realidad virtual.
@@ -441,5 +441,5 @@ Es una tecnología que proporciona una vista directa o indirecta en vivo de un e
 > D. *Bloomberg terminals.*
 
 ::: {custom-style="Feedback"}
-El enunciado se corresponde con la definición de realidad aumentada. El resto de definiciones se corresponden con otros términos vinculados a los sistemas de trabajo para la gestión del conocimiento.
+El enunciado se corresponde con la definición de realidad aumentada; el resto de definiciones se corresponden con otros términos vinculados a los sistemas de trabajo para la gestión del conocimiento.
 :::
