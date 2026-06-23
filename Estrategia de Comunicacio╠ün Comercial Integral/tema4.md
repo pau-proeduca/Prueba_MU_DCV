@@ -2,7 +2,7 @@
 pandoc-filter: styles.lua
 ---
 
-::: {custom-style="Ntema"}
+::: {custom-style="Ntема"}
 Tema 4
 :::
 
@@ -86,7 +86,7 @@ Estrategia de Comunicación Comercial Integral
 []{#_Toc99719436 .anchor}4.1. Introducción y objetivos
 :::
 
-La publicidad es probablemente la herramienta de comunicación que más ha evolucionado en los últimos años. El avance tecnológico, así como la incorporación de nuevas tecnologías de la información y de la comunicación, ha dado lugar a la aparición de nuevos medios y soportes en la herramienta publicidad. Tradicionalmente, la publicidad estaba representada principalmente por los medios de publicidad convencionales y masivos como la televisión, la radio, la prensa o la publicidad exterior. Sin embargo, actualmente, los medios no convencionales, como la publicidad a través de aplicaciones móviles, redes sociales, blogs y la utilización de herramientas SEO y SEM, están superando a las formas tradicionales de publicidad. Uno de los principales motivos de este cambio viene dado por la existencia de un gran número de dispositivos móviles que permiten el acceso directo a Internet, como *smartphones*, *tablets*, relojes inteligentes o portátiles, que han modificado el comportamiento de un consumidor pasivo a un consumidor proactivo. Es decir, el consumidor ahora busca información sin esperar a que le llegue a través de los medios de publicidad masivos.
+La publicidad es probablemente la herramienta de comunicación que más ha evolucionado en los últimos años. El avance tecnológico, así como la incorporación de nuevas tecnologías de la información y de la comunicación, ha dado lugar a la aparición de nuevos medios y soportes en la herramienta de publicidad. Tradicionalmente, la publicidad estaba representada principalmente por los medios de publicidad convencionales y masivos como la televisión, la radio, la prensa o la publicidad exterior. Sin embargo, actualmente, los medios no convencionales, como la publicidad a través de aplicaciones móviles, redes sociales, blogs y la utilización de herramientas SEO y SEM, están superando a las formas tradicionales de publicidad. Uno de los principales motivos de este cambio viene dado por la existencia de un gran número de dispositivos móviles que permiten el acceso directo a Internet, como *smartphones*, *tablets*, relojes inteligentes o portátiles, que han modificado el comportamiento de un consumidor pasivo a un consumidor proactivo. Es decir, el consumidor ahora busca información sin esperar a que le llegue a través de los medios de publicidad masivos.
 
 Así, en este tema se explica la importancia del **análisis de los medios publicitarios convencionales y no convencionales,** profundizando en los medios disponibles en cada caso.
 
@@ -535,7 +535,7 @@ El **marketing móvil** puede ser definido como la comunicación de marketing qu
 La utilización del marketing móvil permite adaptar y enviar mensajes a los consumidores en un momento concreto, aunque cabe destacar que este método necesita un paso adicional para los distribuidores del mensaje, ya que requiere de un permiso por parte del consumidor. Por ese motivo este tipo de publicidad puede ser considerada publicidad intrusiva y que el consumidor no esté predispuesto a recibirla. Así, considerando su **carácter intrusivo** y el elevado número de *smartphones*, portátiles, tabletas*,* entre otros dispositivos con conexión a Internet, tiene como consecuencia que la publicidad en estos dispositivos se oriente a la comentada anteriormente en el medio Internet.
 
 ::: {custom-style="Ejemplos"}
-**Las redes sociales como herramienta de comunicación**
+ **Las redes sociales como herramienta de comunicación**
 :::
 
 ::: {custom-style="Ejemplos"}
@@ -543,7 +543,7 @@ Las redes sociales son plataformas que permiten las relaciones sociales entre pe
 :::
 
 ::: {custom-style="Ejemplos"}
-En los últimos años, las redes sociales se han convertido en una gran oportunidad para las organizaciones para comunicarse con los consumidores y exponer sus marcas. El uso de los medios sociales tiene grandes ventajas para las organizaciones, por ejemplo, ofrecen una gran flexibilidad, ya que tienen la posibilidad de modificar rápidamente los anuncios y blogs en respuesta a los cambios del entorno. Además, las redes sociales permiten a las organizaciones un aumento de la focalización en su público objetivo, permitiendo al mismo tiempo llegar a un público muy numeroso.
+ En los últimos años, las redes sociales se han convertido en una gran oportunidad para las organizaciones para comunicarse con los consumidores y exponer sus marcas. El uso de los medios sociales tiene grandes ventajas para las organizaciones, por ejemplo, ofrecen una gran flexibilidad, ya que tienen la posibilidad de modificar rápidamente los anuncios y blogs en respuesta a los cambios del entorno. Además, las redes sociales permiten a las organizaciones un aumento de la focalización en su público objetivo, permitiendo al mismo tiempo llegar a un público muy numeroso.
 :::
 
 ::: {custom-style="Ejemplos"}
@@ -551,7 +551,7 @@ A través de las redes sociales, las organizaciones también tienen la posibilid
 :::
 
 ::: {custom-style="Ejemplos"}
-Temas relacionados: lealtad, s*ocial media.*
+ Temas relacionados: lealtad, s*ocial media.*
 :::
 
 ::: {custom-style="Ejemplos"}
@@ -559,7 +559,7 @@ Puedes consultar la sección «A fondo» para ampliar tus conocimientos sobre es
 :::
 
 ::: {custom-style="Titulo Apartado 1"}
-[]{#_Toc99719440 .anchor}4.5. Evaluación de la eficacia de la publicidad
+ []{#_Toc99719440 .anchor}4.5. Evaluación de la eficacia de la publicidad
 :::
 
 La publicidad puede ser evaluada antes, durante y después de la campaña de publicidad realizada (véase la Figura 3). Una evaluación realizada **antes** de que comience la campaña se denomina **pretest**. En este caso, un pretest intenta evaluar la efectividad de uno o más elementos del mensaje. Para probar los anuncios, los profesionales a veces utilizan un **panel de consumidores, reales o potenciales, de los productos anunciados**. Así, los consumidores juzgan un elemento o dos de uno o más anuncios, ya que los consumidores tienen más probabilidades que los expertos en publicidad de saber los aspectos que les influyen en un mensaje publicitario.
@@ -571,7 +571,7 @@ Descripción generada automáticamente](tema4_media/image3.jpeg){height="3.41338
 
 ::: {custom-style="Pie de foto-tabla"}
 Figura 3. Evaluación de la eficacia de la publicidad. Fuente: adaptado de Pride y Ferrel (2016).
-:::
+ :::
 
 La evaluación de la eficacia de la publicidad **después** de la campaña se denomina **postest**, que estará condicionada por los objetivos de la publicidad. En este sentido, **si los objetivos se centran en la comunicación**, las organizaciones a veces utilizan encuestas de consumidores o experimentos para evaluar una campaña basada en objetivos de comunicación.
 
@@ -587,15 +587,15 @@ Clarke, A. (2023). *SEO 2023: Learn Search Engine Optimization with Smart Intern
 
 Das, S. (2021). *Search engine optimization and marketing: A recipe for success in digital marketing*. London: CRC Press, Taylor & Francis Group.
 
-Esteban, A. y Lorenzo, C. (2013). *Dirección Comercial*. Madrid: ESIC Editorial.
+ Esteban, A. y Lorenzo, C. (2013). *Dirección Comercial*. Madrid: ESIC Editorial.
 
 Human Level Communications, Maciá, F. y Santoja, M. (2018). *Marketing en redes sociales*. Madrid: Anaya.
 
-Kotler, P. y Armstrong, G. (2018). *Principios de Marketing*. Madrid: Pearson.
+ Kotler, P. y Armstrong, G. (2018). *Principios de Marketing*. Madrid: Pearson.
 
 Kotler, P., Kartajaya, H. y Setiawan, I. (2024). *Marketing 6.0: El Futuro ES inmersivo.* Madrid: LID Editorial.
 
-Luck, E., Barker, N. y Sassenberg, M. (2021). *Integrated Marketing Communications*. South Melbourne, Victoria Australia: Cengage AU.
+ Luck, E., Barker, N. y Sassenberg, M. (2021). *Integrated Marketing Communications*. South Melbourne, Victoria Australia: Cengage AU.
 
 Maciá, F. (2020). *SEO avanzado*. Madrid: Anaya.
 
@@ -603,7 +603,7 @@ Pride, W. y Ferrell, O. C. (2016). *Foundations of Marketing*. Scarborough: Nels
 
 Ruiz, J. (2019). *Marketing Digital 360 grados. Implementación práctica*. Madrid: Anaya.
 
-```{=openxml}
+ ```{=openxml}
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
 ```
 
@@ -615,11 +615,11 @@ Ruiz, J. (2019). *Marketing Digital 360 grados. Implementación práctica*. Madr
 Redes sociales factor predominante en la fidelización del cliente
 :::
 
-::: {custom-style="Cuadro «Cómo estudiar» y Referencias"}
+ ::: {custom-style="Cuadro «Cómo estudiar» y Referencias"}
 Morán, C. J. y Cañarte, T. C. (2017). Redes sociales factor predominante en la fidelización del cliente. *Dominio de las Ciencias, 3*(4), 519-532. [[https://dialnet.unirioja.es/servlet/articulo?codigo=6234736]{.hyperlink custom-style="Hyperlink"}](https://dialnet.unirioja.es/servlet/articulo?codigo=6234736)
 :::
 
-Las redes sociales se han establecido como un soporte importante para la comunicación y difusión masiva de la información. Entre los principales motivos destacan su alcance y las características e impacto que tienen en la sociedad actual. En este sentido, las organizaciones aprovechan las oportunidades que ofrecen las redes sociales para lograr una comunicación más interactiva y dinámica. Además, las redes sociales pueden ser consideradas como un instrumento eficaz para la fidelización y atracción de los consumidores. Estos motivos han convertido a las redes sociales en una herramienta indispensable para las organizaciones en cualquier estrategia de marketing.
+ Las redes sociales se han establecido como un soporte importante para la comunicación y difusión masiva de la información. Entre los principales motivos destacan su alcance y las características e impacto que tienen en la sociedad actual. En este sentido, las organizaciones aprovechan las oportunidades que ofrecen las redes sociales para lograr una comunicación más interactiva y dinámica. Además, las redes sociales pueden ser consideradas como un instrumento eficaz para la fidelización y atracción de los consumidores. Estos motivos han convertido a las redes sociales en una herramienta indispensable para las organizaciones en cualquier estrategia de marketing.
 
 ::: {custom-style="Título A fondo"}
 Five ways to use social networks to sell products
@@ -631,11 +631,11 @@ Lubinsky, T. (2018). Five ways to use social networks to sell products \[entrada
 
 Dada la importancia de las redes sociales para establecer una comunicación con el consumidor y como soporte para ofrecer los productos y servicios de la organización, en esta aportación, más divulgativa, se ofrecen recomendaciones para las organizaciones de cómo utilizar las redes sociales como plataforma de venta. Así, en este documento se destaca la necesidad de las organizaciones de crear contenido auténtico en la red contando historias que despierten la atención del consumidor. Del mismo modo, este artículo recomienda a las organizaciones maximizar sus medios sociales, ayudarse de la comunicación conjunta con otros usuarios de la red que tengan gran influencia en el consumidor como *bloggers* y aprovechar el contenido generado por el usuario para mejorar y crecer.
 
-::: {custom-style="Título Apartado 3"}
+ ::: {custom-style="Título Apartado 3"}
 How to create a social media promotion strategy
 :::
 
-::: {custom-style="Cuadro «Cómo estudiar» y Referencias"}
+ ::: {custom-style="Cuadro «Cómo estudiar» y Referencias"}
 Crystal King. (3 de junio de 2020). *How to create a social media promotion strategy* \[Vídeo\]. YouTube. [[https://www.youtube.com/watch?v=Gg-E-NJ10zc]{.hyperlink custom-style="Hyperlink"}](https://www.youtube.com/watch?v=Gg-E-NJ10zc)
 :::
 
