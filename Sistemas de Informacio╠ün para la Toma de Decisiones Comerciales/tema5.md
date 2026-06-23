@@ -110,7 +110,7 @@ Invitar a la reflexión sobre cómo este nuevo panorama afecta a los futuros sis
 
 El *blockchain* es una tecnología que permite llevar un **registro** seguro, descentralizado, sincronizado y distribuido **de las operaciones digitales,** sin necesidad de intermediación de terceros.
 
-Podríamos decir que es una especie de libro de contable donde quedan registrados todos los movimientos. Cada movimiento es un bloque y, una vez creado, ya no se puede deshacer, es inmutable.
+Podríamos decir que es una especie de libro contable donde quedan registrados todos los movimientos. Cada movimiento es un bloque y, una vez creado, ya no se puede deshacer, es inmutable.
 
 Se trata de que en ese libro quede constancia de todos los movimientos y todos los usuarios que participan en esa red tengan acceso a la información, lo que asegura la **transparencia.**
 
@@ -126,7 +126,7 @@ Además, es importante señalar que, cuando un usuario realiza una transacción,
 ¿Cómo funciona el *blockchain*?
 :::
 
-Un ejemplo muy común para el explicar el funcionamiento del *blockchain* es el **envío de dinero** de un usuario a otro. Supongamos que Roberto quiere enviar dinero a Marta. Al hacerlo a través de *blockchain,* la transacción queda registrada como un bloque de datos, que se transmite a cada uno de los usuarios que componen la red.
+Un ejemplo muy común para explicar el funcionamiento del *blockchain* es el **envío de dinero** de un usuario a otro. Supongamos que Roberto quiere enviar dinero a Marta. Al hacerlo a través de *blockchain,* la transacción queda registrada como un bloque de datos, que se transmite a cada uno de los usuarios que componen la red.
 
 Estos usuarios deben aprobar la operación y, una vez aprobada, el dinero se envía y el bloque queda añadido a la cadena, generando un registro inmutable y transparente.
 
@@ -188,7 +188,7 @@ Según el nivel de acceso y participación de los usuarios, las redes pueden ser
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Privadas:** una sola organización es la que administra la red. Los organizadores de la red deciden quién puede participar en ella y en qué transiciones.
+**Privadas:** una sola organización es la que administra la red. Los organizadores de la red deciden quién puede participar en ella y en qué transacciones.
 :::
 
 ::: {custom-style="Título Apartado 2"}
@@ -289,7 +289,7 @@ Por ejemplo, Mastercard se ha asociado con la firma Blockchain R3 para fortalece
 
 **Mejor trazabilidad**
 
-Fujitsu utiliza el *blockchain* para rastrear la validez de cualquier archivo, imagen, vídeo o audio y puede averiguar dónde se copia o manipula ilegalmente. De la misma manera, Carrefour utiliza esta tecnología para ofrecer al consumidor la garantía de calidad y seguridad de uno de sus productos: el pollo de corral. A través de un código QR impreso en el empaquetado, el consumidor puede ver las diferentes etapas por las que ha pasado el producto.
+Fujitsu utiliza el *blockchain* para rastrear la validez de cualquier archivo, imagen, vídeo o audio y puede averiguar dónde se copia o manipula ilegalmente. De la misma manera, Carrefour utiliza esta tecnología para ofrecer al consumidor la garantía de calidad y seguridad de uno de sus productos: el pollo de granja. A través de un código QR impreso en el empaquetado, el consumidor puede ver las diferentes etapas por las que ha pasado el producto.
 
 **Reducción de trámites burocráticos a través de *smart contracts***
 
@@ -321,10 +321,10 @@ Figura 7. Potencial del mercado global del metaverso. Fuente: Alsop, 2022.
 :::
 
 ::: {custom-style="Título Apartado 2"}
-Características claves del metaverso
+Características clave del metaverso
 :::
 
-A continuación, se enumeran las características claves que definen el metaverso:
+A continuación, se enumeran las características clave que definen el metaverso:
 
 ::: {custom-style="Viñeta primer nivel"}
 Es un mundo que está siempre activo.
@@ -443,7 +443,7 @@ Ejemplos de empresas que venden terrenos son Metaestate y Voxel Architects. Algu
 
 En resumen, el mundo virtual persigue emular el mundo real y las personas persiguen diferenciarse en el metaverso igual que lo hacen en el mundo físico.
 
-Ignacio Echeverría, uno de los expertos e inversor en el metaverso, opina: «en unos años me imagino un entorno virtual lleno de marcas comprando terreno para poner tiendas virtuales con las que podrán acceder a quienes ya no se sienten atraídos por las webs convencionales» (Vázquez, 2021).
+Ignacio Echeverría, uno de los expertos e inversores en el metaverso, opina: «en unos años me imagino un entorno virtual lleno de marcas comprando terreno para poner tiendas virtuales con las que podrán acceder a quienes ya no se sienten atraídos por las webs convencionales» (Vázquez, 2021).
 
 Desde el punto de vista del *marketing,* podemos definir el metaverso como un espacio virtual, persistente y en 3D donde los usuarios pasan tiempo y pueden ser impactados con **publicidad, experiencias y contenido generado por las marcas.**
 
@@ -453,7 +453,7 @@ Como en cualquier otro medio, las marcas deben tener en cuenta cuál es el **per
 
 Tal y como muestra la Figura 12, el *target* actual del metaverso, en general, es muy joven, incluso más que el *target gaming.*
 
-Según se vaya democratizando el acceso a la realidad virtual y aparezcan nuevas temáticas de metaverso, el perfil de los usuarios evolucionará, pero hoy en día, lo componen personas muy jóvenes.
+Según se vaya democratizando el acceso a la realidad virtual y aparezcan nuevas temáticas de metaverso, el perfil de los usuarios evolucionará, pero hoy en día, lo componen personas muy jóvenes
 
 ![Gráfico
 Descripción generada automáticamente](tema5_media/image12.png){width="5.708661417322834in" height="3.2086614173228347in"}
@@ -492,7 +492,7 @@ Un ejemplo de patrocinio en el metaverso es el que llevó a cabo la cerveza Stel
 Figura 14. Patrocinio en el mundo virtual. Fuente: Lepitak, 2021.
 :::
 
-![Imagen de la pantalla de un video juego con letras blancas
+![Imagen de la pantalla de un videojuego con letras blancas
 Descripción generada automáticamente con confianza baja](tema5_media/image15.jpeg){width="5.708661417322834in" height="2.1102362204724407in"}
 
 ::: {custom-style="Pie de foto-tabla"}
@@ -662,7 +662,7 @@ Realmente el IOT se puede aplicar a cualquier tipo de negocio o de industria: sa
 Dicho esto, actualmente las áreas de la empresa donde está teniendo mayor impacto son:
 
 ::: {custom-style="Viñeta primer nivel"}
-El área de operaciones y *fullfilment:*
+El área de operaciones y *fulfillment:*
 :::
 
 ::: {custom-style="Viñeta segundo nivel"}
@@ -730,7 +730,7 @@ Monsanto ha creado el *smart tractor,* un tractor cuya tecnología informa al ag
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-Los investigadores del Instituto de Massachusetts han creado un nanosensor capaz de detectar una hormona de crecimiento que generan las plantas y así hacer el seguimiento de la frescura de los alimentos, evitando su desperdicio mediante el control de la maduración.
+Los investigadores del Instituto Tecnológico de Massachusetts han creado un nanosensor capaz de detectar una hormona de crecimiento que generan las plantas y así hacer el seguimiento de la frescura de los alimentos, evitando su desperdicio mediante el control de la maduración.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -789,7 +789,7 @@ Ministerio de asuntos económicos y transformación digital. (11 de enero de 201
 
 Newman, P. (6 de marzo de 2020). The Internet of things 2020: Here's what over 400 IoT decision-makers say about the future of enterprise connectivity and how IoT companies can use it to grow revenue. *Business Insider.* [[https://www.businessinsider.com/internet-of-things-report]{.hyperlink custom-style="Hyperlink"}](https://www.businessinsider.com/internet-of-things-report)
 
-Pastor, J. (23 de septiembre de 2018). Qué es blockchain: la explicación definitiva para la tecnología más de moda. *Xataca.* [[https://www.xataka.com/especiales/que-es-blockchain-la-explicacion-definitiva-para-la-tecnologia-mas-de-moda]{.hyperlink custom-style="Hyperlink"}](https://www.xataka.com/especiales/que-es-blockchain-la-explicacion-definitiva-para-la-tecnologia-mas-de-moda)
+Pastor, J. (23 de septiembre de 2018). Qué es blockchain: la explicación definitiva para la tecnología más de moda. *Xataka.* [[https://www.xataka.com/especiales/que-es-blockchain-la-explicacion-definitiva-para-la-tecnologia-mas-de-moda]{.hyperlink custom-style="Hyperlink"}](https://www.xataka.com/especiales/que-es-blockchain-la-explicacion-definitiva-para-la-tecnologia-mas-de-moda)
 
 PerfectDraft. (2022). Beer tokens. *Beer Hawk.* [[https://www.beerhawk.co.uk/beer-tokens]{.hyperlink custom-style="Hyperlink"}](https://www.beerhawk.co.uk/beer-tokens)
 
@@ -797,7 +797,7 @@ SERMAN. (2022). ¿Cuáles son las ventajas y desventajas de la tecnología block
 
 TwiistedPandora. (19 de mayo de 2021). *The Roblox Gucci Garden EVENT is… actually GOOD?! \*FREE ITEMS!\** \[Vídeo\]. YouTube. [[https://www.youtube.com/watch?v=0WS1kUwb5LQ&t]{.hyperlink custom-style="Hyperlink"}](https://www.youtube.com/watch?v=0WS1kUwb5LQ&t)
 
-Vázquez, D. (5 de diciembre de 2021). ¿Pagarías 2 millones de euros por un terreno para construir que no existe? Expertos en inversiones en realidad virtual aseguran que el futuro de los negocios pasa por estos entornos alternativos. *Business Insider.* [[https://www.businessinsider.es/futuro-negocios-pasa-metaverso-expertos-975109]{.hyperlink custom-style="Hyperlink"}](https://www.businessinsider.es/futuro-negocios-pasa-metaverso-expertos-975109)
+Vázquez, D. (5 de diciembre de 2021). ¿Pagarías 2 millones de euros por un terreno para construir que no existe? Expertos en inversiones en realidad virtual aseguran que el futuro de los negocios pase por estos entornos alternativos. *Business Insider.* [[https://www.businessinsider.es/futuro-negocios-pasa-metaverso-expertos-975109]{.hyperlink custom-style="Hyperlink"}](https://www.businessinsider.es/futuro-negocios-pasa-metaverso-expertos-975109)
 
 Zed Run. (s. f.). [[https://zed.run/]{.hyperlink custom-style="Hyperlink"}](https://zed.run/)
 
@@ -819,7 +819,7 @@ Communications. (23 de diciembre de 2021). Qué es un 'token' y para qué sirve.
 
 Un *token* puede servir para otorgar un derecho, para pagar por un trabajo o por ceder unos datos, como incentivo, como puerta de entrada a unos servicios extra o a una mejor experiencia de usuario.
 
-Este artículo del BBVA nos explica qué es un *token* y qué usos se le está dando en la industria.
+Este artículo del BBVA nos explica qué es un *token* y qué usos se le están dando en la industria.
 
 ::: {custom-style="Título A fondo"}
 La aplicabilidad del *blockchain* y los *tokens* en los programas de fidelización
@@ -931,7 +931,7 @@ El metaverso existe en tiempo real, por tanto, cuando no estamos dentro, siguen 
 >
 > \_ B. Aquel que pertenece a una empresa y, por tanto, se rige por sus normas.
 >
-> C. Aquel en el que las funciones y la gobernanza es decidida por todos los usuarios.
+> C. Aquel en el que las funciones y la gobernanza son decididas por todos los usuarios.
 >
 > D. Aquel que unifica distintas plataformas.
 
@@ -952,7 +952,7 @@ Un metaverso centralizado es el que pertenece a una empresa y se rige por sus no
 > D. La moneda de cambio o *token* que existe en la plataforma.
 
 ::: {custom-style="Feedback"}
-Una marca debe estar presente allí donde esté su consumidor, por tanto, el primer paso para decidir si una marca debe estar presente o no en el metaverso es averiguar si su consumidor esta allí.
+Una marca debe estar presente allí donde esté su consumidor, por tanto, el primer paso para decidir si una marca debe estar presente o no en el metaverso es averiguar si su consumidor está allí.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -993,7 +993,7 @@ El metaverso ha generado una economía digital en la que tanto empresas como usu
 
 > A. Las personas tienen poco tiempo y desean que las máquinas les ayuden.
 >
-> B. La penetración de Internet está incrementando.
+> B. La penetración de Internet está aumentando.
 >
 > \_ C. La aparición de la inteligencia artificial, el *machine learning* y la aparición del 5G.
 >
