@@ -10,7 +10,7 @@ Tema 6
 El uso de datos para predecir ventas
 :::
 
-::: {custom-style="TtuloAsignatura"}
+::: {custom-style="TítuloAsignatura"}
 Sistemas de Información para la Toma de Decisiones Comerciales
 :::
 
@@ -22,11 +22,11 @@ Sistemas de Información para la Toma de Decisiones Comerciales
 Tema 6
 :::
 
-::: {custom-style="Título Tema"}
+::: {custom-style="Título del Tema"}
 El uso de datos para predecir ventas
 :::
 
-::: {custom-style="Título Asignatura"}
+::: {custom-style="Título de la Asignatura"}
 Sistemas de Información para la Toma de Decisiones Comerciales
 :::
 
@@ -78,13 +78,13 @@ Sistemas de Información para la Toma de Decisiones Comerciales
 []{#_Toc122515951 .anchor}Ideas clave
 :::
 
-::: {custom-style="Titulo Apartado 1"}
+::: {custom-style="Título del Apartado 1"}
 []{#_Toc122515952 .anchor}6.1. Introducción y objetivos
 :::
 
 Las series temporales más utilizadas en *marketing* son las series históricas de ventas, aunque también es habitual el análisis temporal de otro tipo de variables, como los precios, el *stock* en almacén o datos procedentes de estudios de mercado continuos (notoriedad, imagen de marca, hábitos de consumo, etc.), entre otros. En este tema nos centramos en el análisis de las ventas, con especial énfasis en el estudio de su comportamiento a lo largo del tiempo.
 
-::: {custom-style="Destacados"}
+::: {custom-style="Destacados:"}
 Las series temporales más utilizadas son las series históricas de ventas.
 :::
 
@@ -123,7 +123,7 @@ El gráfico de una serie histórica de ventas nos permite **analizar visualmente
 Los componentes de una serie temporal son características que pueden o no presentar las series históricas de datos y que nos ayudan a explicar su comportamiento en el tiempo. Estos **componentes** son cuatro:
 
 ::: {custom-style="Viñeta primer nivel"}
-**Tendencia (T~t~).** Patrón de comportamiento sostenido en el tiempo que refleja la evolución a medio y largo plazo de la serie temporal y cuantifica la tendencia y estacionalidad de una serie temporal de ventas.
+**Tendencia (T~t~).** Patrón de comportamiento sostenido en el tiempo que refleja la evolución a medio y largo plazo de la serie temporal y cuantifica la tendencia de una serie temporal de ventas.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -229,7 +229,7 @@ Series temporales de ventas con tendencia y sin estacionalidad
 Cuando nuestras ventas históricas solo presentan tendencia y esta es de tipo lineal, podemos utilizar la **ecuación de la recta y los modelos autorregresivos** como técnicas de previsión de ventas.
 
 ::: {custom-style="Viñeta primer nivel"}
-**Ecuación de la recta.** Utilizamos la ecuación $Y_{t} = \ a + bX_{t}$,, ajustada a nuestros datos de ventas históricas, para estimar las ventas a corto plazo (un período más), $Ŷ_{t + 1}$.
+**Ecuación de la recta.** Utilizamos la ecuación $Y_{t} = \ a + bX_{t}$, ajustada a nuestros datos de ventas históricas, para estimar las ventas a corto plazo (un período más), $Ŷ_{t + 1}$.
 :::
 
 ::: {custom-style="Viñeta segundo nivel"}
@@ -262,7 +262,7 @@ En el escenario más complejo, cuando nuestras ventas históricas presentan tend
 
 Dada la complejidad de estos modelos, merece la pena utilizarlos cuando las series temporales presentan tendencia y estacionalidad, aunque en realidad pueden emplearse sobre cualquier tipo de serie. Un modelo ARIMA nos permite realizar **pronósticos de ventas a medio plazo** (hasta un año con cierta fiabilidad).
 
-Todas las técnicas mencionadas hasta ahora son de tipo univariante, es decir, están basadas en series de tiempo en las que solo disponemos de una variable para realizar el pronóstico de ventas, las ventas históricas ($Y_{t}$). Cuando además de la variable ventas tenemos acceso a otro tipo de información externa que puede influir sobre el comportamiento de nuestras ventas (por ejemplo, datos macroeconómicos o información de la competencia), podemos emplear los modelos cuantitativos multivariantes para explicar el comportamiento de nuestras ventas y, de manera adicional, pronosticarlas.
+Todas las técnicas mencionadas hasta ahora son de tipo univariable, es decir, están basadas en series de tiempo en las que solo disponemos de una variable para realizar el pronóstico de ventas, las ventas históricas ($Y_{t}$). Cuando además de la variable ventas tenemos acceso a otro tipo de información externa que puede influir sobre el comportamiento de nuestras ventas (por ejemplo, datos macroeconómicos o información de la competencia), podemos emplear los modelos cuantitativos multivariantes para explicar el comportamiento de nuestras ventas y, de manera adicional, pronosticarlas.
 
 Los principales métodos cuantitativos multivariantes para la previsión de ventas son los **modelos de regresión lineal múltiple** ($Y_{t} = a + bX_{1t} + cX_{2t} + \ldots + nX_{nt}$), capaces de incorporar en su ecuación matemática todas aquellas variables externas susceptibles de influir sobre las ventas de nuestro producto o servicio.
 
@@ -310,7 +310,7 @@ Media móvil (orden $\propto = 3$): ${\widehat{Y}}_{t + 1} = M_{t}^{\propto} = \
 Caso práctico 1
 :::
 
-A partir de los datos de ventas representados en la Figura 1, la estimación de ventas para el período «febrero de 2018» empleando los métodos ingenuos sería del siguiente modo (Figura 8):
+A partir de los datos de ventas representados en la Figura 6, la estimación de ventas para el período «febrero de 2018» empleando los métodos ingenuos sería del siguiente modo (Figura 8):
 
 ![t6_imagen8.jpg](tema6_media/image8.jpeg){height="2.0008114610673666in" width="4.043307086614173in"}
 
@@ -429,7 +429,7 @@ De manera resumida, estos son los **cuatro pasos** que seguir para pronosticar l
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Proyección de la tendencia.** Ajustamos sobre la línea de tendencia el mejor modelo de regresión (el que tiene R2 más alto) para que represente su evolución. La ecuación de regresión nos permitirá extrapolar la tendencia para los períodos sobre los que queremos estimar las ventas.
+**Proyección de la tendencia.** Ajustamos sobre la línea de tendencia el mejor modelo de regresión (el que tiene R² más alto) para que represente su evolución. La ecuación de regresión nos permitirá extrapolar la tendencia para los períodos sobre los que queremos estimar las ventas.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -481,7 +481,7 @@ Figura 17. Tendencia prevista.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Pronóstico de las ventas.** Calculamos las cifras de ventas para el año 2018 multiplicando los valores de la tendencia prevista por las estacionalidades medias correspondientes a cada uno de los períodos en los que queremos realizar la previsión, enero/febrero a noviembre/diciembre del 2018 (Figura 18).
+**Pronóstico de las ventas.** Calculamos las cifras de ventas para el año 2018 multiplicando los valores de la tendencia prevista por las estacionalidades media correspondientes a cada uno de los períodos en los que queremos realizar la previsión, enero/febrero a noviembre/diciembre del 2018 (Figura 18).
 :::
 
 ![t6_imagen18.jpg](tema6_media/image18.jpeg){height="2.761194225721785in" width="3.4746576990376203in"}
@@ -506,7 +506,7 @@ Plantilla para proyección de ventas
 Raeburn, A. (2 de julio de 2022). Cómo crear una plantilla para proyección de ventas en 5 sencillos pasos (con ejemplos). *Asana.* [[https://asana.com/es/resources/sales-forecast-template]{.hyperlink custom-style="Hyperlink"}](https://asana.com/es/resources/sales-forecast-template)
 :::
 
-Este artículo incide en la importancia de realizar una proyección de ventas y muestra cómo el hecho de tener organizado todo este proceso en una plantilla nos ayuda a establecer objetivos, definir presupuestos y perfeccionar el ciclo de ventas.
+Este artículo enfatiza la importancia de realizar una proyección de ventas y muestra cómo el hecho de tener organizado todo este proceso en una plantilla nos ayuda a establecer objetivos, definir presupuestos y perfeccionar el ciclo de ventas.
 
 ::: {custom-style="Título A fondo"}
 Métodos para pronosticar ventas
@@ -619,7 +619,7 @@ Un modelo autorregresivo puede considerarse un tipo de modelo:
 > D. Cuadrático.
 
 ::: {custom-style="Feedback"}
-Se trata de un modelo lineal que predice en función a la observación del período anterior.
+Se trata de un modelo lineal que predice en función de la observación del período anterior.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -651,7 +651,7 @@ La utilización de un método u otro de previsión de ventas depende de:
 > D. El número de patrones ortogonales que presente la serie.
 
 ::: {custom-style="Feedback"}
-Teniendo en cuenta que algunos métodos solo son aplicables cuando, por ejemplo, la serie no presenta estacionalidad ni tendencia, es importante decantarse por un método u otro en función a los componentes que se identifiquen.
+Teniendo en cuenta que algunos métodos solo son aplicables cuando, por ejemplo, la serie no presenta estacionalidad ni tendencia, es importante decantarse por un método u otro en función de los componentes que se identifiquen.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
